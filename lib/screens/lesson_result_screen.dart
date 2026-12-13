@@ -917,3 +917,114 @@ class _ResultAvatar extends StatelessWidget {
     );
   }
 }
+
+/// After a lesson on a mastery path (lib/data/mastery.dart) whose first-try
+/// score stayed under the mark: the lesson is not done yet. "Bir tur daha"
+/// asks the missed questions again with their rule cards.
+class MasteryRetryScreen extends StatelessWidget {
+  const MasteryRetryScreen({
+    super.key,
+    required this.percent,
+    required this.passPercent,
+    required this.missed,
+    required this.onRetry,
+    this.rules = const [],
+  });
+
+  /// First-try score of the round that just ended.
+  final int percent;
+  final int passPercent;
+
+  /// Questions missed on the first try (the next round's questions).
+  final int missed;
+
+  /// Titles of the rules behind the missed questions.
+  final List<String> rules;
+  final VoidCallback onRetry;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    key: const Key('mastery-retry'),
+    body: SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Expanded(
+              child: SingleChildScrollView(
+                child: Column(
+                  children: [
+                    const SizedBox(height: 12),
+                    const Mascot(mood: Mood.think, size: 130, react: true),
+                    const SizedBox(height: 12),
+                    Text('Konu henüz oturmadı', style: Theme.of(context).textTheme.headlineSmall),
+                    const SizedBox(height: 10),
+                    Text(
+                      'İlk denemede %$percent doğru yaptın. Dersin bitmesi için %$passPercent gerekiyor.\n'
+                      'Yanlış yaptığın $missed soruyu kurallarıyla bir tur daha çalışalım; kısa sürer.',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(color: Brand.muted, fontSize: 16, height: 1.4),
+                    ),
+                    if (rules.isNotEmpty) ...[
+                      const SizedBox(height: 16),
+                      Container(
+                        key: const Key('mastery-rules'),
+                        width: double.infinity,
+                        padding: const EdgeInsets.all(14),
+                        decoration: BoxDecoration(
+                          color: context.palette.card,
+                          borderRadius: BorderRadius.circular(Radii.md),
+                          border: Border.all(color: context.palette.line),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              'TEKRAR EDECEĞİN KURALLAR',
+                              style: TextStyle(
+                                color: Brand.muted,
+                                fontWeight: FontWeight.w900,
+                                fontSize: 12,
+                                letterSpacing: 1.1,
+                              ),
+                            ),
+                            const SizedBox(height: 8),
+                            for (final r in rules)
+                              Padding(
+                                padding: const EdgeInsets.symmetric(vertical: 3),
+                                child: Row(
+                                  children: [
+                                    Icon(
+                                      Icons.auto_stories_rounded,
+                                      size: 18,
+                                      color: context.palette.primary,
+                                    ),
+                                    const SizedBox(width: 8),
+                                    Expanded(
+                                      child: Text(r, style: const TextStyle(fontWeight: FontWeight.w700)),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: 12),
+                  ],
+                ),
+              ),
+            ),
+            PressableButton(key: const Key('mastery-again'), label: 'BİR TUR DAHA', onPressed: onRetry),
+            const SizedBox(height: 12),
+            PressableButton(
+              label: 'SONRA DEVAM EDERİM',
+              outlined: true,
+              onPressed: () => Navigator.of(context).pop(),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}

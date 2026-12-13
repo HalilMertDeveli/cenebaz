@@ -105,8 +105,8 @@ void main() {
           if (_isIdKey(key)) return;
           if (s != s.trim()) problems.add('$where: leading/trailing space');
           if (RegExp(r'[^\s] {2,}[^\s]').hasMatch(s)) problems.add('$where: double space');
-          // Topic guides are markdown, so they may use **bold**.
-          final artifact = key == 'guide'
+          // Topic guides and rule cards are markdown, so they may use **bold**.
+          final artifact = key == 'guide' || key == 'body'
               ? RegExp(r'�|&nbsp;|</?[a-z]+>')
               : RegExp(r'�|\*\*|&nbsp;|</?[a-z]+>');
           if (artifact.hasMatch(s)) problems.add('$where: import artifact');

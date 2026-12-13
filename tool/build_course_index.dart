@@ -127,7 +127,7 @@ Object? outlineUnit(Object? unit) {
 
 /// Content an outline leaves out: exercises, story steps and the dialogue
 /// and questions of a listening piece.
-const _heavy = {'exercises', 'steps', 'speakers', 'lines', 'questions', 'idioms'};
+const _heavy = {'exercises', 'steps', 'speakers', 'lines', 'questions', 'idioms', 'rules'};
 
 Object? outlineNode(Object? node) {
   if (node is! Map<String, dynamic>) return node;

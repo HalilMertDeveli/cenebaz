@@ -5244,6 +5244,936 @@
      ]
     },
     {
+     "id": "ys1u1z1",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Geniş zaman mı, şimdiki zaman mı?",
+     "description": "Alışkanlık mı, şu an süren eylem mi? Bir de -ing almayan fiiller",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Alışkanlık mı, şu an mı?",
+       "body": "Alışkanlıklar ve genel gerçekler için **V1 / V1+s** kullanılır (*every day, usually, always*). Şu anda ya da bu günlerde süren eylem için **am/is/are + V-ing** kullanılır (*now, right now, at the moment, this week*). Önce zaman ipucunu bul.",
+       "examples": [
+        "She usually walks to school. — Genellikle okula yürüyerek gider.",
+        "She is taking the bus today because it is raining. — Bugün yağmur yağdığı için otobüse biniyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "-ing almayan durum fiilleri",
+       "body": "Bazı fiiller eylem değil durum anlatır: *know, believe, understand, belong, contain, consist, want, need*. Bu fiiller şu an için bile **-ing almaz**; **V1 / V1+s** ile kullanılır. *I am knowing* yanlış, **I know** doğrudur.",
+       "examples": [
+        "I know the answer now. — Cevabı şimdi biliyorum.",
+        "This bag belongs to my sister. — Bu çanta kız kardeşime ait."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Her sabah: She ---- to work by bus every morning.",
+       "options": [
+        "is going",
+        "goes",
+        "went"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'goes'. İpucu 'every morning': her sabah tekrarlanan bir alışkanlık geniş zamanla anlatılır. 'is going' şu an süren eylem, 'went' geçmiş zamandır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Şu an: Look! The children ---- in the garden right now.",
+       "options": [
+        "play",
+        "played",
+        "are playing"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'are playing'. İpuçları 'Look!' ve 'right now': eylem tam şu anda oluyor, bu yüzden am/is/are + V-ing gerekir. 'play' alışkanlık, 'played' geçmiş anlatır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "The museum usually ___ at nine, but this week it is opening at ten.",
+       "translation": "Müze genellikle dokuzda açılır ama bu hafta onda açılıyor.",
+       "answer": "opens",
+       "choices": [
+        "is opening",
+        "opens",
+        "opened"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "My brother normally lives in Izmir, but at the moment he ---- with us while his flat is being repaired.",
+       "options": [
+        "stays",
+        "is staying",
+        "stayed",
+        "has stayed"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'is staying'. İpucu 'at the moment': bu geçici bir durum, şu an süren eylem present continuous ister. 'stays' kalıcı alışkanlık gibi olur; 'stayed' ve 'has stayed' 'at the moment' ile uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Cevabı biliyorum: I ---- the answer to this question.",
+       "options": [
+        "am knowing",
+        "know",
+        "knowing"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'know'. 'know' bir durum fiilidir ve -ing almaz, şu an için bile geniş zamanla kullanılır. 'am knowing' yanlıştır; 'knowing' tek başına yüklem olamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Bu bisiklet kardeşime ait: This bike ---- to my brother.",
+       "options": [
+        "belongs",
+        "is belonging",
+        "belong"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'belongs'. 'belong' durum fiilidir, -ing almaz. Özne tekil (this bike) olduğu için fiil -s alır; 'belong' bu yüzden yanlıştır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Many people ___ that breakfast is the most important meal of the day.",
+       "translation": "Pek çok kişi kahvaltının günün en önemli öğünü olduğuna inanır.",
+       "answer": "believe",
+       "choices": [
+        "are believing",
+        "believe",
+        "believes"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "I ---- what you mean, but I don't agree with you.",
+       "options": [
+        "am understanding",
+        "was understanding",
+        "understand",
+        "understands"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'understand'. 'understand' durum fiilidir, sürekli zamanda kullanılmaz; bu yüzden 'am understanding' ve 'was understanding' yanlıştır. Özne 'I' olduğu için 'understands' de olmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Unlike most birds, which build their nests in trees, the burrowing owl ---- its eggs in underground tunnels dug by other animals.",
+       "options": [
+        "was laying",
+        "has laid",
+        "is laying",
+        "lays",
+        "had laid"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'lays'. Cümle bir kuş türünün genel özelliğini anlatıyor; 'build' fiili de geniş zamanda. Genel gerçekler simple present ister. 'is laying' şu anki tek bir eylemi, 'was laying' ve 'had laid' geçmişi anlatır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The newly discovered asteroid ---- mostly of iron and nickel, which makes it a possible target for future mining missions.",
+       "options": [
+        "is consisting",
+        "consisted",
+        "consists",
+        "has been consisting",
+        "was consisting"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'consists'. 'consist of' durum fiilidir ve -ing almaz; bu yüzden 'is consisting', 'has been consisting' ve 'was consisting' elenir. Cümlenin devamı 'which makes' geniş zamanda olduğu için 'consisted' de uymaz."
+      }
+     ]
+    },
+    {
+     "id": "ys1u1z2",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Geçmişte ne oluyordu?",
+     "description": "Bitmiş olay mı, o an süren eylem mi? when ve while",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Bitti mi, sürüyor muydu?",
+       "body": "Geçmişte olup bitmiş olay için **V2** kullanılır (*yesterday, last week, ago*). Geçmişte belli bir anda süren eylem için **was/were + V-ing** kullanılır (*at 8 o'clock yesterday, this time last year*). Türkçede *-yordu* ekini görürsen sürekli zamanı düşün.",
+       "examples": [
+        "I called my mother yesterday. — Dün annemi aradım.",
+        "At 9 p.m. we were watching the news. — Akşam 9'da haberleri izliyorduk."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Kesilen eylem: when / while",
+       "body": "Uzun süren eylem **was/were + V-ing**, onu kesen kısa olay **V2** ile gelir. *while* genellikle uzun eylemin önüne gelir (**while + was/were V-ing**), *when* ise çoğunlukla kısa olayın önüne gelir (**when + V2**).",
+       "examples": [
+        "I was cooking when the doorbell rang. — Kapı zili çaldığında yemek pişiriyordum.",
+        "While she was driving, her phone ran out of battery. — O araba sürerken telefonunun şarjı bitti."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Dün akşam: I ---- a good film last night.",
+       "options": [
+        "watch",
+        "watched",
+        "am watching"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'watched'. İpucu 'last night': geçmişte bitmiş bir olay simple past ister. 'watch' ve 'am watching' şimdiki zamana aittir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Dün akşam saat 8'de yemek yiyorduk: At 8 o'clock yesterday evening, we ---- dinner.",
+       "options": [
+        "are having",
+        "have",
+        "were having"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'were having'. İpucu 'at 8 o'clock yesterday': geçmişte belli bir anda süren eylem past continuous ister. 'are having' ve 'have' şimdiki zamandır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "She ___ to Paris three years ago.",
+       "translation": "Üç yıl önce Paris'e taşındı.",
+       "answer": "moved",
+       "choices": [
+        "moved",
+        "was moving",
+        "moves"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "This time last year, my sister ---- for her final exams, so she rarely went out.",
+       "options": [
+        "studied",
+        "was studying",
+        "studies",
+        "has studied"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'was studying'. İpucu 'this time last year': geçen yıl bu zamanlar süren bir eylem anlatılıyor, bu yüzden past continuous gerekir. 'studies' ve 'has studied' geçmişle uyuşmaz; 'studied' o anda süren durumu vermez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Telefon çaldığında duş alıyordum: I ---- a shower when the phone rang.",
+       "options": [
+        "had",
+        "have",
+        "was having"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'was having'. Duş almak uzun süren eylemdir ve 'when the phone rang' ile kesilmiştir; uzun eylem past continuous olur. 'had' duştan sonra telefonun çaldığını düşündürür, 'have' şimdiki zamandır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Eve yürürken: While I ---- home, I saw an old friend.",
+       "options": [
+        "am walking",
+        "was walking",
+        "walk"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'was walking'. 'while' uzun süren eylemin önüne gelir ve cümle geçmişte (saw) olduğu için past continuous gerekir. 'am walking' ve 'walk' şimdiki zamandır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The lights went out while we ___ the match on TV.",
+       "translation": "Biz maçı televizyonda izlerken ışıklar söndü.",
+       "answer": "were watching",
+       "choices": [
+        "were watching",
+        "watch",
+        "are watching"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The hikers ---- down the mountain when a sudden storm ----.",
+       "options": [
+        "walked / was starting",
+        "were walking / started",
+        "were walking / was starting",
+        "walk / started"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'were walking / started'. Uzun süren eylem (dağdan inmek) past continuous, onu kesen kısa olay (fırtınanın başlaması) 'when' ile simple past olur. Diğer şıklar bu uzun-kısa düzenini bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "While the archaeologists ---- the remains of a Roman villa near the coast, they came across a perfectly preserved mosaic floor.",
+       "options": [
+        "excavate",
+        "have excavated",
+        "were excavating",
+        "will excavate",
+        "are excavating"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'were excavating'. 'while' uzun süren eylemi gösterir ve ana cümle geçmişte (came across); bu yüzden past continuous gerekir. 'excavate', 'are excavating' ve 'have excavated' şimdiki zamana, 'will excavate' geleceğe aittir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "When the bridge suddenly collapsed during the storm, a passenger train ---- across it, and none of the people on board survived.",
+       "options": [
+        "travels",
+        "was travelling",
+        "has travelled",
+        "had travelled",
+        "will travel"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'was travelling'. Köprü çöktüğü anda tren üzerinden geçmekteydi; geçmişte o anda süren eylem past continuous ister. 'had travelled' trenin çoktan geçtiğini anlatır ve kimsenin kurtulamamasıyla çelişir; 'travels' ve 'has travelled' geçmişle uyuşmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys1u1z3",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Present perfect mi, past simple mı?",
+     "description": "Bitmiş zaman ifadesi mi, şimdiye uzanan zaman mı?",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Bitmiş zaman = past simple",
+       "body": "Cümlede bitmiş, belli bir geçmiş zaman varsa **V2** kullanılır: *yesterday, last year, two days ago, in 2010, when I was a child*. Bu ifadelerle **have/has + V3** kullanılmaz. *I have seen him yesterday* yanlış, **I saw him yesterday** doğrudur.",
+       "examples": [
+        "We met in 2019. — 2019'da tanıştık.",
+        "He left the office an hour ago. — Bir saat önce ofisten çıktı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Şimdiye uzanan zaman = present perfect",
+       "body": "Zaman belli değilse ya da şimdiye kadar uzanıyorsa **have/has + V3** kullanılır. İpucu kelimeler: *for, since, already, yet, so far, recently, ever, never*. *since* başlangıç noktası (*since 2015*), *for* süre (*for five years*) verir.",
+       "examples": [
+        "I have already read this book. — Bu kitabı zaten okudum.",
+        "They have lived here since 2015. — 2015'ten beri burada yaşıyorlar."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "İki yıl önce: We ---- this house two years ago.",
+       "options": [
+        "have bought",
+        "bought",
+        "buy"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'bought'. İpucu 'ago': bitmiş, belli bir geçmiş zaman simple past ister. 'ago' ile 'have bought' kullanılmaz; 'buy' şimdiki zamandır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "2010'da: He ---- from university in 2010.",
+       "options": [
+        "graduated",
+        "has graduated",
+        "graduates"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'graduated'. İpucu 'in 2010': belli bir geçmiş yıl simple past ister. 'has graduated' belli tarihle kullanılmaz; 'graduates' şimdiki zamandır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "I ___ my keys yesterday, but luckily someone found them.",
+       "translation": "Dün anahtarlarımı kaybettim ama neyse ki biri buldu.",
+       "answer": "lost",
+       "choices": [
+        "have lost",
+        "lost",
+        "lose"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The first email ---- more than fifty years ago, long before most homes had a computer.",
+       "options": [
+        "has been sent",
+        "was sent",
+        "is sent",
+        "has sent"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'was sent'. İpucu 'more than fifty years ago': 'ago' her zaman simple past ister. E-posta gönderilen şeydir, bu yüzden edilgen 'was sent' gelir. 'has been sent' ve 'has sent' 'ago' ile kullanılmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Henüz bitirmedim: I haven't finished my homework ----.",
+       "options": [
+        "ago",
+        "yet",
+        "last week"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'yet'. Olumsuz present perfect cümlelerin sonunda 'yet' (henüz) kullanılır. 'ago' ve 'last week' bitmiş zaman bildirir ve present perfect ile gelmez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "2018'den beri: She ---- here since 2018.",
+       "options": [
+        "has lived",
+        "lives",
+        "lived"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'has lived'. İpucu 'since 2018': 2018'de başlayıp hâlâ süren durum present perfect ister. Türkçede 'yaşıyor' dense de 'lives' since ile kullanılmaz; 'lived' de bitmiş zaman anlatır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "We ___ three cities so far on this trip.",
+       "translation": "Bu gezide şimdiye kadar üç şehir gezdik.",
+       "answer": "have visited",
+       "choices": [
+        "visited",
+        "have visited",
+        "visit"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Food prices ---- sharply in recent months, so many families are spending less on holidays.",
+       "options": [
+        "rose",
+        "rise",
+        "had risen",
+        "have risen"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'have risen'. İpucu 'in recent months': son aylarda olan ve etkisi şimdi süren değişim present perfect ister. 'rose' bitmiş zaman anlatır, 'had risen' geçmişteki başka bir olaydan önceyi gösterir, 'rise' genel gerçek gibi olur."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The Roman city of Pompeii ---- under a thick layer of volcanic ash when Mount Vesuvius erupted in AD 79.",
+       "options": [
+        "has been buried",
+        "was buried",
+        "is buried",
+        "has buried",
+        "had been burying"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'was buried'. İpucu 'in AD 79': belli bir geçmiş tarih simple past ister ve şehir gömülen şey olduğu için edilgen gelir. 'has been buried' belli tarihle kullanılmaz; 'has buried' ve 'had been burying' etken yapıdır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Over the past ten years, scientists ---- more than 300 new species in the rainforests of the region, many of which are already endangered.",
+       "options": [
+        "discovered",
+        "were discovering",
+        "had discovered",
+        "discover",
+        "have discovered"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'have discovered'. İpucu 'over the past ten years': geçmişte başlayıp bugüne kadar uzanan bir dönem present perfect ister. 'discovered' ve 'were discovering' bitmiş geçmiş anlatır; 'had discovered' için geçmişte ikinci bir olay yoktur."
+      }
+     ]
+    },
+    {
+     "id": "ys1u1z4",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Süreyi anlatan zamanlar",
+     "description": "Ne zamandır sürüyor? have been V-ing ve had been V-ing",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Şimdiye kadar süren eylem",
+       "body": "Geçmişte başlayıp şu ana kadar süren eylemin süresini vurgulamak için **have/has been + V-ing** kullanılır. Genellikle *for* (süre), *since* (başlangıç) ve *How long ...?* ile gelir. Türkçede çoğunlukla *-dır/-dir ...-yor* olarak çevrilir.",
+       "examples": [
+        "I have been working here for six years. — Altı yıldır burada çalışıyorum.",
+        "It has been snowing since Monday. — Pazartesiden beri kar yağıyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Geçmişteki bir ana kadar süren eylem",
+       "body": "Geçmişteki bir olaydan önce bir süre devam etmiş eylem için **had been + V-ing** kullanılır. Diğer olay genellikle **V2** ile gelir (*when, before, by the time*). Türkçede *-dır ...-yordu* diye çevrilir.",
+       "examples": [
+        "She had been waiting for an hour when the bus came. — Otobüs geldiğinde bir saattir bekliyordu.",
+        "His eyes were red because he had been crying. — Ağladığı için gözleri kırmızıydı."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Sabahtan beri yağmur yağıyor: It ---- since this morning.",
+       "options": [
+        "rains",
+        "has been raining",
+        "rained"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'has been raining'. İpucu 'since this morning': sabah başlayıp hâlâ süren eylem present perfect continuous ister. 'rains' ve 'rained' since ile kullanılmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "İki saattir bekliyoruz: We ---- for two hours.",
+       "options": [
+        "are waiting",
+        "waited",
+        "have been waiting"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'have been waiting'. İpucu 'for two hours': süren bir eylemin süresi verilmiş ve bekleme hâlâ devam ediyor. Türkçede 'bekliyoruz' dense de 'are waiting' for ile kullanılmaz; 'waited' bitmiş eylemdir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "How long ___ you been learning English?",
+       "translation": "Ne zamandır İngilizce öğreniyorsun?",
+       "answer": "have",
+       "choices": [
+        "have",
+        "did",
+        "are"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The scientists ---- this volcano for over twenty years, and they still collect new data every week.",
+       "options": [
+        "studied",
+        "are studying",
+        "have been studying",
+        "had been studying"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'have been studying'. İpucu 'for over twenty years' ve 'still': eylem geçmişte başlamış, hâlâ sürüyor. 'are studying' for ile süre bildirmez; 'studied' bitmiş eylemdir; 'had been studying' için geçmişte ikinci bir olay yoktur."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Ben geldiğimde iki saattir bekliyordu: She ---- for two hours when I finally arrived.",
+       "options": [
+        "had been waiting",
+        "has been waiting",
+        "waits"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'had been waiting'. İpucu 'when I finally arrived': bekleme geçmişteki bu andan önce başlamış ve o ana kadar sürmüş. Bu yüzden past perfect continuous gerekir. 'has been waiting' şimdiye kadar süreni anlatır; 'waits' geniş zamandır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Bütün gün çalışmıştı: He was tired because he ---- all day.",
+       "options": [
+        "has been working",
+        "had been working",
+        "works"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'had been working'. Yorgunluk geçmişte (was tired) ve nedeni ondan önce süren bir eylem; bu yüzden past perfect continuous gelir. 'has been working' cümlenin geçmiş zamanıyla uyuşmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The ground was wet because it ___ been raining all night.",
+       "translation": "Bütün gece yağmur yağdığı için yer ıslaktı.",
+       "answer": "had",
+       "choices": [
+        "had",
+        "has",
+        "was"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "By the time the company finally moved to a bigger office, it ---- in the same small building for fifteen years.",
+       "options": [
+        "has been operating",
+        "is operating",
+        "will be operating",
+        "had been operating"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'had been operating'. İpucu 'by the time ... moved' ve 'for fifteen years': şirket geçmişteki taşınmaya kadar 15 yıl boyunca aynı binada çalışmış. 'has been operating' şimdiye kadar süreni, 'will be operating' geleceği anlatır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Global sea levels ---- at an accelerating rate since the early twentieth century, and many coastal cities are now preparing for further rises.",
+       "options": [
+        "rose",
+        "had been rising",
+        "have been rising",
+        "were rising",
+        "will rise"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'have been rising'. İpucu 'since the early twentieth century' ve cümlenin devamındaki 'are now preparing': yükselme geçmişte başlamış ve hâlâ sürüyor. 'rose' ve 'were rising' since ile şimdiye bağlanmaz; 'had been rising' için geçmişte ikinci bir olay yoktur."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The two neighbouring countries ---- over the use of the river's water for nearly thirty years before an international court settled the dispute in 2004.",
+       "options": [
+        "argue",
+        "are arguing",
+        "have been arguing",
+        "will have argued",
+        "had been arguing"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'had been arguing'. İpucu 'for nearly thirty years before ... settled ... in 2004': tartışma geçmişteki bir olaydan önce uzun süre devam etmiş. 'have been arguing' şimdiye uzanır ve 2004 ile çelişir; 'argue' ve 'are arguing' şimdiki zamandır."
+      }
+     ]
+    },
+    {
+     "id": "ys1u1z5",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Past perfect ve zaman uyumu",
+     "description": "Geçmişte önce olanı bul, iki cümlenin zamanını eşleştir",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Önce olan olay: had + V3",
+       "body": "Geçmişte iki olay varsa, önce olan **had + V3**, sonra olan **V2** ile gelir. İpucu bağlaçlar: *before, after, when, by the time, already*. Türkçede çoğunlukla *-mıştı* ekiyle çevrilir.",
+       "examples": [
+        "When we arrived, the concert had already started. — Vardığımızda konser çoktan başlamıştı.",
+        "He had never seen the sea before he moved to Izmir. — İzmir'e taşınmadan önce denizi hiç görmemişti."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Ana cümle ile zaman cümlesinin uyumu",
+       "body": "Zaman cümlesi ile ana cümle aynı zaman diliminde olmalı. **By the time / when + V2** → ana cümle **had + V3**. **By the time / when + V1** → ana cümle **will have + V3**. Zaman cümlesinde *will* kullanılmaz.",
+       "examples": [
+        "By the time I woke up, everyone had left. — Ben uyandığımda herkes gitmişti.",
+        "By the time you wake up, we will have left. — Sen uyandığında biz gitmiş olacağız."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Sinemaya vardığımda film çoktan başlamıştı: When I got to the cinema, the film ----.",
+       "options": [
+        "already starts",
+        "had already started",
+        "has already started"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'had already started'. Film benim varışımdan önce başlamış; geçmişte önce olan olay past perfect ile gelir. 'has already started' şimdiye bağlanır, 'already starts' geniş zamandır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "2015'ten önce hiç uçağa binmemişti: Before 2015, she ---- on a plane.",
+       "options": [
+        "had never been",
+        "is never",
+        "has never been"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'had never been'. İpucu 'before 2015': geçmişteki bir noktadan önceki deneyim past perfect ister. 'has never been' şimdiye kadar olan deneyimi anlatır ve 2015 ile uyuşmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "After we ___ dinner, we went for a walk.",
+       "translation": "Akşam yemeğini yedikten sonra yürüyüşe çıktık.",
+       "answer": "had eaten",
+       "choices": [
+        "had eaten",
+        "have eaten",
+        "eat"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The police ---- everyone from the building by the time the fire engines reached the scene.",
+       "options": [
+        "evacuate",
+        "have evacuated",
+        "had evacuated",
+        "are evacuating"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'had evacuated'. İpucu 'by the time ... reached': tahliye, itfaiyenin gelişinden önce tamamlanmış. Geçmişte önce olan olay past perfect ile gelir. Diğer şıklar şimdiki zamana aittir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Misafirler geldiğinde evi temizlemiştik: By the time the guests arrived, we ---- the house.",
+       "options": [
+        "will have cleaned",
+        "had cleaned",
+        "have cleaned"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'had cleaned'. Zaman cümlesi geçmişte (arrived) olduğu için ana cümle past perfect olur. 'will have cleaned' ancak 'arrive' gibi geniş zamanla gelir; 'have cleaned' geçmişle uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Sen eve geldiğinde yemeği pişirmiş olacağım: By the time you come home, I ---- dinner.",
+       "options": [
+        "had cooked",
+        "cooked",
+        "will have cooked"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'will have cooked'. Zaman cümlesi geniş zamanda (come) ve geleceği gösteriyor; bu yüzden ana cümle future perfect olur. 'had cooked' ve 'cooked' geçmişe aittir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The meeting had finished before the manager ___.",
+       "translation": "Müdür gelmeden önce toplantı bitmişti.",
+       "answer": "arrived",
+       "choices": [
+        "arrived",
+        "arrives",
+        "will arrive"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "When the researchers ---- the cave in 1994, someone ---- most of the ancient paintings.",
+       "options": [
+        "enter / has already damaged",
+        "entered / has already damaged",
+        "entered / had already damaged",
+        "had entered / damages"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'entered / had already damaged'. 'in 1994' ilk boşluğa simple past ister; resimlerin zarar görmesi bundan önce olduğu için ana cümle past perfect olur. 'has already damaged' geçmişteki zaman cümlesiyle uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Before the printing press was introduced in Europe in the fifteenth century, monks ---- books by hand for hundreds of years.",
+       "options": [
+        "have copied",
+        "copy",
+        "are copying",
+        "had copied",
+        "will have copied"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'had copied'. İpucu 'before ... was introduced': elle kopyalama, matbaanın gelişinden önce olmuş. Geçmişte önce olan olay past perfect ister. 'have copied' şimdiye bağlanır; 'will have copied' geleceğe aittir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "By the time the first European sailors landed on the island in the sixteenth century, settlers from neighbouring islands ---- most of its coastal forests.",
+       "options": [
+        "had already cleared",
+        "have already cleared",
+        "will already clear",
+        "already clear",
+        "will have already cleared"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'had already cleared'. Zaman cümlesi geçmişte (landed) olduğu için ana cümle past perfect olur. 'will have already cleared' ancak zaman cümlesi geniş zamandayken gelir; 'have already cleared' ise geçmişle uyuşmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys1u1z6",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Geleceği anlatmak",
+     "description": "will, be going to, plan ve 'by 2030' gibi gelecek noktalar",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "will, be going to, şimdiki zaman",
+       "body": "Anlık karar ve tahmin için **will + V1** kullanılır. Önceden düşünülmüş niyet için **am/is/are going to + V1** gelir. Saati, yeri belli olan planlar için **am/is/are + V-ing** kullanılır (*tomorrow at 10, next Friday*).",
+       "examples": [
+        "I'm thirsty. I'll get some water. — Susadım. Biraz su alacağım.",
+        "We are flying to Ankara on Friday. — Cuma günü Ankara'ya uçuyoruz."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Gelecekte bir nokta ve zaman cümlesi",
+       "body": "Gelecekte belli bir anda sürecek eylem: **will be + V-ing**. Gelecekteki bir noktaya kadar bitmiş olacak eylem: **will have + V3** (*by 2030, by the end of the year*). *when, after, as soon as, until, by the time* sonrasında **will kullanılmaz**, **V1** gelir.",
+       "examples": [
+        "By June, I will have finished the course. — Haziran'a kadar kursu bitirmiş olacağım.",
+        "I will call you as soon as I land. — İner inmez seni arayacağım."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Randevu ayarlandı: I ---- the dentist tomorrow at 10; I booked it last week.",
+       "options": [
+        "see",
+        "am seeing",
+        "saw"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'am seeing'. Saati belli, önceden ayarlanmış bir plan için present continuous kullanılır. 'see' alışkanlık anlatır; 'saw' geçmiştir ve 'tomorrow' ile çelişir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Anlık karar: 'The phone is ringing.' 'OK, I ---- it.'",
+       "options": [
+        "answered",
+        "answer",
+        "'ll answer"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap ''ll answer' (I will answer). Konuşma anında verilen kararlar 'will' ile anlatılır. 'answered' geçmiştir; 'answer' bu bağlamda geniş zaman olur ve anlık kararı vermez."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "We ___ going to buy a new car next year; we have already saved the money.",
+       "translation": "Seneye yeni bir araba alacağız; parayı çoktan biriktirdik.",
+       "answer": "are",
+       "choices": [
+        "are",
+        "will",
+        "do"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Experts predict that electric vehicles ---- most new car sales within the next fifteen years.",
+       "options": [
+        "are making up",
+        "make up",
+        "will make up",
+        "made up"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'will make up'. 'predict' ve 'within the next fifteen years' bir tahmin bildirir; tahminler 'will' ile anlatılır. 'are making up' ayarlanmış plan içindir, 'make up' ve 'made up' geleceği göstermez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Eve varır varmaz: I will call you as soon as I ---- home.",
+       "options": [
+        "will get",
+        "get",
+        "got"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'get'. 'as soon as' bir zaman bağlacıdır; ondan sonra 'will' gelmez, anlam gelecek olsa da geniş zaman kullanılır. 'got' geçmiş zamandır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Gelecek yılın sonuna kadar bitirmiş olacak: By the end of next year, the company ---- its new factory.",
+       "options": [
+        "has finished",
+        "finished",
+        "will have finished"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'will have finished'. İpucu 'by the end of next year': gelecekteki bir noktaya kadar tamamlanmış olacak eylem future perfect ister. 'has finished' ve 'finished' geleceği göstermez."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "This time tomorrow, I ___ on a beach in Antalya.",
+       "translation": "Yarın bu saatte Antalya'da bir plajda uzanıyor olacağım.",
+       "answer": "will be lying",
+       "choices": [
+        "will be lying",
+        "lie",
+        "have lain"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "After the students ---- the test, the teacher will announce the results.",
+       "options": [
+        "will finish",
+        "finish",
+        "finished",
+        "will have finished"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'finish'. 'after' zaman bağlacıdır; ana cümle gelecekte (will announce) olsa da zaman cümlesinde 'will' kullanılmaz, geniş zaman gelir. 'will finish' ve 'will have finished' bu kuralı bozar; 'finished' geçmiştir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Analysts warn that unless water consumption is reduced, several major cities ---- serious shortages within the next decade.",
+       "options": [
+        "faced",
+        "have faced",
+        "will face",
+        "had faced",
+        "were facing"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'will face'. İpucu 'within the next decade' ve 'warn': gelecek için bir tahmin yapılıyor, bu yüzden 'will' gelir. Diğer şıkların hepsi geçmişe ya da şimdiye kadar olan zamana aittir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Once the new desalination plant ---- operating, it will supply drinking water to nearly two million people in the region.",
+       "options": [
+        "will start",
+        "starts",
+        "started",
+        "will have started",
+        "had started"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'starts'. 'once' bir zaman bağlacıdır; ana cümle gelecekte (will supply) olsa da zaman cümlesinde 'will' kullanılmaz, geniş zaman gelir. 'will start' ve 'will have started' bu kuralı bozar; 'started' ve 'had started' geçmişe aittir."
+      }
+     ]
+    },
+    {
      "id": "ys1u1l2",
      "type": "lesson",
      "title": "Simple, continuous, perfect",

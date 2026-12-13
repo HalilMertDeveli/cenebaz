@@ -316,9 +316,12 @@ List<String> validateExercise(Object? e, String at) {
       final options = strList(e['options']);
       final answer = e['answer'];
       check(str(e['question']), 'question yok');
+      // A step-by-step practice question (it names its lesson's rule card) may
+      // have 3 options; exam-format questions have 4 (LGS) or 5 (YDS).
+      final low = e['rule'] is String ? 3 : 4;
       check(
-        options != null && options.length >= 4 && options.length <= 5,
-        'options 4 (LGS) ya da 5 (YDS) olmalı',
+        options != null && options.length >= low && options.length <= 5,
+        'options 4 (LGS) ya da 5 (YDS) olmalı (kural basamağı: 3–5)',
       );
       if (options != null) {
         check(options.map((o) => o.trim().toLowerCase()).toSet().length == options.length, 'seçenekler aynı');
@@ -404,7 +407,8 @@ List<String> validateExamPath(String id, String prefix, int options, {(int, int)
         void exercises() {
           for (final (k, e) in ex.indexed) {
             problems.addAll(validateExercise(e, '$at#$k'));
-            if (e is Map && e['type'] == 'choice' && e['answer'] is int) {
+            // Rule-card practice (a lesson's easy steps) is not in the exam format.
+            if (e is Map && e['type'] == 'choice' && e['answer'] is int && e['rule'] == null) {
               choices++;
               check((e['options'] as List?)?.length == options, '$at#$k: $options seçenek olmalı');
               letters[e['answer'] as int] = (letters[e['answer'] as int] ?? 0) + 1;

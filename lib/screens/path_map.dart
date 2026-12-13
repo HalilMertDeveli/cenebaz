@@ -1,6 +1,9 @@
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+
+import '../data/mastery.dart' show masteryPercent;
+
 import 'package:flutter_svg/flutter_svg.dart';
 
 import '../data/listening.dart';
@@ -552,6 +555,7 @@ class UnitBand extends StatelessWidget {
     required this.onGuide,
     this.compact = false,
     this.onSkip,
+    this.mastery,
   });
   final Unit unit;
   final int index;
@@ -560,6 +564,9 @@ class UnitBand extends StatelessWidget {
 
   /// Opens "Bu üniteyi atla"; null when the unit offers no skip exam.
   final VoidCallback? onSkip;
+
+  /// "Ustalık %" of a mastery path (lib/data/mastery.dart); null hides it.
+  final int? mastery;
 
   @override
   Widget build(BuildContext context) {
@@ -615,6 +622,7 @@ class UnitBand extends StatelessWidget {
               const SizedBox(height: 2),
               Text(unit.description, style: TextStyle(color: Colors.white.withValues(alpha: 0.9))),
             ],
+            if (mastery != null) ...[SizedBox(height: compact ? 4 : 8), _MasteryPill(percent: mastery!)],
           ],
         ),
       ),
@@ -1049,3 +1057,34 @@ Future<void> showUnitGuide(
     );
   },
 );
+
+/// "Ustalık %72" on a unit band: how well the unit's lessons sit.
+class _MasteryPill extends StatelessWidget {
+  const _MasteryPill({required this.percent});
+  final int percent;
+
+  @override
+  Widget build(BuildContext context) => Container(
+    key: const Key('unit-mastery'),
+    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 4),
+    decoration: BoxDecoration(
+      color: Colors.white.withValues(alpha: 0.22),
+      borderRadius: BorderRadius.circular(99),
+    ),
+    child: Row(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        Icon(
+          percent >= masteryPercent ? Icons.verified_rounded : Icons.school_rounded,
+          size: 16,
+          color: Colors.white,
+        ),
+        const SizedBox(width: 6),
+        Text(
+          'Ustalık %$percent',
+          style: const TextStyle(color: Colors.white, fontWeight: FontWeight.w800, fontSize: 13),
+        ),
+      ],
+    ),
+  );
+}

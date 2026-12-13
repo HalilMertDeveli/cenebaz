@@ -48,6 +48,7 @@ class Exercise {
     this.focus = const [],
     this.taskId,
     this.rate = 1,
+    this.rule,
   });
 
   final ExerciseType type;
@@ -108,6 +109,11 @@ class Exercise {
   /// Speech rate of a shadowing sentence (1 = normal).
   final double rate;
 
+  /// Id of the lesson's [RuleCard] this exercise practises: the card is shown
+  /// once before the first such exercise, and again from "Kuralı göster"
+  /// after a wrong answer.
+  final String? rule;
+
   /// The right option of a choice exercise.
   String get correctOption {
     final i = answerIndex;
@@ -160,8 +166,28 @@ class Exercise {
       focus: strings('focus'),
       taskId: j['taskId'] as String?,
       rate: (j['rate'] as num?)?.toDouble() ?? (type == ExerciseType.shadow ? 0.9 : 1),
+      rule: j['rule'] as String?,
     );
   }
+}
+
+/// A short rule taught inside a lesson, right before the exercises that
+/// practise it: a title, a few lines of Turkish explanation (simple markdown:
+/// **bold**, *italic*) and example sentences ("English — Türkçe").
+class RuleCard {
+  const RuleCard({required this.id, required this.title, required this.body, this.examples = const []});
+
+  final String id;
+  final String title;
+  final String body;
+  final List<String> examples;
+
+  factory RuleCard.fromJson(Map<String, dynamic> j) => RuleCard(
+    id: j['id'] as String,
+    title: j['title'] as String,
+    body: (j['body'] as String?) ?? '',
+    examples: ((j['examples'] as List?) ?? const []).cast<String>(),
+  );
 }
 
 /// Steps of a path. [mock] is a section's timed practice exam (exam paths):
@@ -379,6 +405,8 @@ class PathNode {
     this.listenFirst = false,
     this.listening,
     this.cefr,
+    this.rules = const [],
+    this.inserted = false,
   });
 
   final String id;
@@ -420,6 +448,16 @@ class PathNode {
   /// path can tell its length.
   final String? cefr;
 
+  /// Rule cards of a lesson, shown before the exercises that name them.
+  final List<RuleCard> rules;
+
+  /// A lesson added to a unit after it shipped: a learner already past it
+  /// gets it counted as done (see insertedLessonsBehind), so nobody's unit
+  /// or section drops below 100 %.
+  final bool inserted;
+
+  RuleCard? ruleById(String? id) => id == null ? null : rules.where((r) => r.id == id).firstOrNull;
+
   factory PathNode.fromJson(Map<String, dynamic> j) => PathNode(
     id: j['id'] as String,
     type: NodeType.values.byName(j['type'] as String),
@@ -442,6 +480,10 @@ class PathNode {
     listenFirst: (j['listenFirst'] as bool?) ?? false,
     listening: j['type'] == 'listening' ? ListeningPiece.fromNode(j) : null,
     cefr: j['cefr'] as String?,
+    rules: ((j['rules'] as List?) ?? const [])
+        .map((r) => RuleCard.fromJson(r as Map<String, dynamic>))
+        .toList(),
+    inserted: (j['inserted'] as bool?) ?? false,
   );
 }
 

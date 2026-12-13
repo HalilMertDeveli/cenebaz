@@ -45,10 +45,12 @@ List<ExamQuestion> mockQuestions(Section section, PathNode mock, {Exam? bank, Ra
   final r = random ?? Random();
   final size = mock.size > 0 ? mock.size : defaultMockSize;
   final units = mockUnits(section, mock);
+  // A lesson's easy rule-card steps (fewer options) are practice, not exam format.
   List<ExamQuestion> choices(Iterable<PathNode> nodes) => [
     for (final n in nodes)
       for (final item in lessonItems(n))
-        if (item.ex.type == ExerciseType.choice && item.ex.options.length >= 2) examQuestionOf(item),
+        if (item.ex.type == ExerciseType.choice && item.ex.options.length >= 2 && !_ruleStep(item.ex))
+          examQuestionOf(item),
   ]..shuffle(r);
   final picked = <ExamQuestion>[];
   void roundRobin(List<List<ExamQuestion>> pools) {
@@ -96,3 +98,6 @@ String? mockSummary(String nodeId, Map<String, int> best, Map<String, int> secon
   final time = s == null ? '' : ' · son süre ${s ~/ 60}:${(s % 60).toString().padLeft(2, '0')}';
   return 'En iyi sonuç %$b$time';
 }
+
+/// A lesson's rule-card step with fewer options than an exam question.
+bool _ruleStep(Exercise ex) => ex.rule != null && ex.options.length < 5;
