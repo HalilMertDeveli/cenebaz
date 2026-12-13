@@ -44,7 +44,10 @@ List<LessonItem> warmupItems(Course course, String nodeId, bool Function(String)
   ].where((n) => n.type == NodeType.lesson && n.id != nodeId && isDone(n.id));
   final pool = <LessonItem>[];
   for (final n in earlier.take(3)) {
-    pool.addAll(lessonItems(n).where((it) => _warmupTypes.contains(it.ex.type)));
+    // Short questions only: a reading passage is too long for a warm-up.
+    pool.addAll(
+      lessonItems(n).where((it) => _warmupTypes.contains(it.ex.type) && (it.ex.passage ?? '').isEmpty),
+    );
   }
   pool.shuffle(r);
   return pool.take(warmupSize).toList();
