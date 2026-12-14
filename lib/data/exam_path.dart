@@ -34,7 +34,13 @@ List<Unit> mockUnits(Section section, PathNode mock) {
 /// topic is asked: first the units' mini exams (test nodes with their own
 /// questions, already in the real format), then their lessons' `choice`
 /// questions, then the question bank [bank].
-List<ExamQuestion> mockQuestions(Section section, PathNode mock, {Exam? bank, Random? random}) {
+List<ExamQuestion> mockQuestions(
+  Section section,
+  PathNode mock, {
+  Exam? bank,
+  Random? random,
+  Course? course,
+}) {
   // A mock with its own questions (a fixed half mock) asks them in order.
   if (mock.exercises.isNotEmpty) {
     return [
@@ -44,6 +50,11 @@ List<ExamQuestion> mockQuestions(Section section, PathNode mock, {Exam? bank, Ra
   }
   final r = random ?? Random();
   final size = mock.size > 0 ? mock.size : defaultMockSize;
+  // A full mock asks the real exam's parts in the real order.
+  if (course != null && bank != null && bank.blueprint.isNotEmpty && size >= bank.blueprintSize) {
+    final full = blueprintQuestions(course, bank.blueprint, r);
+    if (full.length == bank.blueprintSize) return full;
+  }
   final units = mockUnits(section, mock);
   // A lesson's easy rule-card steps (fewer options) are practice, not exam format.
   List<ExamQuestion> choices(Iterable<PathNode> nodes) => [
@@ -101,3 +112,32 @@ String? mockSummary(String nodeId, Map<String, int> best, Map<String, int> secon
 
 /// A lesson's rule-card step with fewer options than an exam question.
 bool _ruleStep(Exercise ex) => ex.rule != null && ex.options.length < 5;
+
+/// A full exam in the real layout: each part of [blueprint] in order, its
+/// questions drawn from the course units it names (exam-format `choice`
+/// questions of lessons and tests). Questions on the same passage stay
+/// together. Shorter than the blueprint when a part runs out of questions.
+List<ExamQuestion> blueprintQuestions(Course course, List<BlueprintPart> blueprint, Random r) {
+  final used = <String>{};
+  final out = <ExamQuestion>[];
+  for (final part in blueprint) {
+    final pool = [
+      for (final u in course.units)
+        if (part.covers(u.id))
+          for (final n in u.nodes)
+            if (n.type == NodeType.lesson || n.type == NodeType.test)
+              for (final item in lessonItems(n))
+                if (item.ex.type == ExerciseType.choice &&
+                    item.ex.options.length >= 4 &&
+                    !_ruleStep(item.ex) &&
+                    !used.contains(item.key))
+                  item,
+    ]..shuffle(r);
+    final picked = pool.take(part.count).toList()
+      // Same passage, one after another (a reading text's questions).
+      ..sort((a, b) => (a.ex.passage ?? a.key).compareTo(b.ex.passage ?? b.key));
+    used.addAll(picked.map((i) => i.key));
+    out.addAll(picked.map(examQuestionOf));
+  }
+  return out;
+}

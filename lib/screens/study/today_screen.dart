@@ -594,7 +594,7 @@ Future<bool> startPlanMock(BuildContext context, WidgetRef ref, PlanMock mock) a
     final node = course?.allNodes.where((n) => n.id == mock.nodeId).firstOrNull;
     final section = node == null ? null : sectionOf(course!, node);
     if (node == null || section == null) return false;
-    final questions = mockQuestions(section, node, bank: exam);
+    final questions = mockQuestions(section, node, bank: exam, course: course);
     await nav.push(
       MaterialPageRoute<void>(
         fullscreenDialog: true,

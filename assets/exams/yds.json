@@ -5,6 +5,111 @@
  "optionCount": 5,
  "mockSize": 20,
  "mockMinutes": 30,
+ "blueprint": [
+  {
+   "label": "Kelime",
+   "count": 6,
+   "units": [
+    "ys2u*",
+    "ys5u*",
+    "ys7u*",
+    "ys9u*",
+    "ys12u*"
+   ]
+  },
+  {
+   "label": "Dil bilgisi",
+   "count": 10,
+   "units": [
+    "ys1u1",
+    "ys1u2",
+    "ys1u3",
+    "ys1u4",
+    "ys1u5",
+    "ys1u6",
+    "ys1u7",
+    "ys1u8",
+    "ys1u9",
+    "ys1u10"
+   ]
+  },
+  {
+   "label": "Cloze test",
+   "count": 10,
+   "units": [
+    "ys3u1"
+   ]
+  },
+  {
+   "label": "Cümle tamamlama",
+   "count": 10,
+   "units": [
+    "ys3u2"
+   ]
+  },
+  {
+   "label": "Çeviri İngilizce → Türkçe",
+   "count": 3,
+   "units": [
+    "ys3u3"
+   ]
+  },
+  {
+   "label": "Çeviri Türkçe → İngilizce",
+   "count": 3,
+   "units": [
+    "ys3u4"
+   ]
+  },
+  {
+   "label": "Okuma",
+   "count": 20,
+   "units": [
+    "ys3u5",
+    "ys3u6",
+    "ys3u11",
+    "ys3u12",
+    "ys3u13",
+    "ys3u14",
+    "ys6u*",
+    "ys8u*",
+    "ys10u1",
+    "ys10u2",
+    "ys10u3",
+    "ys10u4",
+    "ys10u5",
+    "ys10u6"
+   ]
+  },
+  {
+   "label": "Diyalog tamamlama",
+   "count": 5,
+   "units": [
+    "ys3u7"
+   ]
+  },
+  {
+   "label": "Yeniden ifade (restatement)",
+   "count": 4,
+   "units": [
+    "ys3u8"
+   ]
+  },
+  {
+   "label": "Paragraf tamamlama",
+   "count": 4,
+   "units": [
+    "ys3u9"
+   ]
+  },
+  {
+   "label": "Anlamı bozan cümle",
+   "count": 5,
+   "units": [
+    "ys3u10"
+   ]
+  }
+ ],
  "sections": [
   {
    "id": "yds_vocab",
