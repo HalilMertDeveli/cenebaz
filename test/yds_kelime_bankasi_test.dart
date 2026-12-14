@@ -100,6 +100,8 @@ Iterable<Map<String, dynamic>> _exercises(String path) sync* {
 }
 
 /// Words a learner was taught: English side of match pairs, fillBlank answers, short correct choices.
+/// Rule-card drills (items with a `rule`, the stepped grammar lessons) practise a structure, not a
+/// word: meeting their linkers again as bank cards is recycling, so they do not count.
 Set<String> _taught(List<String> files) {
   final out = <String>{};
   void add(Object? w) {
@@ -109,6 +111,7 @@ Set<String> _taught(List<String> files) {
 
   for (final f in files) {
     for (final e in _exercises(f)) {
+      if (e['rule'] != null) continue;
       switch (e['type']) {
         case 'match':
           for (final p in e['pairs'] as List) {

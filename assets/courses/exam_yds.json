@@ -12399,6 +12399,936 @@
      ]
     },
     {
+     "id": "ys1u8z1",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Although mı, despite mı?",
+     "description": "Zıtlık bağlaçları: arkasından cümle mi gelir, isim öbeği mi?",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Although / even though / though + cümle",
+       "body": "**Although, even though, though** '-e rağmen, -dığı hâlde' anlamı verir ve arkalarından **özne + yüklem** içeren tam bir cümle gelir. *Even though* zıtlığı daha güçlü vurgular; *though* konuşmada cümle sonunda 'yine de' anlamında da kullanılır. Bu bağlaçlarla aynı cümlede **but** kullanılmaz.",
+       "examples": [
+        "Although it was raining, the match continued. — Yağmur yağmasına rağmen maç devam etti.",
+        "Even though he studied hard, he failed the test. — Çok çalışmasına rağmen sınavda başarısız oldu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Despite / in spite of + isim öbeği",
+       "body": "**Despite** ve **in spite of** da '-e rağmen' demektir ama arkalarından **isim, isim öbeği ya da V-ing** gelir, tam cümle gelmez. Cümle eklemek istersen **despite the fact that** kalıbını kullan. *Despite of* yanlıştır; *of* yalnızca *in spite of* içinde bulunur.",
+       "examples": [
+        "Despite the rain, the match continued. — Yağmura rağmen maç devam etti.",
+        "In spite of feeling tired, she finished the report. — Yorgun hissetmesine rağmen raporu bitirdi."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Soğuğa rağmen: ---- it was cold, we went swimming.",
+       "options": [
+        "Because",
+        "Although",
+        "Despite"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'Although'. Boşluktan sonra özne ve yüklem içeren tam bir cümle (it was cold) var, bu yüzden cümle bağlacı gerekir. 'Despite' yalnızca isim öbeği alır; 'Because' ise zıtlık değil neden bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Hasta olmasına rağmen: She went to work ---- she felt ill.",
+       "options": [
+        "in spite of",
+        "even though",
+        "so"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'even though'. 'she felt ill' tam bir cümledir ve işe gitmekle çelişir. 'in spite of' arkasından cümle değil isim öbeği ister; 'so' ise sonuç bildirir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "___ the hotel was expensive, the rooms were small and noisy.",
+       "translation": "Otel pahalı olmasına rağmen odalar küçük ve gürültülüydü.",
+       "answer": "Although",
+       "choices": [
+        "Although",
+        "Despite",
+        "Because of"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- he had lived in London for ten years, his English was still quite limited.",
+       "options": [
+        "Despite",
+        "Since",
+        "In spite of",
+        "Even though"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'Even though'. Arkadan tam bir cümle geliyor ve iki kısım çelişiyor: on yıl Londra'da yaşamış ama İngilizcesi hâlâ sınırlı. 'Despite' ve 'In spite of' cümle almaz; 'Since' neden bildirdiği için anlamı bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Kötü havaya rağmen: ---- the bad weather, the plane landed safely.",
+       "options": [
+        "Despite",
+        "Although",
+        "Even though"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'Despite'. 'the bad weather' yüklemi olmayan bir isim öbeğidir, bu yüzden 'despite' gelir. 'Although' ve 'Even though' arkalarında özne + yüklem bekler."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Az zamana rağmen: She passed the exam ---- having little time to study.",
+       "options": [
+        "in spite of",
+        "even though",
+        "though"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'in spite of'. 'having little time' bir V-ing öbeğidir, tam cümle değildir; bu yüzden 'in spite of' kullanılır. 'though' ve 'even though' özne + yüklem ister."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The team lost the game ___ their excellent start.",
+       "translation": "Takım harika başlangıcına rağmen maçı kaybetti.",
+       "answer": "despite",
+       "choices": [
+        "although",
+        "despite",
+        "despite of"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "---- the fact that the museum is free, very few tourists visit it.",
+       "options": [
+        "Even though",
+        "Although",
+        "Despite",
+        "In spite"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'Despite'. 'the fact that' kalıbı despite ile kullanılır: despite the fact that + cümle. 'Although' ve 'Even though' doğrudan cümle alır, 'the fact that' ile birleşmez; 'In spite' ise 'of' olmadan eksiktir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- antibiotics have saved millions of lives since their discovery, their overuse has contributed to the rise of resistant bacteria that are now extremely difficult to treat.",
+       "options": [
+        "Unless",
+        "Although",
+        "Despite",
+        "Because",
+        "In spite of"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'Although'. Boşluktan sonra tam bir cümle var ve iki kısım zıt: antibiyotikler hayat kurtardı ama aşırı kullanımları zarar verdi. 'Despite' ve 'In spite of' cümle almaz; 'Because' ve 'Unless' bu zıtlık ilişkisini kuramaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "---- the early warnings from scientists, the government delayed action on air pollution ---- growing public pressure finally forced it to introduce stricter regulations.",
+       "options": [
+        "Despite / until",
+        "Although / because",
+        "Because of / although",
+        "Even though / unless",
+        "In spite of / so that"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'Despite / until'. 'the early warnings' bir isim öbeğidir ve uyarılara rağmen gecikme bir zıtlıktır; ikinci kısım gecikmenin kamuoyu baskısına kadar sürdüğünü anlatır. 'Although' ve 'Even though' isim öbeği almaz; 'Because of' ise uyarıları gecikmenin nedeni yapıp anlamı bozar."
+      }
+     ]
+    },
+    {
+     "id": "ys1u8z2",
+     "type": "lesson",
+     "inserted": true,
+     "title": "While, whereas, however",
+     "description": "İki şeyi karşılaştırmak ve beklenmedik sonucu anlatmak",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Karşılaştırma: while / whereas / but",
+       "body": "**While** ve **whereas** iki farklı kişiyi ya da durumu karşılaştırır: 'oysa, -iken'. Arkalarından tam cümle gelir; cümlenin başında da ortasında da durabilirler. **But** da iki cümleyi bağlar ama yalnızca ortada kullanılır. Bu yapı bir **karşıtlık** (contrast) kurar: iki taraf birbirinden farklıdır.",
+       "examples": [
+        "My brother loves coffee, whereas I prefer tea. — Erkek kardeşim kahveyi sever, oysa ben çayı tercih ederim.",
+        "While the north is rainy, the south is dry. — Kuzey yağışlıyken güney kuraktır."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Beklenmedik sonuç: yet / however / even if",
+       "body": "Beklenenin tersi bir sonuç (**concession**) için **yet** (ve yine de) ve **however** (ancak, bununla birlikte) kullanılır. *However* iki ayrı cümleyi bağlar: noktadan ya da noktalı virgülden sonra gelir ve arkasından virgül alır. **Even if** 'olsa bile' demektir: koşul gerçekleşse de sonuç değişmez.",
+       "examples": [
+        "The plan was simple; however, it did not work. — Plan basitti; ancak işe yaramadı.",
+        "Even if it rains, we will go out. — Yağmur yağsa bile dışarı çıkacağız."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Oysa: Cats are independent, ---- dogs need a lot of attention.",
+       "options": [
+        "so",
+        "because",
+        "whereas"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'whereas'. Kediler ile köpekler karşılaştırılıyor ve iki taraf birbirinden farklı. 'because' neden, 'so' sonuç bildirir; karşılaştırma kuramaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "-iken: ---- my sister is very tall, I am quite short.",
+       "options": [
+        "Because",
+        "So",
+        "While"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'While'. Kız kardeşin uzunluğu ile konuşanın kısalığı karşılaştırılıyor. 'Because' iki kısım arasında neden-sonuç ilişkisi kurar, burada öyle bir ilişki yok; 'So' cümle başında yan cümle kuramaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Some students prefer online classes, ___ others learn better in a classroom.",
+       "translation": "Bazı öğrenciler çevrim içi dersleri tercih eder, oysa diğerleri sınıfta daha iyi öğrenir.",
+       "answer": "whereas",
+       "choices": [
+        "whereas",
+        "however",
+        "despite"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- the old model used a lot of fuel, the new one is surprisingly economical.",
+       "options": [
+        "Whereas",
+        "But",
+        "However",
+        "Despite"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'Whereas'. Cümle başında iki tam cümleyi bağlayıp karşılaştıran bir bağlaç gerekir. 'However' yan cümle kurmaz, ayrı bir cümleye virgülle bağlanır; 'Despite' isim öbeği ister; 'But' cümle başında bu yapıyı kuramaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Yine de: The task was difficult, ---- she finished it in an hour.",
+       "options": [
+        "because",
+        "yet",
+        "so that"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'yet'. İşin zor olmasına rağmen bir saatte bitirilmesi beklenmedik bir sonuçtur. 'because' neden, 'so that' amaç bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Olsa bile: ---- you take a taxi, you will be late.",
+       "options": [
+        "Because",
+        "So",
+        "Even if"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'Even if'. Taksiye binmek bile sonucu değiştirmeyecek: yine geç kalınacak. 'Because' taksiyi geç kalmanın nedeni yapar ve mantıksızdır; 'So' cümle başında yan cümle kuramaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The weather was terrible. ___, the concert went ahead as planned.",
+       "translation": "Hava berbattı. Ancak konser planlandığı gibi yapıldı.",
+       "answer": "However",
+       "choices": [
+        "However",
+        "Although",
+        "Whereas"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "He is extremely rich; ----, he lives in a small flat and drives an old car.",
+       "options": [
+        "even if",
+        "however",
+        "although",
+        "whereas"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'however'. Noktalı virgülden sonra gelip virgül alan bağlayıcı 'however'dır ve zengin birinin mütevazı yaşaması beklenmedik bir sonuçtur. 'whereas', 'although' ve 'even if' virgülle ayrılmaz, doğrudan cümle alır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- most mammals give birth to live young, the platypus and a few related species found only in Australia lay eggs, which makes them a puzzle for evolutionary biologists.",
+       "options": [
+        "Unless",
+        "So that",
+        "Despite",
+        "Because",
+        "Whereas"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'Whereas'. Memelilerin çoğu ile yumurtlayan ornitorenk karşılaştırılıyor, iki taraf birbirinin tersi. 'Despite' tam cümle almaz; 'Because', 'Unless' ve 'So that' bu karşılaştırmayı kuramaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The new vaccine proved highly effective in clinical trials; ----, its high cost means that ---- it is approved, many low-income countries may still be unable to afford it.",
+       "options": [
+        "in contrast / because",
+        "similarly / so that",
+        "however / even if",
+        "therefore / unless",
+        "moreover / until"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'however / even if'. Aşının etkili olması ile pahalı olması beklenmedik bir zıtlıktır; onay alsa bile yoksul ülkelerin alamaması 'even if' ile anlatılır. 'therefore' etkililiği pahalılığın nedeni yapar; 'unless' ise 'onay alınmazsa' anlamı verip mantığı bozar."
+      }
+     ]
+    },
+    {
+     "id": "ys1u8z3",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Because mı, because of mı?",
+     "description": "Neden bildiren bağlaçlar ve sonuç geçişleri",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Neden: because / since / as vs because of / due to",
+       "body": "**Because, since, as** 'çünkü, -dığı için' anlamındadır ve arkalarından **tam cümle** gelir. **Because of, due to, owing to** aynı anlamı verir ama arkalarından **isim öbeği** gelir. Kısa yol: boşluktan sonra yüklem varsa *because*, yoksa *because of* seçilir.",
+       "examples": [
+        "The flight was cancelled because the weather was bad. — Hava kötü olduğu için uçuş iptal edildi.",
+        "The flight was cancelled due to bad weather. — Kötü hava nedeniyle uçuş iptal edildi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Sonuç: so / therefore / thus / hence / as a result",
+       "body": "**So** iki cümleyi virgülle bağlar: 'bu yüzden'. **Therefore, thus, as a result** daha resmîdir; genellikle yeni bir cümlenin başında ya da noktalı virgülden sonra gelir ve virgül alır. **Hence** isim öbeğiyle de kullanılabilir (*hence the name*). Dikkat: *because* nedeni, *therefore* sonucu tanıtır.",
+       "examples": [
+        "It was late, so we took a taxi. — Geç olmuştu, bu yüzden taksiye bindik.",
+        "Prices rose sharply; as a result, sales fell. — Fiyatlar keskin biçimde yükseldi; bunun sonucunda satışlar düştü."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Kar yüzünden: The road was closed ---- the heavy snow.",
+       "options": [
+        "so",
+        "because",
+        "because of"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'because of'. 'the heavy snow' yüklemi olmayan bir isim öbeğidir. 'because' tam cümle ister; 'so' ise sonuç bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Yağmur yağdığı için: We stayed at home ---- it was raining.",
+       "options": [
+        "due to",
+        "owing to",
+        "because"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'because'. 'it was raining' özne ve yüklem içeren tam bir cümledir. 'due to' ve 'owing to' yalnızca isim öbeği alır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "The match was postponed ___ the storm.",
+       "translation": "Maç fırtına nedeniyle ertelendi.",
+       "answer": "owing to",
+       "choices": [
+        "since",
+        "owing to",
+        "as"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- she had no experience in sales, the company offered her a training programme.",
+       "options": [
+        "Owing to",
+        "Because of",
+        "Due to",
+        "Since"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'Since'. Boşluktan sonra tam bir cümle (she had no experience) geliyor ve neden bildiriyor. 'Due to', 'Because of' ve 'Owing to' aynı anlamı taşısa da cümle değil isim öbeği alır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Bu yüzden: I was tired, ---- I went to bed early.",
+       "options": [
+        "so",
+        "because",
+        "although"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'so'. Yorgunluk neden, erken yatmak sonuçtur; sonucu 'so' tanıtır. 'because' nedeni tanıtır ve ilişkiyi tersine çevirir; 'although' zıtlık bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Sonuç olarak: The bridge was damaged. ----, the traffic was diverted.",
+       "options": [
+        "Therefore",
+        "Because",
+        "Although"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'Therefore'. Köprünün hasar görmesi neden, trafiğin yönlendirilmesi sonuçtur. 'Because' ve 'Although' virgülle ayrılan bağımsız bir cümleyi başlatamaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "He missed the bus; as a ___, he was late for the interview.",
+       "translation": "Otobüsü kaçırdı; bunun sonucunda mülakata geç kaldı.",
+       "answer": "result",
+       "choices": [
+        "result",
+        "reason",
+        "cause"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Metal expands when it is heated; ----, small gaps are left between sections of railway track.",
+       "options": [
+        "although",
+        "thus",
+        "whereas",
+        "because"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'thus'. Metalin ısınınca genleşmesi neden, raylar arasında boşluk bırakılması sonuçtur. 'because' nedeni tanıtır ve noktalı virgülden sonra virgülle gelmez; 'although' ve 'whereas' zıtlık bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Many coastal towns in the region were abandoned in the late Middle Ages, largely ---- repeated outbreaks of plague and the gradual silting of their harbours.",
+       "options": [
+        "due to",
+        "although",
+        "since",
+        "so that",
+        "because"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'due to'. Boşluktan sonra yüklem yok, yalnızca isim öbekleri var (repeated outbreaks, the gradual silting). 'because' ve 'since' neden bildirse de tam cümle ister; 'although' ve 'so that' anlam olarak da uymaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Bees pollinate a large share of global food crops; ----, a sharp decline in their numbers could threaten food security, ---- scientists are calling for stricter pesticide controls.",
+       "options": [
+        "therefore / which is why",
+        "because / so that",
+        "although / whereas",
+        "however / unless",
+        "moreover / despite"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'therefore / which is why'. Arıların tozlaşmadaki rolü neden, gıda güvenliği tehdidi sonuçtur; bilim insanlarının çağrısı da bu tehdidin sonucudur. 'however' zıtlık kurar, oysa iki kısım arasında zıtlık yok; 'because' noktalı virgülden sonra virgülle gelmez."
+      }
+     ]
+    },
+    {
+     "id": "ys1u8z4",
+     "type": "lesson",
+     "inserted": true,
+     "title": "So that mı, unless mı?",
+     "description": "Amaç bildiren yapılar ve koşul bağlaçları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Amaç: so that / in order to / so as to",
+       "body": "Amaç anlatmak için ('-mek için, -sın diye') **in order to** ve **so as to** kullanılır; arkalarından **fiilin yalın hâli (V1)** gelir. **So that** ise arkasından **tam cümle** alır ve genellikle *can, could, will, would* ile kurulur. Olumsuz amaç: *in order not to / so as not to*.",
+       "examples": [
+        "She saved money in order to buy a car. — Araba almak için para biriktirdi.",
+        "He spoke slowly so that everyone could understand. — Herkes anlayabilsin diye yavaş konuştu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Koşul: unless / provided that / as long as / in case / otherwise",
+       "body": "**Unless** 'olmazsa, -medikçe' demektir (= *if ... not*). **Provided that** ve **as long as** 'şartıyla, olduğu sürece' anlamı verir. **In case** 'olur diye, ihtimaline karşı' demektir ve önlem anlatır. **Otherwise** 'aksi hâlde' anlamında yeni bir cümleyi bağlar. Bu bağlaçlardan sonra gelecek anlamı olsa da **will kullanılmaz**.",
+       "examples": [
+        "You will miss the train unless you hurry. — Acele etmezsen treni kaçıracaksın.",
+        "Take an umbrella in case it rains. — Yağmur yağar diye şemsiye al."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Çalışmak için: She went to the library ---- study for her exam.",
+       "options": [
+        "because",
+        "so that",
+        "in order to"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'in order to'. Boşluktan sonra fiilin yalın hâli (study) geliyor ve amaç anlatılıyor. 'so that' tam cümle ister; 'because' neden bildirir ve fiille başlayamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Unutmasın diye: He wrote the date down ---- he wouldn't forget it.",
+       "options": [
+        "so as to",
+        "in order to",
+        "so that"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'so that'. Boşluktan sonra özne ve yüklem (he wouldn't forget) içeren tam bir cümle var. 'in order to' ve 'so as to' arkasından yalnızca fiilin yalın hâlini alır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "We left early so as ___ miss the beginning of the film.",
+       "translation": "Filmin başını kaçırmamak için erken çıktık.",
+       "answer": "not to",
+       "choices": [
+        "not to",
+        "to not",
+        "don't"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The government lowered taxes ---- encourage small businesses to hire more workers.",
+       "options": [
+        "so as to",
+        "in order that",
+        "for",
+        "so that"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'so as to'. Amaç anlatılıyor ve arkadan fiilin yalın hâli (encourage) geliyor. 'so that' ve 'in order that' tam cümle ister; 'for' fiilin yalın hâliyle amaç bildirmez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Kimliğin yoksa: You can't enter the building ---- you have an ID card.",
+       "options": [
+        "because",
+        "unless",
+        "so"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'unless'. Anlam 'kimlik kartın olmadıkça giremezsin' olmalı; 'unless' = if ... not. 'because' ve 'so' bu koşulu kuramaz ve anlamı bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Ne olur ne olmaz: Take some water with you ---- you get thirsty.",
+       "options": [
+        "otherwise",
+        "in case",
+        "unless"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'in case'. Susama ihtimaline karşı önlem alınıyor. 'unless' 'susamazsan su al' gibi mantıksız bir anlam verir; 'otherwise' ise yeni bir cümleyi bağlar, yan cümle kurmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "You can borrow my car ___ you drive carefully.",
+       "translation": "Dikkatli sürdüğün sürece arabamı ödünç alabilirsin.",
+       "answer": "as long as",
+       "choices": [
+        "as long as",
+        "unless",
+        "in case"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Wear a helmet when you ride your bike; ----, you could be seriously injured.",
+       "options": [
+        "otherwise",
+        "provided that",
+        "unless",
+        "in case"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'otherwise'. Noktalı virgülden sonra virgülle gelip 'aksi hâlde' anlamı veren bağlayıcı 'otherwise'dır. 'unless', 'provided that' ve 'in case' yan cümle kurar, bu konumda virgülle kullanılmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Researchers stored the tissue samples at minus eighty degrees ---- the proteins would not break down before the analysis could be completed in the laboratory.",
+       "options": [
+        "so that",
+        "in order to",
+        "as if",
+        "because of",
+        "unless"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'so that'. Örneklerin dondurulmasının amacı proteinlerin bozulmamasıdır ve boşluktan sonra 'would' içeren tam bir cümle geliyor. 'in order to' fiilin yalın hâlini ister; 'unless' ve 'as if' amaç bildirmez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Most experts agree that the disease can be controlled ---- vaccination rates remain above ninety percent; ----, outbreaks are likely to return within a few years.",
+       "options": [
+        "even if / similarly",
+        "unless / therefore",
+        "in case / however",
+        "as long as / otherwise",
+        "so that / moreover"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'as long as / otherwise'. Hastalık, aşılama oranı yüksek kaldığı sürece kontrol altında kalır; aksi hâlde salgınlar geri döner. 'unless / therefore' tam ters bir koşul kurar; 'in case' ise önlem anlatır, şart anlatmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys1u8z5",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Not only... but also ve eşli yapılar",
+     "description": "Birlikte kullanılan bağlaç çiftleri ve so/such...that",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Eş çiftler: both…and, either…or, neither…nor",
+       "body": "Bazı bağlaçlar **çift** olarak kullanılır ve eşini bekler: **not only ... but also** (yalnızca ... değil, aynı zamanda), **both ... and** (hem ... hem), **either ... or** (ya ... ya da), **neither ... nor** (ne ... ne de), **whether ... or** (... olsun ya da olmasın). Sınavda önce boşluğun eşini bul: *both* görürsen *and*, *neither* görürsen *nor* gelir.",
+       "examples": [
+        "She speaks both French and German. — Hem Fransızca hem Almanca konuşur.",
+        "Neither the teacher nor the students knew the answer. — Ne öğretmen ne de öğrenciler cevabı biliyordu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Derece: so…that, such…that, as…as",
+       "body": "**So + sıfat/zarf + that** ve **such + (a/an) + sıfat + isim + that** 'o kadar ... ki' anlamı verir. *So* yalnız sıfat ya da zarftan önce, *such* isim öbeğinden önce gelir. **As + sıfat + as** eşitlik anlatır: '... kadar'. Olumsuzu *not as ... as* olur.",
+       "examples": [
+        "The box was so heavy that I couldn't lift it. — Kutu o kadar ağırdı ki kaldıramadım.",
+        "It was such a good film that we watched it twice. — O kadar iyi bir filmdi ki iki kez izledik."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Hem ... hem: I like both tea ---- coffee.",
+       "options": [
+        "and",
+        "or",
+        "nor"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'and'. 'both' her zaman 'and' ile eşleşir. 'or' 'either' ile, 'nor' 'neither' ile kullanılır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Ne ... ne de: Neither Ali ---- Ayşe came to the party.",
+       "options": [
+        "or",
+        "nor",
+        "and"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'nor'. 'neither' eşi olarak 'nor' ister. 'or' 'either' ile kullanılır; 'and' ise 'both' ile eşleşir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "You can ___ stay here or come with us.",
+       "translation": "Ya burada kalabilir ya da bizimle gelebilirsin.",
+       "answer": "either",
+       "choices": [
+        "either",
+        "neither",
+        "both"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The new phone is not only cheaper ---- more powerful than the old one.",
+       "options": [
+        "and also",
+        "or",
+        "as well",
+        "but also"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'but also'. 'not only' kalıbının eşi 'but also'dur. 'and also' bu kalıpta kullanılmaz; 'or' ise 'either' ile eşleşir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "O kadar ... ki: The tea was ---- hot that I couldn't drink it.",
+       "options": [
+        "very",
+        "so",
+        "such"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'so'. Boşluktan sonra yalnız bir sıfat (hot) var, bu yüzden 'so ... that' kullanılır. 'such' isim öbeği ister; 'very' ise 'that' ile sonuç cümlesi kuramaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "O kadar ... ki: It was ---- a cold day that the lake froze.",
+       "options": [
+        "so",
+        "such",
+        "too"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'such'. Boşluktan sonra 'a cold day' isim öbeği geliyor, bu yüzden 'such ... that' gerekir. 'so' bu sırada a/an + isim ile kullanılmaz; 'too' 'that' ile sonuç kuramaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "My brother is not as tall ___ my father.",
+       "translation": "Erkek kardeşim babam kadar uzun değil.",
+       "answer": "as",
+       "choices": [
+        "as",
+        "than",
+        "so"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The lecture was ---- boring that half of the students fell asleep.",
+       "options": [
+        "such a",
+        "too",
+        "so",
+        "such"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'so'. Boşluktan sonra isim değil yalnız bir sıfat (boring) var; 'so + sıfat + that' kalıbı kurulur. 'such' ve 'such a' arkasında isim öbeği bekler; 'too' sonuç cümlesi kurmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- the climate ---- the soil of the region is suitable for growing rice, so farmers there have traditionally relied on wheat and barley instead.",
+       "options": [
+        "Neither / nor",
+        "Either / or",
+        "Whether / or",
+        "Both / and",
+        "Not only / but also"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'Neither / nor'. Cümlenin devamı çiftçilerin pirinç yerine buğday ve arpaya yöneldiğini söylüyor, yani ne iklim ne toprak uygun. 'Both / and' ve 'Not only / but also' uygunluğu olumlar ve 'instead' ile çelişir; 'Either / or' de en az birinin uygun olduğunu söyler."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The eruption of the volcano in 1815 released ---- a huge amount of ash into the atmosphere ---- global temperatures dropped and many parts of Europe experienced a year without summer.",
+       "options": [
+        "so / that",
+        "both / and",
+        "either / or",
+        "such / that",
+        "as / as"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'such / that'. Boşluktan sonra 'a huge amount of ash' isim öbeği ve ardından bir sonuç cümlesi var: such + a + sıfat + isim + that. 'so / that' bu sırada a/an + isimle kullanılmaz; 'as / as' karşılaştırma kurar, sonuç bildirmez."
+      }
+     ]
+    },
+    {
+     "id": "ys1u8z6",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Zaman bağlaçları ve geçişler",
+     "description": "Once, by the time, moreover, nevertheless ve cümle tamamlama",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Zaman: once / until / by the time / as soon as / now that",
+       "body": "**Once** ve **as soon as** '-ir -mez, -dığı anda' demektir. **Until** '-e kadar', **by the time** '-diği zamana kadar (çoktan)' anlamı verir; *by the time* ile ana cümlede genellikle *past perfect* ya da *future perfect* görülür. **Now that** 'artık ... olduğuna göre' demektir. Zaman bağlacından sonra gelecek anlamında bile **will kullanılmaz**.",
+       "examples": [
+        "By the time we arrived, the film had started. — Biz vardığımızda film çoktan başlamıştı.",
+        "Now that you have finished school, you can travel. — Artık okulu bitirdiğine göre seyahat edebilirsin."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Geçiş: moreover / nevertheless / in contrast / similarly",
+       "body": "Geçiş ifadeleri iki cümle arasındaki ilişkiyi gösterir; çoğunlukla noktadan ya da noktalı virgülden sonra gelir ve virgül alır. **Moreover, furthermore**: ekleme (üstelik). **Nevertheless**: beklenmedik sonuç (buna rağmen). **In contrast**: karşıtlık (buna karşın). **Similarly**: benzerlik (benzer şekilde). Cümle tamamlama sorularında önce iki kısım arasındaki ilişkiyi belirle, sonra zaman uyumunu kontrol et.",
+       "examples": [
+        "The hotel was cheap; moreover, it was close to the beach. — Otel ucuzdu; üstelik plaja yakındı.",
+        "The task was hard. Nevertheless, we finished on time. — İş zordu. Buna rağmen zamanında bitirdik."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Ben dönene kadar: Wait here ---- I come back.",
+       "options": [
+        "so",
+        "although",
+        "until"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'until'. Bekleme, dönüş anına kadar sürecek; '-e kadar' anlamını 'until' verir. 'although' zıtlık, 'so' sonuç bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Varır varmaz: Call me ---- you arrive at the airport.",
+       "options": [
+        "as soon as",
+        "unless",
+        "although"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'as soon as'. Arama, havalimanına varıldığı anda yapılacak. 'although' zıtlık bildirir; 'unless' 'varmazsan ara' gibi mantıksız bir anlam verir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "___ the guests arrived, we had already cooked dinner.",
+       "translation": "Misafirler geldiğinde akşam yemeğini çoktan pişirmiştik.",
+       "answer": "By the time",
+       "choices": [
+        "By the time",
+        "Until",
+        "Now that"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- the new metro line is open, it takes only twenty minutes to get to the city centre.",
+       "options": [
+        "Unless",
+        "Until",
+        "By the time",
+        "Now that"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'Now that'. Metro hattı artık açık ve bu yeni durum yolculuğu kısaltıyor: 'artık ... olduğuna göre'. 'By the time' ana cümlede perfect zaman bekler; 'Until' ve 'Unless' anlamı bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Üstelik: The flat is large; ----, it has a beautiful view.",
+       "options": [
+        "nevertheless",
+        "moreover",
+        "in contrast"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'moreover'. Dairenin büyük olmasına ikinci bir olumlu özellik ekleniyor. 'nevertheless' beklenmedik sonuç, 'in contrast' karşıtlık bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Buna rağmen: The test was very hard. ----, most students passed.",
+       "options": [
+        "Furthermore",
+        "Similarly",
+        "Nevertheless"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'Nevertheless'. Sınav zordu ama çoğu öğrenci geçti; bu beklenmedik bir sonuçtur. 'Similarly' benzerlik, 'Furthermore' ekleme bildirir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Northern cities have cold winters. ___, the southern coast is warm all year.",
+       "translation": "Kuzey şehirlerinde kışlar soğuktur. Buna karşın güney kıyısı bütün yıl ılıktır.",
+       "answer": "In contrast",
+       "choices": [
+        "In contrast",
+        "Similarly",
+        "Moreover"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Regular exercise strengthens the heart. ----, it helps to reduce stress and improve sleep.",
+       "options": [
+        "Otherwise",
+        "Furthermore",
+        "Nevertheless",
+        "In contrast"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'Furthermore'. İkinci cümle egzersizin başka faydalarını ekliyor. 'Nevertheless' ve 'In contrast' iki cümle arasında zıtlık gerektirir; 'Otherwise' ise 'aksi hâlde' anlamı verir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Once a wild species loses most of its genetic diversity, ----.",
+       "options": [
+        "it would have been easier to study it in its natural habitat",
+        "it had been protected by strict hunting laws in the nineteenth century",
+        "many people living near the national park have started to support the project",
+        "it becomes far more vulnerable to new diseases and sudden changes in its environment",
+        "conservationists were able to double its population within a few years"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'it becomes far more vulnerable...'. 'Once' ile kurulan bu cümle genel bir gerçeği anlatır ve ana cümlede geniş zaman bekler; genetik çeşitliliğin kaybı da mantıksal olarak hastalıklara karşı savunmasızlığa yol açar. Geçmiş zamanlı seçenekler zaman uyumunu bozar, milli parkla ilgili seçenek ise konuyla bağlantısızdır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "----; nevertheless, few governments have so far been willing to introduce taxes on sugary drinks.",
+       "options": [
+        "Most consumers pay little attention to the sugar content of what they drink",
+        "Sugar has been part of the human diet for thousands of years",
+        "There is strong evidence that sugary drinks contribute to obesity and type 2 diabetes",
+        "The soft drink industry has lobbied heavily against any new form of regulation",
+        "Taxes on tobacco were unpopular when they were first introduced"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'There is strong evidence...'. 'nevertheless' beklenmedik bir sonuç ister: şekerli içeceklerin zararı kanıtlanmışken vergi koyan hükümetin az olması bir çelişkidir. Sektörün lobi faaliyeti ise vergi olmamasının nedenidir, zıtlık kurmaz; diğer seçenekler konuyla doğrudan bağlantılı değildir."
+      }
+     ]
+    },
+    {
      "id": "ys1u8l2",
      "type": "lesson",
      "title": "Zıtlık ve sebep-sonuç",
@@ -13275,6 +14205,936 @@
          "contribute to"
         ]
        ]
+      }
+     ]
+    },
+    {
+     "id": "ys1u9z1",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Zaman edatları",
+     "description": "in / on / at, during / for / since, by / until, within / throughout",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "in / on / at ve during / for / since",
+       "body": "**at** saat ve kesin an için (*at noon, at night*), **on** gün ve tarih için (*on Monday, on 5 May*), **in** ay, yıl, yüzyıl ve uzun dönemler için kullanılır (*in 1923, in the 19th century*). **during** + isim 'sırasında' demektir (*during the war*). **for** + süre 'boyunca' (*for ten years*), **since** + başlangıç noktası '-den beri' anlamındadır (*since 1990*) ve genellikle present perfect ile gelir.",
+       "examples": [
+        "The museum opened in 1934. — Müze 1934'te açıldı.",
+        "She has worked here since 2015. — 2015'ten beri burada çalışıyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "by / until ve within / throughout",
+       "body": "**by** 'en geç ... -e kadar' demektir: eylem o zamandan önce bir noktada biter (*by Friday*). **until** ise 'o ana kadar' demektir: eylem o ana kadar sürer (*wait until six*). **within** 'içinde, zarfında' anlamındadır; süre aşılmadan olur (*within two weeks*). **throughout** 'baştan sona, boyunca' demektir; dönemin tamamını kapsar (*throughout the year*).",
+       "examples": [
+        "Please send the report by Friday. — Lütfen raporu en geç cumaya kadar gönder.",
+        "The shop stays open until midnight. — Dükkân gece yarısına kadar açık kalır."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Pazartesi günü: The meeting is ---- Monday.",
+       "options": [
+        "in",
+        "on",
+        "at"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'on'. Günlerden ve tarihlerden önce 'on' kullanılır. 'in' ay ve yıl gibi uzun dönemler, 'at' saat gibi kesin anlar içindir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "İki saattir: We have been waiting ---- two hours.",
+       "options": [
+        "since",
+        "for",
+        "during"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'for'. 'two hours' bir süredir ve süre 'for' ile verilir. 'since' bir başlangıç noktası ister (since six o'clock); 'during' ise bir olay ya da dönem adıyla kullanılır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Many soldiers were wounded ___ the battle.",
+       "translation": "Savaş sırasında pek çok asker yaralandı.",
+       "answer": "during",
+       "choices": [
+        "during",
+        "for",
+        "since"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The village has had no electricity ---- the storm hit the region last week.",
+       "options": [
+        "since",
+        "for",
+        "in",
+        "during"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'since'. Cümle present perfect (has had) ve boşluktan sonra durumun başladığı an geliyor; 'since' '-den beri' anlamını verir. 'for' bir süre ister, 'during' ve 'in' arkasından cümle almaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "En geç cuma: You must hand in your essay ---- Friday.",
+       "options": [
+        "by",
+        "until",
+        "since"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'by'. Ödevi teslim etmek tek seferlik bir eylemdir ve en geç cumaya kadar yapılmalıdır. 'until' eylemin cumaya kadar sürmesini anlatır; teslim etmek sürmez. 'since' '-den beri' demektir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Saat altıya kadar: We waited ---- six o'clock.",
+       "options": [
+        "until",
+        "by",
+        "within"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'until'. Beklemek süren bir eylemdir ve saat altıya kadar devam etmiştir. 'by' tek seferlik bir eylemin son tarihini verir; 'within' ise bir süreyle kullanılır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The festival attracts tourists ___ the year, not only in summer.",
+       "translation": "Festival yalnızca yazın değil, yıl boyunca turist çeker.",
+       "answer": "throughout",
+       "choices": [
+        "throughout",
+        "within",
+        "by"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Most patients start to feel better ---- 48 hours of beginning the treatment.",
+       "options": [
+        "throughout",
+        "within",
+        "since",
+        "until"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'within'. 'within 48 hours of' 'başladıktan sonraki 48 saat içinde' demektir. 'throughout' sürenin tamamını kapsar, iyileşmeye başlamak ise bir andır; 'until' ve 'since' bu yapıya uymaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The population of many European cities almost doubled ---- the second half of the nineteenth century, largely as a result of rapid industrialisation and migration from rural areas.",
+       "options": [
+        "during",
+        "on",
+        "until",
+        "at",
+        "since"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'during'. 'the second half of the nineteenth century' bir dönemdir ve artış bu dönem sırasında olmuştur. 'since' present perfect ve başlangıç noktası ister; 'at' ve 'on' kesin an ya da gün içindir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Researchers found that most participants in the weight-loss programme had returned to their old eating habits ---- a year of completing it, which raises doubts about its long-term value.",
+       "options": [
+        "since",
+        "until",
+        "within",
+        "at",
+        "during"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'within'. 'within a year of completing it' 'bitirdikten sonraki bir yıl içinde' demektir. 'during a year of' bu anlamı vermez; 'until' süren bir eylem ister, eski alışkanlığa dönmek ise bir andır."
+      }
+     ]
+    },
+    {
+     "id": "ys1u9z2",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Yer ve hareket edatları",
+     "description": "Durum mu, yön mü? in / into, on / onto, across / through / along, among / between",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "in / on / at ve into / onto",
+       "body": "**in** bir şeyin içinde (*in the box, in Turkey*), **on** bir yüzeyin üzerinde (*on the wall*), **at** belirli bir nokta ya da adreste (*at the door, at the station*) demektir. Hareket varsa yön bildiren biçim gelir: **into** 'içine' (*walk into the room*), **onto** 'üzerine' (*jump onto the stage*). in ve on durumu, into ve onto yönü anlatır.",
+       "examples": [
+        "The keys are on the table. — Anahtarlar masanın üzerinde.",
+        "The cat jumped onto the roof. — Kedi çatının üzerine atladı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "through / across / along, among / between, within / beyond",
+       "body": "**through** bir şeyin içinden geçerek (*through the tunnel*), **across** bir yüzeyin bir yanından öbür yanına (*across the river*), **along** bir çizgi boyunca (*along the coast*) demektir. **between** iki öge arasında, **among** üç ya da daha fazla ögeden oluşan bir grubun içinde kullanılır. **within** bir sınırın içinde, **beyond** bir sınırın ötesinde demektir (*beyond our control*).",
+       "examples": [
+        "Many villages lie along the river. — Pek çok köy nehir boyunca uzanır.",
+        "The disease is common among young children. — Hastalık küçük çocuklar arasında yaygındır."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Duvarda: There is a picture ---- the wall.",
+       "options": [
+        "on",
+        "in",
+        "into"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'on'. Resim duvarın yüzeyinde durur; yüzey için 'on' kullanılır. 'in' bir şeyin içini anlatır, 'into' ise hareket ve yön bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Odaya girdi: She walked ---- the room and sat down.",
+       "options": [
+        "on",
+        "at",
+        "into"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'into'. Dışarıdan içeriye doğru bir hareket var, bu yüzden 'içine' anlamındaki 'into' gerekir. 'at' bir noktada bulunmayı, 'on' yüzey üzerinde olmayı anlatır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "I will meet you ___ the bus station at five.",
+       "translation": "Seninle saat beşte otogarda buluşacağım.",
+       "answer": "at",
+       "choices": [
+        "at",
+        "into",
+        "on"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The nurse carefully injected the dye ---- the patient's vein before the scan.",
+       "options": [
+        "at",
+        "into",
+        "onto",
+        "on"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'into'. Boya damarın içine doğru verilir; içeriye doğru hareket 'into' ile anlatılır. 'onto' bir yüzeyin üzerine hareket demektir, 'at' ve 'on' ise hareket bildirmez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "İki ev arasında: There is a small garden ---- the two houses.",
+       "options": [
+        "among",
+        "across",
+        "between"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'between'. 'the two houses' iki ögedir ve iki öge arasındaki konum 'between' ile verilir. 'among' üç ya da daha fazla ögeden oluşan bir grup için kullanılır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Karşıya yüzdüler: They swam ---- the river to the other side.",
+       "options": [
+        "across",
+        "among",
+        "along"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'across'. Nehrin bir yakasından öbür yakasına geçiş 'across' ile anlatılır. 'along' nehir boyunca ilerlemek demektir, karşıya geçmeyi anlatmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The train passes ___ a long tunnel under the mountain.",
+       "translation": "Tren dağın altındaki uzun bir tünelden geçer.",
+       "answer": "through",
+       "choices": [
+        "through",
+        "along",
+        "between"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The rare insect was found hiding ---- the fallen leaves on the forest floor.",
+       "options": [
+        "among",
+        "beyond",
+        "across",
+        "between"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'among'. Yapraklar çok sayıda ögeden oluşan bir gruptur; bir grubun içinde bulunmak 'among' ile anlatılır. 'between' yalnızca iki öge arasında kullanılır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Many seabirds dive from considerable heights ---- the water to catch fish that swim just below the surface, a hunting technique that requires remarkable speed and precision.",
+       "options": [
+        "among",
+        "onto",
+        "on",
+        "into",
+        "at"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'into'. Kuşlar suyun içine dalar; içeriye doğru hareket 'into' ile anlatılır. 'onto' yüzeyin üzerine konmak demektir, oysa balık yüzeyin altındadır; 'at' ve 'on' hareket bildirmez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Ancient caravan routes stretched ---- the desert for thousands of kilometres, connecting distant cities and allowing goods and ideas to travel from one civilisation to another.",
+       "options": [
+        "across",
+        "between",
+        "among",
+        "at",
+        "onto"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'across'. Yollar çölün bir yanından öbür yanına uzanır; bir alanı baştan başa geçmek 'across' ile anlatılır. 'between' iki öge, 'among' bir grup ister; çöl tek bir alandır."
+      }
+     ]
+    },
+    {
+     "id": "ys1u9z3",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Fiil + edat kalıpları",
+     "description": "rely on, consist of, deal with, result in / result from, contribute to, account for",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "rely on, depend on, consist of, focus on, deal with, refer to",
+       "body": "Bazı fiiller hep aynı edatla kullanılır; edatı Türkçeden çevirerek bulamazsın, kalıp olarak öğrenmelisin. **rely on / depend on** 'güvenmek, bağlı olmak', **consist of** '-den oluşmak', **focus on** '-e odaklanmak', **deal with** 'ele almak, ilgilenmek', **refer to** '-e değinmek, -i kastetmek' demektir. Edattan sonra isim ya da V-ing gelir.",
+       "examples": [
+        "The team consists of five scientists. — Ekip beş bilim insanından oluşur.",
+        "Many farmers depend on rain for their crops. — Birçok çiftçi ürünleri için yağmura bağlıdır."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "result in / result from, contribute to, account for, benefit from",
+       "body": "**result in** 'sonucunu doğurmak, yol açmak' (neden → sonuç), **result from** '-den kaynaklanmak' (sonuç ← neden) demektir. Yönü karıştırma: *Smoking results in disease* ama *Disease results from smoking*. **contribute to** 'katkıda bulunmak, yol açmak', **account for** 'açıklamak' ya da 'oranını oluşturmak', **benefit from** '-den yararlanmak' demektir.",
+       "examples": [
+        "Heavy rain resulted in floods. — Şiddetli yağmur sele yol açtı.",
+        "Students benefit from small classes. — Öğrenciler küçük sınıflardan yararlanır."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Sana güveniyorum: I rely ---- you.",
+       "options": [
+        "on",
+        "of",
+        "to"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'on'. 'rely' fiili her zaman 'on' ile kullanılır: rely on someone. 'of' ve 'to' bu fiille kalıp oluşturmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Altı kişiden oluşur: The team consists ---- six people.",
+       "options": [
+        "with",
+        "of",
+        "in"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'of'. '-den oluşmak' anlamı 'consist of' kalıbıyla verilir. Türkçedeki '-den' ekine bakıp 'with' ya da 'in' seçmek yanlıştır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "This chapter will focus ___ the causes of the war.",
+       "translation": "Bu bölüm savaşın nedenlerine odaklanacak.",
+       "answer": "on",
+       "choices": [
+        "on",
+        "at",
+        "with"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The new committee was set up to deal ---- complaints from local residents.",
+       "options": [
+        "to",
+        "of",
+        "with",
+        "on"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'with'. 'ele almak, ilgilenmek' anlamı 'deal with' kalıbıyla verilir. 'on', 'of' ve 'to' bu fiille bu anlamı vermez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Yararlanmak: Everyone can benefit ---- regular exercise.",
+       "options": [
+        "from",
+        "to",
+        "on"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'from'. '-den yararlanmak' 'benefit from' ile anlatılır. 'to' ve 'on' bu fiille kalıp oluşturmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Katkıda bulundu: She contributed ---- the success of the project.",
+       "options": [
+        "of",
+        "for",
+        "to"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'to'. 'katkıda bulunmak' 'contribute to' kalıbıyla verilir. Türkçedeki 'için' anlamına kapılıp 'for' seçmek yaygın bir hatadır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The accident resulted ___ a failure of the brakes.",
+       "translation": "Kaza frenlerin arızalanmasından kaynaklandı.",
+       "answer": "from",
+       "choices": [
+        "from",
+        "in",
+        "to"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Women now account ---- more than half of all university students in the country.",
+       "options": [
+        "in",
+        "to",
+        "for",
+        "with"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'for'. Bir bütünün belirli bir oranını oluşturmak 'account for' ile anlatılır. 'to', 'in' ve 'with' bu fiille bu anlamı vermez."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Since they have a relatively poor sense of smell, many species of birds depend largely ---- their excellent vision to locate food and to detect predators from a great distance.",
+       "options": [
+        "of",
+        "with",
+        "in",
+        "to",
+        "on"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'on'. 'bağlı olmak, dayanmak' anlamı 'depend on' kalıbıyla verilir. 'of', 'with', 'to' ve 'in' bu fiille kalıp oluşturmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Most scientists now believe that the sudden extinction of the dinosaurs resulted ---- a massive asteroid impact that dramatically altered the global climate about 66 million years ago.",
+       "options": [
+        "with",
+        "for",
+        "to",
+        "from",
+        "in"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'from'. Neslin tükenmesi sonuçtur, çarpma ise nedendir; sonuç önce geldiği için 'result from' gerekir. 'result in' kullanılsaydı neslin tükenmesi çarpmaya yol açmış olurdu, bu da mantıksızdır."
+      }
+     ]
+    },
+    {
+     "id": "ys1u9z4",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Sıfat ve isim + edat",
+     "description": "responsible for, aware of, prone to, increase in, impact on, access to",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Sıfat + edat",
+       "body": "Sıfatlar da sabit edatlarla gelir: **responsible for** '-den sorumlu', **aware of** '-in farkında', **capable of** '-ebilecek yetenekte', **similar to** '-e benzer', **different from** '-den farklı', **prone to** '-e yatkın'. Edattan sonra isim ya da V-ing gelir: *capable of solving*.",
+       "examples": [
+        "Children are often not aware of the risks. — Çocuklar çoğu zaman risklerin farkında değildir.",
+        "Older people are more prone to infections. — Yaşlılar enfeksiyonlara daha yatkındır."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "İsim + edat",
+       "body": "İsimlerden sonra da belirli edatlar gelir: **increase / decrease / rise in** '-de artış ya da azalış', **impact / effect / influence on** '-in üzerinde etki', **demand for** '-e talep', **solution to** '-e çözüm', **access to** '-e erişim'. Edatı Türkçedeki hâl ekine göre değil, isme göre seç.",
+       "examples": [
+        "There has been a sharp increase in prices. — Fiyatlarda keskin bir artış oldu.",
+        "Millions of people still lack access to clean water. — Milyonlarca insan hâlâ temiz suya erişemiyor."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Kim sorumlu: Who is responsible ---- this mess?",
+       "options": [
+        "of",
+        "for",
+        "to"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'for'. '-den sorumlu' anlamı 'responsible for' kalıbıyla verilir. Türkçedeki '-den' ekine bakıp 'of' seçmek yanlıştır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Benziyor: Your bag is very similar ---- mine.",
+       "options": [
+        "with",
+        "from",
+        "to"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'to'. 'benzer' anlamı 'similar to' ile verilir. 'with' yaygın bir hatadır; 'from' ise 'different from' kalıbına aittir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Most people are not aware ___ how much sugar they eat every day.",
+       "translation": "Çoğu insan her gün ne kadar şeker yediğinin farkında değil.",
+       "answer": "of",
+       "choices": [
+        "of",
+        "for",
+        "to"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Some birds are capable ---- recognising their own reflection in a mirror.",
+       "options": [
+        "at",
+        "for",
+        "to",
+        "of"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'of'. 'capable' sıfatı 'of' ile kullanılır ve arkasından V-ing gelir. 'able to' ile karıştırıp 'to' seçmek yaygın bir hatadır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Fiyatlarda artış: There was a sudden increase ---- prices.",
+       "options": [
+        "on",
+        "of",
+        "in"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'in'. Bir şeyin miktarındaki artış 'increase in' ile anlatılır. 'increase of' ancak artışın miktarı verilirken kullanılır (an increase of 5%); 'on' bu isimle kalıp oluşturmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Eğitime erişim: Every child should have access ---- education.",
+       "options": [
+        "to",
+        "in",
+        "for"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'to'. '-e erişim' anlamı 'access to' kalıbıyla verilir. 'for' ve 'in' bu isimle kalıp oluşturmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Social media has a strong impact ___ young people's self-esteem.",
+       "translation": "Sosyal medyanın gençlerin özsaygısı üzerinde güçlü bir etkisi var.",
+       "answer": "on",
+       "choices": [
+        "on",
+        "to",
+        "in"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Rising incomes in Asia have greatly increased the demand ---- meat and dairy products.",
+       "options": [
+        "on",
+        "of",
+        "to",
+        "for"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'for'. Bir ürüne duyulan talep 'demand for' ile anlatılır. 'demand of' bu anlamı vermez; 'to' ve 'on' bu isimle kalıp oluşturmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Because their bones gradually become thinner and more fragile with age, elderly women are particularly prone ---- fractures, which can seriously reduce their independence and quality of life.",
+       "options": [
+        "for",
+        "with",
+        "from",
+        "to",
+        "of"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'to'. '-e yatkın' anlamı 'prone to' kalıbıyla verilir. 'from' ve 'of' Türkçedeki eklerden etkilenip seçilebilir ama 'prone' sıfatı yalnızca 'to' ile kullanılır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Despite decades of intensive research, there is still no simple solution ---- antibiotic resistance, which is why experts urge doctors to prescribe these drugs far more carefully.",
+       "options": [
+        "on",
+        "at",
+        "in",
+        "to",
+        "with"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'to'. Bir soruna çözüm 'solution to' ile anlatılır. 'on' ve 'in' 'impact on' ya da 'increase in' gibi başka isimlerin kalıplarıdır, 'solution' ile kullanılmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys1u9z5",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Edat gibi çalışan bağlayıcılar",
+     "description": "despite, due to, instead of, according to: arkalarından isim ya da V-ing gelir",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "despite, due to, instead of",
+       "body": "Bu ifadeler bağlaç gibi anlam taşır ama **edattır**: arkalarından tam cümle değil **isim, zamir ya da V-ing** gelir. **despite / in spite of** '-e rağmen' (zıtlık), **due to / because of / owing to** 'nedeniyle' (sebep), **instead of** '-in yerine' demektir. Arkadan özne ve yüklem geliyorsa *although* ya da *because* gerekir.",
+       "examples": [
+        "Despite the rain, the match continued. — Yağmura rağmen maç devam etti.",
+        "The flight was cancelled due to fog. — Uçuş sis nedeniyle iptal edildi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "apart from, regardless of, in terms of, according to, in addition to",
+       "body": "**apart from / except for** '-in dışında, hariç', **regardless of** '-e bakmaksızın', **in terms of** 'açısından', **according to** '-e göre', **in addition to** '-e ek olarak' demektir. Bunlar da edat gibi çalışır; arkalarından isim ya da V-ing gelir.",
+       "examples": [
+        "According to the report, unemployment fell. — Rapora göre işsizlik düştü.",
+        "Everyone came except for Ali. — Ali dışında herkes geldi."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Yağmura rağmen: We went out ---- the rain.",
+       "options": [
+        "despite",
+        "instead of",
+        "because of"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'despite'. Yağmur dışarı çıkmaya engel olacak bir durumdur, yine de çıkılmıştır; bu zıtlık 'despite' ile verilir. 'because of' sebep bildirir ve anlamı bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Sis nedeniyle: The road was closed ---- heavy fog.",
+       "options": [
+        "although",
+        "because of",
+        "despite"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'because of'. Sis yolun kapanmasının sebebidir. 'despite' zıtlık bildirir; 'although' bağlaçtır ve arkasından tam cümle ister."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Why don't you walk to work ___ taking the car?",
+       "translation": "Neden işe arabayla gitmek yerine yürümüyorsun?",
+       "answer": "instead of",
+       "choices": [
+        "instead of",
+        "despite",
+        "due to"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- having a degree in engineering, he could not find a job in his field for years.",
+       "options": [
+        "Because of",
+        "Although",
+        "Despite",
+        "Instead of"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'Despite'. Mühendislik diploması olmasına rağmen iş bulamamıştır; bu zıtlıktır. 'Although' da zıtlık bildirir ama bağlaçtır, V-ing değil tam cümle ister; 'Because of' sebep bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Hava tahminine göre: ---- the weather forecast, it will snow tomorrow.",
+       "options": [
+        "According to",
+        "Regardless of",
+        "In addition to"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'According to'. Bilginin kaynağı hava tahminidir; '-e göre' anlamı 'according to' ile verilir. 'In addition to' ekleme, 'Regardless of' ise önemsememe bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "İngilizceye ek olarak: ---- English, she speaks French and German.",
+       "options": [
+        "According to",
+        "In addition to",
+        "Regardless of"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'In addition to'. İngilizcenin yanına başka diller ekleniyor; '-e ek olarak' anlamı 'in addition to' ile verilir. 'According to' kaynak bildirir ve burada anlamsızdır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The museum is free for all visitors, ___ age.",
+       "translation": "Müze yaş fark etmeksizin tüm ziyaretçilere ücretsizdir.",
+       "answer": "regardless of",
+       "choices": [
+        "regardless of",
+        "according to",
+        "in terms of"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "---- cost, solar panels are now far more attractive than they were ten years ago.",
+       "options": [
+        "Except for",
+        "Regardless of",
+        "According to",
+        "In terms of"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'In terms of'. Güneş panelleri maliyet açısından daha cazip hâle gelmiştir; 'açısından' anlamı 'in terms of' ile verilir. 'Regardless of' maliyetin önemsiz olduğunu söyler ve cümlenin anlamıyla çelişir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- the remarkable progress made in vaccine development over the past century, millions of children in low-income countries still die every year from diseases that could easily be prevented.",
+       "options": [
+        "Instead of",
+        "Because of",
+        "Despite",
+        "Owing to",
+        "Due to"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'Despite'. Aşılardaki büyük ilerleme ile çocukların hâlâ ölmesi arasında zıtlık vardır. 'Because of', 'Due to' ve 'Owing to' sebep bildirir; ilerleme ölümlerin sebebi olamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "---- a few small islands in the south, the entire region was covered by thick ice sheets during the last glacial period, which ended roughly 11,700 years ago.",
+       "options": [
+        "Apart from",
+        "Regardless of",
+        "In terms of",
+        "According to",
+        "In addition to"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'Apart from'. Birkaç küçük ada dışında tüm bölge buzla kaplıydı; 'hariç' anlamı 'apart from' ile verilir. 'In addition to' ekleme bildirir ve 'entire region' ile çelişir."
+      }
+     ]
+    },
+    {
+     "id": "ys1u9z6",
+     "type": "lesson",
+     "inserted": true,
+     "title": "İki boşluklu edat soruları",
+     "description": "Sınavdaki iki boşluklu edat soruları: iki boşluk, iki ayrı kalıp",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Kalıp isteyen boşluklar",
+       "body": "İki boşluklu sorularda her boşluk kendi kalıbına bağlıdır. Boşluktan **önceki** kelimeye bak: fiil, sıfat ya da isim sabit bir edat istiyor mu? (*rely on, aware of, increase in*). Önce emin olduğun boşluğu doldur, o edatı içermeyen seçenekleri ele, sonra kalan seçeneklerde ikinci boşluğu kontrol et.",
+       "examples": [
+        "Success depends on effort as well as luck. — Başarı şansın yanı sıra çabaya da bağlıdır.",
+        "The rise in prices had an impact on sales. — Fiyatlardaki artış satışları etkiledi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Anlam isteyen boşluklar",
+       "body": "Bazı boşluklar kalıp değil **anlam** ister: zaman (*during, since, by*), yer (*across, along*) ya da bağlayıcı (*despite, due to*). Boşluktan **sonra** gelen kelimeye bak: tarih mi, süre mi, yer mi, sebep mi? Seçenekteki iki edatın ikisi de uymalıdır; yalnızca birinin doğru olduğu seçenekler en sık tuzaktır.",
+       "examples": [
+        "The bridge was closed for two days due to the storm. — Köprü fırtına nedeniyle iki gün kapalı kaldı.",
+        "Despite the cold, people walked along the beach. — Soğuğa rağmen insanlar sahil boyunca yürüdü."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The book consists ---- ten chapters and focuses ---- modern history.",
+       "options": [
+        "in / at",
+        "on / of",
+        "of / on"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'of / on'. 'consist of' '-den oluşmak', 'focus on' '-e odaklanmak' demektir. 'on / of' iki kalıbın edatlarını yer değiştirir ve ikisini de bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "She is responsible ---- the project and fully aware ---- the risks.",
+       "options": [
+        "for / of",
+        "to / with",
+        "of / for"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'for / of'. 'responsible for' '-den sorumlu', 'aware of' '-in farkında' demektir. 'of / for' edatların yerini değiştirdiği için iki boşlukta da yanlıştır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Our health depends ___ what we eat, but it also benefits from regular exercise.",
+       "translation": "Sağlığımız ne yediğimize bağlıdır ama düzenli egzersizden de yararlanır.",
+       "answer": "on",
+       "choices": [
+        "on",
+        "of",
+        "from"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Many rural families still lack access ---- the internet, which has a negative effect ---- their children's education.",
+       "options": [
+        "to / in",
+        "for / in",
+        "to / on",
+        "of / on"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'to / on'. 'access to' '-e erişim', 'effect on' '-in üzerinde etki' demektir. 'to / in' ilk boşlukta doğru olsa da 'effect' ismi 'in' ile kullanılmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The museum has been closed ---- 2020 ---- a lack of funding.",
+       "options": [
+        "during / instead of",
+        "for / despite",
+        "since / due to"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'since / due to'. Present perfect ve '2020' başlangıç noktası 'since' ister; fon eksikliği kapanmanın sebebi olduğu için 'due to' gerekir. 'for' bir süre ister, 'despite' ise zıtlık bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "We walked ---- the river ---- two hours.",
+       "options": [
+        "among / since",
+        "between / by",
+        "along / for"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'along / for'. Nehir bir çizgidir ve onun boyunca yürümek 'along' ile, iki saatlik süre ise 'for' ile anlatılır. 'since' süre değil başlangıç noktası ister."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The roads were busy ___ the holiday, despite the bad weather.",
+       "translation": "Kötü havaya rağmen yollar tatil boyunca kalabalıktı.",
+       "answer": "during",
+       "choices": [
+        "during",
+        "since",
+        "for"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "---- the heavy snow, the rescue team managed to reach the village ---- midnight.",
+       "options": [
+        "Despite / by",
+        "Instead of / until",
+        "Because of / since",
+        "Despite / during"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'Despite / by'. Kar ekibin işini zorlaştırır ama ekip yine de köye ulaşmıştır; bu zıtlık 'Despite' ister. Ulaşmak tek seferlik bir eylem olduğu için 'en geç gece yarısı' anlamında 'by' gelir; 'during midnight' kullanılmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The study, which focused ---- teenagers living in large cities, found that a chronic lack of sleep contributes significantly ---- poor academic performance and mood disorders.",
+       "options": [
+        "at / with",
+        "in / for",
+        "on / to",
+        "on / from",
+        "of / to"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'on / to'. 'focus on' '-e odaklanmak', 'contribute to' '-e katkıda bulunmak, yol açmak' demektir. 'on / from' ilk boşlukta doğru olsa da 'contribute' fiili 'from' ile kullanılmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "---- the harsh conditions of the Arctic, several species of plants manage to survive ---- the long winter by storing energy in their roots and remaining dormant until spring.",
+       "options": [
+        "Instead of / within",
+        "Despite / throughout",
+        "Because of / since",
+        "Due to / throughout",
+        "Despite / by"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'Despite / throughout'. Zorlu koşullara rağmen bitkiler hayatta kalır, bu zıtlık 'Despite' ister; hayatta kalmak kışın tamamını kapsadığı için 'throughout' gelir. 'Due to / throughout' ikinci boşlukta doğrudur ama zorlu koşullar hayatta kalmanın sebebi olamaz."
       }
      ]
     },
