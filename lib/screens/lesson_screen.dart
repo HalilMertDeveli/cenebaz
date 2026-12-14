@@ -867,12 +867,34 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
           alignment: Alignment.centerLeft,
           child: TextButton.icon(
             key: const Key('show-rule'),
-            onPressed: () => showRuleSheet(context, rule, color: widget.color),
+            onPressed: () => showRuleSheet(context, rule, color: widget.color, mistake: _ruleMistake(ex)),
             icon: const Icon(Icons.auto_stories_rounded, size: 18),
             label: const Text('Kuralı göster', style: TextStyle(fontWeight: FontWeight.w800)),
           ),
         ),
       ],
+    );
+  }
+
+  /// The wrong answer to show under its rule in "Kuralı göster": what was
+  /// picked or typed, the right answer and why the pick does not fit (the
+  /// option's own reason while today's free "Neden yanlış?" lasts or for
+  /// Premium, else the question's explanation). Null when nothing was given.
+  RuleMistake? _ruleMistake(Exercise ex) {
+    final i = _pickedOption;
+    final choice = ex.type == ExerciseType.choice;
+    final picked = choice
+        ? (i != null && i >= 0 && i < ex.options.length ? ex.options[i].trim() : null)
+        : _answerText.trim();
+    if (picked == null || picked.isEmpty) return null;
+    final own = choice && i != null && (!_glossLocked || ref.read(premiumProvider))
+        ? _gloss()?.whyOf(i)
+        : null;
+    final explanation = ex.explanation?.trim() ?? '';
+    return RuleMistake(
+      picked: picked,
+      answer: ex.displayAnswer,
+      why: own ?? (explanation.isEmpty ? null : explanation),
     );
   }
 

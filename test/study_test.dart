@@ -540,6 +540,11 @@ void main() {
           mistakeMisses: {itemKey(lesson.id, i): mistakeSaveMisses - 1},
         ),
       );
+      // The question practises a rule card: read it first.
+      if (ex.rule != null) {
+        await tester.tap(find.byKey(const ValueKey('rule-ok')));
+        await tester.pumpAndSettle();
+      }
       final wrong = List.generate(ex.options.length, (k) => k).firstWhere((k) => k != ex.answerIndex);
       await tester.tap(find.byKey(Key('choice-option-$wrong')));
       await tester.pump();

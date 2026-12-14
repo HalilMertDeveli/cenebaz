@@ -217,6 +217,9 @@ void main() {
       await tester.tap(find.byKey(const Key('show-rule')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('rule-card-r1')), findsOneWidget);
+      // Under the rule: the learner's own wrong answer and the right one.
+      expect(find.byKey(const Key('rule-mistake')), findsOneWidget);
+      expect(find.text('SENİN CEVABIN'), findsOneWidget);
       Navigator.of(tester.element(find.byKey(const Key('rule-card-r1')))).pop();
       await tester.pumpAndSettle();
       await next(tester);

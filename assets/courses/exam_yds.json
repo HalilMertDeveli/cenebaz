@@ -191,9 +191,30 @@
      "type": "lesson",
      "title": "Sözcük türleri",
      "description": "İsim, fiil, sıfat ve zarfı ekinden ve yerinden tanıma",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Sıfat mı, zarf mı?",
+       "body": "Bir ismi niteleyen ya da *be, become, seem, look* fiillerinden sonra gelen kelime **sıfattır**: *a careful driver, She is careful.* Bir eylemin nasıl yapıldığını anlatan kelime ise **zarftır** ve çoğunlukla **sıfat + -ly** biçimindedir: *drive carefully*. Boşluğun önünde *is, became* varsa sıfat, önünde bir eylem fiili varsa zarf seç. *-ful, -ous, -ive, -al, -y* tipik sıfat ekleridir.",
+       "examples": [
+        "The road was dangerous after the snow. — Kardan sonra yol tehlikeliydi.",
+        "The workers finished the job quickly. — İşçiler işi hızla bitirdi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "İsim mi, fiil mi?",
+       "body": "*a, an, the* gibi bir artikelden sonra ya da *the ---- of* kalıbında boşluğa **isim** gelir. *-tion, -ment, -ness, -er* ekleri genellikle isim yapar: *decision, payment*. **Fiil** ise yapılan işi anlatır ve İngilizcede öznenin hemen arkasında durur.",
+       "examples": [
+        "The decision of the court surprised everyone. — Mahkemenin kararı herkesi şaşırttı.",
+        "My uncle builds small boats. — Amcam küçük tekneler yapar."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "She checked the answers ___ before she gave the paper to the teacher.",
        "translation": "Kâğıdı öğretmene vermeden önce cevapları dikkatlice kontrol etti.",
        "answer": "carefully",
@@ -205,6 +226,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘The farmers grow vegetables near the river.’ cümlesindeki fiil (verb) hangisidir?",
        "options": [
         "farmers",
@@ -218,6 +240,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The museum is very ---- for students who study history.",
        "options": [
         "use",
@@ -231,6 +254,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Our neighbour drives very ----, so we never worry when our children are in his car.",
        "options": [
         "carefully",
@@ -244,6 +268,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The ---- of the new library took almost three years.",
        "options": [
         "construct",
@@ -257,6 +282,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Aşağıdakilerden hangisi bir sıfattır (adjective)?",
        "options": [
         "quickly",
@@ -270,6 +296,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The village became ---- after the new factory opened.",
        "options": [
         "noisy",
@@ -283,6 +310,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Scientists want to find a ---- to the water problem in the region.",
        "options": [
         "solve",
@@ -296,6 +324,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Prices in the market increased ---- last year, and many families had problems.",
        "options": [
         "sudden",
@@ -309,6 +338,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The teacher gave us some ---- advice about the exam.",
        "options": [
         "help",
@@ -327,9 +357,30 @@
      "type": "lesson",
      "title": "Özne, yüklem, nesne",
      "description": "İngilizce ve Türkçe söz dizimi farkı; be, have, do yardımcı fiilleri",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Fiil nerede durur?",
+       "body": "Türkçede fiil sondadır, İngilizcede ise öznenin **hemen arkasından** gelir: **özne + fiil + nesne + yer/zaman**. Nesne, eylemden etkilenen öğedir ve fiilin arkasında durur. Şıklarda fiili sona atan cümleler Türkçe sıralamayı taşıdığı için yanlıştır.",
+       "examples": [
+        "My brother washed the car yesterday. — Kardeşim dün arabayı yıkadı.",
+        "The children eat fruit at school every day. — Çocuklar her gün okulda meyve yer."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "do mu, be mi, have mı?",
+       "body": "Yalın bir fiille soru ve olumsuz cümleyi **do / does / did** kurar ve fiil yalın kalır: *Did you call? We did not go.* **be** (am/is/are/was/were) sürekli zamanlarda ve *be allowed* gibi edilgen kalıplarda gelir. **have / has** sahiplik bildirir ya da perfect zaman kurar. Öznenin tekil mi çoğul mu olduğuna ve zaman zarfına (*yesterday, now*) bakarak seç.",
+       "examples": [
+        "Does your father drive to work? — Baban işe arabayla mı gider?",
+        "The students are not allowed to use phones in class. — Öğrencilerin sınıfta telefon kullanmasına izin verilmiyor."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "___ your brother work at the hospital?",
        "translation": "Ağabeyin hastanede mi çalışıyor?",
        "answer": "Does",
@@ -341,6 +392,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Doğru söz dizimine sahip cümle hangisidir?",
        "options": [
         "Every morning bread my mother buys.",
@@ -354,6 +406,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "‘Öğrenciler kütüphanede kitap okudu.’ cümlesinin İngilizce karşılığı hangisidir?",
        "options": [
         "The students read books in the library.",
@@ -367,6 +420,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- you like the film last night?",
        "options": [
         "Are",
@@ -380,6 +434,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "My sister ---- a new bicycle, but she does not use it very often.",
        "options": [
         "is",
@@ -393,6 +448,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The visitors ---- not allowed to take photos inside the museum.",
        "options": [
         "do",
@@ -406,6 +462,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Where ---- your parents live now?",
        "options": [
         "does",
@@ -419,6 +476,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "‘The farmer sold his old tractor last week.’ cümlesinde nesne (object) hangisidir?",
        "options": [
         "The farmer",
@@ -432,6 +490,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "We ---- not finish our homework yesterday because the electricity was cut.",
        "options": [
         "did",
@@ -445,6 +504,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "‘Köydeki çocuklar her gün okula yürüyerek gider.’ cümlesinin İngilizce karşılığı hangisidir?",
        "options": [
         "The children walk to the village school every day.",
@@ -463,6 +523,26 @@
      "type": "lesson",
      "title": "Uzun cümlede ana fiil",
      "description": "Araya giren öbekleri ayıklayıp ana fiili ve özne-fiil uyumunu bulma",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Fiil hangi isme uyar?",
+       "body": "Fiil, yanındaki isme değil cümlenin **asıl öznesine** uyar. *of, with, between* ile başlayan öbekleri ve *who, which, that* yan cümlelerini paranteze al: *The members (of the club) train.* **One of + çoğul isim** tekil fiil alır; *-ing* ile başlayan özne de tekil sayılır. Yakındaki isme uyan fiil şıklarda tuzaktır.",
+       "examples": [
+        "The keys on the kitchen table belong to my brother. — Mutfak masasındaki anahtarlar kardeşime ait.",
+        "Reading books in English improves your vocabulary. — İngilizce kitap okumak kelime bilgini geliştirir."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Ana cümle mi, yan cümle mi?",
+       "body": "Her cümlede zamanı olan bir **ana fiil** bulunmalıdır. *-ing* ve *to* ile gelen biçimler ana fiil olamaz; *which, where, because, although* ile başlayan bölümler de yan cümledir ve ana cümleyi tamamlamaz. *who* yan cümlesindeki fiil ana fiil değildir; asıl özneye bağlı çekimli fiili ara.",
+       "examples": [
+        "The man who lives upstairs works at the airport. — Üst katta oturan adam havalimanında çalışıyor.",
+        "In our town, most shops close at eight. — Kasabamızda çoğu dükkân sekizde kapanır."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "match",
@@ -491,6 +571,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The members of the local football club ---- every Saturday morning in the park.",
        "options": [
         "trains",
@@ -504,6 +585,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The bridge between the two villages, which was built in the 1950s, ---- repaired last summer.",
        "options": [
         "were",
@@ -517,6 +599,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘The girl who sits next to me in the library often borrows my notes.’ cümlesinin ana fiili hangisidir?",
        "options": [
         "sits",
@@ -530,6 +613,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "One of the reasons for the heavy traffic in the city centre ---- the small number of parking spaces.",
        "options": [
         "is",
@@ -543,6 +627,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Collecting rainwater in large tanks ---- farmers during the dry summer months.",
        "options": [
         "help",
@@ -556,6 +641,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The equipment that the engineers brought to the island ---- not work in the cold weather.",
        "options": [
         "do",
@@ -569,6 +655,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "In many small villages along the coast, ----.",
        "options": [
         "fishing is still the main way for families to earn money",
@@ -582,6 +669,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The new library, with its large windows and comfortable chairs, ----.",
        "options": [
         "which attracts many students during the exam period",
@@ -595,6 +683,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘The number of visitors who came to the museum last year was higher than expected.’ cümlesinin Türkçe karşılığı hangisidir?",
        "options": [
         "Geçen yıl müzeye gelen ziyaretçiler beklenenden çok daha fazla müze gezdi.",
@@ -1027,9 +1116,30 @@
      "type": "lesson",
      "title": "a/an/the ve miktar",
      "description": "Artikel seçimi, sayılabilen ve sayılamayan isimler, much/many, a few/a little",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "a mı, an mı, the mı?",
+       "body": "**a / an** tekil sayılabilen bir ismi ilk kez anarken ya da meslek söylerken gelir; seçim yazıya değil **sese** bakar: *an old house, a little dog*. **the** daha önce anılan ya da dünyada tek olan şey içindir: *the moon*. *by bus, by train* kalıbında artikel kullanılmaz.",
+       "examples": [
+        "My aunt is an architect in Bursa. — Teyzem Bursa'da mimar.",
+        "We found a cat in the garden, and the cat was hungry. — Bahçede bir kedi bulduk ve kedi açtı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "much mi, many mi?",
+       "body": "*furniture, information, advice, bread, water* gibi **sayılamayan** isimler çoğul eki ve *a / an* almaz. Sayılamayan isimlerle **much, a little, little**; sayılabilen çoğul isimlerle **many, a few, few** kullanılır. *some* ve *a lot of* ikisiyle de gelir. Boşluktan sonraki isme bak: sayılabilir mi, çoğul mu?",
+       "examples": [
+        "There isn't much sugar left in the jar. — Kavanozda fazla şeker kalmadı.",
+        "She invited a few friends to dinner. — Akşam yemeğine birkaç arkadaşını davet etti."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "There is not much ___ in the bottle, so please buy some more.",
        "translation": "Şişede fazla su yok, o yüzden lütfen biraz daha al.",
        "answer": "water",
@@ -1041,6 +1151,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "I saw ---- old man and ---- little girl in the park.",
        "options": [
         "a / an",
@@ -1054,6 +1165,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- sun rises in the east and sets in the west.",
        "options": [
         "A",
@@ -1067,6 +1179,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "We need some ---- for the new office: tables, chairs and a few shelves.",
        "options": [
         "furniture",
@@ -1080,6 +1193,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "How ---- information did you find about the island before your trip?",
        "options": [
         "many",
@@ -1093,6 +1207,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "My cousin works as ---- engineer at a large company in İzmir.",
        "options": [
         "a",
@@ -1106,6 +1221,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "There are only ---- eggs left, so we cannot make a big cake.",
        "options": [
         "a little",
@@ -1119,6 +1235,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I bought ---- bread and two bottles of milk from the bakery.",
        "options": [
         "a",
@@ -1132,6 +1249,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "She goes to work by ---- every day because she does not have a car.",
        "options": [
         "bus",
@@ -1145,6 +1263,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Last week I read a book about an old lighthouse. ---- book was written by a sailor.",
        "options": [
         "A",
@@ -1163,9 +1282,39 @@
      "type": "lesson",
      "title": "Çoğul, iyelik ve tamlama",
      "description": "Düzensiz çoğullar, 's ve of, isim + isim tamlaması",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Düzensiz çoğul ve ölçü kelimesi",
+       "body": "Bazı isimler *-s* almadan çoğul olur: **child → children, mouse → mice, tooth → teeth**; *sheep* ve *fish* tekilde ve çoğulda aynıdır, *sheeps* diye bir kelime yoktur. *two, both, a lot of* gibi kelimeler çoğul isim ister. Sayılamayan bir şeyi sayarken ölçü kelimesi çoğul olur: **three loaves of bread**.",
+       "examples": [
+        "Two men carried the boxes upstairs. — İki adam kutuları yukarı taşıdı.",
+        "We bought three bottles of water. — Üç şişe su aldık."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "'s mi, s' mi?",
+       "body": "Kişilerde iyelik **'s** ile yapılır: *my uncle's house* (amcamın evi). Sonu *-s* ile biten çoğul isimlerde yalnızca kesme işareti eklenir: **the boys' room** (oğlanların odası). Türkçedeki iki iyelik eki İngilizcede iki **'s** olur ve sıra aynı kalır.",
+       "examples": [
+        "My friend's brother is a pilot. — Arkadaşımın ağabeyi pilot.",
+        "The students' bags are in the hall. — Öğrencilerin çantaları koridorda."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "İsim + isim tamlaması",
+       "body": "İki isim yan yana gelince ilk isim sıfat gibi çalışır ve **tekil** kalır: **bus stop, car park**. Sıra Türkçedeki gibidir: niteleyen isim önde, asıl isim arkada durur ve ek gelmez. *shoes shop* ya da *shop shoe* gibi biçimler yanlıştır.",
+       "examples": [
+        "Let's meet at the bus stop. — Otobüs durağında buluşalım.",
+        "My father works in a car factory. — Babam bir araba fabrikasında çalışıyor."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "Both of my ___ are older than me.",
        "translation": "İki erkek kardeşim de benden büyük.",
        "answer": "brothers",
@@ -1177,6 +1326,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The ---- in the village start school at the age of six.",
        "options": [
         "child",
@@ -1190,6 +1340,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "There were a lot of ---- in the old kitchen, so the family bought a cat.",
        "options": [
         "mice",
@@ -1203,6 +1354,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "This is ---- car; he bought it last month.",
        "options": [
         "my father",
@@ -1216,6 +1368,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "We waited for an hour at the ---- before the train arrived.",
        "options": [
         "station train",
@@ -1229,6 +1382,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Elif and Deniz are sisters. The two ---- mother works as a nurse.",
        "options": [
         "girl's",
@@ -1242,6 +1396,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "‘Şehir merkezi’ ifadesinin doğru İngilizce karşılığı hangisidir?",
        "options": [
         "city centre",
@@ -1255,6 +1410,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "I need two ---- of paper to write the letter.",
        "options": [
         "piece",
@@ -1268,6 +1424,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The farmer counted his ---- every evening: there were forty of them.",
        "options": [
         "sheeps",
@@ -1281,6 +1438,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘Ali'nin kız kardeşinin öğretmeni’ ifadesinin İngilizce karşılığı hangisidir?",
        "options": [
         "Ali sister's teacher",
@@ -1299,6 +1457,26 @@
      "type": "lesson",
      "title": "Zamirler ve gönderim",
      "description": "it, they, this, these, which, who neyi gösterir; paragrafta gönderim",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Zamir hangi ismi gösterir?",
+       "body": "**it** tekil bir şeyi, **they / them** çoğulu gösterir; **this** ise çoğu zaman önceki cümlenin fikrini özetler. Zamir sayıca ve anlamca **uyan** isme bakar; en yakın isim her zaman doğru değildir. Görevine de dikkat et: özne için *they, it*, nesne için *them, it*, isimden önce *their, its*.",
+       "examples": [
+        "I bought a new lamp, but it doesn't work. — Yeni bir lamba aldım ama çalışmıyor.",
+        "The bus was late again. This made everyone angry. — Otobüs yine gecikti. Bu herkesi kızdırdı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "who mu, which mi, whose mu?",
+       "body": "**who** kişileri, **which** eşya ve hayvanları tanımlayan yan cümle başlatır. **whose** iyelik bildirir ('-in ... -si') ve arkasından hemen bir isim gelir: *the man whose car was stolen* (arabası çalınan adam). Boşluktan önceki isme ve boşluktan sonra isim gelip gelmediğine bak.",
+       "examples": [
+        "The woman who teaches us music plays the violin. — Bize müzik öğreten kadın keman çalıyor.",
+        "I have a friend whose sister is a doctor. — Kız kardeşi doktor olan bir arkadaşım var."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "match",
@@ -1327,6 +1505,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "My neighbours have a big garden, and ---- grow tomatoes in it every summer.",
        "options": [
         "it",
@@ -1340,6 +1519,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The museum opened a new hall last year. ---- now shows old coins and jewellery from the island.",
        "options": [
         "They",
@@ -1353,6 +1533,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Farmers on the island of Merel grow two main crops: rice and cotton. Rice needs a lot of water, so it is planted in the low fields near the rivers. Cotton, on the other hand, grows well in dry and sandy soil. This is why the farmers plant it on the hills, far from the water. Every autumn, they sell both crops to traders from the mainland. These traders take them to large cities, where the rice is eaten and the cotton is made into clothes.",
        "question": "In the passage, the word ‘it’ in ‘the farmers plant it on the hills’ refers to ----.",
        "options": [
@@ -1367,6 +1548,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Farmers on the island of Merel grow two main crops: rice and cotton. Rice needs a lot of water, so it is planted in the low fields near the rivers. Cotton, on the other hand, grows well in dry and sandy soil. This is why the farmers plant it on the hills, far from the water. Every autumn, they sell both crops to traders from the mainland. These traders take them to large cities, where the rice is eaten and the cotton is made into clothes.",
        "question": "In the passage, the word ‘This’ in ‘This is why the farmers plant it on the hills’ refers to ----.",
        "options": [
@@ -1381,6 +1563,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Farmers on the island of Merel grow two main crops: rice and cotton. Rice needs a lot of water, so it is planted in the low fields near the rivers. Cotton, on the other hand, grows well in dry and sandy soil. This is why the farmers plant it on the hills, far from the water. Every autumn, they sell both crops to traders from the mainland. These traders take them to large cities, where the rice is eaten and the cotton is made into clothes.",
        "question": "In the passage, the word ‘them’ in ‘These traders take them to large cities’ refers to ----.",
        "options": [
@@ -1395,6 +1578,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The students ---- live in the dormitory must be back by eleven o'clock.",
        "options": [
         "which",
@@ -1408,6 +1592,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "This is the river ---- water is used by all the farms in the valley.",
        "options": [
         "who",
@@ -1421,6 +1606,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Sales of honey rose sharply last year. ---- increase surprised many local producers.",
        "options": [
         "These",
@@ -1866,9 +2052,30 @@
      "type": "lesson",
      "title": "Geniş zaman ve şimdiki zaman",
      "description": "Present simple ve present continuous; do/does ile soru ve olumsuz",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Geniş zaman: alışkanlık ve gerçek",
+       "body": "Alışkanlık, düzenli program ve genel gerçekler **present simple** ile anlatılır; *he, she, it* ile fiile **-s** gelir: *She works.* Soru ve olumsuzda **do / does** gelir ve fiil yalın kalır: *Does he work? She doesn't work.* İpuçları: *usually, often, every day, how often*.",
+       "examples": [
+        "My grandfather reads the newspaper every morning. — Dedem her sabah gazete okur.",
+        "Does the shop open on Sundays? — Dükkân pazar günleri açık mı?"
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Şimdiki zaman: şu an ve bu günlerde",
+       "body": "Tam şu anda süren ya da geçici bir durum **am / is / are + fiil-ing** ile anlatılır: *She is reading now.* *now, at the moment, Look!, these days, more and more* ipucudur. Alışkanlıkla birlikte geçen *today* ise o güne özgü, geçici bir durumu gösterir.",
+       "examples": [
+        "Be quiet! The baby is sleeping. — Sessiz ol! Bebek uyuyor.",
+        "These days, prices are rising very fast. — Bu günlerde fiyatlar çok hızlı artıyor."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "Look! The children ___ in the garden.",
        "translation": "Bak! Çocuklar bahçede oynuyor.",
        "answer": "are playing",
@@ -1880,6 +2087,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Water ---- at 100 degrees Celsius.",
        "options": [
         "is boiling",
@@ -1893,6 +2101,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "My sister usually ---- her lunch to school, but today she is eating in the canteen because she woke up late.",
        "options": [
         "takes",
@@ -1906,6 +2115,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- your sister often go to the cinema?",
        "options": [
         "Is",
@@ -1919,6 +2129,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I can't talk now; I ---- dinner for my guests.",
        "options": [
         "cook",
@@ -1932,6 +2143,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "She ---- coffee; she prefers tea.",
        "options": [
         "isn't like",
@@ -1945,6 +2157,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "How often ---- you visit your grandparents?",
        "options": [
         "do",
@@ -1958,6 +2171,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "These days, more and more people ---- online instead of going to shops.",
        "options": [
         "shops",
@@ -1971,6 +2185,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The museum ---- at 9 a.m. and closes at 6 p.m. every day.",
        "options": [
         "is opening",
@@ -1984,6 +2199,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘Annem şu anda bir mektup yazıyor.’ cümlesinin İngilizce karşılığı hangisidir?",
        "options": [
         "My mother writes a letter now.",
@@ -2002,9 +2218,39 @@
      "type": "lesson",
      "title": "Geçmiş, gelecek ve there is",
      "description": "Past simple, will ve be going to, there is/are/was/were",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Geçmiş zaman: did + yalın fiil",
+       "body": "Geçmişte bitmiş, zamanı belli olaylar **past simple** ile anlatılır: *visited, went*. İpuçları: *yesterday, last night, last week, ago*. Soru ve olumsuzda **did** gelir ve fiil **yalın** kalır: *Did you see? She did not go.* *did not went* gibi geçmişi iki kez gösteren biçimler yanlıştır.",
+       "examples": [
+        "We watched a documentary last night. — Dün gece bir belgesel izledik.",
+        "Did they call you yesterday? — Dün seni aradılar mı?"
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "will mi, be going to mu?",
+       "body": "**will** o anda verilen karar, söz ve tahmin içindir: *I'll help you.* **be going to** önceden yapılmış plan ya da şu an görülen kanıta dayanan tahmin içindir: *Look at the sky! It is going to snow.* Hazırlığı yapılmış kesin planlarda **present continuous** de kullanılır: *We are flying on Monday.*",
+       "examples": [
+        "Wait, I will carry that bag for you. — Bekle, o çantayı senin için ben taşırım.",
+        "She is going to start a new job next month; she has signed the contract. — Gelecek ay yeni bir işe başlayacak; sözleşmeyi imzaladı."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "There was mı, there were mi?",
+       "body": "**there is / was** tekil ve sayılamayan isimlerle, **there are / were** çoğul isimlerle kullanılır. Zamanı zarftan anla: *yesterday, last year* geçmiş ister. Soruda fiil *there*'den önce gelir: **How many … were there?**",
+       "examples": [
+        "There was a lot of snow on the road this morning. — Bu sabah yolda çok kar vardı.",
+        "Were there any problems at the meeting? — Toplantıda herhangi bir sorun var mıydı?"
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r3",
        "text": "There ___ a lot of tourists in the town last summer.",
        "translation": "Geçen yaz kasabada çok turist vardı.",
        "answer": "were",
@@ -2016,6 +2262,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "We ---- the new exhibition at the city museum last Saturday.",
        "options": [
         "visited",
@@ -2029,6 +2276,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- you see the football match on TV last night?",
        "options": [
         "Do",
@@ -2042,6 +2290,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Look at those dark clouds! It ---- rain.",
        "options": [
         "will to",
@@ -2055,6 +2304,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘The phone is ringing.’ ‘Don't worry, I ---- it.’",
        "options": [
         "answer",
@@ -2068,6 +2318,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "There ---- any milk in the fridge yesterday, so I bought some.",
        "options": [
         "weren't",
@@ -2081,6 +2332,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "My brother has bought the tickets, so we ---- to the concert on Friday.",
        "options": [
         "are going",
@@ -2094,6 +2346,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "She did not ---- her homework because she was ill.",
        "options": [
         "finished",
@@ -2107,6 +2360,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "How many students ---- in your class last year?",
        "options": [
         "was there",
@@ -2120,6 +2374,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘Gelecek yaz İspanya'yı ziyaret edeceğiz; biletleri zaten aldık.’ cümlesinin İngilizce karşılığı hangisidir?",
        "options": [
         "We visited Spain last summer; we bought the tickets.",
@@ -2138,6 +2393,26 @@
      "type": "lesson",
      "title": "Sınav düzeyinde zaman ve soru",
      "description": "İki boşluklu zaman soruları, soru sırası, kısa diyalog ve cümle tamamlama",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Her boşluğun kendi zaman ipucu var",
+       "body": "Her boşluğun yakınında bir zaman ipucu bulunur: *most weekends, every year* geniş zaman; *at the moment* şimdiki zaman; *last night* geçmiş; *tomorrow, on Saturday* gelecek ister. İki boşluklu sorularda her boşluğu kendi ipucuna göre ayrı çöz, sonra öznenin tekil mi çoğul mu olduğunu kontrol et. Geçmişte olmuş bir olayı anlatan *when* yan cümlesinden sonra ana cümle de genellikle geçmiş zamandadır.",
+       "examples": [
+        "My father usually drinks tea, but today he is drinking coffee. — Babam genellikle çay içer ama bugün kahve içiyor.",
+        "When we reached the station, the train left. — İstasyona vardığımızda tren kalktı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Soru sırası ve kısa cevap",
+       "body": "Soru sırası **soru kelimesi + yardımcı fiil + özne + yalın fiil** biçimindedir: *Where did you go?* Soru kelimesini cevaba göre seç: saat için *What time*, süre için *How long*, sıklık için *How often*. *Did* ile sorulan soruya kısa cevap **did / didn't** ile verilir.",
+       "examples": [
+        "What time does the film start? — Film saat kaçta başlıyor?",
+        "'Did you lock the door?' 'Yes, I did.' — 'Kapıyı kilitledin mi?' 'Evet, kilitledim.'"
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "match",
@@ -2166,6 +2441,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Most weekends, my cousin ---- football in the park, but at the moment the pitches ---- closed for repairs.",
        "options": [
         "is playing / were",
@@ -2179,6 +2455,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Dilbilgisi bakımından doğru soru hangisidir?",
        "options": [
         "Where you did go last weekend?",
@@ -2192,6 +2469,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The festival ---- place every year in the first week of June, and it usually lasts three days.",
        "options": [
         "take",
@@ -2205,6 +2483,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "When the tourists arrived at the hotel last night, ----.",
        "options": [
         "the receptionist gave them the keys to their rooms",
@@ -2218,6 +2497,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "I am sorry, but I ---- come to your party on Saturday; I have to work.",
        "options": [
         "don't",
@@ -2231,6 +2511,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "According to the forecast, there ---- heavy snow in the mountains tomorrow.",
        "options": [
         "was",
@@ -2244,6 +2525,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘---- does the next train to Ankara leave?’ ‘At half past four.’",
        "options": [
         "What time",
@@ -2257,6 +2539,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Ece: Are you free this weekend?\nMert: ----\nEce: That sounds lovely. Can I come with you?\nMert: Of course! We are leaving at eight on Saturday morning.",
        "question": "Diyaloğu tamamlayan en uygun ifade hangisidir?",
        "options": [
@@ -2271,6 +2554,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘Did your brother pass his driving test?’ ‘----’",
        "options": [
         "Yes, he does.",
@@ -2554,6 +2838,26 @@
      "type": "lesson",
      "title": "Kelime aileleri",
      "description": "decide / decision / decisive / decisively: aynı kökün dört yüzü",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "İsim mi, fiil mi?",
+       "body": "*the, a, her, his* ya da *important, big* gibi bir sıfattan sonra boşluğa **isim** gelir: *an important decision*. *to, can, will* gibi kelimelerden sonra ise yalın **fiil** gelir: *plans to open, can improve*. Ekler türü gösterir: *-sion, -ity, -ence* isim yapar; *-en* ise bazı sıfat ve isimlerden fiil yapar (*widen, strengthen*).",
+       "examples": [
+        "His kindness made us very happy. — Onun nezaketi bizi çok mutlu etti.",
+        "The team hopes to improve its results. — Takım sonuçlarını iyileştirmeyi umuyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Sıfat mı, zarf mı?",
+       "body": "*be, become, seem* fiillerinden sonra ya da bir isimden hemen önce **sıfat** gelir: *She is patient. a patient teacher.* Bir fiili niteleyen kelime ise **zarftır** ve genellikle *-ly* ile biter: *worked happily*. Türü doğru olan şıklar arasında anlama da bak: *un-* olumsuzluk katar.",
+       "examples": [
+        "The new teacher seems very patient. — Yeni öğretmen çok sabırlı görünüyor.",
+        "The children played happily in the garden. — Çocuklar bahçede mutlu bir şekilde oynadı."
+       ]
+      }
+     ],
      "vocab": true,
      "exercises": [
       {
@@ -2583,6 +2887,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Choosing a university is an important ---- for young people.",
        "options": [
         "decide",
@@ -2596,6 +2901,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The company plans to ---- 200 new workers next year.",
        "options": [
         "employ",
@@ -2609,6 +2915,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "She is a very ___ driver; she has never had an accident.",
        "translation": "O çok dikkatli bir sürücü; hiç kaza yapmadı.",
        "answer": "careful",
@@ -2620,6 +2927,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Regular exercise can ---- your heart and muscles.",
        "options": [
         "strong",
@@ -2633,6 +2941,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Many young people are still ---- on their parents for money.",
        "options": [
         "depend",
@@ -2646,6 +2955,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Thanks to her ----, the small café became popular in the city.",
        "options": [
         "create",
@@ -2659,6 +2969,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "There is a big ---- between the prices in these two shops.",
        "options": [
         "difference",
@@ -2672,6 +2983,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The weather in the mountains is ----, so climbers should always carry warm clothes.",
        "options": [
         "predict",
@@ -2685,6 +2997,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The new bridge was completed ---- and opened two months early.",
        "options": [
         "success",
@@ -2703,9 +3016,30 @@
      "type": "lesson",
      "title": "İsim ve sıfat ekleri",
      "description": "-tion, -ment, -ness, -ance, -er/-or, -ous, -able, -ful, -less",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "İsim ekleri: -tion, -ment, -ness, -er",
+       "body": "**-tion, -ment, -ness, -ance / -ence** ekleri isim yapar: *education, kindness, importance*. **-er / -or** işi yapan kişiyi gösterir: *driver, actor*. *the, her, more* sonrasında ya da *reduce* gibi bir fiilin nesnesi olarak isim gerekir; aynı türden iki şık varsa anlamı cümleye uyanı seç: kişi mi, iş mi?",
+       "examples": [
+        "The development of the town took many years. — Kasabanın gelişimi uzun yıllar sürdü.",
+        "The driver stopped the bus near the school. — Şoför otobüsü okulun yakınında durdurdu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "-ful mu, -less mi?",
+       "body": "**-ous, -able, -ful, -less** ekleri sıfat yapar ve *is, can be, It was … of me* gibi yapılardan sonra gelir. **-able** '-ebilir', **-ful** '-li, dolu', **-less** '-siz' anlamı katar: *careful* dikkatli, *careless* dikkatsiz. Doğru türü bulduktan sonra cümlenin olumlu mu olumsuz mu bir durum anlattığına bak.",
+       "examples": [
+        "This old chair is not comfortable, but it is still usable. — Bu eski sandalye rahat değil ama hâlâ kullanılabilir.",
+        "Without a map, we felt completely helpless. — Harita olmadan kendimizi tamamen çaresiz hissettik."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The ___ of the new hospital took three years.",
        "translation": "Yeni hastanenin inşası üç yıl sürdü.",
        "answer": "construction",
@@ -2717,6 +3051,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "We need more ---- about the new train timetable before we buy our tickets.",
        "options": [
         "inform",
@@ -2730,6 +3065,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Her ---- to everyone made her the most popular teacher in the school.",
        "options": [
         "kind",
@@ -2743,6 +3079,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The ---- of the new phone is very good, but its price is too high.",
        "options": [
         "performance",
@@ -2756,6 +3093,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Climbing the mountain in winter is ---- because of sudden avalanches.",
        "options": [
         "danger",
@@ -2769,6 +3107,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "My new jacket is ----, so I can clean it in the machine at home.",
        "options": [
         "washer",
@@ -2782,6 +3121,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The government wants to reduce ---- among young people by creating new jobs.",
        "options": [
         "employ",
@@ -2795,6 +3135,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "It was ---- of me to leave the door open; someone could have stolen my bike.",
        "options": [
         "care",
@@ -2808,6 +3149,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The ---- of the novel signed copies of her book for her fans.",
        "options": [
         "writer",
@@ -2821,6 +3163,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Social media can be ---- for students if they use it to share their study notes.",
        "options": [
         "use",
@@ -2839,6 +3182,26 @@
      "type": "lesson",
      "title": "Fiil, zarf ekleri ve önekler",
      "description": "-ly, -ize, -en ile un-, il-, mis-, re-, over-, under-, pre-",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "-ly, -en, -ize: türü değiştiren ekler",
+       "body": "**-ly** sıfattan zarf yapar ve bir fiili niteler: *speak quietly*. **-en** ve **-ize** ise fiil yapar: *short → shorten, modern → modernize*. *to, decided to, wants to* sonrasında fiil, bir eylem fiilinden sonra zarf seç. Türkçedeki 'sessiz konuş' kalıbının etkisiyle sıfatı seçmek yaygın bir hatadır.",
+       "examples": [
+        "Please drive slowly near the school. — Lütfen okulun yakınında yavaş sür.",
+        "They want to shorten the meeting. — Toplantıyı kısaltmak istiyorlar."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Önek anlamı değiştirir, türü değil",
+       "body": "**mis-** yanlış, **re-** yeniden, **over-** fazla, **under-** az ya da yetersiz, **pre-** önce anlamı katar. **il-, un-, in-, dis-** ise olumsuzluk verir: *legal → illegal*. Bu sorularda şıkların türü çoğu zaman aynıdır; önekin anlamını cümledeki ipucuyla eşleştir.",
+       "examples": [
+        "I misread the address and went to the wrong house. — Adresi yanlış okudum ve yanlış eve gittim.",
+        "Many people underestimate the cost of a wedding. — Birçok kişi düğünün maliyetini olduğundan az tahmin eder."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "match",
@@ -2867,6 +3230,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Please speak ----; the baby is sleeping in the next room.",
        "options": [
         "quiet",
@@ -2880,6 +3244,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The city council decided to ---- the narrow road because of heavy traffic.",
        "options": [
         "wide",
@@ -2893,6 +3258,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The hospital wants to ---- its old computer system, so it is buying new machines.",
        "options": [
         "modernize",
@@ -2906,6 +3272,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I think you ---- me. I said Tuesday, not Thursday.",
        "options": [
         "overheard",
@@ -2919,6 +3286,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "It is ---- to drive without a licence; you can get a large fine.",
        "options": [
         "legal",
@@ -2932,6 +3300,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Don’t ---- the vegetables, or they will lose their colour and taste.",
        "options": [
         "underestimate",
@@ -2945,6 +3314,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "After the earthquake, people worked together to ---- the school in only six months.",
        "options": [
         "disagree",
@@ -2958,6 +3328,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Before you put the bread in, ---- the oven to 200 degrees.",
        "options": [
         "preheat",
@@ -2971,6 +3342,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Some students ---- how much time they need for the exam, so they start studying too late.",
        "options": [
         "overwork",
@@ -2989,9 +3361,30 @@
      "type": "lesson",
      "title": "Ekten anlam tahmini",
      "description": "Bilinmeyen kelimeyi kök + ek olarak bölme ve sınav düzeyi sorular",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Kelimeyi önek + kök + ek diye böl",
+       "body": "Bilinmeyen kelimeyi parçalara ayır: *un-break-able* = değil + kırmak + -ebilir, yani 'kırılmaz'. Önek anlamı verir (*mis-* yanlış, *re-* yeniden); son ek türü ve anlamı verir (*-able* '-ebilir', *-en* fiil). Sonra cümledeki ipucuyla kontrol et. Dikkat: *-less* her zaman 'değersiz' gibi olumsuz bir anlam vermez; *countless* 'sayısız, çok fazla' demektir.",
+       "examples": [
+        "The road is impassable after heavy rain. — Şiddetli yağmurdan sonra yol geçilemez hâle gelir.",
+        "The teacher asked us to rearrange the chairs. — Öğretmen sandalyeleri yeniden düzenlememizi istedi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Önce tür, sonra anlam yönü",
+       "body": "Önce boşluğun yerinden gereken türü bul: *the ---- of* isim, *is, were* sonrası sıfat, fiili niteleyen yerde zarf ister. Sonra aynı türdeki şıklardan cümlenin mantığına uyanı seç: *because, so* ile verilen neden olumlu mu, olumsuz mu? Örneğin maaşı artan bir işçi *unhappy* değil, *happy* olur.",
+       "examples": [
+        "The accident was caused by a careless driver. — Kaza dikkatsiz bir sürücü yüzünden oldu.",
+        "Prices rose sharply after the storm. — Fırtınadan sonra fiyatlar keskin biçimde yükseldi."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The museum’s old paintings are ___; no one can put a price on them.",
        "translation": "Müzenin eski tabloları paha biçilemez; kimse onlara bir fiyat koyamaz.",
        "answer": "priceless",
@@ -3003,6 +3396,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "‘The instructions were so unclear that many users misused the machine.’ cümlesinde ‘misused’ kelimesi büyük olasılıkla ne anlama gelir?",
        "options": [
         "makineyi tamir etti",
@@ -3016,6 +3410,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "‘Most of the plastic packaging in this shop is now recyclable.’ cümlesinde ‘recyclable’ kelimesi ne anlama gelir?",
        "options": [
         "geri dönüştürülmüş",
@@ -3029,6 +3424,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "In the sentence ‘The new law will strengthen workers’ rights.’, the word ‘strengthen’ is ----.",
        "options": [
         "a verb meaning ‘to make stronger’",
@@ -3042,6 +3438,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Because the report was full of mistakes, the manager asked the team to ---- it before the meeting.",
        "options": [
         "misread",
@@ -3055,6 +3452,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The ---- of clean drinking water is one of the biggest problems in the region.",
        "options": [
         "available",
@@ -3068,6 +3466,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The new drug is ---- for children, so doctors do not give it to anyone under twelve.",
        "options": [
         "unsuitable",
@@ -3081,6 +3480,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The old stone bridge was ---- damaged in the storm, so nobody can cross it now.",
        "options": [
         "serious",
@@ -3094,6 +3494,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The doctors were ---- that the patient would recover quickly, because the operation had gone very well.",
        "options": [
         "hopeless",
@@ -3107,6 +3508,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "‘The village is almost inaccessible in winter because heavy snow blocks the only road.’ cümlesinde ‘inaccessible’ kelimesi ne anlama gelir?",
        "options": [
         "çok kalabalık",
@@ -3390,6 +3792,26 @@
      "type": "lesson",
      "title": "Bağlaç ve edat kelimeleri",
      "description": "Ünitenin temel bağlaçları, in/on/at ve günlük kelimeler",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "İlişkiyi bul, bağlacı seç",
+       "body": "Önce iki fikir arasındaki ilişkiyi bul: zıtlık için **but**, seçenek için **or**, sonuç için **so**, neden için **because**, zaman için **when**. Genel bir bilgiden sonra somut bir örnek geliyorsa **For example** kullanılır. *so* sonucun, *because* nedenin önüne gelir.",
+       "examples": [
+        "I was hungry, so I made a sandwich. — Acıkmıştım, bu yüzden bir sandviç yaptım.",
+        "Some animals sleep in winter. For example, bears sleep for months. — Bazı hayvanlar kışın uyur. Örneğin ayılar aylarca uyur."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "at, on, in: hangisi?",
+       "body": "Zamanda **at** saat için (*at 8:15*), **on** gün ve tarih için (*on Monday*), **in** ay, yıl ve mevsim için (*in May*) kullanılır. Yerde **in** şehir, ülke ve kapalı alan için (*in Bursa*), **at** bir nokta için (*at the station*) gelir.",
+       "examples": [
+        "The meeting starts at ten on Friday. — Toplantı cuma günü saat onda başlıyor.",
+        "My cousins live in Germany. — Kuzenlerim Almanya'da yaşıyor."
+       ]
+      }
+     ],
      "vocab": true,
      "exercises": [
       {
@@ -3419,6 +3841,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "I like tea, ---- my brother prefers coffee.",
        "options": [
         "so",
@@ -3432,6 +3855,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "You can pay by card ---- in cash; the shop accepts both.",
        "options": [
         "or",
@@ -3445,6 +3869,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "It started to rain, ___ we opened our umbrellas.",
        "translation": "Yağmur yağmaya başladı, bu yüzden şemsiyelerimizi açtık.",
        "answer": "so",
@@ -3456,6 +3881,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "We stayed at home ---- the weather was terrible.",
        "options": [
         "but",
@@ -3469,6 +3895,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Our train arrives ---- 6:30, so we will be home in time for dinner.",
        "options": [
         "in",
@@ -3482,6 +3909,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The bank is closed ---- Sundays, so let’s go there on Saturday morning.",
        "options": [
         "in",
@@ -3495,6 +3923,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Please turn off the lights ---- you leave the room.",
        "options": [
         "when",
@@ -3508,6 +3937,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "She lived ---- İzmir for ten years before she moved to Ankara.",
        "options": [
         "on",
@@ -3521,6 +3951,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Fruit is good for your health. ----, apples and oranges are rich in vitamins.",
        "options": [
         "However",
@@ -3539,9 +3970,39 @@
      "type": "lesson",
      "title": "and, but, so, because, although",
      "description": "Ekleme, zıtlık ve neden–sonuç bağlaçları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "so mu, because mı?",
+       "body": "**because** nedenin, **so** sonucun önüne gelir: *I slept because I was tired. / I was tired, so I slept.* Boşluktan sonraki bölüm öncekinin nedeni mi, sonucu mu, ona bak. Neden ile sonucu ters çeviren şık tuzaktır.",
+       "examples": [
+        "The shop was closed, so we went home. — Dükkân kapalıydı, bu yüzden eve gittik.",
+        "She took a taxi because she was late. — Geç kaldığı için taksiye bindi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "but mı, although mu?",
+       "body": "İki bilgi ters yöndeyse zıtlık vardır. **but** iki cümleyi ortadan bağlar; **although** ise yan cümle başlatır ve cümle başına da gelebilir: *Although it was late, we kept working.* *although* ile aynı cümlede **but** ya da **so** kullanılmaz.",
+       "examples": [
+        "The test was short, but it was very difficult. — Sınav kısaydı ama çok zordu.",
+        "Although he was ill, he went to school. — Hasta olmasına rağmen okula gitti."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "or mu, and mi?",
+       "body": "**or** iki seçenek sunar: *tea or coffee*. **and** aynı yönde bir bilgi ekler. Kalıplara dikkat: **both … and**, **either … or**, **neither … nor** hep birlikte kullanılır.",
+       "examples": [
+        "We can walk or take a taxi. — Yürüyebiliriz ya da taksiye binebiliriz.",
+        "Both my mother and my father are teachers. — Hem annem hem babam öğretmen."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "___ the car is old, it still runs perfectly.",
        "translation": "Araba eski olmasına rağmen hâlâ kusursuz çalışıyor.",
        "answer": "Although",
@@ -3553,6 +4014,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The bus was very crowded, ---- I had to stand all the way to work.",
        "options": [
         "because",
@@ -3566,6 +4028,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "He missed his appointment with the doctor ---- there was a traffic jam on the bridge.",
        "options": [
         "so",
@@ -3579,6 +4042,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The hotel was cheap, ---- the rooms were dirty and noisy.",
        "options": [
         "but",
@@ -3592,6 +4056,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "You can come with us to the cinema, ---- you can stay at home and study.",
        "options": [
         "because",
@@ -3605,6 +4070,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- she was exhausted after work, she cooked dinner for the whole family.",
        "options": [
         "Because",
@@ -3618,6 +4084,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The restaurant offers a discount to students, ---- it is always full at lunchtime.",
        "options": [
         "although",
@@ -3631,6 +4098,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "My sister speaks both English ---- German because she lived abroad for six years.",
        "options": [
         "or",
@@ -3644,6 +4112,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Although the lecture was very long, ----.",
        "options": [
         "most students listened carefully until the end",
@@ -3657,6 +4126,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Many people now work from home. They do not have to commute, ---- they can save both time and money.",
        "options": [
         "but",
@@ -3675,6 +4145,35 @@
      "type": "lesson",
      "title": "Zaman bağlaçları ve in/on/at",
      "description": "when, while, before, after, until, if ile zaman ve yer edatları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "while mı, until mi, before mı?",
+       "body": "**while** '-iken' anlamında süren bir eylemi, **before** '-meden önce' ve **after** '-dikten sonra' olayların sırasını gösterir. **until** '-e kadar' bir durumun hangi ana kadar sürdüğünü anlatır; **if** koşul bildirir. Cümleyi bu Türkçe anlamlarla oku: '-iken' mi, '-e kadar' mı, '-meden önce' mi?",
+       "examples": [
+        "I listened to music while I was cooking. — Yemek pişirirken müzik dinledim.",
+        "Stay inside until the storm ends. — Fırtına bitene kadar içeride kal."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "when ve after'dan sonra hangi zaman?",
+       "body": "*when, after, before, until* gibi zaman bağlaçlarından sonra gelecek anlamı için **will** değil, **present simple** kullanılır: *I will call you when I arrive.* Ana cümle geçmiş zamandaysa zaman bağlacının yan cümlesi de geçmiş zamanda olur.",
+       "examples": [
+        "We will start dinner when Dad comes home. — Babam eve gelince akşam yemeğine başlayacağız.",
+        "After I finished school, I moved to Ankara. — Okulu bitirdikten sonra Ankara'ya taşındım."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "at saat, on gün, in ay",
+       "body": "**at** saatten önce gelir: *at 7 o'clock*. **in** ay, yıl, mevsim ve gün bölümleriyle kullanılır: *in March, in the evening*. **on** gün ve tarih içindir: *on Monday*; belirli bir günün sabahı da *on Monday morning* olur.",
+       "examples": [
+        "The shop closes at six in the evening. — Dükkân akşam saat altıda kapanır.",
+        "We moved to this house in 2015. — Bu eve 2015'te taşındık."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "match",
@@ -3703,6 +4202,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "My phone rang ---- I was having a shower.",
        "options": [
         "until",
@@ -3716,6 +4216,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Wash your hands ---- you eat anything.",
        "options": [
         "before",
@@ -3729,6 +4230,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "We waited at the bus stop ---- the rain stopped.",
        "options": [
         "while",
@@ -3742,6 +4244,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- you study regularly, you will pass the exam easily.",
        "options": [
         "Although",
@@ -3755,6 +4258,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The museum opens ---- 9 o’clock ---- the morning.",
        "options": [
         "in / at",
@@ -3768,6 +4272,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "We usually go to the beach ---- July, when the sea is warm.",
        "options": [
         "in",
@@ -3781,6 +4286,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "After she ---- her degree, she found a job in a hospital.",
        "options": [
         "finishes",
@@ -3794,6 +4300,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I will send you the photos when I ---- home.",
        "options": [
         "will get",
@@ -3807,6 +4314,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The bridge will stay closed ---- the repairs are finished, so drivers should use the coast road for now.",
        "options": [
         "after",
@@ -3825,9 +4333,30 @@
      "type": "lesson",
      "title": "Geçiş kelimeleri ve anlam ilişkisi",
      "description": "however, therefore, for example, also ve sınav düzeyi bağlaç soruları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "However mı, therefore mı?",
+       "body": "**However** 'ancak' anlamında zıtlık, **therefore** 'bu nedenle' anlamında sonuç bildirir; ikisi de genellikle noktadan sonra yeni cümleyi başlatır ve virgül alır. Önceki cümle bir neden veriyorsa *therefore*, beklenenin tersi geliyorsa *however* seç. Aynı ilişkiler tek cümle içinde *although* (zıtlık) ve *because / so* (neden–sonuç) ile kurulur.",
+       "examples": [
+        "The road was icy. Therefore, the school buses did not run. — Yol buzluydu. Bu nedenle okul servisleri çalışmadı.",
+        "The flat is small. However, it has a beautiful view. — Daire küçük. Ancak çok güzel bir manzarası var."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "For example mı, also mu?",
+       "body": "**For example** genel bir bilgiden sonra somut bir örneği başlatır. **also** 'ayrıca' anlamında aynı yönde yeni bir bilgi ekler ve genellikle özneden sonra, fiilden önce gelir: *It also has a garden.* Sonraki cümle öncekinin bir örneği mi, yoksa ona eklenen yeni bir bilgi mi, ona bak.",
+       "examples": [
+        "Some vegetables are rich in iron. For example, spinach contains a lot of it. — Bazı sebzeler demir bakımından zengindir. Örneğin ıspanak çok demir içerir.",
+        "The hotel is near the beach. It also has a large pool. — Otel plaja yakın. Ayrıca büyük bir havuzu da var."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The test was very difficult. ___, most students passed it.",
        "translation": "Sınav çok zordu. Ancak öğrencilerin çoğu geçti.",
        "answer": "However",
@@ -3839,6 +4368,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The town has very little public transport. ----, most people use their own cars.",
        "options": [
         "However",
@@ -3852,6 +4382,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Some foods can help you sleep better. ----, warm milk and bananas are often recommended before bed.",
        "options": [
         "However",
@@ -3865,6 +4396,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The new library is large and modern. It ---- has a quiet café on the top floor.",
        "options": [
         "but",
@@ -3878,6 +4410,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "‘The village had no clean water. Therefore, many families moved to the city.’ Bu iki cümle arasındaki anlam ilişkisi nedir?",
        "options": [
         "Neden – sonuç",
@@ -3891,6 +4424,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- the factory pays good salaries, many young people do not want to work there because it is far from the city.",
        "options": [
         "Because",
@@ -3904,6 +4438,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The flight was cancelled ---- the storm was too strong, ---- the passengers spent the night at the airport.",
        "options": [
         "although / but",
@@ -3917,6 +4452,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Lena wanted to become a doctor. ----, she worked very hard at biology and chemistry at school.",
        "options": [
         "However",
@@ -3930,6 +4466,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Ali usually goes to work by bus. ----, today he went on foot because the weather was lovely.",
        "options": [
         "However",
@@ -3943,6 +4480,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Many students find online lessons convenient; however, ----.",
        "options": [
         "they can watch the lessons at any time of the day",
@@ -4226,6 +4764,26 @@
      "type": "lesson",
      "title": "Okuma kelimeleri",
      "description": "Paragraf ve cümle sorularında geçen temel kelimeler",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Okuma sorularının temel terimleri",
+       "body": "Paragraf sorularında sık geçen kelimeleri tanı: **main idea** ana fikir, **title** başlık, **detail** ayrıntı, **summary / summarize** özet / özetlemek, **describe** betimlemek. **subject** cümlenin öznesidir ve İngilizcede fiilden önce gelir. Başlık ve ilk cümle çoğu zaman metnin konusunu verir.",
+       "examples": [
+        "The title of the article is very short. — Makalenin başlığı çok kısa.",
+        "Can you summarize the main idea of this paragraph? — Bu paragrafın ana fikrini özetleyebilir misin?"
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Kelimeyi cümledeki ipucundan bul",
+       "body": "Boşluğa gelecek kelimeyi cümledeki ipucu bölümden çıkar: *works in a bakery* bir mesleği, *cows give* bir ürünü gösterir. Şıkları tek tek cümleye koy ve bu ipucuyla uyuşmayanları ele. Bir şık doğru türde olsa bile anlam tutmuyorsa yanlıştır.",
+       "examples": [
+        "The baker gets up at four to make fresh bread. — Fırıncı taze ekmek yapmak için saat dörtte kalkar.",
+        "The doctor examined the patient carefully. — Doktor hastayı dikkatle muayene etti."
+       ]
+      }
+     ],
      "vocab": true,
      "exercises": [
       {
@@ -4255,6 +4813,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "In most paragraphs, the first sentence gives the ___ idea.",
        "translation": "Çoğu paragrafta ilk cümle ana fikri verir.",
        "answer": "main",
@@ -4266,6 +4825,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "In English, the ---- of a sentence usually comes before the verb.",
        "options": [
         "title",
@@ -4279,6 +4839,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Most of the men in the village are ----; they go out to sea in small boats every morning.",
        "options": [
         "farmers",
@@ -4292,6 +4853,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The bees in this valley produce delicious ----, which the villagers sell at the weekly market.",
        "options": [
         "honey",
@@ -4305,6 +4867,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Before you read the whole text, look at the ----; it often tells you what the text is about.",
        "options": [
         "author",
@@ -4318,6 +4881,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Every evening, the lighthouse ---- turned on the light so that ships could see the rocks.",
        "options": [
         "farmer",
@@ -4331,6 +4895,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Can you ---- the story in three sentences? I don’t have time to read the whole book.",
        "options": [
         "compare",
@@ -4344,6 +4909,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The writer ---- the old town in great detail, so readers can almost see its narrow streets.",
        "options": [
         "describes",
@@ -4357,6 +4923,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Heavy rain caused serious ---- in the valley, and many houses near the river were under water.",
        "options": [
         "traffic",
@@ -4375,9 +4942,30 @@
      "type": "lesson",
      "title": "Uzun cümleyi parçalara bölme",
      "description": "Ana fiil, özne ve who / which / that / when / where yan cümleleri",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "who, which, when, where: hangisi?",
+       "body": "Boşluktan önceki isme bak: kişi ise **who**, eşya ya da hayvan ise **which**, zaman ise **when**, yer ise **where**. **that** hem kişi hem eşya için kullanılabilir. *where* 'orada', *when* 'o zaman' anlamını yan cümleye taşır: *the town where I live* (yaşadığım kasaba).",
+       "examples": [
+        "The bag which I lost yesterday was found at the station. — Dün kaybettiğim çanta istasyonda bulundu.",
+        "I remember the summer when we met. — Tanıştığımız yazı hatırlıyorum."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Yan cümleyi paranteze al",
+       "body": "Uzun cümlede *who, which, that* ile başlayan bölümü zihninde paranteze al; geriye **özne + ana fiil** iskeleti kalır. Yan cümle hemen önündeki ismi açıklar ve içindeki fiil ana fiil değildir. İki virgül arasındaki *which* bölümü ek bilgidir; çıkarınca cümle yine tamdır.",
+       "examples": [
+        "The car that my uncle sold still runs well. — Amcamın sattığı araba hâlâ iyi çalışıyor.",
+        "Our teacher, who comes from Rize, speaks three languages. — Rizeli olan öğretmenimiz üç dil konuşuyor."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The woman ___ lives next door is a nurse.",
        "translation": "Yan dairede oturan kadın bir hemşire.",
        "answer": "who",
@@ -4389,6 +4977,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The phone ---- I bought last week has already stopped working.",
        "options": [
         "who",
@@ -4402,6 +4991,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "I will never forget the day ---- I started my first job.",
        "options": [
         "who",
@@ -4415,6 +5005,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘The man who repaired our roof last summer has opened his own company.’ cümlesinin ana fiili hangisidir?",
        "options": [
         "has opened",
@@ -4428,6 +5019,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘The students who study in the library every evening usually get better marks.’ cümlesinde ‘who’ ile başlayan bölüm neyi açıklar?",
        "options": [
         "the library",
@@ -4441,6 +5033,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The village ---- my grandmother was born is now a popular holiday place.",
        "options": [
         "which",
@@ -4454,6 +5047,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘The bridge, which was built more than 300 years ago, is still used by local farmers every day.’ Bu cümlenin iskeleti (özne + ana fiil) hangisidir?",
        "options": [
         "The bridge is used",
@@ -4467,6 +5061,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Children ---- eat breakfast every morning usually concentrate better at school.",
        "options": [
         "which",
@@ -4480,6 +5075,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The cake ---- my sister made for my birthday was delicious, ---- I ate three pieces.",
        "options": [
         "who / because",
@@ -4493,6 +5089,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "‘Farmers who use less water have found that their vegetables taste better, although they grow more slowly.’ Bu cümleye göre aşağıdakilerden hangisi doğrudur?",
        "options": [
         "All farmers use less water now.",
@@ -4511,6 +5108,26 @@
      "type": "lesson",
      "title": "Ana fikir ve kısa paragraf",
      "description": "60–110 kelimelik paragraflarda ana fikir ve ayrıntı soruları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Ana fikir nerede?",
+       "body": "Ana fikir çoğunlukla **ilk ya da son cümlede** bulunur; öteki cümleler örnek ve ayrıntı verir. *However* ile fikir dönüyorsa asıl düşünce ondan sonra gelir. *For example, also, finally* gibi kelimeler, önceki genel fikrin ayrıntılarını sıralar. Doğru şık ne tek bir ayrıntıdır ne de metnin söylemediği geniş bir genellemedir.",
+       "examples": [
+        "Walking every day has many benefits. For example, it keeps your heart healthy. — Her gün yürümenin birçok faydası vardır. Örneğin kalbinizi sağlıklı tutar.",
+        "Many people think cats are lazy. However, they are very good hunters. — Birçok kişi kedilerin tembel olduğunu düşünür. Ancak kediler çok iyi avcılardır."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Ayrıntı sorusu: cevap metinde yazar",
+       "body": "*According to the passage* ile başlayan sorularda cevap metinde açıkça yazar. Sorudaki anahtar kelimeyi metinde bul ve o cümleyi dikkatle oku; metinde geçmeyen ya da metinle çelişen şıkları ele. *At first, then, now* gibi kelimeler olayların sırasını gösterir.",
+       "examples": [
+        "At first the job was hard, but now she enjoys it. — İlk başta iş zordu ama şimdi ondan keyif alıyor.",
+        "The concert was cancelled because the singer was ill. — Şarkıcı hasta olduğu için konser iptal edildi."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "match",
@@ -4539,6 +5156,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "In the small town of Dorel, the public library has started a new service. Every Saturday, a bus full of books travels to the villages in the mountains, where there are no libraries. Children can borrow up to three books, and older people can ask the driver to bring special books on the next visit. The service is free because local shops pay for it. Since the bus started its journeys last spring, the number of village children who read every week has doubled.",
        "question": "What is the passage mainly about?",
        "options": [
@@ -4553,6 +5171,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "In the small town of Dorel, the public library has started a new service. Every Saturday, a bus full of books travels to the villages in the mountains, where there are no libraries. Children can borrow up to three books, and older people can ask the driver to bring special books on the next visit. The service is free because local shops pay for it. Since the bus started its journeys last spring, the number of village children who read every week has doubled.",
        "question": "According to the passage, who pays for the service?",
        "options": [
@@ -4567,6 +5186,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "In the small town of Dorel, the public library has started a new service. Every Saturday, a bus full of books travels to the villages in the mountains, where there are no libraries. Children can borrow up to three books, and older people can ask the driver to bring special books on the next visit. The service is free because local shops pay for it. Since the bus started its journeys last spring, the number of village children who read every week has doubled.",
        "question": "It is clear from the passage that since last spring ----.",
        "options": [
@@ -4581,6 +5201,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Many people think that bees are only useful because they make honey. However, their most important job is something else. When bees fly from flower to flower, they carry pollen, which helps plants produce fruit and seeds. Without bees, farmers would grow far fewer apples, cherries and many other crops. Sadly, the number of bees is falling in many parts of the world. Scientists say that people can help by planting flowers in their gardens and by using fewer chemicals on their plants.",
        "question": "What is the main idea of the passage?",
        "options": [
@@ -4595,6 +5216,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Many people think that bees are only useful because they make honey. However, their most important job is something else. When bees fly from flower to flower, they carry pollen, which helps plants produce fruit and seeds. Without bees, farmers would grow far fewer apples, cherries and many other crops. Sadly, the number of bees is falling in many parts of the world. Scientists say that people can help by planting flowers in their gardens and by using fewer chemicals on their plants.",
        "question": "According to the passage, people can help bees by ----.",
        "options": [
@@ -4609,6 +5231,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Lena moved from a small village to a big city last year to study at university. At first, she found city life exciting. There were cinemas, cafés and concerts everywhere. After a few months, however, she started to feel lonely. She did not know her neighbours, and everyone seemed too busy to talk. Then she joined a walking club at the university. Now she spends every Sunday walking in the hills with her new friends, and the city finally feels like home.",
        "question": "Which of the following best describes how Lena’s feelings changed?",
        "options": [
@@ -4623,6 +5246,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Lena moved from a small village to a big city last year to study at university. At first, she found city life exciting. There were cinemas, cafés and concerts everywhere. After a few months, however, she started to feel lonely. She did not know her neighbours, and everyone seemed too busy to talk. Then she joined a walking club at the university. Now she spends every Sunday walking in the hills with her new friends, and the city finally feels like home.",
        "question": "According to the passage, what helped Lena feel at home in the city?",
        "options": [
@@ -4637,6 +5261,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "----. For example, it uses less energy than a car and produces no pollution. It is also good for your health because it exercises your heart and legs. Cycling is cheap as well, since cyclists do not pay for fuel or parking. Finally, in busy cities it is often faster than driving, as cyclists do not get stuck in traffic jams.",
        "question": "Boşluğa paragrafın ana fikrini veren hangi cümle getirilmelidir?",
        "options": [
@@ -4651,6 +5276,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Ahmet’s café is small, but it is always busy. It opened only two years ago in a quiet street, yet it already has more customers than many larger cafés in the city centre. The coffee is cheap, the cakes are made fresh every morning, and Ahmet remembers the names of all his regular customers. Many people say they come not only for the food but also for the friendly atmosphere.",
        "question": "According to the passage, why is Ahmet’s café popular?",
        "options": [
@@ -4670,9 +5296,30 @@
      "type": "lesson",
      "title": "Cümle çevirisine giriş",
      "description": "İngilizce cümleyi parçalara bölerek anlamca en yakın çeviriyi bulma",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Yan cümle Türkçede -en / -dığı olur",
+       "body": "Çeviride önce iskeleti bul (*The shop opens*), sonra *who, which, that, where* bölümünü Türkçede ismin önüne sıfat gibi ekle: *the shop that sells bread* = 'ekmek satan dükkân', *the office where I work* = 'çalıştığım ofis'. Türkçeden İngilizceye çevirirken de '-en, -dığı' ile biten öbeği ismin arkasına *who, that* ile taşı.",
+       "examples": [
+        "The woman who sold us the tickets was very kind. — Bize biletleri satan kadın çok nazikti.",
+        "The hotel where we stayed had a big garden. — Kaldığımız otelin büyük bir bahçesi vardı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Küçük kelimeler anlamı değiştirir",
+       "body": "Doğru çeviri kaynak cümledeki **bütün bilgiyi** taşır, fazlasını eklemez. Zaman (*will*), olumsuzluk, sıklık (*rarely* nadiren), miktar (*at least* en az, *completely* tamamen) ve bağlaç (*although* -e rağmen) aynı kalmalıdır. Bu kelimelerden birini değiştiren ya da cümlede olmayan bilgi ekleyen şıkları ele.",
+       "examples": [
+        "She rarely eats meat, although she likes it. — Sevmesine rağmen nadiren et yer.",
+        "You should wait at least ten minutes. — En az on dakika beklemelisin."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The film ___ we watched last night was very long.",
        "translation": "Dün gece izlediğimiz film çok uzundu.",
        "answer": "that",
@@ -4684,6 +5331,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Verilen cümleye anlamca en yakın Türkçe cümle hangisidir?\nThe shop that sells fresh bread opens at seven.",
        "options": [
         "Taze ekmek satan dükkân yedide kapanır.",
@@ -4697,6 +5345,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Verilen cümleye anlamca en yakın Türkçe cümle hangisidir?\nMy brother, who works in a hospital, rarely has time to visit us.",
        "options": [
         "Hastanede çalışan kardeşimin bizi ziyaret etmeye nadiren vakti olur.",
@@ -4710,6 +5359,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Verilen cümleye anlamca en yakın Türkçe cümle hangisidir?\nAlthough the tickets were expensive, the concert was completely full.",
        "options": [
         "Biletler pahalı olduğu için konser tamamen doluydu.",
@@ -4723,6 +5373,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Verilen cümleye anlamca en yakın Türkçe cümle hangisidir?\nMany people who moved to the city last year still cannot find a job.",
        "options": [
         "Geçen yıl şehre taşınanların çoğu hemen iş buldu.",
@@ -4736,6 +5387,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Verilen cümleye anlamca en yakın Türkçe cümle hangisidir?\nThe doctor told me that I should drink more water and sleep at least eight hours.",
        "options": [
         "Doktor bana daha çok su içtiğimi ve sekiz saat uyuduğumu söyledi.",
@@ -4749,6 +5401,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Verilen Türkçe cümleye anlamca en yakın İngilizce cümle hangisidir?\nGeçen hafta açılan müze, şehrin tarihini anlatan eski fotoğraflarla dolu.",
        "options": [
         "The museum will open next week with old photographs of the city.",
@@ -4762,6 +5415,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Verilen cümleye anlamca en yakın Türkçe cümle hangisidir?\nThe village where I grew up has changed so much that I hardly recognize it.",
        "options": [
         "Büyüdüğüm köy o kadar çok değişti ki onu neredeyse tanıyamıyorum.",
@@ -4775,6 +5429,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Verilen cümleye anlamca en yakın Türkçe cümle hangisidir?\nWhen the new road is finished, the journey to the coast will take only two hours.",
        "options": [
         "Yeni yol bitince kıyıdaki kasabaya yolculuk iki saatten fazla sürdü.",
@@ -4788,6 +5443,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Verilen Türkçe cümleye anlamca en yakın İngilizce cümle hangisidir?\nBisikletimi tamir eden adam para almak istemedi.",
        "options": [
         "The man wanted money to repair my bicycle.",
@@ -7091,9 +7747,39 @@
      "type": "lesson",
      "title": "Yetenek, zorunluluk, olasılık",
      "description": "can, be able to, must, have to, needn't, may, might, can't",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Can mi, was able to mu?",
+       "body": "Yetenek için **can / could / be able to** kullanılır. Geçmişte zorluğa rağmen bir kez başarılan iş için **was able to** (ya da *managed to*) seçilir; *could* burada genelde kullanılmaz. Kibarca izin isterken **May I ...?** ya da **Can I ...?** kalıbı kullanılır. Soruda 'başardı' anlamı ya da bir izin isteği var mı, ona bak.",
+       "examples": [
+        "Despite the storm, the pilot was able to land the plane safely. — Fırtınaya rağmen pilot uçağı güvenle indirmeyi başardı.",
+        "May I borrow your calculator for a minute? — Hesap makinenizi bir dakikalığına ödünç alabilir miyim?"
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Mustn't mı, needn't mı?",
+       "body": "**must / have to** zorunluluk bildirir; dışarıdan gelen kural ve cezalarda *have to* çok yaygındır. **mustn't** yasaktır: 'yapmamalısın, yapamazsın'. **needn't / don't have to** ise yalnızca 'gerek yok' der, yasak bildirmez. Cümledeki gerekçeye bak: tehlike ya da kural varsa yasak, 'zaten sağlanacak' gibi bir bilgi varsa gereksizlik seç.",
+       "examples": [
+        "You mustn't use your phone during the exam. — Sınav sırasında telefonunu kullanmamalısın.",
+        "You needn't print the tickets; we will send them by email. — Biletleri yazdırmana gerek yok; onları e-postayla göndereceğiz."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "Must mı, can't mi, may mi? (tahmin)",
+       "body": "Bir kanıta dayanarak tahmin yürütürken **must** 'kesin öyle olmalı', **can't** 'öyle olamaz', **may / might / could** ise 'olabilir' anlamı verir. Sorudaki kanıt güçlü ve olumlu ise *must*, kanıtla çelişiyorsa *can't*, konuşan emin değilse (*not sure, to be sure, perhaps*) *may* seç. Bu anlamda *mustn't* kullanılmaz; o yalnızca yasak bildirir.",
+       "examples": [
+        "His coat is still here, so he must be in the building. — Paltosu hâlâ burada, demek ki binada olmalı.",
+        "She can't be at home; I just saw her at the station. — Evde olamaz; onu az önce istasyonda gördüm."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Some species of bats ---- navigate in complete darkness by using echolocation.",
        "options": [
         "mustn't",
@@ -7107,6 +7793,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Although he had injured his ankle, the climber ---- reach the summit before dark.",
        "options": [
         "can",
@@ -7120,6 +7807,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Visitors ---- touch the exhibits because they are extremely fragile.",
        "options": [
         "don't have to",
@@ -7133,6 +7821,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "You ---- bring your own laptop to the workshop; computers will be provided.",
        "options": [
         "mustn't",
@@ -7146,6 +7835,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The lights in the lab are still on, so someone ---- be working late.",
        "options": [
         "must",
@@ -7159,6 +7849,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "That ---- be the director's car; she sold it last month.",
        "options": [
         "must",
@@ -7172,6 +7863,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The results ---- be accurate, but we need to repeat the test to be sure.",
        "options": [
         "may",
@@ -7185,6 +7877,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "In some countries, citizens ---- vote in national elections; failure to do so results in a fine.",
        "options": [
         "may",
@@ -7198,6 +7891,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- I use your notes to prepare for tomorrow's seminar?",
        "options": [
         "Ought",
@@ -7211,6 +7905,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "Dr. Hale has been examining the samples for twelve hours without a break; she ---- be exhausted.",
        "options": [
         "can't",
@@ -7224,6 +7919,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "You ___ smoke anywhere inside the hospital building.",
        "translation": "Hastane binasının içinde hiçbir yerde sigara içmemelisiniz.",
        "answer": "mustn't",
@@ -7240,9 +7936,30 @@
      "type": "lesson",
      "title": "Perfect modals",
      "description": "must have, can't have, should have, needn't have, could have",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Must have mı, can't have mı?",
+       "body": "Geçmiş hakkında kanıta dayalı tahmin **modal + have + V3** ile yapılır. **must have done** 'yapmış olmalı', **can't / couldn't have done** 'yapmış olamaz', **may / might have done** 'yapmış olabilir' demektir. Cümledeki kanıta bak: kanıt olayı destekliyorsa *must have*, imkânsız kılıyorsa *can't have*, konuşan emin değilse *may have* seç.",
+       "examples": [
+        "The windows are broken; someone must have thrown a stone. — Camlar kırık; biri taş atmış olmalı.",
+        "He can't have seen the film; he was abroad all month. — Filmi görmüş olamaz; bütün ay yurt dışındaydı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Should have mı, needn't have mı?",
+       "body": "**should have done** 'yapmalıydı ama yapmadı' der ve geçmişe yönelik eleştiri ya da pişmanlık bildirir. **needn't have done** 'yaptı ama gerek yoktu' anlamındadır. **could have done** ise 'yapabilirdi / olabilirdi ama olmadı' der; özne işi yapan değilse **could have been + V3** gelir. Cümlede 'ama yapmadılar, görmezden geldiler' gibi bir ipucu varsa *should have*, 'boşuna yapıldı' ipucu varsa *needn't have* seç.",
+       "examples": [
+        "You should have told me about the meeting earlier. — Bana toplantıdan daha önce bahsetmeliydin.",
+        "We needn't have hurried; the train was half an hour late. — Acele etmemize gerek yokmuş; tren yarım saat rötar yaptı."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The ground is wet everywhere; it ---- during the night.",
        "options": [
         "must have rained",
@@ -7256,6 +7973,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The researchers ---- the data more carefully; their conclusions contained several serious errors.",
        "options": [
         "must have checked",
@@ -7269,6 +7987,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "We ---- so much food for the reception; only half of the guests came.",
        "options": [
         "mustn't have prepared",
@@ -7282,6 +8001,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The ancient builders ---- advanced tools, because the stones are cut with remarkable precision.",
        "options": [
         "can't have used",
@@ -7295,6 +8015,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "They ---- the match live on TV; the power was cut in their whole neighbourhood during the game.",
        "options": [
         "must have watched",
@@ -7308,6 +8029,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The patient ---- if the ambulance had arrived ten minutes earlier.",
        "options": [
         "must have been saved",
@@ -7321,6 +8043,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "I'm not sure why the experiment failed. The temperature ---- too high, or perhaps the samples were contaminated.",
        "options": [
         "must have been",
@@ -7334,6 +8057,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The engineers ---- the warning signs; instead, they ignored them, and the bridge eventually collapsed.",
        "options": [
         "should have heeded",
@@ -7347,6 +8071,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Since all the doors were locked from the inside, the thief ---- through the window.",
        "options": [
         "should have escaped",
@@ -7360,6 +8085,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "His project was clearly the best at the fair; he ---- first prize, but the judges overlooked it and gave the prize to someone else.",
        "options": [
         "must have won",
@@ -7373,6 +8099,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The streets are flooded. It ___ rained heavily last night.",
        "translation": "Sokaklar sular altında. Dün gece şiddetli yağmur yağmış olmalı.",
        "answer": "must have",
@@ -7414,9 +8141,39 @@
      "type": "lesson",
      "title": "Sınav düzeyi kipler",
      "description": "Çift boşluklu modal soruları ve cloze",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Çift boşlukta iki modal nasıl seçilir?",
+       "body": "Çift boşluklu sorularda iki kısmı ayrı ayrı düşün: biri zorunluluk ya da gereksizlik, öbürü olasılık ya da izin bildirebilir. **don't have to** 'gerek yok', **can** 'yapabilir', **may** 'belki', **have to** 'zorunda' demektir. *but, instead* gibi bağlaçlar iki kısım arasındaki ilişkiyi gösterir; önce kesin emin olduğun boşluğu çöz, sonra şıkları ele.",
+       "examples": [
+        "Students don't have to buy the book; they can borrow it from the library. — Öğrencilerin kitabı satın almasına gerek yok; kütüphaneden ödünç alabilirler.",
+        "The company may open a new branch next year, but now it has to cut costs. — Şirket gelecek yıl yeni bir şube açabilir ama şu an masrafları kısmak zorunda."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Geçmişe tahmin: must have, may not have",
+       "body": "Geçmiş hakkında kanıta dayalı tahminde **must have + V3** 'kesin yapmış olmalı', **may not / might not have + V3** 'yapmamış olabilir' demektir. Özne işi yapan değilse edilgen kullan: **may not have been + V3**. Zorunluluk tahmini için **must have had to** 'zorunda kalmış olmalı' kalıbı vardır. Paragraftaki kanıta ve sonraki cümleye bak; tahmin ona uymalı.",
+       "examples": [
+        "The road is blocked with snow; the bus must have stopped somewhere. — Yol karla kapalı; otobüs bir yerde durmuş olmalı.",
+        "The letter may not have been delivered yet. — Mektup henüz teslim edilmemiş olabilir."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "Should have, could have, was supposed to",
+       "body": "**should have + V3** 'yapmalıydı ama yapmadı', **needn't have + V3** 'yaptı ama gerek yoktu' anlamındadır. **could have + V3** gerçekleşmemiş bir geçmiş olasılığı anlatır ve *if ... had done* koşuluyla sık gelir. **was supposed to + V1** ise 'planlanmıştı ama olmadı' der. Cümlede *yet, but it was postponed, only five minutes away* gibi ipuçlarını ara.",
+       "examples": [
+        "The concert was supposed to start at eight, but it was delayed. — Konserin sekizde başlaması gerekiyordu ama ertelendi.",
+        "If we had left earlier, we could have caught the bus. — Daha erken çıksaydık otobüse yetişebilirdik."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Applicants ---- submit their documents in person; they ---- send them by post instead.",
        "options": [
         "needn't / mustn't",
@@ -7430,6 +8187,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The fossil ---- more than a million years old, but scientists ---- confirm this until further tests are done.",
        "options": [
         "must be / can",
@@ -7443,6 +8201,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "If the dam had been inspected regularly, engineers ---- the cracks before they became dangerous.",
        "options": [
         "could have detected",
@@ -7456,6 +8215,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The expedition members ---- extremely cold that night, as the temperature dropped to minus forty degrees.",
        "options": [
         "can't have felt",
@@ -7469,6 +8229,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "Since the instructions were clearly printed on the box, the users ---- them, yet many of them did not.",
        "options": [
         "must have followed",
@@ -7482,6 +8243,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "It ---- be possible to cure the disease with a single drug in the future, but at present patients ---- take a combination of medicines.",
        "options": [
         "may / have to",
@@ -7495,6 +8257,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The museum ---- the new exhibition last week, but it was postponed because of a strike.",
        "options": [
         "must have opened",
@@ -7508,6 +8271,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "The ruins of Ardesh, a city on the edge of the Sarn Desert, have puzzled historians for decades. Its massive walls suggest that the city (1) ---- powerful enemies, yet no record of a war has ever been found. Some researchers argue that the walls (2) ---- for defence at all; instead, they might have protected the city from sandstorms. Others believe that the inhabitants (3) ---- leave in a hurry, since many houses still contain cooking pots and tools. Whatever the explanation, excavations will probably continue for many years before the mystery is solved.",
        "question": "(1) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -7522,6 +8286,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "The ruins of Ardesh, a city on the edge of the Sarn Desert, have puzzled historians for decades. Its massive walls suggest that the city (1) ---- powerful enemies, yet no record of a war has ever been found. Some researchers argue that the walls (2) ---- for defence at all; instead, they might have protected the city from sandstorms. Others believe that the inhabitants (3) ---- leave in a hurry, since many houses still contain cooking pots and tools. Whatever the explanation, excavations will probably continue for many years before the mystery is solved.",
        "question": "(2) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -7536,6 +8301,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "The ruins of Ardesh, a city on the edge of the Sarn Desert, have puzzled historians for decades. Its massive walls suggest that the city (1) ---- powerful enemies, yet no record of a war has ever been found. Some researchers argue that the walls (2) ---- for defence at all; instead, they might have protected the city from sandstorms. Others believe that the inhabitants (3) ---- leave in a hurry, since many houses still contain cooking pots and tools. Whatever the explanation, excavations will probably continue for many years before the mystery is solved.",
        "question": "(3) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -7550,6 +8316,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r3",
        "text": "We ___ have taken a taxi; the station was only five minutes away.",
        "translation": "Taksiye binmemize gerek yoktu; istasyon yalnızca beş dakika uzaktaydı.",
        "answer": "needn't",
@@ -8004,9 +8771,30 @@
      "type": "lesson",
      "title": "Tüm zamanlarda edilgen",
      "description": "Present, past, perfect, future ve modal passive",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Etken mi, edilgen mi?",
+       "body": "Önce özneye bak: işi özne mi yapıyor, yoksa iş özneye mi yapılıyor? Köprü, dil, konferans gibi işi yapamayan özneler genelde **be + V3** ister. Zaman bilgisi *be* fiiline yüklenir: **is used**, **was cancelled**, şu an süren iş için **is being built**, geçmişte süren iş için **was being operated**. *at the moment, while* gibi sözcükler süreklilik ipucudur.",
+       "examples": [
+        "The road is being repaired, so we have to take another route. — Yol onarılıyor, bu yüzden başka bir yoldan gitmek zorundayız.",
+        "The letters were being sorted when the alarm went off. — Alarm çaldığında mektuplar ayıklanıyordu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Perfect, gelecek ve modal edilgen",
+       "body": "Zaman ifadesi hangi edilgen biçimi seçeceğini söyler. *since, so far* için **has / have been + V3**, başka bir geçmiş olaydan önce olan iş için **had been + V3**, *next week* için **will be + V3**, *by the end of* için **will have been + V3** kullan. Belirli bir geçmiş tarih (*in the third century*) ise **was / were + V3** ister. Modal fiilden sonra edilgen **modal + be + V3** olur.",
+       "examples": [
+        "Three new schools have been opened in the district since 2020. — 2020'den beri ilçede üç yeni okul açıldı.",
+        "All the forms must be signed before Friday. — Bütün formların cumadan önce imzalanması gerekir."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "English ---- as an official language in more than fifty countries.",
        "options": [
         "is used",
@@ -8020,6 +8808,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The new bridge ---- at the moment, so drivers must use the old road.",
        "options": [
         "is building",
@@ -8033,6 +8822,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The results of the survey ---- next week.",
        "options": [
         "will announce",
@@ -8046,6 +8836,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "According to recent radiocarbon tests, the temple ---- in the third century.",
        "options": [
         "constructed",
@@ -8059,6 +8850,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Since 2015, more than 2,000 trees ---- in the city centre.",
        "options": [
         "were planted",
@@ -8072,6 +8864,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "When the inspectors arrived, the documents ---- already.",
        "options": [
         "have been destroyed",
@@ -8085,6 +8878,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "While the patient ---- on, the hospital's power supply suddenly failed.",
        "options": [
         "was operating",
@@ -8098,6 +8892,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "By the end of the year, all the old computers in the library ---- with faster models.",
        "options": [
         "will have been replaced",
@@ -8111,6 +8906,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The data ---- by two independent teams before it can be published.",
        "options": [
         "must check",
@@ -8124,6 +8920,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The conference ---- because the main speaker was ill.",
        "options": [
         "cancelled",
@@ -8137,6 +8934,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "The novel ___ into thirty languages so far.",
        "translation": "Roman şimdiye kadar otuz dile çevrildi.",
        "answer": "has been translated",
@@ -8153,9 +8951,30 @@
      "type": "lesson",
      "title": "It is said that; ettirgen yapı",
      "description": "Kişisiz edilgen, to have been done, have/get something done",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "It is said that mı, is said to mu?",
+       "body": "Genel kanı bildirirken iki kalıp vardır: **It is said / thought / expected that + cümle** ya da **özne + is said / thought + to ...**. İkinci kalıpta şimdiki durum için **to + V1**, daha önce olmuş bir iş için **to have + V3**, daha önce yapılmış ve özne işi yapan değilse **to have been + V3** gelir. Boşluktan önce *It* varsa *that* kalıbını, bir isim varsa *to* kalıbını düşün.",
+       "examples": [
+        "It is believed that the castle has a secret tunnel. — Kalenin gizli bir tüneli olduğuna inanılıyor.",
+        "The painting is thought to have been stolen in 1950. — Tablonun 1950'de çalındığı düşünülüyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Have it done mı, have him do mu?",
+       "body": "Bir işi başkasına yaptırmak için **have / get + eşya + V3** kullanılır: *have my hair cut*. Nesne bir kişiyse ve ona bir iş yaptırılıyorsa **have + kişi + V1** gelir. **need + -ing** ise edilgen anlam taşır: *The car needs washing* 'arabanın yıkanması gerekiyor'. Nesnenin kişi mi eşya mı olduğuna bak.",
+       "examples": [
+        "I got my phone repaired at a small shop. — Telefonumu küçük bir dükkânda tamir ettirdim.",
+        "The manager had his secretary book the tickets. — Müdür biletleri sekreterine ayırttı."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "It ---- that the comet will be visible from Earth next spring.",
        "options": [
         "expects",
@@ -8169,6 +8988,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The manuscript is thought ---- by a monk in the twelfth century.",
        "options": [
         "to write",
@@ -8182,6 +9002,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The new drug is thought ---- fewer side effects than older treatments.",
        "options": [
         "to have",
@@ -8195,6 +9016,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The suspect ---- to have left the country last week.",
        "options": [
         "reports",
@@ -8208,6 +9030,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "It ---- that the painting had been stolen years before the museum noticed.",
        "options": [
         "discovered",
@@ -8221,6 +9044,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "We are going to ---- our house painted before the winter.",
        "options": [
         "have",
@@ -8234,6 +9058,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I had my car ---- at the garage yesterday.",
        "options": [
         "repair",
@@ -8247,6 +9072,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The director had her assistant ---- the documents into French.",
        "options": [
         "translated",
@@ -8260,6 +9086,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The roof needs ----; rainwater is leaking into the bedroom.",
        "options": [
         "to repair",
@@ -8273,6 +9100,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The museum got the damaged statue ---- by experts from abroad.",
        "options": [
         "restore",
@@ -8286,6 +9114,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "She got her eyes ___ before starting her new job.",
        "translation": "Yeni işine başlamadan önce gözlerini muayene ettirdi.",
        "answer": "tested",
@@ -8327,9 +9156,30 @@
      "type": "lesson",
      "title": "Sınav düzeyi edilgen",
      "description": "Çift boşluklu edilgen soruları ve cloze",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Çift boşlukta zaman ve edilgen",
+       "body": "Her boşluğu ayrı bir cümle gibi çöz: önce zaman ifadesini (*in 1890, next year, so far, since then, until*) bul, sonra öznenin işi yapıp yapmadığına bak. Bir olaydan önce bitmiş iş **had been + V3**, *so far* ve *since then* **have been + V3**, genel gerçek **is / are + V3** ister. Modal varsa edilgen **must be + V3** olur.",
+       "examples": [
+        "The museum, which was opened in 1960, will be renovated next spring. — 1960'ta açılan müze gelecek bahar yenilenecek.",
+        "Before the film was released, it had been shown at several festivals. — Film vizyona girmeden önce birkaç festivalde gösterilmişti."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Kişisiz edilgen, ettirgen, geçişsiz fiil",
+       "body": "**It is estimated / thought that** ve **özne + is thought to (have been) ...** kişisiz edilgen kalıplarıdır. **have + eşya + V3** bir işi yaptırmayı anlatır. Dikkat: *break out, happen, occur, die* gibi nesne almayan fiiller edilgen yapılmaz; *a fire broke out* doğrudur, *was broken out* yanlıştır. Fiilin nesne alıp almadığını kontrol et.",
+       "examples": [
+        "It is estimated that the project will cost two million dollars. — Projenin iki milyon dolara mal olacağı tahmin ediliyor.",
+        "An accident happened on the highway, so the city had the road closed. — Otoyolda bir kaza oldu, bu yüzden belediye yolu kapattırdı."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The bridge, which ---- in 1890, ---- for safety reasons next year.",
        "options": [
         "has been built / will close",
@@ -8343,6 +9193,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "More than 300 species of birds ---- on the island so far, many of which ---- nowhere else in the world.",
        "options": [
         "have been recorded / are found",
@@ -8356,6 +9207,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The manuscripts ---- to have been copied by monks who ---- in the monastery for centuries.",
        "options": [
         "think / lived",
@@ -8369,6 +9221,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Until the 1950s, the disease ---- incurable, but since then several effective treatments ----.",
        "options": [
         "considered / developed",
@@ -8382,6 +9235,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Before the vaccine ---- on humans, it ---- extensively on animals.",
        "options": [
         "tested / has tested",
@@ -8395,6 +9249,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "After a fire ---- in one of them, the company had all its warehouses ----.",
        "options": [
         "was broken out / inspect",
@@ -8408,6 +9263,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "It ---- that the population of the region ---- by nearly a third over the next twenty years.",
        "options": [
         "estimates / is increased",
@@ -8421,6 +9277,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "The Hollin Bridge, one of the oldest stone bridges in the Marrow Valley, (1) ---- by local craftsmen in the early 1600s. For centuries it (2) ---- by farmers carrying their goods to the market town on the opposite bank. In recent years, however, heavy traffic has caused serious cracks in its arches, and engineers warn that the structure (3) ---- immediately if it is to survive. The regional council has therefore agreed to have the bridge fully restored, and the work is expected to be completed within two years.",
        "question": "(1) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -8435,6 +9292,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "The Hollin Bridge, one of the oldest stone bridges in the Marrow Valley, (1) ---- by local craftsmen in the early 1600s. For centuries it (2) ---- by farmers carrying their goods to the market town on the opposite bank. In recent years, however, heavy traffic has caused serious cracks in its arches, and engineers warn that the structure (3) ---- immediately if it is to survive. The regional council has therefore agreed to have the bridge fully restored, and the work is expected to be completed within two years.",
        "question": "(2) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -8449,6 +9307,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "The Hollin Bridge, one of the oldest stone bridges in the Marrow Valley, (1) ---- by local craftsmen in the early 1600s. For centuries it (2) ---- by farmers carrying their goods to the market town on the opposite bank. In recent years, however, heavy traffic has caused serious cracks in its arches, and engineers warn that the structure (3) ---- immediately if it is to survive. The regional council has therefore agreed to have the bridge fully restored, and the work is expected to be completed within two years.",
        "question": "(3) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -8463,6 +9322,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "The bridge is expected ___ by next summer.",
        "translation": "Köprünün gelecek yaza kadar onarılması bekleniyor.",
        "answer": "to be repaired",
@@ -8917,9 +9777,30 @@
      "type": "lesson",
      "title": "Type 0, 1, 2, 3 ve mixed",
      "description": "Gerçek ve hayalî koşullar, karışık tip",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Type 0, 1 mi, type 2 mi?",
+       "body": "Genel gerçeklerde **type 0** kullanılır: *if / when + present, present*. Olası bir gelecek durum **type 1** ile anlatılır: *if + present, will + V1*. Şu anki gerçek dışı ya da hayalî durum ise **type 2**'dir: *if + past, would + V1*. Cümlede 'ama aslında ... değil' anlamı varsa type 2 seç; *if* kısmında *will* ve *would* kullanılmaz, *I* için de **were** tercih edilir.",
+       "examples": [
+        "If you mix blue and yellow, you get green. — Maviyi sarıyla karıştırırsan yeşil elde edersin.",
+        "If I lived near the sea, I would swim every morning. — Denize yakın yaşasaydım her sabah yüzerdim."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Type 3 mü, karışık tip mi?",
+       "body": "Geçmişte gerçekleşmemiş bir durum **type 3** ile anlatılır: *if + had + V3, would have + V3*. Koşul geçmişte, sonuç şimdide ise (*two years ago ... now*) karışık tip kullanılır: *if + had + V3, would + V1*. Koşul kalıcı bir özellikse (şimdi de öyle) ve sonuç geçmişteyse *if + past, would have + V3* olur. Zaman ifadelerine (*ago, now, last year*) bak.",
+       "examples": [
+        "If she had studied medicine, she would be a doctor now. — Tıp okusaydı şimdi doktor olurdu.",
+        "If we had taken the map, we wouldn't have got lost. — Haritayı alsaydık kaybolmazdık."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "If you heat ice, it ----.",
        "options": [
         "would melt",
@@ -8933,6 +9814,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "If it rains heavily tonight, the match ---- cancelled.",
        "options": [
         "would be",
@@ -8946,6 +9828,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "If I ---- more time, I would join the research project, but I'm too busy this term.",
        "options": [
         "had",
@@ -8959,6 +9842,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "What would happen if the polar ice caps ---- completely?",
        "options": [
         "melt",
@@ -8972,6 +9856,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "If the engineers had checked the design more carefully, the bridge ----.",
        "options": [
         "would not collapse",
@@ -8985,6 +9870,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "We ---- the flight if we had left home ten minutes later.",
        "options": [
         "would have missed",
@@ -8998,6 +9884,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "If he had taken the job offer in Berlin two years ago, he ---- German fluently now.",
        "options": [
         "would have spoken",
@@ -9011,6 +9898,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "If she ---- so impatient, she would have waited for the test results before deciding.",
        "options": [
         "isn't",
@@ -9024,6 +9912,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "If the samples ---- contaminated, the results would have been completely different.",
        "options": [
         "have been",
@@ -9037,6 +9926,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "When water ---- zero degrees Celsius, it freezes.",
        "options": [
         "reached",
@@ -9050,6 +9940,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "If I ___ you, I would apply for the scholarship.",
        "translation": "Senin yerinde olsaydım bursa başvururdum.",
        "answer": "were",
@@ -9066,9 +9957,30 @@
      "type": "lesson",
      "title": "Unless, provided that, devrik yapı",
      "description": "Koşul bağlaçları, but for, Had I known, Were it not for, Should you",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Unless mı, provided that mi?",
+       "body": "**unless** 'yapmazsan, -mezse' anlamında olumsuz koşuldur; **provided that, as long as** ise 'şartıyla, -dığı sürece' demektir. **in case** 'ihtimaline karşı' der ve bir önlemi anlatır. **otherwise** 'aksi takdirde' anlamındadır; genelde noktalı virgül ya da noktadan sonra gelir. Anlamı Türkçeye çevirip hangisinin mantıklı olduğuna bak.",
+       "examples": [
+        "You won't pass the course unless you attend the lessons. — Derslere katılmazsan dersi geçemezsin.",
+        "Take some cash in case the card machine doesn't work. — Kart makinesi çalışmaz ihtimaline karşı yanına biraz nakit al."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "But for ve devrik koşul",
+       "body": "**but for + isim** 'olmasaydı' demektir. Resmî dilde *if* atılıp özne ile yardımcı fiil yer değiştirir: **Should you + V1** (type 1), **Were it not for + isim** (type 2), **Had + özne + V3** (type 3). Sonuç cümlesine bak: *would have + V3* varsa *Had*, *would / could + V1* varsa *Were*, emir ya da *will* varsa *Should* seç.",
+       "examples": [
+        "Had I known about the traffic, I would have left earlier. — Trafikten haberim olsaydı daha erken çıkardım.",
+        "Should you have any questions, please call the reception. — Herhangi bir sorunuz olursa lütfen resepsiyonu arayın."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- you water the plants regularly, they will die within a week.",
        "options": [
         "Provided that",
@@ -9082,6 +9994,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "You can borrow the laboratory equipment ---- you return it by Friday.",
        "options": [
         "provided that",
@@ -9095,6 +10008,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "We must leave now; ----, we will miss the last train.",
        "options": [
         "unless",
@@ -9108,6 +10022,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- the generous donation from a local businessman, the museum would have closed years ago.",
        "options": [
         "Unless",
@@ -9121,6 +10036,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- we taken a taxi, we would have caught the last train.",
        "options": [
         "If",
@@ -9134,6 +10050,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- it not for the support of volunteers, the festival could not take place every year.",
        "options": [
         "Had",
@@ -9147,6 +10064,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- you need any further information, please contact the department secretary.",
        "options": [
         "Had",
@@ -9160,6 +10078,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The patients will recover quickly ---- they follow the doctor's instructions carefully.",
        "options": [
         "unless",
@@ -9173,6 +10092,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Take an umbrella with you ---- it rains later in the afternoon.",
        "options": [
         "in case",
@@ -9186,6 +10106,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "----, the accident would have been far more serious.",
        "options": [
         "Had not the safety system installed",
@@ -9199,6 +10120,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "You can use my car ___ you drive carefully.",
        "translation": "Dikkatli sürdüğün sürece arabamı kullanabilirsin.",
        "answer": "as long as",
@@ -9215,9 +10137,39 @@
      "type": "lesson",
      "title": "Wish, as if ve sınav düzeyi",
      "description": "wish, if only, as if, would rather, it's high time ve cloze",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Wish + past mı, past perfect mi?",
+       "body": "Şimdiki bir durum için **wish / if only + past** (*could* dahil), geçmişteki bir pişmanlık için **wish / if only + had + V3** kullanılır. Başkasının sürekli rahatsız eden davranışından yakınırken **wish + would** gelir. **as if + had + V3** geçmişe ait gerçek dışı bir benzetmedir. Cümlede *last year, before* gibi geçmiş ipucu var mı, ona bak.",
+       "examples": [
+        "I wish I had bought the tickets earlier. — Keşke biletleri daha erken alsaydım.",
+        "She acts as if she had never met me before. — Daha önce benimle hiç tanışmamış gibi davranıyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Would rather ve it's high time",
+       "body": "**would rather + başka özne** yapısından sonra şimdi ya da gelecek için **simple past** gelir: *I'd rather you stayed*. **It's high time + özne + past** 'artık ... vakti geldi' demektir; fiil geçmiş biçimde ama anlam şimdiki zamandır. Bu kalıplardan sonra *don't, will* ya da *does* gibi şimdiki biçimleri seçme.",
+       "examples": [
+        "I'd rather you didn't tell anyone about this. — Bunu kimseye söylemesen daha iyi olur.",
+        "It's high time we fixed the leaking roof. — Akan çatıyı tamir etmemizin vakti geldi de geçiyor."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "Cloze'da koşul cümleleri",
+       "body": "Paragraf sorularında koşul kısmı ile sonuç kısmı birbirine uymalıdır. Sonuç **would have + V3** ise koşul **if + had + V3** ya da devrik **Had + özne + V3** olur; özne işi yapan değilse *would have been + V3* gelir. Olumsuz koşul ('yapılmazsa') **unless** ile kurulur. Önce verilen yarıya bak, eksik yarıyı ona göre seç.",
+       "examples": [
+        "Had the bus left on time, we wouldn't have missed the start. — Otobüs zamanında kalksaydı başlangıcı kaçırmazdık.",
+        "Unless more trees are planted, the soil will keep washing away. — Daha fazla ağaç dikilmezse toprak aşınmaya devam edecek."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "I wish I ---- more attention in the statistics course last year; now I find data analysis very difficult.",
        "options": [
         "paid",
@@ -9231,6 +10183,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "If only the government ---- action before the crisis became so severe.",
        "options": [
         "takes",
@@ -9244,6 +10197,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Many residents wish the factory ---- so much noise every night; it keeps them awake.",
        "options": [
         "doesn't make",
@@ -9257,6 +10211,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "He talks about the ancient city as if he ---- there himself, although he has never left his hometown.",
        "options": [
         "had been",
@@ -9270,6 +10225,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I'd rather you ---- the report until the final figures are available.",
        "options": [
         "don't send",
@@ -9283,6 +10239,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "It's high time the council ---- something about the traffic problem in the city centre.",
        "options": [
         "does",
@@ -9296,6 +10253,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "Had the warning been taken seriously, many lives ----; instead, the authorities ignored it.",
        "options": [
         "would be saved",
@@ -9309,6 +10267,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "passage": "Two centuries ago, the fertile plains of Oradel supported thousands of small farms. Today, much of that land is desert. Historians argue that if the early settlers (1) ---- the forests so rapidly, the soil would not have lost its ability to hold water. Many local farmers now wish their ancestors (2) ---- more sustainable methods, but they also know that regret alone will not save the region. Experts warn that (3) ---- immediate steps are taken to plant trees and protect the remaining soil, the desert will continue to spread towards the coast.",
        "question": "(1) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -9323,6 +10282,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Two centuries ago, the fertile plains of Oradel supported thousands of small farms. Today, much of that land is desert. Historians argue that if the early settlers (1) ---- the forests so rapidly, the soil would not have lost its ability to hold water. Many local farmers now wish their ancestors (2) ---- more sustainable methods, but they also know that regret alone will not save the region. Experts warn that (3) ---- immediate steps are taken to plant trees and protect the remaining soil, the desert will continue to spread towards the coast.",
        "question": "(2) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -9337,6 +10297,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "passage": "Two centuries ago, the fertile plains of Oradel supported thousands of small farms. Today, much of that land is desert. Historians argue that if the early settlers (1) ---- the forests so rapidly, the soil would not have lost its ability to hold water. Many local farmers now wish their ancestors (2) ---- more sustainable methods, but they also know that regret alone will not save the region. Experts warn that (3) ---- immediate steps are taken to plant trees and protect the remaining soil, the desert will continue to spread towards the coast.",
        "question": "(3) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -9351,6 +10312,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "I wish I ___ speak French fluently.",
        "translation": "Keşke Fransızcayı akıcı konuşabilsem.",
        "answer": "could",
@@ -9805,9 +10767,30 @@
      "type": "lesson",
      "title": "who, which, whose, where",
      "description": "Temel ilgi zamirleri ve where, when, why",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Who mu, which mi, whose mu?",
+       "body": "İnsanlar için **who**, eşya ve hayvanlar için **which** kullanılır; virgülsüz cümlecikte ikisinin yerine **that** de gelebilir. Boşluktan sonra bir isim geliyor ve sahiplik anlatılıyorsa **whose** seç. Virgülden sonra *that* gelmez. *everything, anything, nothing* gibi sözcüklerden sonra **that** tercih edilir.",
+       "examples": [
+        "The woman whose bag was stolen called the police. — Çantası çalınan kadın polisi aradı.",
+        "The laptop, which I bought last year, has already broken. — Geçen yıl aldığım dizüstü bilgisayar şimdiden bozuldu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Where mi, when mi, why mı?",
+       "body": "Yer bildiren isimden sonra arkada tam bir cümle varsa **where**, zaman bildiren isimden (*day, year, period*) sonra **when**, *reason* sözcüğünden sonra **why** kullanılır. Cümlecikte nesne eksikse *where* değil *which / that* gerekir. Boşluktan sonraki cümlenin tam olup olmadığını kontrol et.",
+       "examples": [
+        "This is the café where we first met. — Burası ilk tanıştığımız kafe.",
+        "I can't forget the year when we moved to Ankara. — Ankara'ya taşındığımız yılı unutamıyorum."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The scientist ---- discovered the new species has been awarded a national prize.",
        "options": [
         "which",
@@ -9821,6 +10804,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The device, ---- was invented in 1920, is still used in many laboratories.",
        "options": [
         "which",
@@ -9834,6 +10818,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "This is the village ---- the famous sculptor was born.",
        "options": [
         "which",
@@ -9847,6 +10832,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The researcher ---- book won the award is giving a public lecture tomorrow.",
        "options": [
         "who",
@@ -9860,6 +10846,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I still remember the day ---- the results were finally announced.",
        "options": [
         "where",
@@ -9873,6 +10860,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Nobody knows the reason ---- the ancient settlement was abandoned.",
        "options": [
         "which",
@@ -9886,6 +10874,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The theory ---- the professor proposed was rejected by most of her colleagues.",
        "options": [
         "who",
@@ -9899,6 +10888,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The novel ---- my sister recommended to me turned out to be rather disappointing.",
        "options": [
         "where",
@@ -9912,6 +10902,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Everything ---- the witness said in court was recorded word for word.",
        "options": [
         "that",
@@ -9925,6 +10916,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The novelist, ---- latest book has been translated into twenty languages, rarely gives interviews.",
        "options": [
         "which",
@@ -9938,6 +10930,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The scientist ___ discovered the comet was only nineteen years old.",
        "translation": "Kuyruklu yıldızı keşfeden bilim insanı yalnızca on dokuz yaşındaydı.",
        "answer": "who",
@@ -9954,9 +10947,39 @@
      "type": "lesson",
      "title": "Edat + which, virgül, kısaltma",
      "description": "to which, with whom, most of whom, non-defining ve indirgenmiş yapı",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Edattan sonra whom mu, which mi?",
+       "body": "Edattan sonra insanlar için **whom**, eşya ve zaman için **which** gelir: *with whom, to which, during which*. *most of, none of, some of* gibi miktar sözcüklerinden sonra da aynı kural geçerlidir: **most of whom, none of which**. Edattan sonra *who, that, when, where* gelmez; *them* ise iki cümleyi bağlayamaz. Yer bildirmek için **in which** (= *where*) kullanılabilir.",
+       "examples": [
+        "The friend with whom I travelled to Italy lives in Izmir. — İtalya'ya birlikte seyahat ettiğim arkadaşım İzmir'de yaşıyor.",
+        "She wrote four novels, none of which became popular. — Dört roman yazdı, hiçbiri popüler olmadı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Virgüllü cümlecikte that olur mu?",
+       "body": "Özel isimden ya da zaten belli olan bir şeyden sonra gelen ek bilgi virgüllerle ayrılır. Bu virgüllü cümleciklerde insanlar için **who**, eşya için **which** kullanılır; **that** asla gelmez. Boşluktan önce virgül görürsen *that* şıkkını hemen ele.",
+       "examples": [
+        "My grandfather, who is ninety, still walks every day. — Doksan yaşındaki dedem hâlâ her gün yürüyor.",
+        "The Galata Tower, which was built in the 14th century, is very popular. — 14. yüzyılda inşa edilen Galata Kulesi çok popülerdir."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "Kısaltma: V-ing mi, V3 mü, to mu?",
+       "body": "Sıfat cümleciği kısaltılabilir: isim işi yapıyorsa **V-ing** (*who took part* → *taking part*), iş isme yapılıyorsa **V3** (*which were built* → *built*). *the first, the last, the only* sözcüklerinden sonra **to + V1** gelir. Cümlede zaten bir ana yüklem varsa boşluğa ikinci bir çekimli fiil koyma.",
+       "examples": [
+        "The man sitting next to me was reading a newspaper. — Yanımda oturan adam gazete okuyordu.",
+        "She was the only student to answer every question. — Her soruyu yanıtlayan tek öğrenci oydu."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The office to ---- the documents were sent has since closed.",
        "options": [
         "whom",
@@ -9970,6 +10993,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The colleague with ---- I shared an office for ten years has just retired.",
        "options": [
         "who",
@@ -9983,6 +11007,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The patients, most of ---- had been treated with the new drug, showed rapid improvement.",
        "options": [
         "who",
@@ -9996,6 +11021,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The team tested twelve samples, none of ---- contained any traces of the toxin.",
        "options": [
         "which",
@@ -10009,6 +11035,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The period during ---- the castle was built remains a matter of debate among historians.",
        "options": [
         "when",
@@ -10022,6 +11049,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Professor Lind, ----, has published more than forty papers on the subject.",
        "options": [
         "that teaches at the University of Varen",
@@ -10035,6 +11063,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The town ---- I grew up has changed beyond recognition.",
        "options": [
         "which",
@@ -10048,6 +11077,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The students ---- in the experiment were paid a small fee for their time.",
        "options": [
         "taking part",
@@ -10061,6 +11091,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "Most of the houses ---- in the 1920s were destroyed by the earthquake.",
        "options": [
         "building",
@@ -10074,6 +11105,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "Neil Ardon was the first scientist ---- the rare mineral in its pure form.",
        "options": [
         "identified",
@@ -10087,6 +11119,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "The castle, ___ was built in 1250, attracts thousands of visitors every year.",
        "translation": "1250'de inşa edilen kale her yıl binlerce ziyaretçi çekiyor.",
        "answer": "which",
@@ -10103,9 +11136,30 @@
      "type": "lesson",
      "title": "Sınav düzeyi relative clauses",
      "description": "Karışık YDS soruları ve cloze",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Whose mu, of which mi, whom mu?",
+       "body": "Boşluktan sonra isim geliyor ve sahiplik varsa **whose** seç. Edat ya da miktar ifadesinden sonra eşya için **which**, insanlar için **whom** gelir: *by which, one of which, many of whom*. Virgülden sonra *that* kullanılmaz, *them* ise iki cümleyi bağlayamaz. *reason* sözcüğünden sonra **why** gelir.",
+       "examples": [
+        "The city has three bridges, one of which is over 500 years old. — Şehrin üç köprüsü var, bunlardan biri 500 yıldan eski.",
+        "Customers whose orders are late will get a discount. — Siparişi geciken müşteriler indirim alacak."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Kısaltma: V-ing mi, V3 mü?",
+       "body": "Sıfat cümleciği kısaltılırken önce ismin işi yapıp yapmadığına bak. İsim işi yapıyorsa **V-ing** (*a man who was walking* → *a man walking*), iş isme yapılıyorsa **V3** (*the house which was sold* → *the house sold*) kullanılır. Cümlenin ana yüklemi zaten varsa boşluğa *was constructed, wishes* gibi çekimli bir fiil koyulmaz.",
+       "examples": [
+        "People living near the airport often complain about the noise. — Havalimanının yakınında yaşayan insanlar sık sık gürültüden şikâyet ediyor.",
+        "The cakes made by my aunt were sold in an hour. — Teyzemin yaptığı kekler bir saatte satıldı."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The method by ---- the researchers measured the temperature of the lake proved highly accurate.",
        "options": [
         "whom",
@@ -10119,6 +11173,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The village has two museums, ---- is devoted to the history of local weaving.",
        "options": [
         "one of them",
@@ -10132,6 +11187,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Applicants ---- documents are incomplete will not be considered for the scholarship.",
        "options": [
         "who",
@@ -10145,6 +11201,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The bridge ---- across the river last year is already showing signs of damage.",
        "options": [
         "constructing",
@@ -10158,6 +11215,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Anyone ---- to attend the conference should register by the end of the month.",
        "options": [
         "wishing",
@@ -10171,6 +11229,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The data, ---- from more than 3,000 participants, suggests that sleep quality declines with age.",
        "options": [
         "collecting",
@@ -10184,6 +11243,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "There are several reasons ---- the project failed, the most important of ---- was a lack of funding.",
        "options": [
         "why / which",
@@ -10197,6 +11257,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "In 1904, a shepherd (1) ---- his flock near the mountain village of Ostra discovered a narrow cave whose walls were covered with ancient paintings. The paintings, (2) ---- show hunters chasing large animals across an open plain, are believed to be more than 12,000 years old. Archaeologists, many of (3) ---- had previously doubted that such art existed in the region, were astonished by the discovery. Today, the cave is strictly protected, and only a small number of researchers are allowed to enter it each year.",
        "question": "(1) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -10211,6 +11272,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "In 1904, a shepherd (1) ---- his flock near the mountain village of Ostra discovered a narrow cave whose walls were covered with ancient paintings. The paintings, (2) ---- show hunters chasing large animals across an open plain, are believed to be more than 12,000 years old. Archaeologists, many of (3) ---- had previously doubted that such art existed in the region, were astonished by the discovery. Today, the cave is strictly protected, and only a small number of researchers are allowed to enter it each year.",
        "question": "(2) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -10225,6 +11287,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "In 1904, a shepherd (1) ---- his flock near the mountain village of Ostra discovered a narrow cave whose walls were covered with ancient paintings. The paintings, (2) ---- show hunters chasing large animals across an open plain, are believed to be more than 12,000 years old. Archaeologists, many of (3) ---- had previously doubted that such art existed in the region, were astonished by the discovery. Today, the cave is strictly protected, and only a small number of researchers are allowed to enter it each year.",
        "question": "(3) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -10239,6 +11302,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "The cave ___ by a shepherd in 1904 is now protected.",
        "translation": "1904'te bir çoban tarafından keşfedilen mağara artık koruma altında.",
        "answer": "discovered",
@@ -10520,10 +11584,31 @@
      "type": "lesson",
      "title": "Kelime: araştırma ve rapor dili",
      "description": "Ünitedeki cümlelerde geçen akademik kelimeler",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Hangi kelime bu isimle birlikte gelir?",
+       "body": "Akademik metinlerde bazı kelimeler kalıp hâlinde birlikte kullanılır: **sleep deprivation**, **consent form**, **invasive species**, **external audit**, **confidential documents**. Boşluğun önündeki ya da arkasındaki isme bak ve onunla doğal bir ikili oluşturan kelimeyi seç. Cümledeki ek bilgi (*arrived on cargo ships, no longer trusted its own accountants*) doğru ikiliyi doğrular.",
+       "examples": [
+        "The patients signed a consent form before the surgery. — Hastalar ameliyattan önce bir onam formu imzaladı.",
+        "The company hired an external auditor to check its accounts. — Şirket hesaplarını kontrol etmesi için dışarıdan bir denetçi tuttu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Anlamı cümledeki ipucundan bul",
+       "body": "Kelime sorularında cevap çoğu zaman cümlenin geri kalanında saklıdır. 'Biri artış, öbürü düşüş gösterdi' gibi bir açıklama **contradictory** (çelişkili), 'kararlı kaldı' ifadesi *did not* **impair** (bozmadı) anlamına götürür. Önce cümledeki açıklamayı bul, sonra onunla aynı yönde olan kelimeyi seç; ters anlamlı şıkları ele.",
+       "examples": [
+        "The two witnesses gave contradictory accounts of the accident. — İki tanık kaza hakkında çelişkili ifadeler verdi.",
+        "Experts managed to decipher the old handwriting in the letter. — Uzmanlar mektuptaki eski el yazısını çözmeyi başardı."
+       ]
+      }
+     ],
      "vocab": true,
      "exercises": [
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Before the results can be trusted, other laboratories must ---- the experiment under the same conditions.",
        "options": [
         "replicate",
@@ -10537,6 +11622,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The ancient tablets were so damaged that linguists could not ---- more than a few symbols.",
        "options": [
         "impair",
@@ -10550,6 +11636,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Chronic sleep ---- has been linked to weaker immune responses.",
        "options": [
         "origin",
@@ -10563,6 +11650,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Journalists revealed that several ---- documents had been sent to a private email account.",
        "options": [
         "metabolic",
@@ -10576,6 +11664,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The two surveys produced ---- results: one showed a rise in trust, the other a sharp fall.",
        "options": [
         "contradictory",
@@ -10589,6 +11678,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Researchers fear that the ---- species, which arrived on cargo ships, will soon outcompete native fish.",
        "options": [
         "stable",
@@ -10602,6 +11692,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "An ---- audit was ordered because the board no longer trusted its own accountants.",
        "options": [
         "elderly",
@@ -10615,6 +11706,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "High temperatures did not ---- the performance of the new batteries, which remained stable throughout the test.",
        "options": [
         "decipher",
@@ -10628,6 +11720,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "All participants signed a ___ form before the interviews began.",
        "translation": "Tüm katılımcılar görüşmeler başlamadan önce bir onam formu imzaladı.",
        "answer": "consent",
@@ -10669,9 +11762,30 @@
      "type": "lesson",
      "title": "that, wh- ve whether cümlecikleri",
      "description": "Özne/nesne konumunda that, the fact that, wh- ve whether/if; soru sırası hatası",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "That mi, what mı, the fact that mi?",
+       "body": "Boşluktan sonra eksiksiz bir cümle geliyorsa **that** kullanılır; cümlecikte özne ya da nesne eksikse **what** gelir. Edattan sonra *that* gelemez, onun yerine **the fact that** kullanılır. Cümlecik özne olduğunda fiil tekil olur: *That he left surprised us*. Virgülden sonra önceki fikrin tamamına gönderme yapan sözcük **which**'tir, *that* değil.",
+       "examples": [
+        "That the shop closed so suddenly shocked everyone. — Dükkânın bu kadar aniden kapanması herkesi şaşırttı.",
+        "We were worried about the fact that the bridge was old. — Köprünün eski olması konusunda endişeliydik."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Whether mı, if mi? Soru sırası",
+       "body": "Evet-hayır belirsizliği taşıyan cümleciklerde **whether** ya da **if** kullanılır; ancak cümle başında özne olarak, *or not*'tan hemen önce ve edattan sonra yalnızca **whether** gelir. *when, how, why* gibi soru sözcüklerinden sonra cümlecikte **düz sıra** kullanılır: *how the participants were selected*. Şıklarda yardımcı fiil özneden önce geliyorsa o şık yanlıştır.",
+       "examples": [
+        "Whether the match will be played is still unclear. — Maçın oynanıp oynanmayacağı hâlâ belli değil.",
+        "Nobody told me where the meeting would take place. — Toplantının nerede yapılacağını kimse bana söylemedi."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- the new vaccine requires no refrigeration makes it ideal for remote regions.",
        "options": [
         "What",
@@ -10685,6 +11799,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Nobody knows exactly when ---- .",
        "options": [
         "was the temple built",
@@ -10698,6 +11813,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The researchers were surprised by ---- the samples remained stable at such high temperatures.",
        "options": [
         "that",
@@ -10711,6 +11827,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The study aims to determine ---- regular fasting affects metabolic rate in elderly patients.",
        "options": [
         "what",
@@ -10724,6 +11841,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The main problem is ---- the data set covers only two of the five provinces.",
        "options": [
         "what",
@@ -10737,6 +11855,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- the new vaccine will protect older patients as well is still uncertain.",
        "options": [
         "Unless",
@@ -10750,6 +11869,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Aşağıdaki cümlelerden hangisi dilbilgisi açısından doğrudur?",
        "options": [
         "The fact that the river changed its course explains the location of the ruins.",
@@ -10763,6 +11883,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Scientists are still debating ---- or not the comet poses any threat.",
        "options": [
         "if",
@@ -10776,6 +11897,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The appendix shows how ---- .",
        "options": [
         "were the participants selected",
@@ -10789,6 +11911,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The authors admit ---- their model cannot predict sudden market shocks, ---- limits its practical value.",
        "options": [
         "what / that",
@@ -10802,6 +11925,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "It is still unclear ---- the virus first entered the population, but genetic evidence points to a coastal origin.",
        "options": [
         "that",
@@ -10815,6 +11939,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "The committee has not decided ___ the project will be extended.",
        "translation": "Komite projenin uzatılıp uzatılmayacağına karar vermedi.",
        "answer": "whether",
@@ -10831,9 +11956,30 @@
      "type": "lesson",
      "title": "Dolaylı anlatım ve subjunctive",
      "description": "Reported speech, ask/tell yapıları ve insist/recommend that he be",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Insist that he be: yalın fiil",
+       "body": "**insist, recommend, suggest, demand** fiillerinden ve **It is essential / vital that** kalıbından sonra gelen *that* cümleciğinde fiil **yalın hâlde** kullanılır. Özne tekil olsa bile fiil *-s* almaz ve zaman ana fiile göre değişmez. Özne işi yapan değilse **be + V3** gelir: *that the plan be postponed*.",
+       "examples": [
+        "The teacher insisted that every student read the article. — Öğretmen her öğrencinin makaleyi okumasında ısrar etti.",
+        "It is vital that the medicine be kept in a cool place. — İlacın serin bir yerde saklanması çok önemlidir."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Dolaylı anlatımda zaman ve sıra",
+       "body": "Geçmişte söylenen bir sözü aktarırken zaman bir adım geriye kayar: *will* → **would**. Soru aktarılırken **ask + (kişi) + wh- / if + düz sıra** kullanılır: *asked where I stored*. Rica ya da istek aktarılırken **ask / tell + kişi + to + V1** gelir. *say* kişiyi doğrudan nesne almaz: *said me* değil, *told me* ya da *said to me* denir.",
+       "examples": [
+        "He said that he would call me after the meeting. — Toplantıdan sonra beni arayacağını söyledi.",
+        "The officer asked us where we had parked the car. — Memur bize arabayı nereye park ettiğimizi sordu."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The supervisor insisted that every sample ---- twice before analysis.",
        "options": [
         "is checked",
@@ -10847,6 +11993,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The panel recommended that the dam project ---- until a full environmental assessment was completed.",
        "options": [
         "postpones",
@@ -10860,6 +12007,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "It is essential that each participant ---- the consent form before the interview begins.",
        "options": [
         "signed",
@@ -10873,6 +12021,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The lead author said that the results ---- by an independent team the following year.",
        "options": [
         "would be replicated",
@@ -10886,6 +12035,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The interviewer asked the director ---- the museum would reopen.",
        "options": [
         "that",
@@ -10899,6 +12049,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The professor asked us ---- our results with the earlier findings.",
        "options": [
         "compare",
@@ -10912,6 +12063,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The minister denied ---- any confidential documents had been leaked to the press.",
        "options": [
         "that",
@@ -10925,6 +12077,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Aşağıdaki dolaylı anlatım cümlelerinden hangisi doğrudur?",
        "options": [
         "She asked me where did I store the files.",
@@ -10938,6 +12091,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The board demanded that the CEO ---- immediately and that an external audit ---- .",
        "options": [
         "resigns / is conducted",
@@ -10951,6 +12105,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The doctor suggested that the patient ___ salt from his diet.",
        "translation": "Doktor hastanın tuzu diyetinden çıkarmasını önerdi.",
        "answer": "eliminate",
@@ -10967,9 +12122,30 @@
      "type": "lesson",
      "title": "Karma sınav ve cloze",
      "description": "YDS düzeyinde isim cümleciği soruları ve paragraf boşlukları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Cloze'da hangi isim cümleciği?",
+       "body": "Önce boşluktan sonraki cümlenin tam olup olmadığına bak. Tam cümle ve bir olgu varsa **that** (cümle başında ya da edattan sonra **the fact that**), iki seçenek arasında belirsizlik varsa **whether**, eksik özne ya da nesne varsa **what** gelir. *how + sıfat / zarf* 'ne kadar' demektir. Soru sözcüğünden sonra her zaman **düz sıra** kullanılır.",
+       "examples": [
+        "The fact that the bus was late made us miss the film. — Otobüsün geç kalması filmi kaçırmamıza neden oldu.",
+        "Nobody knew how long the repairs would take. — Onarımın ne kadar süreceğini kimse bilmiyordu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Recommend that ... focus: yalın fiil",
+       "body": "**recommend, suggest, demand** ve **it is vital / essential that** sonrasındaki cümlecikte fiil yalın hâlde kalır: *-s* almaz, zamana göre çekilmez. Özne işi yapan değilse **be + V3** kullanılır. Paragrafta bu fiillerden birini görürsen boşluğa çekimli fiil (*focuses, will focus, is followed*) koyma.",
+       "examples": [
+        "The doctor recommended that she rest for a week. — Doktor onun bir hafta dinlenmesini önerdi.",
+        "It is essential that the windows be closed during the storm. — Fırtına sırasında pencerelerin kapalı tutulması şarttır."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Archaeologists working on the island of Verena have long debated (1) ---- the stone towers along its northern coast were built for defence or for astronomy. A recent survey suggests (2) ---- neither explanation is complete. The team found (3) ---- appear to be alignment markers carved into the base of each tower, yet the towers also contain storage chambers for weapons. (4) ---- the structures served more than one purpose would explain why earlier studies, each focusing on a single function, reached such contradictory conclusions. The team now recommends that future excavations (5) ---- on the relationship between the markers and the chambers rather than on either feature alone.",
        "question": "(1) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -10984,6 +12160,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Archaeologists working on the island of Verena have long debated (1) ---- the stone towers along its northern coast were built for defence or for astronomy. A recent survey suggests (2) ---- neither explanation is complete. The team found (3) ---- appear to be alignment markers carved into the base of each tower, yet the towers also contain storage chambers for weapons. (4) ---- the structures served more than one purpose would explain why earlier studies, each focusing on a single function, reached such contradictory conclusions. The team now recommends that future excavations (5) ---- on the relationship between the markers and the chambers rather than on either feature alone.",
        "question": "(2) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -10998,6 +12175,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Archaeologists working on the island of Verena have long debated (1) ---- the stone towers along its northern coast were built for defence or for astronomy. A recent survey suggests (2) ---- neither explanation is complete. The team found (3) ---- appear to be alignment markers carved into the base of each tower, yet the towers also contain storage chambers for weapons. (4) ---- the structures served more than one purpose would explain why earlier studies, each focusing on a single function, reached such contradictory conclusions. The team now recommends that future excavations (5) ---- on the relationship between the markers and the chambers rather than on either feature alone.",
        "question": "(3) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11012,6 +12190,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Archaeologists working on the island of Verena have long debated (1) ---- the stone towers along its northern coast were built for defence or for astronomy. A recent survey suggests (2) ---- neither explanation is complete. The team found (3) ---- appear to be alignment markers carved into the base of each tower, yet the towers also contain storage chambers for weapons. (4) ---- the structures served more than one purpose would explain why earlier studies, each focusing on a single function, reached such contradictory conclusions. The team now recommends that future excavations (5) ---- on the relationship between the markers and the chambers rather than on either feature alone.",
        "question": "(4) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11026,6 +12205,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Archaeologists working on the island of Verena have long debated (1) ---- the stone towers along its northern coast were built for defence or for astronomy. A recent survey suggests (2) ---- neither explanation is complete. The team found (3) ---- appear to be alignment markers carved into the base of each tower, yet the towers also contain storage chambers for weapons. (4) ---- the structures served more than one purpose would explain why earlier studies, each focusing on a single function, reached such contradictory conclusions. The team now recommends that future excavations (5) ---- on the relationship between the markers and the chambers rather than on either feature alone.",
        "question": "(5) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11040,6 +12220,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "---- the drug was approved without long-term trials has raised concerns among independent researchers.",
        "options": [
         "What",
@@ -11053,6 +12234,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Nobody could have predicted ---- quickly the invasive species would spread across the wetlands.",
        "options": [
         "how",
@@ -11066,6 +12248,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The inquiry concluded that it was vital that the safety protocol ---- by all laboratory staff, regardless of ---- had trained them.",
        "options": [
         "be followed / who",
@@ -11079,6 +12262,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "“Bu teorinin neden bu kadar uzun süre kabul gördüğü hâlâ tartışılmaktadır.” cümlesinin en doğru İngilizce karşılığı hangisidir?",
        "options": [
         "Why was this theory accepted for so long is still debated.",
@@ -11387,10 +12571,31 @@
      "type": "lesson",
      "title": "Kelime: eylem ve karar fiilleri",
      "description": "Gerund/infinitive alan sık fiiller ve ünitenin akademik kelimeleri",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Fiilin arkasından gelen kalıba bak",
+       "body": "Bazı fiiller belli bir kalıpla gelir ve şıkları elemeye yarar: **avoid + -ing**, **enable + kişi + to**, **be expected to**, **decline to**, **withdraw from**. Boşluktan sonra ne geldiğine bak (*-ing, to, from, kişi + to*) ve bu kalıba uyan fiili seç. Kalıp uymuyorsa şık anlamca yakın olsa bile yanlıştır.",
+       "examples": [
+        "The new app enables users to pay without cash. — Yeni uygulama kullanıcıların nakitsiz ödeme yapmasını sağlıyor.",
+        "She avoided giving a direct answer to the question. — Soruya doğrudan bir cevap vermekten kaçındı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Anlamı gerekçeden çıkar",
+       "body": "Fiil ya da sıfat seçerken cümledeki gerekçeye bak. 'Yüksek fiyat yüzünden' ifadesi **reluctant** (isteksiz), 'henüz karar verilmedi' ifadesi **considering** (düşünüyor) anlamına götürür. Gerekçeyle çelişen şıkları ele: *eager* yüksek fiyatla, *completing* ise karar verilmemiş olmasıyla uyuşmaz.",
+       "examples": [
+        "Many parents are reluctant to buy expensive toys. — Birçok ebeveyn pahalı oyuncak almaya isteksiz.",
+        "The report highlights the need for more public parks. — Rapor daha fazla halk parkına duyulan ihtiyacı vurguluyor."
+       ]
+      }
+     ],
      "vocab": true,
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The company tried to ---- paying compensation by claiming that the oil spill had been caused by a storm.",
        "options": [
         "avoid",
@@ -11404,6 +12609,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "New irrigation techniques have ---- farmers in the dry north to double their yields.",
        "options": [
         "prevented",
@@ -11417,6 +12623,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The council is ---- building a second bridge, but no final decision is expected before spring.",
        "options": [
         "refusing",
@@ -11430,6 +12637,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Several volunteers ---- from the trial after experiencing mild side effects.",
        "options": [
         "insisted",
@@ -11443,6 +12651,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The new museum is ---- to receive more than a million visitors in its first year.",
        "options": [
         "avoided",
@@ -11456,6 +12665,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Farmers in the region are ---- to adopt the new seeds because of their high price.",
        "options": [
         "reluctant",
@@ -11469,6 +12679,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The study ---- the importance of early diagnosis in reducing long-term health costs.",
        "options": [
         "refuses",
@@ -11482,6 +12693,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Engineers are looking for a way to ---- the noise produced by the new turbines.",
        "options": [
         "pretend",
@@ -11495,6 +12707,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The minister ___ to comment on the leaked report.",
        "translation": "Bakan sızdırılan rapor hakkında yorum yapmayı reddetti.",
        "answer": "declined",
@@ -11536,9 +12749,30 @@
      "type": "lesson",
      "title": "Fiil + -ing / to ve anlam farkı",
      "description": "avoid, manage, refuse, consider; stop, remember, regret, go on",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "-ing mi alır, to mu alır?",
+       "body": "Bazı fiiller ardından **-ing** alır: *avoid, consider, deny, enjoy, finish*. Bazıları ise **to + V1** alır: *manage, refuse, decide, afford, hope*. YDS'de fiili görünce hangi gruptan olduğunu hatırla; *to + -ing* (*to recovering*) gibi karışık biçimler her zaman yanlıştır.",
+       "examples": [
+        "They are considering moving to a smaller flat. — Daha küçük bir daireye taşınmayı düşünüyorlar.",
+        "He refused to sign the contract. — Sözleşmeyi imzalamayı reddetti."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Remember doing mi, remember to do mu?",
+       "body": "Bazı fiillerde anlam değişir: **stop doing** 'yapmayı bırakmak', *stop to do* 'yapmak için durmak'tır. **remember / forget doing** geçmişte yapılanı, **remember to do** yapılması gereken işi anlatır. **regret doing** geçmişe pişmanlıktır; *regret to* kötü haber verirken kullanılır. **go on doing** aynı işi sürdürmek, **go on to do** yeni bir işe geçmektir.",
+       "examples": [
+        "I remember turning off the oven before we left. — Çıkmadan önce fırını kapattığımı hatırlıyorum.",
+        "On the way home, we stopped to buy some bread. — Eve dönerken ekmek almak için durduk."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The researchers managed ---- the missing data from older hospital records.",
        "options": [
         "recovering",
@@ -11552,6 +12786,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Most participants avoided ---- questions about their income.",
        "options": [
         "to answer",
@@ -11565,6 +12800,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The firm refused ---- the safety report until the investigation was over.",
        "options": [
         "releasing",
@@ -11578,6 +12814,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The authorities are considering ---- the old harbour into a marine research centre.",
        "options": [
         "converting",
@@ -11591,6 +12828,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "After the first winter, the settlers stopped ---- wheat and turned to more resistant crops.",
        "options": [
         "to grow",
@@ -11604,6 +12842,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "I clearly remember ---- the samples in the freezer, so they cannot have been lost.",
        "options": [
         "placing",
@@ -11617,6 +12856,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Please remember ---- the laboratory door before you leave.",
        "options": [
         "locking",
@@ -11630,6 +12870,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The director said she regretted ---- the project so early, as it later proved highly profitable.",
        "options": [
         "to cancel",
@@ -11643,6 +12884,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "After discussing the history of the dam, the lecturer went on ---- its impact on local fisheries.",
        "options": [
         "describing",
@@ -11656,6 +12898,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The team decided ___ the experiment with a larger sample.",
        "translation": "Ekip deneyi daha geniş bir örneklemle tekrarlamaya karar verdi.",
        "answer": "to repeat",
@@ -11672,9 +12915,39 @@
      "type": "lesson",
      "title": "Edat + -ing, used to, edilgen biçimler",
      "description": "be/get used to, nesne + to, to have been done, being done, having done",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Used to do mu, be used to doing mi?",
+       "body": "Edattan sonra fiil **-ing** alır: *interested in learning, instead of relying*. **be / get used to** ('alışkın olmak / alışmak') ve **object to** kalıplarındaki *to* da bir edattır, bu yüzden **-ing** gelir. **used to + V1** ise 'eskiden yapardı' demektir. *to*'nun edat mı mastar mı olduğunu anlamak için ondan sonra bir isim koymayı dene.",
+       "examples": [
+        "She is used to working late at night. — Gece geç saatlere kadar çalışmaya alışkın.",
+        "I used to live in a small village. — Eskiden küçük bir köyde yaşardım."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Allow someone to do: nesne + to",
+       "body": "**allow, ask, expect, encourage** gibi fiiller bir nesneden sonra **to + V1** alır: *allow students to leave*. **It is difficult / easy for + kişi + to + V1** kalıbında da *to*'lu mastar gelir. Boşluktan önce bir kişi ya da *for + kişi* görürsen *-ing* değil *to* seç.",
+       "examples": [
+        "The school doesn't allow students to use phones in class. — Okul öğrencilerin derste telefon kullanmasına izin vermiyor.",
+        "It is hard for elderly people to climb these stairs. — Bu merdivenleri çıkmak yaşlı insanlar için zordur."
+       ]
+      },
+      {
+       "id": "r3",
+       "title": "Being done mı, to have been done mı?",
+       "body": "Özne işi yapan değilse edilgen biçimler kullanılır: **being + V3** (*-ing* alan fiillerden sonra) ve **to be + V3**. İş ana fiilden önce olduysa perfect biçim gelir: **having + V3**, **to have + V3**. İkisi bir aradaysa **to have been + V3** olur. Önce 'yapan mı, yapılan mı?', sonra 'daha önce mi?' diye sor.",
+       "examples": [
+        "Nobody likes being criticised in public. — Kimse herkesin önünde eleştirilmekten hoşlanmaz.",
+        "The house seems to have been painted recently. — Ev yakın zamanda boyanmış gibi görünüyor."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The scientists are interested in ---- how bacteria communicate with one another.",
        "options": [
         "to learn",
@@ -11688,6 +12961,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Residents of the island are used to ---- without electricity for several hours a day.",
        "options": [
         "live",
@@ -11701,6 +12975,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "When I first moved to the research station, I couldn't get used to ---- up before sunrise.",
        "options": [
         "wake",
@@ -11714,6 +12989,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The regulations do not allow researchers ---- patient names in published reports.",
        "options": [
         "to mention",
@@ -11727,6 +13003,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The windows seem ---- recently, since there is not a single spot of dirt on the glass.",
        "options": [
         "to clean",
@@ -11740,6 +13017,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The patients did not like ---- about their eating habits in front of other people.",
        "options": [
         "questioning",
@@ -11753,6 +13031,7 @@
       },
       {
        "type": "choice",
+       "rule": "r3",
        "question": "The engineer denied ---- the safety warnings, although several emails proved otherwise.",
        "options": [
         "to receive",
@@ -11766,6 +13045,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The new rules make it difficult for small farms ---- with large producers.",
        "options": [
         "competing",
@@ -11779,6 +13059,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Instead of ---- on fossil fuels, the island now generates most of its electricity from tidal energy.",
        "options": [
         "relying",
@@ -11792,6 +13073,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "“Yeni çalışanlar ayrıntılı raporlar yazmaya alışkın değildi.” cümlesinin en doğru İngilizce karşılığı hangisidir?",
        "options": [
         "The new employees didn't use to write detailed reports.",
@@ -11805,6 +13087,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The village will have to get used to ___ with less water.",
        "translation": "Köy daha az suyla yaşamaya alışmak zorunda kalacak.",
        "answer": "living",
@@ -11821,9 +13104,30 @@
      "type": "lesson",
      "title": "Karma sınav ve cloze",
      "description": "YDS düzeyinde gerund/infinitive soruları ve paragraf boşlukları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Hangi kalıp to, hangisi -ing ister?",
+       "body": "**decide to, expect + nesne + to, find it + sıfat + to** kalıpları *to + V1* ister. **would rather** yalın fiil alır, *to* almaz. **It is no use + -ing** ve **object to + -ing** ise *-ing* ister. Boşluktan önceki fiile ya da kalıba bak ve onun gerektirdiği biçimi seç.",
+       "examples": [
+        "We expected the prices to go down after the holiday. — Fiyatların tatilden sonra düşmesini bekliyorduk.",
+        "It is no use complaining about the weather. — Hava hakkında şikâyet etmenin faydası yok."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Edilgen ve perfect -ing / to biçimleri",
+       "body": "Özne işi yapan değilse **being + V3** ya da **to be + V3** kullanılır: *avoid being seen, need to be verified*. Daha önce olmuş ve edilgen bir iş için **to have been + V3** gelir. Cümle *Having been + V3* ile başlıyorsa ana cümlenin öznesi o işin yapıldığı kişi olmalıdır; işi kim yaşadıysa virgülden sonra o özne gelir.",
+       "examples": [
+        "The documents need to be checked again. — Belgelerin yeniden kontrol edilmesi gerekiyor.",
+        "Having been invited to the wedding, she bought a new dress. — Düğüne davet edildiği için yeni bir elbise aldı."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "When the Halvor Institute decided (1) ---- a four-day working week, many managers expected productivity (2) ---- sharply. Instead, staff reported that they found it easier (3) ---- on complex tasks, and absenteeism fell by a third. Critics, however, point out that the employees knew they were being observed and may have worked harder to avoid (4) ---- as the reason the trial failed. The institute’s directors admit that the results need (5) ---- by an independent team before other organisations adopt the model.",
        "question": "(1) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11838,6 +13142,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "When the Halvor Institute decided (1) ---- a four-day working week, many managers expected productivity (2) ---- sharply. Instead, staff reported that they found it easier (3) ---- on complex tasks, and absenteeism fell by a third. Critics, however, point out that the employees knew they were being observed and may have worked harder to avoid (4) ---- as the reason the trial failed. The institute’s directors admit that the results need (5) ---- by an independent team before other organisations adopt the model.",
        "question": "(2) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11852,6 +13157,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "When the Halvor Institute decided (1) ---- a four-day working week, many managers expected productivity (2) ---- sharply. Instead, staff reported that they found it easier (3) ---- on complex tasks, and absenteeism fell by a third. Critics, however, point out that the employees knew they were being observed and may have worked harder to avoid (4) ---- as the reason the trial failed. The institute’s directors admit that the results need (5) ---- by an independent team before other organisations adopt the model.",
        "question": "(3) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11866,6 +13172,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "When the Halvor Institute decided (1) ---- a four-day working week, many managers expected productivity (2) ---- sharply. Instead, staff reported that they found it easier (3) ---- on complex tasks, and absenteeism fell by a third. Critics, however, point out that the employees knew they were being observed and may have worked harder to avoid (4) ---- as the reason the trial failed. The institute’s directors admit that the results need (5) ---- by an independent team before other organisations adopt the model.",
        "question": "(4) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11880,6 +13187,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "When the Halvor Institute decided (1) ---- a four-day working week, many managers expected productivity (2) ---- sharply. Instead, staff reported that they found it easier (3) ---- on complex tasks, and absenteeism fell by a third. Critics, however, point out that the employees knew they were being observed and may have worked harder to avoid (4) ---- as the reason the trial failed. The institute’s directors admit that the results need (5) ---- by an independent team before other organisations adopt the model.",
        "question": "(5) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -11894,6 +13202,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The committee would rather ---- the vote than risk approving a flawed proposal.",
        "options": [
         "delay",
@@ -11907,6 +13216,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "It is no use ---- the old data; the sensors were faulty from the start.",
        "options": [
         "to re-analyse",
@@ -11920,6 +13230,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Much of the old harbour is believed ---- by a tsunami in the ninth century.",
        "options": [
         "to destroy",
@@ -11933,6 +13244,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Having been warned about the approaching storm, ----.",
        "options": [
         "the fishing boats' departure was postponed",
@@ -11946,6 +13258,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The professor objected to ---- the survey data without informing the participants.",
        "options": [
         "share",
@@ -15874,10 +17187,31 @@
      "type": "lesson",
      "title": "Kelime: miktar ve derece",
      "description": "Miktar, oran ve derece bildiren akademik kelimeler",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Büyük fark mı, küçük fark mı?",
+       "body": "Derece bildiren zarflar farkın büyüklüğünü söyler. **considerably, dramatically, substantially** büyük bir farkı; **slightly, marginally** küçük bir farkı anlatır. *a tiny fraction* çok küçük bir kısımdır. Cümlede bir sayı ya da oran (*twice, tripling, only one or two percent*) varsa ona bak ve farkın boyutuna uyan kelimeyi seç.",
+       "examples": [
+        "Sales rose dramatically after the advert, almost doubling in a month. — Satışlar reklamdan sonra çarpıcı biçimde arttı, bir ayda neredeyse iki katına çıktı.",
+        "The new model is only marginally cheaper than the old one. — Yeni model eskisinden sadece çok az daha ucuz."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Majority mi, handful mı, surplus mı?",
+       "body": "Miktar isimleri de büyüklük bildirir: **majority** ve **the bulk of** büyük kısım, **minority** ve **a handful** küçük bir grup, **surplus** fazlalık, **shortage / deficit** eksiklik demektir. Cümledeki sayıya (*eighty percent, five or six*) ya da sonuca (ihracat gibi) bak ve onunla uyumlu ismi seç.",
+       "examples": [
+        "Only a handful of students came to the extra lesson. — Ek derse yalnızca bir avuç öğrenci geldi.",
+        "The bulk of the work was done by volunteers. — İşin büyük kısmını gönüllüler yaptı."
+       ]
+      }
+     ],
      "vocab": true,
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Only a ---- fraction of the meteorite survived its entry into the atmosphere.",
        "options": [
         "tiny",
@@ -15891,6 +17225,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The new reactor is ---- more efficient than its predecessor, producing twice as much energy from the same fuel.",
        "options": [
         "slightly",
@@ -15904,6 +17239,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "A ---- of respondents, nearly eighty percent, supported the proposal.",
        "options": [
         "minority",
@@ -15917,6 +17253,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Only a ---- of villagers, perhaps five or six, still speak the old dialect.",
        "options": [
         "majority",
@@ -15930,6 +17267,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The country's ---- of grain allowed it to export large quantities to its neighbours.",
        "options": [
         "shortage",
@@ -15943,6 +17281,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Global demand for lithium has risen ---- over the past decade, roughly tripling.",
        "options": [
         "dramatically",
@@ -15956,6 +17295,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Prices in the capital are ---- higher than in rural areas, by a margin of only one or two percent.",
        "options": [
         "dramatically",
@@ -15969,6 +17309,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The ---- of the population lives within fifty kilometres of the coast.",
        "options": [
         "handful",
@@ -16023,9 +17364,30 @@
      "type": "lesson",
      "title": "Miktar ifadeleri",
      "description": "much/many, few/a few, little/a little; each, every, both, either, neither, none, most of",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Few mu, a little mı?",
+       "body": "Sayılabilen çoğul isimlerle **many, few, a few**; sayılamayan isimlerle **much, little, a little** kullanılır. **few / little** 'pek az' der ve olumsuz bir anlam taşır; **a few / a little** 'biraz, birkaç' der ve olumlu bir anlam taşır. Önce ismin sayılıp sayılmadığına, sonra cümlenin olumlu mu olumsuz mu olduğuna bak.",
+       "examples": [
+        "There is little hope of finding the lost cat now. — Kayıp kediyi bulma umudu artık pek az.",
+        "A few friends came to help us move. — Taşınmamıza yardım etmek için birkaç arkadaş geldi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Each mi, both mu, neither mı?",
+       "body": "**each / every** tekil isim ve tekil fiil alır. İki şey için **both** (çoğul), **either** (herhangi biri) ve **neither** (hiçbiri) kullanılır; üç ve daha fazlası için **none of**, **all of** gelir. Belirli bir grubun büyük kısmı **most of the + isim** ile anlatılır. Cümlede *two* ya da iki öğe var mı, ona bak.",
+       "examples": [
+        "Neither of my brothers can drive. — Kardeşlerimden hiçbiri araba kullanamıyor.",
+        "Each room has its own bathroom. — Her odanın kendi banyosu var."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "There is not ---- evidence to support the claim that the drug causes memory loss.",
        "options": [
         "many",
@@ -16039,6 +17401,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Very ---- species can survive in the extremely salty waters of the lake.",
        "options": [
         "little",
@@ -16052,6 +17415,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The team had ---- time left, so they could not analyse the last samples before the deadline.",
        "options": [
         "few",
@@ -16065,6 +17429,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Fortunately, ---- volunteers stayed behind to help clean the equipment.",
        "options": [
         "a few",
@@ -16078,6 +17443,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- participant received a written summary of the results.",
        "options": [
         "All",
@@ -16091,6 +17457,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- of the two candidates was experienced enough for the role, so the company will advertise the position again.",
        "options": [
         "Neither",
@@ -16104,6 +17471,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- of the samples showed signs of contamination; all of them were clean.",
        "options": [
         "All",
@@ -16117,6 +17485,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "---- the north and the south of the island receive heavy rainfall in winter.",
        "options": [
         "Either",
@@ -16130,6 +17499,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Most ---- the funding for the project comes from private donors.",
        "options": [
         "from",
@@ -16143,6 +17513,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Visitors may enter through ---- door, as both lead to the main hall.",
        "options": [
         "either",
@@ -16156,6 +17527,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "___ of the students passed the exam; the results were excellent.",
        "translation": "Öğrencilerin çoğu sınavı geçti; sonuçlar mükemmeldi.",
        "answer": "Most",
@@ -16172,9 +17544,30 @@
      "type": "lesson",
      "title": "Karşılaştırma yapıları",
      "description": "-er/more, the most, as … as, twice as, the more … the more, much/far + comparative",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "-er mi, more mu, the most mu?",
+       "body": "Kısa sıfatlar **-er / the -est**, uzun sıfatlar **more / the most** alır. *-ly* ile biten zarflar **more slowly** gibi *more* ile karşılaştırılır. *than* varsa karşılaştırma, *ever, of the three, in the world* varsa en üstünlük gerekir. *more stronger* gibi çift karşılaştırma yanlıştır.",
+       "examples": [
+        "This suitcase is heavier than mine. — Bu bavul benimkinden daha ağır.",
+        "It was the most exciting match of the season. — Sezonun en heyecanlı maçıydı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "As ... as, twice as, the more ...",
+       "body": "Eşitlik **as + sıfat + as**, olumsuzu **not as ... as** ile kurulur. Kat bildirirken **twice / three times as ... as** kullanılır. Paralel artış **The more ..., the more ...** ile anlatılır; karşılaştırmayı güçlendirmek için **much, far** gelir, *very* gelmez. Tekrarı önlemek için tekil isimde **that of**, çoğul isimde **those of** kullanılır.",
+       "examples": [
+        "The new stadium is twice as big as the old one. — Yeni stadyum eskisinin iki katı büyüklüğünde.",
+        "The harder you train, the stronger you become. — Ne kadar çok antrenman yaparsan o kadar güçlenirsin."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "The new bridge is ---- than the old one, which was built entirely of wood.",
        "options": [
         "strong",
@@ -16188,6 +17581,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "This is ---- detailed map of the region ever produced.",
        "options": [
         "more",
@@ -16201,6 +17595,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The second experiment was ---- as complex as the first, so it took twice as long.",
        "options": [
         "twice",
@@ -16214,6 +17609,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The more time children spend reading aloud, ---- they become.",
        "options": [
         "more confident",
@@ -16227,6 +17623,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Smartphones today are ---- faster than the computers of the 1990s.",
        "options": [
         "very",
@@ -16240,6 +17637,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Coastal regions are not ---- affected by the drought as inland areas.",
        "options": [
         "as",
@@ -16253,6 +17651,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Of the three methods tested, the last one proved ---- effective.",
        "options": [
         "little",
@@ -16266,6 +17665,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The population of the city is twice ---- of the neighbouring town.",
        "options": [
         "that",
@@ -16279,6 +17679,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Older patients recovered ---- than younger ones, although the difference was small.",
        "options": [
         "slowlier",
@@ -16292,6 +17693,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "“Bu yöntem diğerlerinden çok daha az maliyetlidir.” cümlesinin en doğru İngilizce karşılığı hangisidir?",
        "options": [
         "This method is much less costlier than the others.",
@@ -16335,6 +17737,26 @@
      "type": "lesson",
      "title": "so/such, too/enough ve cloze",
      "description": "so … that, such … that, too … to, enough; YDS düzeyinde karma sorular",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "So mu, such mı?",
+       "body": "Sonuç bildiren yapılarda **so + sıfat / zarf + that** ve **such + (a / an) + sıfat + isim + that** kullanılır. *so many / so much + isim + that* de mümkündür. Boşluktan sonra *a / an* ve bir isim varsa *such*, yalnızca sıfat varsa *so* seç. *that*'tan sonraki sonuç, öncekiyle mantıklı biçimde bağlanmalıdır.",
+       "examples": [
+        "The film was so boring that we left early. — Film o kadar sıkıcıydı ki erken çıktık.",
+        "It was such a hot day that the streets were empty. — O kadar sıcak bir gündü ki sokaklar boştu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Too mu, enough mu?",
+       "body": "**too + sıfat + (for + kişi) + to + V1** 'yapılamayacak kadar fazla' anlamı verir ve olumsuz bir sonuç bildirir. **sıfat + enough + to + V1** ise 'yetecek kadar' demektir; *enough* sıfattan sonra, *too* ise sıfattan önce gelir. *that* gördüğünde *so*, *to* ya da *for* gördüğünde *too / enough* düşün.",
+       "examples": [
+        "The box was too heavy for me to carry. — Kutu taşıyamayacağım kadar ağırdı.",
+        "He isn't old enough to drive a car. — Araba kullanacak yaşta değil."
+       ]
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
@@ -16352,6 +17774,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "The new observatory on Marrow Ridge is (1) ---- larger than any other observatory in the region, and its location could hardly be better. The air on the ridge is (2) ---- dry and clear that astronomers can observe on nearly three hundred nights a year. (3) ---- nights are cloudy, and even in winter the temperature rarely drops low (4) ---- to damage the equipment. However, the road to the summit is (5) ---- steep for ordinary vehicles, so staff must travel in specially adapted trucks.",
        "question": "(2) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -16380,6 +17803,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "The new observatory on Marrow Ridge is (1) ---- larger than any other observatory in the region, and its location could hardly be better. The air on the ridge is (2) ---- dry and clear that astronomers can observe on nearly three hundred nights a year. (3) ---- nights are cloudy, and even in winter the temperature rarely drops low (4) ---- to damage the equipment. However, the road to the summit is (5) ---- steep for ordinary vehicles, so staff must travel in specially adapted trucks.",
        "question": "(4) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -16394,6 +17818,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "The new observatory on Marrow Ridge is (1) ---- larger than any other observatory in the region, and its location could hardly be better. The air on the ridge is (2) ---- dry and clear that astronomers can observe on nearly three hundred nights a year. (3) ---- nights are cloudy, and even in winter the temperature rarely drops low (4) ---- to damage the equipment. However, the road to the summit is (5) ---- steep for ordinary vehicles, so staff must travel in specially adapted trucks.",
        "question": "(5) numaralı boşluğa hangisi gelmelidir?",
        "options": [
@@ -16408,6 +17833,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "It was ---- an unexpected result that the team repeated the experiment three times.",
        "options": [
         "so",
@@ -16421,6 +17847,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The water was not warm ---- for the coral to recover.",
        "options": [
         "too",
@@ -16434,6 +17861,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The instructions were ---- complicated for most users to follow.",
        "options": [
         "so",
@@ -16447,6 +17875,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "There were so many errors in the data set that ----.",
        "options": [
         "the researchers had to collect the information again",
@@ -16473,6 +17902,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "The room was ___ small to hold all the participants.",
        "translation": "Oda tüm katılımcıları alamayacak kadar küçüktü.",
        "answer": "too",
