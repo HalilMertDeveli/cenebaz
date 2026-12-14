@@ -90,6 +90,16 @@ class GoalPicker extends StatelessWidget {
                           deleteButtonTooltipMessage: 'Tarihi kaldır',
                           onDeleted: goal?.examDate == null ? null : () => onChanged(_with(clearDate: true)),
                         ),
+                        for (final o
+                            in officialExamDays[goal?.exam ?? GoalExam.yds] ??
+                                const <({String label, String day})>[])
+                          if (DateTime.parse(o.day).isAfter(now) && goal?.examDate != o.day)
+                            ActionChip(
+                              key: ValueKey('goal-exam-day-${o.day}'),
+                              avatar: const Icon(Icons.flag_rounded, size: 18),
+                              label: Text('${o.label} · ${_dayLabel(DateTime.parse(o.day))}'),
+                              onPressed: () => onChanged(_with(kind: GoalKind.exam, examDate: o.day)),
+                            ),
                       ],
                     ),
                     if (goal?.daysLeft(now) case final left? when left > 0)
@@ -109,6 +119,23 @@ class GoalPicker extends StatelessWidget {
     );
   }
 }
+
+const _months = [
+  'Ocak',
+  'Şubat',
+  'Mart',
+  'Nisan',
+  'Mayıs',
+  'Haziran',
+  'Temmuz',
+  'Ağustos',
+  'Eylül',
+  'Ekim',
+  'Kasım',
+  'Aralık',
+];
+
+String _dayLabel(DateTime d) => '${d.day} ${_months[d.month - 1]} ${d.year}';
 
 /// Profil > Hedefim: the goal, changeable at any time.
 class GoalProfileTile extends ConsumerWidget {

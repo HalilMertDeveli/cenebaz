@@ -34,8 +34,8 @@ const ydsLayout = {
   'yds_completion': 10,
   'yds_translation': 6,
   'yds_reading': 20,
-  'yds_dialogue': 6,
-  'yds_restatement': 3,
+  'yds_dialogue': 5,
+  'yds_restatement': 4,
   'yds_paragraph': 4,
   'yds_irrelevant': 5,
 };

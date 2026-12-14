@@ -1034,6 +1034,936 @@
      ]
     },
     {
+     "id": "ys3u2z1",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Yön okuma: zıtlık mı, devam mı?",
+     "description": "Bağlacı bul, cümlenin yönünü belirle: although ve even though ile beklenmeyen sonuç",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Önce bağlacı bul",
+       "body": "Cümle tamamlamada ilk iş bağlacı bulmaktır. **although, even though, though** zıtlık kurar: iki yarı ters yöne gider. **because, since, as** devam kurar: ikinci yarı birincinin nedenini ya da doğal sonucunu verir. Yönü bilmeden şıklara bakma.",
+       "examples": [
+        "Although the test was hard, most students passed. — Sınav zor olmasına rağmen öğrencilerin çoğu geçti.",
+        "Most students passed because the test was easy. — Sınav kolay olduğu için öğrencilerin çoğu geçti."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Beklenmeyen sonuç",
+       "body": "**although / even though** cümlesi bir beklenti kurar; ana cümle bu beklentiyi **bozar**. Kendine sor: \"Bu durumda normalde ne olur?\" Doğru şık, normalde olacak şeyin **tersini** söyler. Beklentiyi doğrulayan şıklar dil bilgisi açısından doğru olsa bile elenir.",
+       "examples": [
+        "Even though she earns a lot, she rarely saves money. — Çok kazanmasına rağmen nadiren para biriktiriyor.",
+        "Although it was freezing, the children played outside in T-shirts. — Hava buz gibi olmasına rağmen çocuklar dışarıda tişörtle oynadı."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Zıtlık: ---- the test was difficult, most students passed it.",
+       "options": [
+        "Because",
+        "Although",
+        "If"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'Although'. Sınav zor ama çoğu öğrenci geçmiş; bu beklenenin tersi, yani zıtlık var. 'Because' neden, 'If' koşul bildirir ve anlamı bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Neden: The roads were closed ---- heavy snow had fallen overnight.",
+       "options": [
+        "although",
+        "unless",
+        "because"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'because'. Yolların kapanmasının nedeni gece yağan kar; iki yarı aynı yöne gidiyor. 'although' zıtlık kurar, oysa kar ile yolların kapanması çelişmez."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "___ he had studied for weeks, he failed the driving test.",
+       "translation": "Haftalarca çalışmış olmasına rağmen sürüş sınavında kaldı.",
+       "answer": "Even though",
+       "choices": [
+        "Since",
+        "Even though",
+        "As"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The bridge is still standing ---- it was built more than three centuries ago.",
+       "options": [
+        "because",
+        "so that",
+        "as soon as",
+        "even though"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'even though'. Köprünün çok eski olmasına rağmen hâlâ ayakta olması beklenmeyen bir durumdur, bu yüzden zıtlık bağlacı gerekir. 'because' eskiliği ayakta kalmanın nedeni gibi gösterir, bu mantıksızdır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Although it was very cold, ----.",
+       "options": [
+        "the children played outside in T-shirts",
+        "everyone wore heavy coats",
+        "the lake froze completely"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'the children played outside in T-shirts'. Soğukta normalde kalın giyinilir; 'although' bu beklentinin bozulmasını ister. Kalın mont giymek ve gölün donması beklentiyi doğrular, zıtlık kurmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Even though she earns a high salary, ----.",
+       "options": [
+        "she can afford a big house",
+        "she rarely has any savings",
+        "she lives very comfortably"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'she rarely has any savings'. Yüksek maaştan beklenen birikimdir; 'even though' bunun tersini ister. Büyük ev alabilmek ve rahat yaşamak beklentiyi doğrular."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Although the shop was offering big discounts, very ___ customers came in.",
+       "translation": "Mağaza büyük indirimler yapmasına rağmen çok az müşteri geldi.",
+       "answer": "few",
+       "choices": [
+        "few",
+        "many",
+        "much"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Even though the patient followed the diet strictly for six months, he ----.",
+       "options": [
+        "lost a lot of weight",
+        "felt much healthier",
+        "did not lose any weight",
+        "was praised by his doctor"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'did not lose any weight'. Diyete sıkı uyan birinin kilo vermesi beklenir; 'even though' beklenmeyen sonucu ister. Diğer seçenekler beklenen sonucu anlattığı için zıtlık kurmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Although early maps of the region were drawn by skilled cartographers, ----.",
+       "options": [
+        "they were widely used by merchants for centuries",
+        "they helped sailors reach distant ports safely",
+        "the mapmakers had travelled extensively across the area",
+        "they contained serious errors about the courses of major rivers",
+        "they were therefore considered highly reliable"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'they contained serious errors...'. 'Although' zıtlık ister: usta haritacıların çizdiği haritalarda hata beklenmez. Tüccarların kullanması, denizcilere yardım etmesi ve güvenilir sayılması beklentiyi doğrular; 'therefore' ise zıtlık cümlesinde sonuç bildirerek yönü bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "----, the air quality in the city has continued to worsen over the past decade.",
+       "options": [
+        "Since the number of private cars has fallen sharply",
+        "Because factories have moved away from residential areas",
+        "As more households have switched from coal to electric heating",
+        "Now that public transport has become more popular",
+        "Even though strict emission laws were introduced in 2015"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'Even though strict emission laws were introduced in 2015'. Sıkı emisyon yasalarından hava kalitesinin düzelmesi beklenir, ama ana cümle kötüleştiğini söylüyor: beklenmeyen sonuç. Neden bildiren diğer seçenekler havayı iyileştirecek gelişmeler anlatır; bunlar kötüleşmenin nedeni olamaz."
+      }
+     ]
+    },
+    {
+     "id": "ys3u2z2",
+     "type": "lesson",
+     "inserted": true,
+     "title": "While ve whereas ile karşılaştırma",
+     "description": "İki şeyi yan yana koy: paralel özneleri ve zıt yüklemleri bul",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "While / whereas = \"-iken, oysa\"",
+       "body": "**while** ve **whereas** iki farklı şeyi karşılaştırır: biri böyleyken öbürü şöyledir. Türkçede \"-iken\" ya da \"oysa\" ile çevrilir. **while** zaman anlamı da taşıyabilir (\"-ken\"), ama iki yarı **farklı özneleri** karşılaştırıyorsa karşılaştırma anlamındadır.",
+       "examples": [
+        "Summers here are hot, whereas winters are mild. — Burada yazlar sıcak, oysa kışlar ılıman.",
+        "While some birds migrate, others stay all year. — Bazı kuşlar göç ederken diğerleri bütün yıl kalır."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Paralel özne kuralı",
+       "body": "Karşılaştırma cümlesinde iki yarının öznesi **aynı türden** olur: *adults / children*, *the first study / the second one*, *the north / the south*. Yüklemler ise **zıt** bilgi verir. Şıkta aynı özne tekrar ediyorsa ya da karşılaştırılacak ikinci özne yoksa o şık elenir.",
+       "examples": [
+        "While adults need eight hours of sleep, teenagers need nine. — Yetişkinler sekiz saat uykuya ihtiyaç duyarken gençler dokuz saate ihtiyaç duyar.",
+        "Whereas the first study focused on adults, the second one examined children. — İlk çalışma yetişkinlere odaklanırken ikincisi çocukları inceledi."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Karşılaştırma: My brother loves football, ---- I prefer swimming.",
+       "options": [
+        "because",
+        "whereas",
+        "so"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'whereas'. İki kişinin farklı tercihleri karşılaştırılıyor: kardeşim futbolu severken ben yüzmeyi tercih ederim. 'because' ve 'so' neden-sonuç kurar, iki tercih arasında böyle bir bağ yok."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- some birds migrate in winter, others stay in the same place all year.",
+       "options": [
+        "While",
+        "Because",
+        "Unless"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'While'. 'some birds' ile 'others' karşılaştırılıyor; biri göç ederken öbürü kalıyor. 'Because' ve 'Unless' bu iki grubu karşılaştıramaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Summers in this region are hot and dry, ___ winters are mild and rainy.",
+       "translation": "Bu bölgede yazlar sıcak ve kuruyken kışlar ılık ve yağışlıdır.",
+       "answer": "whereas",
+       "choices": [
+        "so that",
+        "because",
+        "whereas"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- the northern part of the country is mountainous, the south consists mainly of flat plains.",
+       "options": [
+        "Since",
+        "As soon as",
+        "Provided that",
+        "Whereas"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'Whereas'. Kuzey ile güney karşılaştırılıyor: biri dağlık, öbürü düz. 'Since' dağlık kuzeyi güneyin düz olmasının nedeni yapar, bu mantıksızdır; 'As soon as' zaman, 'Provided that' koşul bildirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "While adults need about eight hours of sleep, ----.",
+       "options": [
+        "sleep is important for health",
+        "teenagers need nine hours or more",
+        "adults often go to bed late"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'teenagers need nine hours or more'. 'adults' ile karşılaştırılacak paralel özne 'teenagers'tır ve uyku süresi farklıdır. 'adults often go to bed late' aynı özneyi tekrar eder, karşılaştırma kurmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Whereas cats are usually independent, ----.",
+       "options": [
+        "they like to sleep a lot",
+        "cats are popular pets",
+        "dogs often depend on their owners"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'dogs often depend on their owners'. 'cats' ile karşılaştırılacak ikinci özne 'dogs', yüklem de zıt: bağımsız / bağımlı. 'they' ve 'cats' aynı özneyi sürdürür, karşılaştırma yapmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "While the old phone had a small screen, the new ___ has a much larger one.",
+       "translation": "Eski telefonun ekranı küçükken yenisinin çok daha büyük bir ekranı var.",
+       "answer": "one",
+       "choices": [
+        "phones",
+        "one",
+        "it"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Whereas the first study focused on adults, ----.",
+       "options": [
+        "it included more than 500 participants",
+        "the second one examined children",
+        "the researchers published it in 2020",
+        "adults were asked about their diets"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'the second one examined children'. 'the first study' ile paralel özne 'the second one', 'adults' ile zıt bilgi 'children'. 'it' aynı çalışmayı anlatmayı sürdürür; karşılaştırılacak ikinci bir şey olmadığı için elenir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Whereas traditional bread-making relies on slow natural fermentation, ----.",
+       "options": [
+        "bakers have always valued its rich flavour",
+        "the dough is usually left to rise overnight",
+        "industrial production uses added yeast to speed up the process",
+        "it requires considerable patience and experience",
+        "natural fermentation also gives the bread a sour taste"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'industrial production uses added yeast...'. 'Whereas' karşılaştırma ister: geleneksel yöntemin karşısına endüstriyel üretim konmuş, yavaş / hızlı zıtlığı da var. Diğer seçenekler geleneksel yöntemi anlatmayı sürdürür; karşılaştırılacak ikinci bir özne yoktur."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "----, younger voters in the survey expressed growing interest in local politics.",
+       "options": [
+        "While older voters mainly followed national debates",
+        "Because the survey was too long to complete",
+        "Unless they were paid for taking part",
+        "If the questions had been worded more clearly",
+        "As soon as the polling stations had closed"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'While older voters mainly followed national debates'. 'younger voters' ile paralel özne 'older voters', 'local' ile zıt bilgi 'national'. Anketin uzunluğu ilgiyi açıklamaz; 'Unless' ve 'If' geçmişteki bir bulguya koşul bağlayamaz."
+      }
+     ]
+    },
+    {
+     "id": "ys3u2z3",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Neden ve sonuç",
+     "description": "because, since, as ile neden; so … that, such … that ve therefore ile sonuç",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Neden bağlaçları",
+       "body": "**because, since, as** bir cümlenin önüne gelir ve nedeni verir: *because + özne + fiil*. Arkadan yalnızca isim geliyorsa **because of / due to** kullanılır. Neden cümlesi ile ana cümle **aynı yöne** gider: biri öbürünü açıklar.",
+       "examples": [
+        "Since it was a holiday, the banks were closed. — Tatil olduğu için bankalar kapalıydı.",
+        "The flight was delayed because of fog. — Uçuş sis yüzünden ertelendi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Sonuç yapıları",
+       "body": "**so + sıfat/zarf + that** ve **such (a) + sıfat + isim + that** \"o kadar … ki\" anlamı verir; *that* sonrası sonucu söyler. **therefore, as a result, consequently** noktalı virgülden ya da noktadan sonra gelir ve önceki cümlenin **sonucunu** başlatır. Sonuç, nedenle mantıklı olmalı.",
+       "examples": [
+        "The box was so heavy that nobody could lift it. — Kutu o kadar ağırdı ki kimse kaldıramadı.",
+        "The software was full of errors; therefore, it was recalled. — Yazılım hatalarla doluydu; bu yüzden geri çağrıldı."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Neden: The match was cancelled ---- the pitch was flooded.",
+       "options": [
+        "because",
+        "although",
+        "unless"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'because'. Sahanın su basması maçın iptalinin nedenidir; iki yarı aynı yöne gider. 'although' zıtlık kurar, 'unless' ise geçmişte olmuş bir olayı koşula bağlayamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- it was a public holiday, all the banks were closed.",
+       "options": [
+        "Whereas",
+        "Until",
+        "Since"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'Since'. Burada 'since' neden bildirir: resmî tatil olduğu için bankalar kapalı. 'Whereas' karşılaştırma, 'Until' zaman sınırı bildirir ve anlamı bozar."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "The flight was delayed ___ the thick fog.",
+       "translation": "Uçuş yoğun sis yüzünden ertelendi.",
+       "answer": "because of",
+       "choices": [
+        "because",
+        "since",
+        "because of"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- the population of the town doubled in ten years, the council had to build two new schools.",
+       "options": [
+        "Although",
+        "As",
+        "Unless",
+        "Whereas"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'As'. Nüfusun ikiye katlanması yeni okul yapılmasının nedenidir; 'as' burada 'çünkü' anlamındadır. 'Although' zıtlık kurar ama nüfus artışı ile okul ihtiyacı çelişmez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The box was so heavy ---- nobody could lift it.",
+       "options": [
+        "than",
+        "which",
+        "that"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'that'. 'so + sıfat + that' kalıbı 'o kadar … ki' demektir; 'so heavy' gördüğünde 'that' ara. 'than' karşılaştırma, 'which' ilgi zamiridir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "It was ---- a boring film that we left early.",
+       "options": [
+        "so",
+        "such",
+        "very"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'such'. Arkada 'a boring film' gibi isim öbeği var; isimle 'such (a) + sıfat + isim + that' kullanılır. 'so' yalnızca sıfatla ('so boring'), 'very' ise 'that' ile kalıp kurmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The instructions were ___ confusing that many users gave up.",
+       "translation": "Talimatlar o kadar kafa karıştırıcıydı ki birçok kullanıcı vazgeçti.",
+       "answer": "so",
+       "choices": [
+        "such",
+        "so",
+        "too"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The new software was full of errors; ----, the company had to recall it within a week.",
+       "options": [
+        "however",
+        "otherwise",
+        "in contrast",
+        "therefore"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'therefore'. Hatalı yazılım geri çağrılmanın nedenidir; ikinci cümle sonucu verir. 'however' ve 'in contrast' zıtlık kurar, oysa hata ile geri çağırma aynı yöne gider."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Because the ancient city was buried under thick volcanic ash, ----.",
+       "options": [
+        "archaeologists have found very few objects there",
+        "its buildings and streets have survived in remarkable detail",
+        "it was rebuilt by its inhabitants within a few years",
+        "its population had grown rapidly before the eruption",
+        "its exact location was well known throughout the Middle Ages"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'its buildings and streets have survived in remarkable detail'. 'Because' doğal sonuç ister: kalın kül tabakası kenti korumuş. Az eser bulunması ve yerinin iyi bilinmesi gömülmenin beklenen sonucunun tersidir; nüfus artışı ise külün sonucu değildir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The drought lasted for such a long time that ----.",
+       "options": [
+        "the rainfall had been above average that year",
+        "the government praised the excellent harvest",
+        "rivers were full of water throughout the summer",
+        "the region had experienced droughts before",
+        "farmers had to sell most of their livestock"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'farmers had to sell most of their livestock'. 'such … that' sonrası kuraklığın sonucunu ister: çiftçiler hayvanlarını satmak zorunda kalmış. Bol yağış, iyi hasat ve dolu nehirler kuraklıkla çelişir; daha önceki kuraklıklar ise bir sonuç değildir."
+      }
+     ]
+    },
+    {
+     "id": "ys3u2z4",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Koşul ve zaman",
+     "description": "if, unless, provided that ile koşul; once, until, by the time ile zaman uyumu",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Koşul bağlaçları",
+       "body": "**if** = eğer, **unless** = -medikçe (*if … not*), **provided that / as long as** = -mesi şartıyla. Gelecek için koşul cümlesinde **geniş zaman** kullanılır, ana cümlede **will**: *If it rains, we will stay home.* **unless** zaten olumsuz anlam taşır, bu yüzden arkasına ikinci bir *not* gelmez.",
+       "examples": [
+        "Unless you leave now, you will miss the bus. — Şimdi çıkmazsan otobüsü kaçıracaksın.",
+        "You can borrow my car provided that you return it by Friday. — Cuma gününe kadar geri getirmen şartıyla arabamı ödünç alabilirsin."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Zaman bağlaçlarında zaman uyumu",
+       "body": "**by the time + geçmiş zaman** → ana cümle **had + V3** (o zamana kadar çoktan olmuştu). **by the time + geniş zaman** → ana cümle **will have + V3**. **until / once / when** gelecek anlatırken bile **geniş zaman ya da present perfect** alır, *will* almaz: *Wait until he calls.*",
+       "examples": [
+        "By the time we arrived, the film had started. — Biz vardığımızda film başlamıştı.",
+        "Once you have completed the form, send it to us. — Formu doldurduktan sonra bize gönder."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Koşul: You will miss the bus ---- you leave now.",
+       "options": [
+        "if",
+        "because",
+        "unless"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'unless'. Anlam 'şimdi çıkmazsan kaçıracaksın'; 'unless' = 'if … not'. 'if' kurala uyar ama 'şimdi çıkarsan kaçıracaksın' mantıksızdır; 'because' ise henüz olmamış bir olayı neden yapar."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "---- it rains tomorrow, the picnic will be postponed.",
+       "options": [
+        "If",
+        "Although",
+        "Whereas"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'If'. Yarın yağmur yağıp yağmayacağı belli değil, piknik buna bağlı: bu bir koşul. 'Although' zıtlık, 'Whereas' karşılaştırma kurar."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "You can borrow my car ___ you return it by Friday.",
+       "translation": "Cuma gününe kadar geri getirmen şartıyla arabamı ödünç alabilirsin.",
+       "answer": "provided that",
+       "choices": [
+        "unless",
+        "provided that",
+        "although"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The plants will not survive the winter ---- they are moved indoors.",
+       "options": [
+        "if",
+        "unless",
+        "because",
+        "so that"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'unless'. Bitkiler içeri alınmazsa kışı atlatamaz; 'unless' = 'if … not'. 'if' kullanılırsa 'içeri alınırsa yaşamaz' gibi mantıksız bir anlam çıkar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "By the time we arrived at the cinema, the film ----.",
+       "options": [
+        "starts",
+        "had started",
+        "will start"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'had started'. 'By the time' + geçmiş zaman ('arrived') ana cümlede past perfect ister: biz varmadan önce film çoktan başlamıştı. 'starts' ve 'will start' geçmiş bir olayla uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Please wait here until the doctor ---- you.",
+       "options": [
+        "called",
+        "will call",
+        "calls"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'calls'. 'until' gelecekten söz ederken bile geniş zaman alır, 'will' almaz. 'called' geçmiş zamandır ve 'Please wait' emriyle uyuşmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Once you ___ the form, send it to the office.",
+       "translation": "Formu doldurduktan sonra ofise gönder.",
+       "answer": "have completed",
+       "choices": [
+        "have completed",
+        "will complete",
+        "completed"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "By the time the new hospital opens next year, the old one ---- for more than fifty years.",
+       "options": [
+        "will have served",
+        "has served",
+        "had served",
+        "served"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'will have served'. 'By the time' + geniş zaman ('opens next year') gelecekte bir noktayı gösterir; ana cümle future perfect ister. 'had served' geçmişteki bir noktaya, 'has served' bugüne göre konuşur."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Unless coastal cities take serious measures against rising sea levels, ----.",
+       "options": [
+        "their populations will be completely safe",
+        "they had already lost much of their land",
+        "sea levels have remained stable for centuries",
+        "they will face frequent flooding in the coming decades",
+        "they would have been protected by natural barriers"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'they will face frequent flooding in the coming decades'. 'Unless' + geniş zaman ('take') ana cümlede 'will' ister; önlem alınmazsa sel tehlikesi doğar. 'will be completely safe' zamana uyar ama mantık olarak terstir; 'had already lost' ve 'would have been' zaman uyumunu bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "By the time the vaccine became widely available, ----.",
+       "options": [
+        "the disease will have spread to several neighbouring countries",
+        "the disease had already spread to several neighbouring countries",
+        "the disease spreads quickly to several neighbouring countries",
+        "the disease has spread to several neighbouring countries",
+        "the disease is going to spread to several neighbouring countries"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'had already spread...'. 'By the time' + geçmiş zaman ('became') ana cümlede past perfect ister: aşı yaygınlaşmadan önce hastalık çoktan yayılmıştı. 'will have spread' geleceğe, 'has spread' bugüne göre konuşur; geçmiş bir zaman cümlesiyle uyuşmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys3u2z5",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Zaman ve zamirle eleme",
+     "description": "Bağlaç doğru olsa bile zamanı ya da zamiri tutmayan şıkları ele",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Zaman uyumuyla eleme",
+       "body": "Bağlacın anlamı birkaç şıka uyuyorsa **zamana** bak. Soru kökü geçmişteyse (*was, trained, last season, in 1905*) tamamlayıcı yarı da genelde **geçmiş zaman** olur. Kök geçmişken *will* ya da geniş zaman içeren şıklar çoğu zaman ilk elenenlerdir.",
+       "examples": [
+        "Although the team trained hard, it didn't win the cup. — Takım sıkı çalışmasına rağmen kupayı kazanamadı.",
+        "Although the theory was proposed in 1905, it wasn't accepted until the 1920s. — Kuram 1905'te ortaya atılmasına rağmen 1920'lere kadar kabul görmedi."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Zamirle eleme",
+       "body": "Şıktaki **it / its** tekil bir isme, **they / their / them** çoğul bir isme geri döner. Kökteki ismi bul ve sayısına bak: *the bridges → they*, *the museum → it*, *the number of bees → it*, *bees → they*. Zamiri kökteki hiçbir isme uymayan şık, anlamı ne kadar güzel olursa olsun elenir.",
+       "examples": [
+        "Although the bridges are old, they are in good condition. — Köprüler eski olmasına rağmen iyi durumdadır.",
+        "Because the museum is small, it can display only a few paintings. — Müze küçük olduğu için yalnızca birkaç tablo sergileyebilir."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Geçmiş: Although the team trained hard last season, it ---- the championship.",
+       "options": [
+        "doesn't win",
+        "didn't win",
+        "won't win"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'didn't win'. İpucu 'last season' ve 'trained': cümle geçmişte, bu yüzden ikinci yarı da geçmiş zaman olur. 'doesn't win' geniş, 'won't win' gelecek zamandır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "While the experiment was running, the scientists ---- the results closely.",
+       "options": [
+        "monitor",
+        "will monitor",
+        "monitored"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'monitored'. 'was running' geçmişte süren bir eylemdir; ana cümle de geçmişte olmalı. 'monitor' ve 'will monitor' zaman uyumunu bozar."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Because the factory closed in 2010, many workers ___ their jobs.",
+       "translation": "Fabrika 2010'da kapandığı için birçok işçi işini kaybetti.",
+       "answer": "lost",
+       "choices": [
+        "lose",
+        "will lose",
+        "lost"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Although the theory was first proposed in 1905, it ---- widely accepted until the 1920s.",
+       "options": [
+        "isn't",
+        "won't be",
+        "wasn't",
+        "hasn't been"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'wasn't'. '1905' ve 'until the 1920s' tamamen geçmişte kalan bir dönemi gösterir, bu yüzden past simple gerekir. 'hasn't been' bugüne uzanır ve 'the 1920s' ile uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Although the new laws were strict, ---- were rarely enforced.",
+       "options": [
+        "it",
+        "they",
+        "she"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'they'. Zamir 'the new laws' ismine döner; bu isim çoğul olduğu için 'they' kullanılır. 'it' tekildir, 'she' ise bir kişiyi gösterir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Because the museum is small, ---- can only display a few paintings at a time.",
+       "options": [
+        "it",
+        "they",
+        "them"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'it'. Zamir tekil 'the museum' ismine döner. 'they' çoğuldur, 'them' ise nesne zamiridir ve özne yerinde kullanılamaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Even though bees are tiny, ___ play a huge role in food production.",
+       "translation": "Arılar çok küçük olmalarına rağmen gıda üretiminde çok büyük rol oynar.",
+       "answer": "they",
+       "choices": [
+        "it",
+        "they",
+        "its"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Although the bridges in the old town are centuries old, ---- are still in excellent condition.",
+       "options": [
+        "it",
+        "its",
+        "they",
+        "them"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'they'. Zamir çoğul 'the bridges' ismine döner ve özne konumundadır. 'it' tekil, 'its' iyelik, 'them' nesne zamiridir; hiçbiri özne yerine uymaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Although the ancient Egyptians had no modern measuring instruments, ----.",
+       "options": [
+        "they will be able to measure the length of the year accurately",
+        "it calculated the length of the year with surprising accuracy",
+        "they made many errors in their calendar calculations",
+        "they would have calculated the year more accurately with better tools",
+        "they calculated the length of the year with surprising accuracy"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'they calculated the length of the year with surprising accuracy'. Kök geçmişte ('had'), zamir çoğul 'the ancient Egyptians' ismine döner ve 'Although' beklenmeyen bir başarı ister. 'will be able' zamanı, 'it' zamiri tutmaz; çok hata yapmak ise aletsizlikten beklenen sonuçtur."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Even though the number of honeybees has declined sharply in recent years, ----.",
+       "options": [
+        "they still pollinate a large share of the world's food crops",
+        "it still pollinates a large share of the world's food crops",
+        "their decline has mainly been caused by pesticides",
+        "they have also been threatened by disease and habitat loss",
+        "its recovery has been reported in every region"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'they still pollinate...'. Tozlaşmayı yapan arılardır, yani çoğul 'honeybees'; 'it' ise 'the number' sözcüğüne döner ve sayı tozlaşma yapamaz. Pestisit ve hastalık seçenekleri azalmayı açıklar, 'Even though' istediği zıtlığı kurmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys3u2z6",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Karma sınav provası",
+     "description": "Bütün ilişkiler bir arada: önce yönü bul, sonra zamanı ve zamiri denetle",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Önce ilişkiyi belirle",
+       "body": "Sınavdaki cümle tamamlama sorularının yaklaşık yarısı **zıtlık** (*although, even though, while, whereas*), sonra sırasıyla **neden** (*because, since, as*), **koşul** (*if, unless, provided that*) ve **zaman** (*by the time, until, once*) gelir. Önce kökteki bağlacı bul, iki yarının hangi ilişkiyi kurması gerektiğine karar ver.",
+       "examples": [
+        "Although it opened quietly, the museum drew thousands. — Sessizce açılmasına rağmen müze binlerce ziyaretçi çekti.",
+        "Provided that she rests, she will recover soon. — Dinlenmesi şartıyla yakında iyileşecek."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Sonra zamanı ve zamiri denetle",
+       "body": "İlişkiye uyan birkaç şık kalırsa **zaman uyumuna** (*by the time + geçmiş → had + V3*) ve **zamire** (*it / they*, *its / their*) bak. Doğru şık hem mantık hem zaman hem de zamir bakımından kökle uyuşan tek şıktır.",
+       "examples": [
+        "By the time the firefighters arrived, the fire had destroyed the roof. — İtfaiyeciler vardığında yangın çatıyı yok etmişti.",
+        "Since the samples were collected in winter, they showed lower levels. — Örnekler kışın toplandığı için daha düşük düzeyler gösterdi."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "----, the museum attracted thousands of visitors in its first month.",
+       "options": [
+        "Because it was closed for repairs all year",
+        "Although it had opened without much advertising",
+        "Unless it had opened on time"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'Although it had opened without much advertising'. Reklamsız açılan bir müzenin çok ziyaretçi çekmesi beklenmez; zıtlık uygun. Yıl boyu kapalı olması ziyaretçi gelmesini açıklayamaz; 'Unless' geçmişte olmuş bir olayı koşula bağlayamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The experiment had to be repeated ----.",
+       "options": [
+        "although the equipment worked perfectly",
+        "whereas the results were reliable",
+        "because the first samples had been contaminated"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'because the first samples had been contaminated'. Deneyin tekrarlanması bir neden ister; kirlenmiş örnekler bu nedeni verir. Ekipmanın kusursuz çalışması ve sonuçların güvenilir olması tekrarı gerektirmez."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "___ the patient follows the treatment plan, she should recover within a month.",
+       "translation": "Hasta tedavi planına uyması şartıyla bir ay içinde iyileşmeli.",
+       "answer": "Provided that",
+       "choices": [
+        "Whereas",
+        "Provided that",
+        "Even though"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "----, many villagers moved to the cities in search of work.",
+       "options": [
+        "Even though there were plenty of jobs in the village",
+        "Whereas the cities offered few opportunities",
+        "Unless the harvest failed again",
+        "Since the local factories had closed one after another"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'Since the local factories had closed one after another'. 'in search of work' göçün nedenini sorar: fabrikalar kapanınca iş kalmamış. Köyde bol iş olması göçle çelişir; kentlerde az fırsat olması ise göçü açıklamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Although the castle was badly damaged during the war, ----.",
+       "options": [
+        "they have been restored since then",
+        "it has since been fully restored",
+        "it will have restored"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'it has since been fully restored'. Zamir tekil 'the castle' ismine döner ve kale onarılan şeydir, yani edilgen yapı gerekir. 'they' çoğuldur; 'it will have restored' etken yapıdadır ve kale bir şeyi onaramaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "By the time the firefighters arrived, ----.",
+       "options": [
+        "the fire destroys the roof",
+        "the fire will destroy the roof",
+        "the fire had already destroyed the roof"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'the fire had already destroyed the roof'. 'By the time' + geçmiş zaman ('arrived') ana cümlede past perfect ister. 'destroys' ve 'will destroy' geçmişteki bir anla uyuşmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Since the samples were collected in winter, ___ showed lower bacteria levels.",
+       "translation": "Örnekler kışın toplandığı için daha düşük bakteri düzeyleri gösterdi.",
+       "answer": "they",
+       "choices": [
+        "it",
+        "its",
+        "they"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "While the first edition of the dictionary contained 40,000 words, ----.",
+       "options": [
+        "it will include fewer entries",
+        "they contained many illustrations",
+        "the latest one includes more than 100,000",
+        "its words were mainly technical"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'the latest one includes more than 100,000'. 'While' iki baskıyı karşılaştırır: paralel özne 'the latest one', zıt bilgi daha çok sözcük. 'they' tekil 'edition' ismine uymaz; 'it' ve 'its' aynı baskıyı anlatmayı sürdürür, karşılaştırma kurmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Even though antibiotics have saved millions of lives since their discovery, ----.",
+       "options": [
+        "it has become one of the most important inventions in medicine",
+        "they were discovered by accident in a London laboratory",
+        "doctors will prescribe them for almost every infection",
+        "they have become less effective as bacteria develop resistance",
+        "they are therefore considered completely safe for everyone"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'they have become less effective as bacteria develop resistance'. 'Even though' zıtlık ister: çok hayat kurtaran ilaçların etkisini yitirmesi beklenmeyen bir sonuçtur. 'it' çoğul 'antibiotics' ismine uymaz; 'therefore' sonuç bildirir ve zıtlık cümlesinin yönünü bozar."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "----, the researchers could not determine whether the new drug was effective.",
+       "options": [
+        "Although the trial had included too few participants",
+        "Provided that the trial includes enough participants",
+        "Because the trial had included too few participants",
+        "By the time the trial will be completed",
+        "Once they publish the final report"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'Because the trial had included too few participants'. Az katılımcı, sonuca ulaşılamamasının nedenidir; ilişki neden-sonuçtur. 'Although' aynı bilgiyi zıtlık gibi sunar, oysa sonuç beklenen yöndedir; 'Provided that', 'By the time … will' ve 'Once they publish' geçmişteki ana cümleyle zaman bakımından uyuşmaz."
+      }
+     ]
+    },
+    {
      "id": "ys3u2l2",
      "type": "lesson",
      "title": "Zaman uyumu ve bağlaç anlamı",
@@ -4259,6 +5189,984 @@
        ],
        "answer": 2,
        "explanation": "Sonuçların yaşlı hastalara uymayabileceği söylendiğine göre çalışma 65 yaş üstünü 'dışarıda bırakmıştır' (excluded). 'Revealed' (ortaya çıkardı) bu sonuca yol açmaz; 'attributed' ise 'to' ile kullanılır ve anlam vermez."
+      }
+     ]
+    },
+    {
+     "id": "ys3u6z1",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Ayrıntı sorusu",
+     "description": "Soruyu önce oku, anahtar kelimeyi metinde bul",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Önce soru, sonra metin",
+       "body": "Ayrıntı soruları YDS paragraf sorularının yarısından fazlasıdır. Metni baştan sona okumadan önce **soru kökünü oku** ve içindeki **anahtar kelimeyi** (özel ad, sayı, tarih, terim) seç. Sonra metni bu kelime için tara; cevap genellikle o kelimenin geçtiği cümlede ya da hemen yanındaki cümlededir.",
+       "examples": [
+        "According to the passage, the bridge was closed in 2015. — Metne göre köprü 2015'te kapatıldı.",
+        "The key word 'nest' appears in the third sentence. — Anahtar kelime 'nest' üçüncü cümlede geçiyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Kalıplar ve eş anlamlı ifadeler",
+       "body": "**According to the passage**, **It is stated in the passage that** ve **The passage says that** kalıpları ayrıntı sorusunun işaretidir. Doğru şık metindeki cümleyi çoğu zaman **başka kelimelerle** söyler: *prices fell* → *became more affordable*, *decline* → *decrease*. Metindeki kelimeyi birebir tekrar eden şıkka değil, aynı anlamı veren şıkka yönel.",
+       "examples": [
+        "Prices fell sharply. = The product became much cheaper. — Fiyatlar keskin biçimde düştü. = Ürün çok daha ucuzladı.",
+        "It is stated that the effect was the same for all ages. — Etkinin her yaş için aynı olduğu belirtiliyor."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "The Kesra Bridge was built in 1874 to connect two villages on opposite sides of the river. It was closed to traffic in 2015 after engineers found cracks in its central arch. Today, only pedestrians are allowed to cross it.",
+       "question": "According to the passage, why was the bridge closed to traffic?",
+       "options": [
+        "Because the villages no longer needed it",
+        "Because cracks were found in its central arch",
+        "Because pedestrians complained about the traffic"
+       ],
+       "answer": 1,
+       "explanation": "Anahtar kelime 'closed' ikinci cümlede: köprü, mühendisler orta kemerde çatlak bulunca kapatıldı. Yayaların şikâyet ettiğinden metinde söz edilmiyor; yayalar yalnızca bugün köprüyü kullanabilenler olarak geçiyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Emperor penguins breed during the Antarctic winter. While the females return to the sea to feed, the males stay behind and keep the eggs warm on their feet for about two months. During this period, the males eat nothing.",
+       "question": "It is stated in the passage that during the breeding period, male emperor penguins ----.",
+       "options": [
+        "go to the sea to feed with the females",
+        "build nests from small stones",
+        "keep the eggs warm without eating"
+       ],
+       "answer": 2,
+       "explanation": "İkinci ve üçüncü cümleler erkeklerin yumurtaları ayaklarında sıcak tuttuğunu ve bu sürede hiç yemek yemediğini söylüyor. Denize beslenmeye gidenler dişilerdir; 'go to the sea' bilgisi yanlış cinsiyete bağlanmış."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "In some dry regions, trees lose their leaves in summer, not in autumn. This helps them save water during the hottest months. According to the text, these trees drop their leaves to save ___.",
+       "translation": "Bazı kurak bölgelerde ağaçlar yapraklarını sonbaharda değil yazın döker. Bu, en sıcak aylarda su tasarrufu yapmalarına yardımcı olur. Metne göre bu ağaçlar yapraklarını su tasarrufu için döker.",
+       "answer": "water",
+       "choices": [
+        "water",
+        "energy",
+        "light"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "The town of Dervil held its first book fair in 1998 with only twelve publishers. By 2010, the number had grown to more than two hundred, and the fair had moved from the town hall to a large exhibition centre. Organisers say that the growth was mainly due to support from local schools, which brought thousands of students each year.",
+       "question": "According to the passage, the main reason for the growth of the book fair was ----.",
+       "options": [
+        "the move to a large exhibition centre",
+        "the increase in the number of publishers",
+        "the low price of books",
+        "the support of local schools"
+       ],
+       "answer": 3,
+       "explanation": "Anahtar ifade 'growth' son cümlede geçiyor: büyüme esas olarak yerel okulların desteğine bağlanıyor. Sergi merkezine taşınma büyümenin nedeni değil, sonucu olarak anlatılıyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Researchers in Norway found that people who spend at least two hours a week in nature report better health. The effect was the same for young and old participants.",
+       "question": "According to the passage, spending time in nature ----.",
+       "options": [
+        "benefits people of different ages equally",
+        "is more useful for young people",
+        "must last more than two hours a day"
+       ],
+       "answer": 0,
+       "explanation": "İkinci cümle 'The effect was the same for young and old participants' diyor; doğru şık bunu başka kelimelerle söylüyor. Metindeki süre haftada iki saattir, günde iki saat değil."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Early mobile phones were heavy and expensive, so few people could afford them. As prices fell in the 1990s, they became common in many households.",
+       "question": "It is stated in the passage that in the 1990s mobile phones ----.",
+       "options": [
+        "became heavier than before",
+        "became more affordable",
+        "were used only by businesses"
+       ],
+       "answer": 1,
+       "explanation": "İkinci cümledeki 'prices fell' ifadesi, telefonların daha ulaşılabilir hale geldiği anlamına gelir. Ağırlıktan yalnızca ilk telefonlar için söz ediliyor; 1990'larda daha ağır oldukları söylenmiyor."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The passage says that the number of visitors decreased sharply. In other words, the number of visitors fell ___.",
+       "translation": "Metin ziyaretçi sayısının keskin biçimde azaldığını söylüyor. Başka bir deyişle ziyaretçi sayısı çarpıcı biçimde düştü.",
+       "answer": "dramatically",
+       "choices": [
+        "slightly",
+        "slowly",
+        "dramatically"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "For centuries, sailors relied on the stars to find their way at sea. The magnetic compass, which arrived in Europe around the twelfth century, allowed them to navigate even when the sky was cloudy. This made long journeys considerably safer.",
+       "question": "According to the passage, the magnetic compass was useful because it ----.",
+       "options": [
+        "showed sailors the exact position of the stars",
+        "was invented in Europe in the twelfth century",
+        "made it possible to navigate in cloudy weather",
+        "shortened the length of long journeys"
+       ],
+       "answer": 2,
+       "explanation": "İkinci cümle pusulanın gökyüzü bulutluyken bile yön bulmayı sağladığını söylüyor. Metin pusulanın Avrupa'ya on ikinci yüzyılda ulaştığını söylüyor, orada icat edildiğini değil."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Mangrove forests grow along tropical coastlines where fresh water from rivers meets the salty water of the sea. Few trees can survive in such conditions, but mangroves have developed several remarkable adaptations. Some species filter salt through their roots before it enters the plant, while others store it in older leaves that eventually fall off. Their tangled roots also rise above the mud, allowing the trees to take in oxygen even when the soil is flooded. Beyond their biological interest, mangroves provide important services to people living nearby. The dense root systems slow down waves and reduce the damage caused by storms, and they serve as nurseries where young fish can grow safely before moving to the open sea. Moreover, mangrove soils store large amounts of carbon, in some cases up to four times more per hectare than tropical rainforests. Despite these benefits, mangrove forests have been shrinking for decades, mainly because coastal areas have been cleared for shrimp farms and tourist resorts. In recent years, however, several countries have started replanting projects, and satellite images suggest that the rate of loss has slowed considerably since 2000.",
+       "question": "According to the passage, some mangrove species deal with salt by ----.",
+       "options": [
+        "releasing it into the open sea through their roots",
+        "growing only where rivers carry fresh water",
+        "storing it in older leaves that are later shed",
+        "absorbing oxygen from flooded soil",
+        "turning it into carbon in the soil"
+       ],
+       "answer": 2,
+       "explanation": "Anahtar kelime 'salt' üçüncü cümlede: bazı türler tuzu sonunda dökülen yaşlı yapraklarda depolar. Kökler tuzu bitkiye girmeden süzer; tuzun denize bırakıldığı söylenmiyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Mangrove forests grow along tropical coastlines where fresh water from rivers meets the salty water of the sea. Few trees can survive in such conditions, but mangroves have developed several remarkable adaptations. Some species filter salt through their roots before it enters the plant, while others store it in older leaves that eventually fall off. Their tangled roots also rise above the mud, allowing the trees to take in oxygen even when the soil is flooded. Beyond their biological interest, mangroves provide important services to people living nearby. The dense root systems slow down waves and reduce the damage caused by storms, and they serve as nurseries where young fish can grow safely before moving to the open sea. Moreover, mangrove soils store large amounts of carbon, in some cases up to four times more per hectare than tropical rainforests. Despite these benefits, mangrove forests have been shrinking for decades, mainly because coastal areas have been cleared for shrimp farms and tourist resorts. In recent years, however, several countries have started replanting projects, and satellite images suggest that the rate of loss has slowed considerably since 2000.",
+       "question": "It is stated in the passage that the loss of mangrove forests ----.",
+       "options": [
+        "has been reversed completely by replanting projects",
+        "is greater than the loss of tropical rainforests",
+        "has been caused mainly by storms",
+        "stopped several decades ago",
+        "has been happening more slowly since 2000"
+       ],
+       "answer": 4,
+       "explanation": "Son cümledeki 'the rate of loss has slowed considerably since 2000' ifadesi kaybın 2000'den beri yavaşladığını söylüyor. Dikim projeleri başladı ama kaybın tamamen tersine döndüğü söylenmiyor; asıl neden de fırtına değil, karides çiftlikleri ve tatil köyleri."
+      }
+     ]
+    },
+    {
+     "id": "ys3u6z2",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Ayrıntı tuzakları",
+     "description": "Kelimeyi tekrar edip anlamı çarpıtan şıklar ve aşırı genelleme",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Aynı kelime, çarpık anlam",
+       "body": "En yaygın tuzak, metindeki kelimeleri **aynen tekrar eden** ama bilgiyi **yanlış kişiye, yere ya da zamana bağlayan** şıktır. Tanıdık kelimeyi görünce hemen işaretleme; şıktaki bilginin metindeki cümleyle **tam olarak** aynı şeyi söyleyip söylemediğini kontrol et: kim, ne, ne zaman, neden?",
+       "examples": [
+        "Text: Coffee was first grown in Ethiopia. Trap: Coffee was first grown in Yemen. — Metin: Kahve ilk Etiyopya'da yetiştirildi. Tuzak: Kahve ilk Yemen'de yetiştirildi.",
+        "Text: Admissions fell by 60 percent. Trap: Admissions rose by 60 percent. — Metin: Yatışlar yüzde 60 azaldı. Tuzak: Yatışlar yüzde 60 arttı."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Aşırı genelleme: all, always, never",
+       "body": "Metin *some, many, often, in many cases* gibi **sınırlı** ifadeler kullanırken şık *all, always, never, only, completely* diyorsa büyük ihtimalle tuzaktır. Doğru şık metindeki **ölçüyü korur**: metin *some* diyorsa şık da *some* ya da eş anlamlısını kullanır.",
+       "examples": [
+        "Text: Some cacti have no leaves. Trap: Cacti never have leaves. — Metin: Bazı kaktüslerin yaprağı yoktur. Tuzak: Kaktüslerin asla yaprağı olmaz.",
+        "Text: Reading often helps. Trap: Reading always guarantees success. — Metin: Okumak çoğu zaman yardımcı olur. Tuzak: Okumak her zaman başarıyı garanti eder."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Coffee was first grown in Ethiopia, but it became popular as a drink in Yemen in the fifteenth century. From there, it spread to Egypt and Turkey.",
+       "question": "According to the passage, coffee ----.",
+       "options": [
+        "was first grown in Yemen",
+        "spread from Turkey to Yemen",
+        "became a popular drink in Yemen"
+       ],
+       "answer": 2,
+       "explanation": "İlk cümle kahvenin Yemen'de içecek olarak popüler olduğunu söylüyor. Kahvenin ilk yetiştirildiği yer Etiyopya'dır; 'first grown in Yemen' metindeki kelimeleri tekrar edip yeri çarpıtıyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "The new vaccine reduced hospital admissions by 60 percent, although it did not prevent infection in most cases.",
+       "question": "It is stated in the passage that the new vaccine ----.",
+       "options": [
+        "lowered the number of people admitted to hospital",
+        "prevented infection in most cases",
+        "increased hospital admissions by 60 percent"
+       ],
+       "answer": 0,
+       "explanation": "'reduced hospital admissions' hastaneye yatan kişi sayısının azaldığını söylüyor. Metin aşının çoğu durumda enfeksiyonu önlemediğini söylüyor; 'prevented infection in most cases' aynı kelimelerle tersini iddia ediyor."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "The report states that wind power produced more electricity than coal for the first time. So, according to the report, ___ produced less electricity than wind power.",
+       "translation": "Rapor, rüzgâr enerjisinin ilk kez kömürden daha fazla elektrik ürettiğini belirtiyor. Yani rapora göre kömür, rüzgâr enerjisinden daha az elektrik üretti.",
+       "answer": "coal",
+       "choices": [
+        "solar power",
+        "coal",
+        "wind power"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Unlike its neighbours, the island of Pemora has no native snakes. Scientists believe that the island separated from the mainland before snakes arrived in the region. Lizards, on the other hand, are common there because they reached the island on floating plants.",
+       "question": "According to the passage, lizards live on Pemora because they ----.",
+       "options": [
+        "arrived before the island separated from the mainland",
+        "travelled there on floating plants",
+        "were brought there by scientists",
+        "replaced the native snakes"
+       ],
+       "answer": 1,
+       "explanation": "Son cümle kertenkelelerin adaya yüzen bitkiler üzerinde ulaştığını söylüyor. Adanın anakaradan ayrılmasıyla ilgili bilgi yılanlar için verilmiş; o şık bu bilgiyi kertenkelelere taşıyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Most desert plants have small leaves, which help them lose less water. Some cacti have no true leaves at all and store water in their thick stems.",
+       "question": "According to the passage, ----.",
+       "options": [
+        "all desert plants store water in their stems",
+        "some cacti store water in their stems",
+        "desert plants never have leaves"
+       ],
+       "answer": 1,
+       "explanation": "İkinci cümle bunu yalnızca 'some cacti' için söylüyor. 'all desert plants' ve 'never' bu sınırlı bilgiyi aşırı genelliyor; üstelik metin çoğu çöl bitkisinin küçük yaprakları olduğunu söylüyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "In many cases, children who read regularly at home perform better at school. However, reading is only one of several factors that affect school success.",
+       "question": "It is stated in the passage that regular reading at home ----.",
+       "options": [
+        "always guarantees success at school",
+        "is the only factor in school success",
+        "is often linked to better school performance"
+       ],
+       "answer": 2,
+       "explanation": "'In many cases' ifadesi bağlantının sık görüldüğünü ama kesin olmadığını gösterir. İkinci cümle okumanın birçok etkenden yalnızca biri olduğunu söylediği için 'the only factor' metinle çelişir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The article says that many patients felt better after the treatment. Therefore, a correct summary is that ___ patients felt better.",
+       "translation": "Makale tedaviden sonra pek çok hastanın kendini daha iyi hissettiğini söylüyor. Bu yüzden doğru bir özet, pek çok hastanın kendini daha iyi hissettiğidir.",
+       "answer": "a lot of",
+       "choices": [
+        "a lot of",
+        "all",
+        "no"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Glaciers in the Alps have lost about half of their volume since 1900. The melting has been fastest in recent decades, mostly at lower altitudes. Some small glaciers have already disappeared completely.",
+       "question": "According to the passage, which of the following is true about Alpine glaciers?",
+       "options": [
+        "All of them will disappear within a few decades.",
+        "They have lost all of their volume at high altitudes.",
+        "They melted fastest in the early 1900s.",
+        "Some of the smaller ones no longer exist."
+       ],
+       "answer": 3,
+       "explanation": "Son cümle 'Some small glaciers have already disappeared completely' diyor. 'All of them will disappear' metnin söylemediği bir genelleme; metin yalnızca bazı küçük buzulların yok olduğunu belirtiyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Paper money is often thought of as a modern invention, yet it first appeared in China more than a thousand years ago. During the Tang dynasty, merchants who travelled long distances began leaving their heavy iron coins with trusted traders and receiving paper receipts in return. These receipts could later be exchanged for coins in another city, which made trade much easier. In the early eleventh century, the Song government took control of this system and began printing official notes. To prevent forgery, the notes were printed with complex designs in several colours, and copying them was punished severely. At first, the system worked well, and the notes were widely accepted. Over time, however, the government printed more and more notes to pay for wars, and their value fell. By the end of the dynasty, many people had lost their trust in paper money and returned to using silver and coins. European travellers who visited China in later centuries described paper money with great surprise, since nothing similar existed in Europe at the time. It was only in the seventeenth century that European banks began to issue notes of their own.",
+       "question": "According to the passage, merchants in the Tang period began using paper receipts in order to ----.",
+       "options": [
+        "avoid carrying heavy coins over long distances",
+        "pay for the government's wars",
+        "print notes with complex designs",
+        "exchange silver for coins in Europe",
+        "punish traders who copied notes"
+       ],
+       "answer": 0,
+       "explanation": "İkinci ve üçüncü cümleler tüccarların ağır demir paraları güvendikleri kişilere bırakıp makbuz aldığını ve bunun ticareti kolaylaştırdığını söylüyor. Savaşları finanse etmek için banknot basan tüccarlar değil, daha sonra Song hükümetidir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Paper money is often thought of as a modern invention, yet it first appeared in China more than a thousand years ago. During the Tang dynasty, merchants who travelled long distances began leaving their heavy iron coins with trusted traders and receiving paper receipts in return. These receipts could later be exchanged for coins in another city, which made trade much easier. In the early eleventh century, the Song government took control of this system and began printing official notes. To prevent forgery, the notes were printed with complex designs in several colours, and copying them was punished severely. At first, the system worked well, and the notes were widely accepted. Over time, however, the government printed more and more notes to pay for wars, and their value fell. By the end of the dynasty, many people had lost their trust in paper money and returned to using silver and coins. European travellers who visited China in later centuries described paper money with great surprise, since nothing similar existed in Europe at the time. It was only in the seventeenth century that European banks began to issue notes of their own.",
+       "question": "It is stated in the passage that by the end of the Song dynasty ----.",
+       "options": [
+        "paper money had completely disappeared from China",
+        "no one in China used coins any longer",
+        "all notes were printed in a single colour",
+        "many people had stopped trusting paper money",
+        "the government had stopped printing notes"
+       ],
+       "answer": 3,
+       "explanation": "Metin hanedanlığın sonunda pek çok kişinin kâğıt paraya güvenini yitirdiğini söylüyor. 'completely disappeared' aşırı genellemedir; metin kâğıt paranın tamamen ortadan kalktığını söylemiyor."
+      }
+     ]
+    },
+    {
+     "id": "ys3u6z3",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Çıkarım soruları",
+     "description": "Metnin açıkça söylemediği ama kesin olarak anlaşılan bilgi",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "It can be inferred: zorunlu sonuç",
+       "body": "**It can be inferred / It is implied / It can be concluded** ile başlayan sorularda doğru şık metinde **kelimesi kelimesine yazmaz**, ama metindeki bilgilerden **zorunlu olarak** çıkar. Kendine şunu sor: Metin doğruysa bu şık da kesin doğru mu? *Muhtemelen* doğru ya da genel kültüre göre doğru olan şık yanlıştır.",
+       "examples": [
+        "The flight landed at 11 p.m. and she waited two hours. → She left after 1 a.m. — Uçak 23.00'te indi ve iki saat bekledi. → Saat 1'den sonra çıktı.",
+        "The crowd was twice as large as expected. → Fewer people had been expected. — Kalabalık beklenenin iki katıydı. → Daha az kişi bekleniyordu."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Zaman ve karşıtlık ipuçları",
+       "body": "Çıkarımların çoğu küçük sinyal kelimelerden gelir. **used to, until recently, no longer** geçmişteki durumun **artık geçerli olmadığını** gösterir. **unlike, whereas, however** iki şey arasında **karşıtlık** kurar: *Unlike his brother, Leo had no interest in art* cümlesi kardeşin sanata ilgili olduğunu ima eder.",
+       "examples": [
+        "Until the 1950s, homes were heated with wood. → Wood is no longer the main fuel. — 1950'lere kadar evler odunla ısıtılırdı. → Odun artık ana yakıt değil.",
+        "Unlike his sister, Omar rarely travels. → His sister travels often. — Kız kardeşinin aksine Omar nadiren seyahat eder. → Kız kardeşi sık seyahat eder."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Mira's flight landed at 11 p.m., but her luggage did not arrive. She had to wait two hours at the airport to fill in forms.",
+       "question": "It can be inferred from the passage that Mira left the airport ----.",
+       "options": [
+        "at 1 a.m. or later",
+        "before midnight",
+        "with all of her luggage"
+       ],
+       "answer": 0,
+       "explanation": "Uçak 23.00'te indi ve Mira iki saat form doldurdu; demek ki havalimanından en erken saat 1'de çıkabildi. Bavulu gelmediği için 'with all of her luggage' metinle çelişiyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "The museum's dinosaur exhibition attracted 40,000 visitors in its first week, twice as many as the organisers had expected.",
+       "question": "It is implied in the passage that the organisers ----.",
+       "options": [
+        "were disappointed with the number of visitors",
+        "had planned to close the exhibition early",
+        "had expected about 20,000 visitors"
+       ],
+       "answer": 2,
+       "explanation": "40.000 ziyaretçi beklenenin iki katı ise organizatörler yaklaşık 20.000 kişi bekliyordu. Beklentinin çok üstüne çıkıldığı için hayal kırıklığı çıkarımı metne ters düşüyor."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Before the bridge opened, the trip between the two towns took three hours by ferry. Now it takes forty minutes by car. We can infer that the bridge made the trip ___.",
+       "translation": "Köprü açılmadan önce iki kasaba arasındaki yolculuk feribotla üç saat sürüyordu. Şimdi arabayla kırk dakika sürüyor. Köprünün yolculuğu kısalttığı sonucunu çıkarabiliriz.",
+       "answer": "shorter",
+       "choices": [
+        "longer",
+        "more expensive",
+        "shorter"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "When the factory closed in 2008, nearly half of the town's workers lost their jobs. Within five years, the population had fallen by a third, and two of the town's three schools had shut down.",
+       "question": "It can be inferred from the passage that ----.",
+       "options": [
+        "the factory reopened five years later",
+        "the schools closed before the factory did",
+        "the town's population doubled after 2008",
+        "many people moved away from the town after the factory closed"
+       ],
+       "answer": 3,
+       "explanation": "Fabrika kapandıktan sonraki beş yılda nüfus üçte bir azaldı; bu, pek çok kişinin kasabadan ayrıldığını gösterir. Okulların fabrikadan sonra, beş yıl içinde kapandığı anlatıldığı için 'before the factory did' sıralamayı ters çeviriyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Until the 1950s, most homes in the region were heated with wood. Today, natural gas is the main source of heat.",
+       "question": "It can be inferred from the passage that wood ----.",
+       "options": [
+        "was never used for heating in the region",
+        "is no longer the main source of heat in the region",
+        "is more popular now than in the 1950s"
+       ],
+       "answer": 1,
+       "explanation": "'Until the 1950s' ve 'Today' karşıtlığı, odunun eskiden ana ısınma kaynağı olduğunu ama artık olmadığını gösterir. Metin odunun 1950'lere kadar yaygın olduğunu söylediği için 'never used' yanlıştır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Unlike his older brother, who became a famous painter, Leo showed little interest in art and chose to study engineering.",
+       "question": "It is implied in the passage that Leo's brother ----.",
+       "options": [
+        "had a strong interest in art",
+        "studied engineering with Leo",
+        "stopped painting at an early age"
+       ],
+       "answer": 0,
+       "explanation": "'Unlike' karşıtlık kurar: Leo sanata pek ilgi göstermediyse ünlü ressam olan ağabeyi sanata güçlü ilgi duyuyordu. Mühendislik okuyan ağabey değil Leo'dur."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "Doctors used to recommend complete bed rest for back pain. They no longer give this advice. This suggests that doctors' views on bed rest have ___.",
+       "translation": "Doktorlar eskiden bel ağrısı için tam yatak istirahati önerirdi. Artık bu tavsiyeyi vermiyorlar. Bu, doktorların yatak istirahati konusundaki görüşlerinin değiştiğini gösteriyor.",
+       "answer": "changed",
+       "choices": [
+        "stayed the same",
+        "changed",
+        "become stricter"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Until recently, scientists assumed that octopuses were solitary animals. However, divers off the coast of Australia have now observed dozens of octopuses living close together and even interacting with one another.",
+       "question": "It can be inferred from the passage that ----.",
+       "options": [
+        "the earlier view about octopuses may not be fully correct",
+        "octopuses always live in large groups",
+        "divers have been studying octopuses for centuries",
+        "the octopuses seen in Australia belong to a new species"
+       ],
+       "answer": 0,
+       "explanation": "'Until recently' ve 'However' eski varsayımın yeni gözlemlerle sarsıldığını gösterir. Tek bir bölgedeki gözlemden ahtapotların her zaman grup halinde yaşadığı sonucu çıkmaz; 'always' aşırı genellemedir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Most people believe that others pay close attention to their appearance and behaviour. When we spill coffee on our shirt or say something awkward in a meeting, we often feel as if everyone has noticed. Psychologists call this tendency the 'spotlight effect'. In a typical experiment, participants are asked to wear an unusual T-shirt into a room full of strangers and then to estimate how many people noticed it. Participants usually guess that about half of the people in the room saw the shirt, whereas in reality only around a quarter did. Researchers explain the gap by pointing out that we experience the world from our own point of view. Because our own mistakes are extremely visible to us, we find it hard to imagine that others are busy thinking about themselves. Interestingly, the effect seems to weaken with age, and older adults tend to estimate others' attention more accurately than teenagers do. Some therapists now use these findings to help clients with social anxiety. By showing them how little attention strangers actually pay, they hope to reduce the fear of being judged in public.",
+       "question": "It can be inferred from the passage that participants in the T-shirt experiment ----.",
+       "options": [
+        "were all teenagers with social anxiety",
+        "chose the unusual T-shirts themselves",
+        "noticed other people's clothes more than their own",
+        "overestimated how many people had noticed their shirt",
+        "were later treated by therapists"
+       ],
+       "answer": 3,
+       "explanation": "Katılımcılar odadakilerin yaklaşık yarısının tişörtü fark ettiğini tahmin etti, gerçekte ise yalnızca dörtte biri fark etti; yani fark edilme oranını abarttılar. Katılımcıların sosyal kaygılı gençler olduğuna dair bir bilgi yok; terapistler bulguları sonradan başka danışanlar için kullanıyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Most people believe that others pay close attention to their appearance and behaviour. When we spill coffee on our shirt or say something awkward in a meeting, we often feel as if everyone has noticed. Psychologists call this tendency the 'spotlight effect'. In a typical experiment, participants are asked to wear an unusual T-shirt into a room full of strangers and then to estimate how many people noticed it. Participants usually guess that about half of the people in the room saw the shirt, whereas in reality only around a quarter did. Researchers explain the gap by pointing out that we experience the world from our own point of view. Because our own mistakes are extremely visible to us, we find it hard to imagine that others are busy thinking about themselves. Interestingly, the effect seems to weaken with age, and older adults tend to estimate others' attention more accurately than teenagers do. Some therapists now use these findings to help clients with social anxiety. By showing them how little attention strangers actually pay, they hope to reduce the fear of being judged in public.",
+       "question": "It is implied in the passage that, compared with teenagers, older adults ----.",
+       "options": [
+        "pay more attention to strangers' clothes",
+        "are less likely to believe that everyone is watching them",
+        "suffer more often from social anxiety",
+        "make fewer mistakes in public",
+        "have never taken part in such experiments"
+       ],
+       "answer": 1,
+       "explanation": "'the effect seems to weaken with age' ve 'than teenagers do' karşılaştırması, yaşlıların herkesin kendilerini izlediğine daha az inandığını ima ediyor. Yaşlıların daha az hata yaptığı söylenmiyor; metin yalnızca başkalarının dikkatini daha doğru tahmin ettiklerini belirtiyor."
+      }
+     ]
+    },
+    {
+     "id": "ys3u6z4",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Ana fikir ve başlık",
+     "description": "İlk ve son cümleye bak, çok dar ve çok geniş şıkları ele",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Ana fikir: ilk ve son cümle",
+       "body": "**What is the passage mainly about?** ya da **The main idea of the passage is that** soruları genellikle bir parçanın **son sorusudur**. Konu çoğunlukla **ilk cümlede** verilir, **son cümlede** sonuca bağlanır. Ana fikir bütün cümleleri kapsayan fikirdir; ortadaki örnekler ve sayılar ana fikri **desteklemek** içindir.",
+       "examples": [
+        "In fact, bats are extremely useful to humans. — Aslında yarasalar insanlar için son derece faydalıdır. (ana fikir cümlesi)",
+        "A single bat can eat thousands of insects. — Tek bir yarasa binlerce böcek yiyebilir. (destekleyici ayrıntı)"
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Başlık: ne çok dar ne çok geniş",
+       "body": "**Which of the following is the best title?** sorusunda iki tuzak vardır. **Çok dar** şık metindeki yalnızca bir örneği ya da bir cümleyi kapsar. **Çok geniş** şık metnin konusunu içine alır ama çok daha fazlasını da anlatır (*The History of Transport* gibi). Doğru başlık metnin **tamamını** ve **yalnızca** metni kapsar.",
+       "examples": [
+        "Too broad: Deserts of the Middle East — Çok geniş: Orta Doğu'nun çölleri",
+        "Too narrow: The Colour of Petra's Rocks — Çok dar: Petra'nın kayalarının rengi"
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Sleep plays a key role in memory. During deep sleep, the brain replays information learned during the day and stores it more firmly. Students who sleep well after studying remember more the next day.",
+       "question": "What is the passage mainly about?",
+       "options": [
+        "How students should prepare for exams",
+        "The different stages of sleep",
+        "The role of sleep in strengthening memory"
+       ],
+       "answer": 2,
+       "explanation": "İlk cümle konuyu veriyor: uykunun bellekteki rolü; diğer cümleler bunu açıklıyor. Öğrenciler yalnızca bir örnek olarak geçiyor; sınava hazırlık yöntemleri anlatılmıyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "City parks offer more than green space. They lower summer temperatures, absorb rainwater and give residents a place to exercise and meet. For these reasons, urban planners increasingly see parks as essential infrastructure.",
+       "question": "The main idea of the passage is that ----.",
+       "options": [
+        "city parks are expensive to maintain",
+        "parks provide cities with several important benefits",
+        "exercise is important for city residents"
+       ],
+       "answer": 1,
+       "explanation": "İlk cümle parkların yeşil alandan fazlası olduğunu söylüyor, son cümle de bu yüzden temel altyapı sayıldıklarını belirtiyor. Egzersiz parkların faydalarından yalnızca biri; o şık çok dar."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "In many paragraphs, the main idea is stated in the ___ sentence and repeated or concluded in the last one.",
+       "translation": "Pek çok paragrafta ana fikir ilk cümlede verilir ve son cümlede tekrarlanır ya da sonuca bağlanır.",
+       "answer": "first",
+       "choices": [
+        "second",
+        "first",
+        "longest"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Many people think of bats as dangerous pests. In fact, bats are extremely useful to humans. A single bat can eat thousands of insects in one night, protecting crops from damage, and some species pollinate plants such as bananas and agave. Without bats, farmers would need far more pesticides.",
+       "question": "What is the main idea of the passage?",
+       "options": [
+        "Bats are more useful to humans than many people think.",
+        "Bats eat thousands of insects every night.",
+        "Some bats pollinate bananas and agave.",
+        "Farmers should stop using pesticides."
+       ],
+       "answer": 0,
+       "explanation": "İkinci cümledeki 'In fact, bats are extremely useful to humans' ifadesi ana fikirdir ve ilk cümledeki yaygın görüşle karşıtlık kurar. Böcek yeme ve tozlaşma bu fikri destekleyen örneklerdir; tek başlarına çok dardır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "The ancient city of Petra was carved into rose-coloured rock in what is now Jordan. Its builders created a clever system of dams and channels to collect the little rain that fell, which allowed the city to support thousands of people in the desert.",
+       "question": "Which of the following is the best title for the passage?",
+       "options": [
+        "How Petra Supported Life in the Desert",
+        "Deserts of the Middle East",
+        "The Colour of Petra's Rocks"
+       ],
+       "answer": 0,
+       "explanation": "Metin Petra'nın çölde binlerce kişiyi nasıl barındırabildiğini anlatıyor. 'Deserts of the Middle East' çok geniş, kayaların rengi ise yalnızca ilk cümledeki bir ayrıntı olduğu için çok dar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Electric scooters have become common in many cities. Supporters say they reduce traffic and pollution, while critics point to accidents and scooters left blocking pavements. Some cities have responded by setting speed limits and parking zones.",
+       "question": "Which of the following is the best title for the passage?",
+       "options": [
+        "The History of Transport",
+        "Speed Limits for Scooters",
+        "Electric Scooters: Benefits, Problems and Rules"
+       ],
+       "answer": 2,
+       "explanation": "Metin scooterların faydalarını, sorunlarını ve şehirlerin getirdiği kuralları anlatıyor; doğru başlık üçünü de kapsıyor. Hız sınırları yalnızca son cümledeki bir ayrıntı olduğu için çok dar bir başlıktır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "A title that covers only one example from the passage is too ___ to be the correct answer.",
+       "translation": "Metindeki yalnızca bir örneği kapsayan başlık, doğru cevap olamayacak kadar dardır.",
+       "answer": "narrow",
+       "choices": [
+        "broad",
+        "long",
+        "narrow"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Researchers have found that the way a supermarket is arranged strongly influences what shoppers buy. Products placed at eye level sell far better than those on the bottom shelves, and items near the checkout are often bought on impulse. Even background music matters: slow music tends to make shoppers walk more slowly and spend more.",
+       "question": "Which of the following is the best title for the passage?",
+       "options": [
+        "The Power of Music",
+        "How Store Layout Shapes Shopping Choices",
+        "Why People Buy Things on Impulse",
+        "The Economics of Retail Around the World"
+       ],
+       "answer": 1,
+       "explanation": "İlk cümle konuyu veriyor: market düzeninin alışverişi nasıl etkilediği; raf yeri, kasa önü ve müzik bunun örnekleri. Müzik yalnızca son cümledeki bir örnek, bu yüzden 'The Power of Music' çok dar."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Lithium-ion batteries power almost every modern device, from mobile phones to electric cars. As the number of electric vehicles grows, so does a pressing question: what happens to these batteries when they wear out? At present, only a small share of used batteries is recycled, and many end up in storage or landfills. This is a concern because the batteries contain valuable metals such as lithium, cobalt and nickel, which are expensive and environmentally costly to mine. Traditional recycling methods involve melting the batteries at very high temperatures, a process that uses a great deal of energy and recovers only some of the metals. Newer techniques use chemical solutions to dissolve the materials at lower temperatures, allowing a larger proportion of the metals to be recovered. Some companies are also experimenting with 'second-life' uses, in which car batteries that can no longer power a vehicle store energy from solar panels in homes. Experts agree, however, that better recycling will not happen on its own. It will require clear regulations, investment in new plants and batteries designed from the start to be taken apart easily.",
+       "question": "The main point of the passage is that ----.",
+       "options": [
+        "melting batteries at high temperatures uses a lot of energy",
+        "electric cars are more popular than mobile phones",
+        "solar panels can store energy in homes",
+        "mining cobalt is harmful to the environment",
+        "used lithium-ion batteries are a growing problem that requires better recycling"
+       ],
+       "answer": 4,
+       "explanation": "İkinci cümle soruyu ortaya koyuyor (eskiyen bataryalara ne olacak), son cümleler de çözüm için neler gerektiğini söylüyor. Yüksek sıcaklıkta eritmenin çok enerji harcaması yalnızca bir ayrıntı; ana fikir olamayacak kadar dar."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Lithium-ion batteries power almost every modern device, from mobile phones to electric cars. As the number of electric vehicles grows, so does a pressing question: what happens to these batteries when they wear out? At present, only a small share of used batteries is recycled, and many end up in storage or landfills. This is a concern because the batteries contain valuable metals such as lithium, cobalt and nickel, which are expensive and environmentally costly to mine. Traditional recycling methods involve melting the batteries at very high temperatures, a process that uses a great deal of energy and recovers only some of the metals. Newer techniques use chemical solutions to dissolve the materials at lower temperatures, allowing a larger proportion of the metals to be recovered. Some companies are also experimenting with 'second-life' uses, in which car batteries that can no longer power a vehicle store energy from solar panels in homes. Experts agree, however, that better recycling will not happen on its own. It will require clear regulations, investment in new plants and batteries designed from the start to be taken apart easily.",
+       "question": "Which of the following is the best title for the passage?",
+       "options": [
+        "The Rise of Electric Cars",
+        "Solar Energy in Modern Homes",
+        "Giving Used Batteries a Future",
+        "The History of Mining",
+        "Chemical Solutions in Industry"
+       ],
+       "answer": 2,
+       "explanation": "Metnin tamamı kullanılmış bataryaların geri dönüşümü ve ikinci kullanımı üzerine. 'The Rise of Electric Cars' metnin yalnızca girişte değindiği bir bağlamı anlatıyor; 'Solar Energy in Modern Homes' ise tek bir örneğe dayandığı için çok dar."
+      }
+     ]
+    },
+    {
+     "id": "ys3u6z5",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Yazarın amacı ve tutumu",
+     "description": "Yazar neden yazıyor, konuya nasıl bakıyor?",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Amaç: in order to ----",
+       "body": "**The author's main purpose is to** ve **The author mentions X in order to** soruları yazarın **neden** yazdığını sorar. Sık görülen cevaplar: **to explain** (açıklamak), **to criticise** (eleştirmek), **to compare** (karşılaştırmak), **to give an example / provide evidence** (örnek ya da kanıt sunmak), **to warn** (uyarmak). Bir örnek ya da sayı geçiyorsa genellikle **hemen önceki iddiayı desteklemek** için oradadır.",
+       "examples": [
+        "The author mentions the lever task to give evidence. — Yazar kol görevinden kanıt sunmak için söz ediyor.",
+        "The passage compares bees and wasps. — Metin arıları ve eşekarılarını karşılaştırıyor."
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Tutum sıfatları",
+       "body": "**The author's attitude towards X is ----** sorusunda yazarın değerlendirme kelimelerine bak. *However, no evidence, may be premature* → **sceptical / cautious** (şüpheci, temkinli). *A welcome step, deserves, promising* → **supportive / optimistic** (destekleyici, iyimser). Görüş bildirmeden iki tarafı aktarıyorsa → **neutral / objective** (tarafsız, nesnel). *Critical* ve **hostile** (düşmanca) arasındaki farka dikkat et.",
+       "examples": [
+        "The plan deserves to be copied by other towns. — Plan diğer kasabalarca örnek alınmayı hak ediyor. (supportive)",
+        "There is no independent evidence for this claim. — Bu iddia için bağımsız bir kanıt yok. (sceptical)"
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Many people believe that goldfish have a memory of only three seconds. In fact, experiments show that goldfish can remember simple tasks for several months. For example, they can learn to push a lever to get food.",
+       "question": "The author mentions that goldfish can learn to push a lever in order to ----.",
+       "options": [
+        "explain how goldfish are fed in aquariums",
+        "give evidence that goldfish have good memories",
+        "compare goldfish with other fish"
+       ],
+       "answer": 1,
+       "explanation": "'For example' ifadesi kol örneğinin hemen önceki iddiayı, yani japon balıklarının aylarca hatırlayabildiğini desteklediğini gösteriyor. Metin balıkların akvaryumda nasıl beslendiğini anlatmıyor; yem yalnızca deneyin bir parçası."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "The new shopping centre was supposed to bring jobs to the area. Instead, it has caused traffic jams, forced small shops to close and offered mostly low-paid, part-time positions.",
+       "question": "The author's main purpose in the passage is to ----.",
+       "options": [
+        "criticise the effects of the new shopping centre",
+        "describe the design of the shopping centre",
+        "encourage people to shop at the centre"
+       ],
+       "answer": 0,
+       "explanation": "'was supposed to' ve 'Instead' beklentinin gerçekleşmediğini gösteriyor; ardından trafik, kapanan dükkânlar ve düşük ücretli işler sıralanıyor. Binanın tasarımından hiç söz edilmediği için 'describe the design' yanlıştır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "In a passage that shows the similarities and differences between two cities, the author's purpose is to ___ them.",
+       "translation": "İki şehrin benzerliklerini ve farklarını gösteren bir metinde yazarın amacı onları karşılaştırmaktır.",
+       "answer": "compare",
+       "choices": [
+        "compare",
+        "criticise",
+        "advertise"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Both bees and wasps can sting, but they differ in important ways. Bees feed mainly on nectar and pollen and usually die after stinging. Wasps, by contrast, hunt other insects and can sting many times.",
+       "question": "The author's purpose in the passage is to ----.",
+       "options": [
+        "warn readers about the danger of wasps",
+        "explain how bees produce honey",
+        "show the differences between bees and wasps",
+        "argue that bees are more useful than wasps"
+       ],
+       "answer": 2,
+       "explanation": "İlk cümledeki 'they differ in important ways' ve 'by contrast' metnin bir karşılaştırma olduğunu gösteriyor. Eşekarılarının çok kez sokabildiği yalnızca bir fark olarak veriliyor; okuru uyarmak amaçlanmıyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "The company claims that its new diet pill helps people lose ten kilograms in a month. However, it has published no independent studies, and the only evidence comes from a few customer reviews on its own website.",
+       "question": "The author's attitude towards the company's claim is ----.",
+       "options": [
+        "supportive",
+        "neutral",
+        "sceptical"
+       ],
+       "answer": 2,
+       "explanation": "'However' ile yazar bağımsız çalışma olmadığını ve tek kanıtın şirketin kendi sitesindeki birkaç yorum olduğunu vurguluyor; bu şüpheci bir tutumdur. Yazar kanıtın zayıflığını öne çıkardığı için tarafsız sayılamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "The city's new recycling programme is a welcome step. In just one year, household waste sent to landfill has fallen by 30 percent, and the scheme deserves to be copied by other towns.",
+       "question": "The author's attitude towards the recycling programme can be described as ----.",
+       "options": [
+        "critical",
+        "supportive",
+        "indifferent"
+       ],
+       "answer": 1,
+       "explanation": "'a welcome step' ve 'deserves to be copied' ifadeleri yazarın programı desteklediğini gösteriyor. Metinde hiçbir olumsuz değerlendirme olmadığı için 'critical' yanlıştır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "If an author simply reports facts and both sides of a debate without giving an opinion, the tone is ___.",
+       "translation": "Yazar görüş bildirmeden yalnızca olguları ve tartışmanın iki tarafını aktarıyorsa üslup tarafsızdır.",
+       "answer": "neutral",
+       "choices": [
+        "sceptical",
+        "neutral",
+        "enthusiastic"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Some researchers argue that working from home increases productivity, while others report that it weakens teamwork. Surveys show mixed results, often depending on the type of job and the size of the company.",
+       "question": "The author's attitude in the passage is best described as ----.",
+       "options": [
+        "strongly in favour of working from home",
+        "worried about teamwork",
+        "dismissive of surveys",
+        "objective"
+       ],
+       "answer": 3,
+       "explanation": "Yazar iki görüşü de aktarıyor ve anket sonuçlarının karışık olduğunu söylüyor; kendi görüşünü belirtmiyor. Takım çalışmasının zayıfladığı yazarın değil, bazı araştırmacıların görüşü olarak veriliyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "In recent years, several towns and regions have experimented with a universal basic income, a regular cash payment given to every adult regardless of whether they work. Supporters claim that such payments reduce poverty, improve mental health and give people the freedom to retrain for better jobs. Early reports from the pilot schemes have been widely celebrated in the media, and some politicians now call for national programmes. Yet a closer look at the evidence suggests that such enthusiasm may be premature. Most pilots have lasted only two or three years and involved a few thousand people, so it is unclear whether their results would hold for an entire country. Participants also knew that the payments would end, which may have changed how they behaved. Moreover, the schemes were usually funded by charities or temporary grants, and none of them tested how the money would be raised through taxes in the long term. None of this means that the idea should be abandoned. It does mean, however, that governments should wait for larger and longer studies before making decisions that would affect millions of people and cost billions.",
+       "question": "The author mentions that participants knew the payments would end in order to ----.",
+       "options": [
+        "show that the pilots were funded by charities",
+        "suggest a reason why the pilot results may not be reliable",
+        "explain why a basic income reduces poverty",
+        "compare different national programmes",
+        "praise the politicians who support the idea"
+       ],
+       "answer": 1,
+       "explanation": "Bu bilgi, coşkunun erken olabileceğini söyleyen cümleden sonra sıralanan çekincelerden biridir; katılımcıların davranışının değişmiş olabileceğini, yani sonuçların güvenilir olmayabileceğini gösterir. Hayır kurumlarından gelen fon ayrı bir çekince olarak sonraki cümlede veriliyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "In recent years, several towns and regions have experimented with a universal basic income, a regular cash payment given to every adult regardless of whether they work. Supporters claim that such payments reduce poverty, improve mental health and give people the freedom to retrain for better jobs. Early reports from the pilot schemes have been widely celebrated in the media, and some politicians now call for national programmes. Yet a closer look at the evidence suggests that such enthusiasm may be premature. Most pilots have lasted only two or three years and involved a few thousand people, so it is unclear whether their results would hold for an entire country. Participants also knew that the payments would end, which may have changed how they behaved. Moreover, the schemes were usually funded by charities or temporary grants, and none of them tested how the money would be raised through taxes in the long term. None of this means that the idea should be abandoned. It does mean, however, that governments should wait for larger and longer studies before making decisions that would affect millions of people and cost billions.",
+       "question": "The author's attitude towards the results of the pilot schemes can best be described as ----.",
+       "options": [
+        "cautious",
+        "enthusiastic",
+        "indifferent",
+        "hostile",
+        "humorous"
+       ],
+       "answer": 0,
+       "explanation": "'such enthusiasm may be premature' ve 'governments should wait for larger and longer studies' ifadeleri temkinli bir tutumu gösteriyor. Yazar 'None of this means that the idea should be abandoned' dediği için tutumu düşmanca değildir."
+      }
+     ]
+    },
+    {
+     "id": "ys3u6z6",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Gönderim ve bağlamda kelime",
+     "description": "it, this, they neyi gösteriyor; bilinmeyen kelimeyi bağlamdan tahmin et",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Gönderim: it, this, they, them",
+       "body": "**The word 'it' refers to ----** sorusunda zamirin karşılığı neredeyse her zaman **önceki cümlede ya da aynı cümlenin başındadır**. Üç adım: (1) Zamirden geriye doğru isimleri topla. (2) **Tekil/çoğul uyumuna** bak: *it/this* tekil, *they/them/these* çoğul. (3) Adayı zamirin yerine koy ve cümle **anlamlı** mı kontrol et. *this* bazen tek bir isme değil **önceki cümlenin tamamına** gönderme yapar.",
+       "examples": [
+        "They found that it reflected most of the heat. (it = the paint) — Onun ısının çoğunu yansıttığını buldular. (o = boya)",
+        "Farmers switched to lavender. This doubled their income. — Çiftçiler lavantaya geçti. Bu, gelirlerini ikiye katladı. (bu = lavantaya geçmek)"
+       ]
+      },
+      {
+       "id": "r2",
+       "title": "Bağlamda kelime anlamı",
+       "body": "**closest in meaning to** sorularında kelimeyi bilmesen de **bağlam ipuçları** yardımcı olur: **tanım** (*which means, that is*), **karşıtlık** (*unlike, but, whereas*), **sonuç** (*so, as a result*) ve **örnek** (*such as*). Tahmin ettiğin şıkkı kelimenin yerine koy; cümlenin anlamı bozulmuyorsa cevap odur.",
+       "examples": [
+        "Unlike his talkative sister, Omar is reticent. (reticent = quiet, reserved) — Konuşkan kız kardeşinin aksine Omar ağzı sıkı biridir.",
+        "The medicine alleviated the pain, so she could sleep. (alleviated = reduced) — İlaç ağrıyı hafifletti, böylece uyuyabildi."
+       ]
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "The researchers tested a new paint on several buildings. They found that it reflected most of the sun's heat.",
+       "question": "The word 'it' in the passage refers to ----.",
+       "options": [
+        "a new paint",
+        "the sun",
+        "several buildings"
+       ],
+       "answer": 0,
+       "explanation": "'it' tekil bir isme gönderme yapar ve yerine 'the new paint' konunca cümle anlamlı olur: boya güneşin ısısını yansıttı. 'several buildings' çoğul olduğu için 'it' ile uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Many farmers in the valley have started growing lavender instead of wheat. They say this has doubled their income.",
+       "question": "The word 'this' in the passage refers to ----.",
+       "options": [
+        "the valley",
+        "growing lavender instead of wheat",
+        "the price of wheat"
+       ],
+       "answer": 1,
+       "explanation": "'this' burada önceki cümlenin tamamına, yani buğday yerine lavanta yetiştirmeye gönderme yapıyor; gelir bu değişiklikle arttı. Buğday fiyatından metinde hiç söz edilmiyor."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "The children planted trees along the river. ___ hope the trees will stop the soil from washing away.",
+       "translation": "Çocuklar nehir boyunca ağaç diktiler. Ağaçların toprağın akıp gitmesini önleyeceğini umuyorlar.",
+       "answer": "They",
+       "choices": [
+        "It",
+        "She",
+        "They"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "Elephants communicate using low sounds that humans cannot hear. These sounds can travel several kilometres through the ground, and other elephants detect them with their feet.",
+       "question": "The word 'them' in the passage refers to ----.",
+       "options": [
+        "other elephants",
+        "their feet",
+        "the low sounds",
+        "humans"
+       ],
+       "answer": 2,
+       "explanation": "Filler ayaklarıyla neyi algılıyor? Yerin içinden kilometrelerce yol alan alçak sesleri. 'other elephants' algılayan öznedir, algılanan şey olamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "The drought was so severe that the river, which is usually wide and deep, dwindled to a narrow stream.",
+       "question": "The word 'dwindled' in the passage is closest in meaning to ----.",
+       "options": [
+        "flowed faster",
+        "became dirtier",
+        "became smaller"
+       ],
+       "answer": 2,
+       "explanation": "'usually wide and deep' ile 'a narrow stream' karşıtlığı ve şiddetli kuraklık, nehrin küçüldüğünü gösteriyor. Metinde suyun hızına dair bir ipucu olmadığı için 'flowed faster' bağlama uymuyor."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "Unlike his talkative sister, Omar is quite reticent; he rarely shares his feelings, even with close friends.",
+       "question": "The word 'reticent' in the passage is closest in meaning to ----.",
+       "options": [
+        "reserved",
+        "cheerful",
+        "careless"
+       ],
+       "answer": 0,
+       "explanation": "'Unlike his talkative sister' karşıtlığı ve duygularını nadiren paylaştığı bilgisi, Omar'ın içine kapanık ve ağzı sıkı olduğunu gösteriyor. 'cheerful' neşeli demektir; metinde Omar'ın ruh haline dair bir ipucu yok."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The scientist's claim was later refuted: new experiments proved that it was ___.",
+       "translation": "Bilim insanının iddiası daha sonra çürütüldü: yeni deneyler onun yanlış olduğunu kanıtladı.",
+       "answer": "wrong",
+       "choices": [
+        "wrong",
+        "correct",
+        "famous"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "The medicine alleviated the patient's pain within an hour, so she was finally able to sleep.",
+       "question": "The word 'alleviated' in the passage is closest in meaning to ----.",
+       "options": [
+        "increased",
+        "reduced",
+        "caused",
+        "described"
+       ],
+       "answer": 1,
+       "explanation": "'so she was finally able to sleep' sonuç ipucudur: hasta ancak ağrısı azalınca uyuyabilir. 'increased' bu sonuçla çelişir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "passage": "For decades, doctors advised parents to keep peanut products away from babies, especially in families with a history of food allergies. Avoiding the food completely was seen as the safest way to protect a child. Surprisingly, this advice may have contributed to the problem it was meant to prevent. In the years that followed, peanut allergies among children became noticeably more common in several Western countries. A large clinical trial later compared two groups of infants who were considered at high risk. One group was given small amounts of peanut-based food regularly from an early age, while the other avoided it completely. By the age of five, the children who had eaten peanuts were far less likely to have developed an allergy. Researchers concluded that early exposure helps the immune system learn to tolerate the protein rather than treat it as a threat. As a result, guidelines in many countries have been revised, and parents are now encouraged to introduce such foods early, under medical supervision where necessary. The case is a reminder that medical advice, however reasonable it seems, should be revisited when new evidence emerges.",
+       "question": "The word 'it' in 'the problem it was meant to prevent' refers to ----.",
+       "options": [
+        "the immune system",
+        "a family history of food allergies",
+        "the clinical trial",
+        "peanut-based food",
+        "the advice to keep peanut products away from babies"
+       ],
+       "answer": 4,
+       "explanation": "'it' önceki cümledeki tavsiyeye gönderme yapıyor: önlemesi amaçlanan sorunu, yani alerjiyi artırmış olabilecek şey tavsiyenin kendisidir. Klinik deneyden daha sonra söz edildiği için 'it' ona işaret edemez."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "passage": "For decades, doctors advised parents to keep peanut products away from babies, especially in families with a history of food allergies. Avoiding the food completely was seen as the safest way to protect a child. Surprisingly, this advice may have contributed to the problem it was meant to prevent. In the years that followed, peanut allergies among children became noticeably more common in several Western countries. A large clinical trial later compared two groups of infants who were considered at high risk. One group was given small amounts of peanut-based food regularly from an early age, while the other avoided it completely. By the age of five, the children who had eaten peanuts were far less likely to have developed an allergy. Researchers concluded that early exposure helps the immune system learn to tolerate the protein rather than treat it as a threat. As a result, guidelines in many countries have been revised, and parents are now encouraged to introduce such foods early, under medical supervision where necessary. The case is a reminder that medical advice, however reasonable it seems, should be revisited when new evidence emerges.",
+       "question": "The word 'revised' in the passage is closest in meaning to ----.",
+       "options": [
+        "ignored",
+        "translated",
+        "published",
+        "changed",
+        "shortened"
+       ],
+       "answer": 3,
+       "explanation": "'As a result' ile başlayan cümlede kılavuzların revize edildiği ve ailelere artık erken tanıştırmanın önerildiği söyleniyor; yani kurallar değişti. 'ignored' olsaydı yeni bir tavsiye verilmezdi."
       }
      ]
     },

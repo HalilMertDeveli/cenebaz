@@ -39,6 +39,13 @@ enum GoalExam {
   static GoalExam byName(String? name) => GoalExam.values.where((e) => e.name == name).firstOrNull ?? yds;
 }
 
+/// Official ÖSYM paper-exam days the picker offers with one tap (from the
+/// ÖSYM 2027 calendar). Days already past are not shown; e-YDS sittings are
+/// monthly and picked by hand.
+const officialExamDays = <GoalExam, List<({String label, String day})>>{
+  GoalExam.yds: [(label: 'YDS/1', day: '2027-03-28'), (label: 'YDS/2', day: '2027-11-21')],
+};
+
 /// The learner's goal, kept in [Progress] and synced (the later edit wins).
 class LearnGoal {
   const LearnGoal({required this.kind, this.exam = GoalExam.yds, this.examDate, this.at = 0});
