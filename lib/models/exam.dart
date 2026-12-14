@@ -71,7 +71,6 @@ class Exam {
     required this.mockSize,
     required this.mockMinutes,
     required this.sections,
-    this.blueprint = const [],
   });
 
   final String id;
@@ -86,13 +85,6 @@ class Exam {
   final int mockMinutes;
   final List<ExamSection> sections;
 
-  /// The real exam's layout, in order: a full mock of an exam path asks
-  /// these parts one after another (see blueprintQuestions).
-  final List<BlueprintPart> blueprint;
-
-  /// Questions of a full exam by [blueprint]; 0 without one.
-  int get blueprintSize => blueprint.fold(0, (a, p) => a + p.count);
-
   List<ExamQuestion> get allQuestions => [for (final s in sections) ...s.questions];
 
   factory Exam.fromJson(Map<String, dynamic> j) => Exam(
@@ -103,27 +95,5 @@ class Exam {
     mockSize: j['mockSize'] as int,
     mockMinutes: j['mockMinutes'] as int,
     sections: (j['sections'] as List).map((s) => ExamSection.fromJson(s as Map<String, dynamic>)).toList(),
-    blueprint: ((j['blueprint'] as List?) ?? const [])
-        .map((p) => BlueprintPart.fromJson(p as Map<String, dynamic>))
-        .toList(),
-  );
-}
-
-/// One part of an exam's layout: [count] questions of one kind, drawn from
-/// the study path's units whose id is in [units] or starts with an entry
-/// ending in "*" ("ys5u*": every unit of that section).
-class BlueprintPart {
-  const BlueprintPart({required this.label, required this.count, required this.units});
-  final String label;
-  final int count;
-  final List<String> units;
-
-  bool covers(String unitId) =>
-      units.any((u) => u.endsWith('*') ? unitId.startsWith(u.substring(0, u.length - 1)) : unitId == u);
-
-  factory BlueprintPart.fromJson(Map<String, dynamic> j) => BlueprintPart(
-    label: j['label'] as String,
-    count: j['count'] as int,
-    units: (j['units'] as List).cast<String>(),
   );
 }

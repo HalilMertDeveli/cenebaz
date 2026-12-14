@@ -650,7 +650,7 @@ class _PathListState extends ConsumerState<_PathList> {
       }
     }
     if (!mounted) return;
-    final questions = mockQuestions(section, node, bank: bank, course: full);
+    final questions = mockQuestions(section, node, bank: bank);
     if (questions.isEmpty) return;
     await Navigator.of(context).push(
       MaterialPageRoute<void>(

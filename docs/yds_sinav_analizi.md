@@ -19,7 +19,7 @@ uygulamaya alınmaz, burada yalnız sayılar var. İçerik bu dağılıma göre 
 | 72–75 | Paragraf tamamlama | 4 |
 | 76–80 | Anlamı bozan cümle | 5 |
 
-Uygulamadaki 80 soruluk tam denemeler bu düzeni birebir izler (`assets/exams/yds.json` → `blueprint`).
+Uygulamadaki 80 soruluk tam denemeler (`assets/exam_packs/yds_full.json`) bu düzeni birebir izler; ilki ücretsizdir.
 
 ## Dil bilgisi + cloze (soru 7–26, 380 soru): sınav başına ortalama
 
