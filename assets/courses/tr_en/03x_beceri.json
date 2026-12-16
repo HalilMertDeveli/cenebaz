@@ -14,6 +14,18 @@
           "type": "lesson",
           "title": "Dinleme: Bir tatil anlatısı",
           "description": "Sam İstanbul tatilini anlatıyor",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "What did you do? had a lot of fun",
+              "body": "Geçmişi sorarken **What did you do?** (*did* + yalın fiil). *Çok eğlenmek* **have a lot of fun**dır; **of**u unutma.",
+              "examples": [
+                "What did you do in İstanbul? — İstanbul'da ne yaptın?",
+                "We had a lot of fun on the ferry. — Vapurda çok eğlendik."
+              ],
+              "tip": "Fun sayılmaz, a lot OF fun: of olmadan eğlence dökülür."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -45,6 +57,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Did you go to the beach on Sunday?",
               "answers": [
                 "Did you go to the beach on Sunday?"
@@ -60,6 +73,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What did you ___ in İstanbul?",
               "translation": "İstanbul'da ne yaptınız?",
               "answer": "do",
@@ -71,6 +85,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We had a lot ___ fun on the ferry.",
               "translation": "Vapurda çok eğlendik.",
               "answer": "of",
@@ -118,6 +133,18 @@
           "type": "lesson",
           "title": "Okuma: Bir tatil blogu",
           "description": "Sam'in blogunda olayların sırasını bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "it neyi gösteriyor?",
+              "body": "Okurken **it, he, she, they** gibi zamirlerin hangi ismi gösterdiğini bul: *Mia saw a dolphin, but I didn't see it.* cümlesinde **it** yunustur. Genelde en yakın uygun isme bakar.",
+              "examples": [
+                "Mia saw a dolphin, but I didn't see it. — Mia bir yunus gördü ama ben onu görmedim.",
+                "Last Saturday, Mia won every card game. — Geçen cumartesi Mia her kart oyununu kazandı."
+              ],
+              "tip": "Zamir bir ok: geriye bak, en yakın uyan isme saplanır."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -222,6 +249,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Blogda \"Mia saw a dolphin, but I didn't see it.\" cümlesindeki \"it\" neyi anlatıyor?",
               "answer": "the dolphin",
               "choices": [
@@ -429,6 +457,18 @@
           "type": "lesson",
           "title": "Konuşma: Bir anını anlat",
           "description": "45 saniyede bir yaz anını sırayla anlat",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Anı anlatmak: first, then, after that",
+              "body": "Anını sırayla anlatırken **First ... then ... After that ...** kullan, fiiller **V2** olsun: *First we went to the museum, then we ate fish.*",
+              "examples": [
+                "I went to Bodrum with my family. — Ailemle Bodrum'a gittim.",
+                "After that, we went home. — Ondan sonra eve gittik."
+              ],
+              "tip": "Dinleyen 'And then?' derse hazırsın: After that ile hikâyeyi bir basamak ilerlet."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -458,6 +498,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşın: \"What did you do last summer?\" En uygun cevap hangisi?",
               "answer": "I went to Bodrum with my family.",
               "choices": [
@@ -481,6 +522,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Anlatırken arkadaşın \"And then?\" diye soruyor. En uygun devam hangisi?",
               "answer": "After that, we went home.",
               "choices": [
@@ -504,6 +546,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Önce müzeye gittik, sonra balık yedik.",
               "lang": "tr",
               "answers": [
@@ -530,6 +573,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kız kardeşim çantasını kaybetti ama bir garson onu buldu.",
               "lang": "tr",
               "answers": [
@@ -583,9 +627,22 @@
           "type": "lesson",
           "title": "Yazma: Kartpostal",
           "description": "Mia'nın İstanbul'dan kartpostalını yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kartpostal: After that, ...",
+              "body": "Kartpostalda olayları sırala: **First, ... Then ... After that, ...** *After that* cümle başında virgülle gelir. Kapanış yakın biri için **Love, Mia**.",
+              "examples": [
+                "We visited the museum. After that, we had lunch. — Müzeyi gezdik. Ondan sonra öğle yemeği yedik.",
+                "Mia found a beautiful shell on the beach. — Mia plajda güzel bir deniz kabuğu buldu."
+              ],
+              "tip": "Love, ile bitir: sevdiğine yazılan kartın imzası. Resmî yazıda Best regards."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Dün Elif'le Galata Kulesi'ne gittik.",
               "lang": "tr",
               "answers": [
@@ -608,6 +665,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Önce şehrin fotoğraflarını çektik.",
               "lang": "tr",
               "answers": [
@@ -630,6 +688,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sonra deniz kenarında dondurma yedik.",
               "lang": "tr",
               "answers": [
@@ -652,6 +711,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ondan sonra Sam bir kedi gördü ve onunla oynadı.",
               "lang": "tr",
               "answers": [
@@ -698,6 +758,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We visited the museum. ___ that, we had lunch.",
               "translation": "Müzeyi gezdik. Ondan sonra öğle yemeği yedik.",
               "answer": "After",
@@ -720,6 +781,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Mia kartpostalı büyükannesine yazıyor. En uygun kapanış hangisi?",
               "answer": "Love, Mia",
               "choices": [
@@ -838,6 +900,18 @@
           "type": "lesson",
           "title": "Dinleme: Anonslar",
           "description": "Tren, havalimanı ve market anonslarını dinle",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "delayed, cancelled",
+              "body": "Anonslarda **delayed** *gecikmeli*, **cancelled** *iptal edildi* demektir: *Flight 68 is delayed by forty minutes.* Kibar soru: **Could you tell me when the train leaves?**",
+              "examples": [
+                "The bus to the airport is cancelled. — Havalimanı otobüsü iptal edildi.",
+                "Could you tell me when the train leaves? — Trenin ne zaman kalktığını söyler misiniz?"
+              ],
+              "tip": "Delayed = gelecek ama geç, cancelled = hiç gelmeyecek. İkincisi daha acı!"
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -857,6 +931,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Flight 68 to London is delayed by forty minutes.",
               "answers": [
                 "Flight 68 to London is delayed by forty minutes.",
@@ -888,6 +963,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could you tell me ___ the train leaves?",
               "translation": "Trenin ne zaman kalktığını söyler misiniz?",
               "answer": "when",
@@ -899,6 +975,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The bus to the airport is ___. There's no bus today.",
               "translation": "Havalimanı otobüsü iptal edildi. Bugün otobüs yok.",
               "answer": "cancelled",
@@ -946,9 +1023,22 @@
           "type": "lesson",
           "title": "Okuma: Tren tarifesi",
           "description": "Tarifede saat, peron ve değişikliği bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "delayed by 30 minutes",
+              "body": "Gecikme miktarı **by** ile söylenir: **delayed by thirty minutes**. Peron **platform**, kalkış saati **departure**, yarı fiyat **half price**.",
+              "examples": [
+                "Train 4 is delayed by thirty minutes today. — Tren 4 bugün otuz dakika gecikmeli.",
+                "Where is platform four? — Dört numaralı peron nerede?"
+              ],
+              "tip": "By bir cetvel: delayed BY 30 minutes, gecikmeyi ölçer."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Trains from İstanbul to Ankara, Saturday 12 July\nTrain 1: leaves at 06:15, arrives at 10:45. Platform 2.\nTrain 2: leaves at 08:30, arrives at 13:00. Platform 4. Cancelled today.\nTrain 3: leaves at 11:40, arrives at 16:10. Platform 4.\nTrain 4: leaves at 14:50, arrives at 19:20. Platform 3. Delayed by 30 minutes.\nTrain 5: leaves at 18:00, arrives at 22:30. Platform 1.\nNotes:\nTickets for children under 12 are half price.\nThere is a café on every train, but it is closed on Train 1.\nYou can't take bikes on trains in the morning. Please bring your bike after 12:00.\nFor more information, ask at the information desk next to Platform 1.",
               "question": "Tarifeye göre bugün hangi tren gitmiyor?",
               "options": [
@@ -962,6 +1052,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Trains from İstanbul to Ankara, Saturday 12 July\nTrain 1: leaves at 06:15, arrives at 10:45. Platform 2.\nTrain 2: leaves at 08:30, arrives at 13:00. Platform 4. Cancelled today.\nTrain 3: leaves at 11:40, arrives at 16:10. Platform 4.\nTrain 4: leaves at 14:50, arrives at 19:20. Platform 3. Delayed by 30 minutes.\nTrain 5: leaves at 18:00, arrives at 22:30. Platform 1.\nNotes:\nTickets for children under 12 are half price.\nThere is a café on every train, but it is closed on Train 1.\nYou can't take bikes on trains in the morning. Please bring your bike after 12:00.\nFor more information, ask at the information desk next to Platform 1.",
               "question": "Tren 4 bugün saat kaçta kalkacak?",
               "options": [
@@ -1039,6 +1130,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Train 4 is ___ by thirty minutes today.",
               "translation": "4 numaralı tren bugün otuz dakika gecikmeli.",
               "answer": "delayed",
@@ -1050,6 +1142,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Tarifede \"Platform 4\" yazıyor ama peronu bulamıyorsun. Görevliye nasıl sorarsın?",
               "answer": "Where is platform four?",
               "choices": [
@@ -1233,6 +1326,18 @@
           "type": "lesson",
           "title": "Konuşma: Danışmada",
           "description": "İstasyonda danışmaya kibarca bilgi sor",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Could you tell me where ...?",
+              "body": "Kibar sorularda **Could you tell me** sonrası soru sırası bozulur, düz cümle gelir: **Could you tell me where the next train leaves from?** (*where does the train leave* değil).",
+              "examples": [
+                "Could you tell me what time it is? — Saatin kaç olduğunu söyler misiniz?",
+                "Excuse me, is our flight delayed? — Affedersiniz, uçağımız gecikmeli mi?"
+              ],
+              "tip": "Could you tell me kapıyı açınca soru düz cümleye döner: what time IT IS."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -1262,6 +1367,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Görevli: \"The train is cancelled, I'm afraid.\" En uygun cevap hangisi?",
               "answer": "Oh no! When is the next one?",
               "choices": [
@@ -1285,6 +1391,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Danışmada saati kibarca sormak istiyorsun. En uygun soru hangisi?",
               "answer": "Could you tell me what time it is?",
               "choices": [
@@ -1308,6 +1415,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Pardon, uçağımız gecikmeli mi?",
               "lang": "tr",
               "answers": [
@@ -1328,6 +1436,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bir sonraki trenin nereden kalktığını söyler misiniz?",
               "lang": "tr",
               "answers": [
@@ -1381,6 +1490,18 @@
           "type": "lesson",
           "title": "Yazma: Değişiklik mesajı",
           "description": "Arkadaşına plan değişikliğini yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "so: bu yüzden",
+              "body": "Sonucu bağlarken **so** kullanılır: *The train is late, so we'll miss the film.* Sebep önce gelir, **so**dan sonra sonuç gelir.",
+              "examples": [
+                "The train is late, so we'll miss the start of the film. — Tren geç kaldı, bu yüzden filmin başını kaçıracağız.",
+                "It arrives at ten past four, so we'll miss lunch. — Dördü on geçe varıyor, yani öğle yemeğini kaçıracağız."
+              ],
+              "tip": "So bir ok: sebep → so → sonuç. Because ise ters ok."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
@@ -1427,6 +1548,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Dördü on geçe varıyor, yani öğle yemeğini kaçıracağız.",
               "lang": "tr",
               "answers": [
@@ -1471,6 +1593,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The train is late, ___ we'll miss the start of the film.",
               "translation": "Tren gecikti, bu yüzden filmin başını kaçıracağız.",
               "answer": "so",
@@ -1623,9 +1746,22 @@
           "type": "lesson",
           "title": "Dinleme: Sesli mesajlar",
           "description": "Sesli mesajlarda teşekkür ve özrü yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Thank you for + -ing",
+              "body": "Teşekkür ederken **Thank you for + isim** ya da **-ing**: *Thank you for helping me.* Özür için **I'm sorry I didn't ...**: *I'm sorry I didn't call you.*",
+              "examples": [
+                "Thank you for helping me with my bag. — Çantamla yardım ettiğin için teşekkürler.",
+                "I'm sorry, I didn't hear the phone. — Üzgünüm, telefonu duymadım."
+              ],
+              "tip": "For'dan sonra fiil -ing giyer: thank you for help deme, for helpING."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Hi Elif, it's Sam. Thanks for a lovely holiday.",
               "answers": [
                 "Hi Elif, it's Sam. Thanks for a lovely holiday.",
@@ -1634,6 +1770,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I'm sorry I didn't call you yesterday.",
               "answers": [
                 "I'm sorry I didn't call you yesterday.",
@@ -1673,6 +1810,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Thank you ___ helping me with my bag.",
               "translation": "Çantama yardım ettiğin için teşekkürler.",
               "answer": "for",
@@ -1684,6 +1822,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm sorry, I ___ hear the phone.",
               "translation": "Üzgünüm, telefonu duymadım.",
               "answer": "didn't",
@@ -1731,6 +1870,18 @@
           "type": "lesson",
           "title": "Okuma: Kişisel bir e-posta",
           "description": "Sam'in teşekkür e-postasını oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "so ile sonuç, because ile sebep",
+              "body": "**so** sonucu, **because** sebebi getirir: *Our plane was late, so we got home after midnight.* = *We got home after midnight because our plane was late.*",
+              "examples": [
+                "Our plane was late, so we got home after midnight. — Uçağımız rötar yaptı, bu yüzden gece yarısından sonra eve vardık.",
+                "She draws cats because she misses them. — Kedileri özlediği için kedi çiziyor."
+              ],
+              "tip": "Because = çünkü (geriye bakar), so = bu yüzden (ileriye bakar)."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1747,6 +1898,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Subject: Thank you!\nHi Elif,\nWe arrived in London on Saturday night. Our flight was two hours late, so we were very tired, but we got home safely.\nThank you for everything! Thank you for showing us İstanbul and for helping Mia with her Turkish. Please say thanks to your mum and dad, too. Your mum's food was the best food of our holiday.\nI'm sorry about the broken glass on our last night. I was carrying too many plates. I'm going to buy your mum a new one and send it next week.\nMia has a new hobby now. She draws cats every day because she misses the cats in İstanbul!\nWrite soon and tell me about your new job at the museum.\nLove,\nSam",
               "question": "Sam'e göre neden çok yorgundular?",
               "options": [
@@ -1786,6 +1938,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Subject: Thank you!\nHi Elif,\nWe arrived in London on Saturday night. Our flight was two hours late, so we were very tired, but we got home safely.\nThank you for everything! Thank you for showing us İstanbul and for helping Mia with her Turkish. Please say thanks to your mum and dad, too. Your mum's food was the best food of our holiday.\nI'm sorry about the broken glass on our last night. I was carrying too many plates. I'm going to buy your mum a new one and send it next week.\nMia has a new hobby now. She draws cats every day because she misses the cats in İstanbul!\nWrite soon and tell me about your new job at the museum.\nLove,\nSam",
               "question": "Mia neden her gün kedi çiziyor?",
               "options": [
@@ -1824,6 +1977,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Our plane was late, ___ we got home after midnight.",
               "translation": "Uçağımız gecikti, bu yüzden eve gece yarısından sonra vardık.",
               "answer": "so",
@@ -2028,6 +2182,18 @@
           "type": "lesson",
           "title": "Konuşma: Özür dile",
           "description": "Arkadaşından özür dile ve nedenini açıkla",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I'm sorry for being late",
+              "body": "Özür dilerken **I'm sorry for + -ing** ya da **I'm sorry (that) + cümle**: *I'm sorry I'm late.* Cevap **Don't worry, it's OK.** gelirse **Thanks, that's very kind.** dersin.",
+              "examples": [
+                "I'm so sorry I forgot! — Unuttuğum için çok üzgünüm!",
+                "Thank you for calling me. — Beni aradığın için teşekkürler."
+              ],
+              "tip": "Özür de teşekkür de for'dan sonra -ing ister: sorry for being, thanks for calling."
+            }
+          ],
           "exercises": [
             {
               "type": "speak",
@@ -2057,6 +2223,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşın: \"Don't worry, it's OK.\" En uygun cevap hangisi?",
               "answer": "Thanks, that's very kind.",
               "choices": [
@@ -2080,6 +2247,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşının doğum gününü unuttun. Ne dersin?",
               "answer": "I'm so sorry I forgot!",
               "choices": [
@@ -2103,6 +2271,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Geç kaldığım için özür dilerim.",
               "lang": "tr",
               "answers": [
@@ -2127,6 +2296,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Beni aradığın için teşekkürler.",
               "lang": "tr",
               "answers": [
@@ -2175,9 +2345,22 @@
           "type": "lesson",
           "title": "Yazma: Kısa bir e-posta",
           "description": "Teşekkür, özür ve açıklama içeren e-posta yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Teşekkür, özür, sebep",
+              "body": "E-postada **Thank you for + isim/-ing**, **I'm sorry I didn't ...** ve sebep için **because** kullan: *I was late because the ferry was cancelled.*",
+              "examples": [
+                "Thank you for sending me the photos. — Fotoğrafları gönderdiğin için teşekkürler.",
+                "I was late because the ferry was cancelled. — Vapur iptal edildiği için geç kaldım."
+              ],
+              "tip": "Mektup üçgeni: teşekkür (for), özür (sorry), sebep (because)."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "E-postan ve güzel fotoğraflar için teşekkürler.",
               "lang": "tr",
               "answers": [
@@ -2202,6 +2385,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Daha erken yazmadığım için özür dilerim.",
               "lang": "tr",
               "answers": [
@@ -2224,6 +2408,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Çok meşguldüm çünkü müzedeki yeni işime başladım.",
               "lang": "tr",
               "answers": [
@@ -2250,6 +2435,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İlk günümde vapur iptal edildi, bu yüzden geç kaldım!",
               "lang": "tr",
               "answers": [
@@ -2277,6 +2463,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I was late ___ the ferry was cancelled.",
               "translation": "Vapur iptal edildiği için geç kaldım.",
               "answer": "because",
@@ -2288,6 +2475,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Thank you for ___ me the photos.",
               "translation": "Bana fotoğrafları gönderdiğin için teşekkürler.",
               "answer": "sending",
