@@ -47,6 +47,8 @@ class LessonResultScreen extends StatefulWidget {
     required this.duration,
     required this.perfect,
     this.bestCombo = 0,
+    this.comboBonus = 0,
+    this.comboMultiplier = 1,
     this.headline,
     this.onContinue,
     this.showStreak = true,
@@ -66,6 +68,11 @@ class LessonResultScreen extends StatefulWidget {
   final Duration duration;
   final bool perfect;
   final int bestCombo;
+
+  /// Combo XP included in the total, and the highest multiplier (x2, x3)
+  /// that earned it (lib/data/combo_xp.dart).
+  final int comboBonus;
+  final int comboMultiplier;
 
   /// Overrides the default "Ders tamamlandı!" title.
   final String? headline;
@@ -191,6 +198,17 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
                     color: Brand.streak,
                     icon: Icons.whatshot_rounded,
                     text: 'En uzun seri: ${widget.bestCombo} doğru üst üste',
+                  ),
+                if (widget.comboBonus > 0)
+                  KeyedSubtree(
+                    key: const Key('combo-bonus'),
+                    child: _Banner(
+                      delay: next(),
+                      color: Brand.streak,
+                      icon: Icons.local_fire_department_rounded,
+                      text: 'Seri bonusu: +${widget.comboBonus} XP',
+                      trailing: 'x${widget.comboMultiplier}',
+                    ),
                   ),
                 if (widget.showStreak && reward.streakExtended)
                   _Banner(

@@ -6,6 +6,7 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../core/spelling.dart';
 import '../core/tr_errors.dart';
 import '../data/app_settings.dart';
+import '../data/combo_xp.dart';
 import '../data/course_repository.dart';
 import '../data/mastery.dart';
 import '../data/mistake_nudge.dart';
@@ -41,6 +42,7 @@ import '../study/mistake_cards.dart';
 import '../study/mistake_reasons.dart' show unitOfItem;
 import '../study/question_types.dart' show exerciseType;
 import '../study/review_queue.dart' show ydsVocabProvider;
+import '../ui/combo_badge.dart';
 import '../ui/explain_more.dart';
 import '../ui/motion.dart';
 import '../ui/hearts.dart';
@@ -194,6 +196,14 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   int _mistakes = 0;
   int _combo = 0;
   int _bestCombo = 0;
+
+  /// Combo XP of this session (x2 from 5 in a row, x3 from 10); not for
+  /// mistakes practice or spaced review.
+  late final bool _comboOn = widget.mode != LessonMode.practice && widget.onAnswered == null;
+  late final ComboXp _comboXp = ComboXp(
+    earned: widget.resume?.snapshot.comboXp ?? 0,
+    bestMultiplier: comboMultiplier(widget.resume?.snapshot.bestCombo ?? 0),
+  );
   int _shake = 0;
   late int _heartsLeft = widget.resume?.snapshot.heartsLeft ?? widget.hearts ?? 0;
   final Map<QuestMetric, int> _questStats = {};
@@ -313,6 +323,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         mistakes: _mistakes,
         combo: _combo,
         bestCombo: _bestCombo,
+        comboXp: _comboXp.earned,
         questStats: {for (final e in _questStats.entries) e.key.name: e.value},
         elapsedSeconds: DateTime.now().difference(_started).inSeconds,
         hearts: widget.hearts,
@@ -381,6 +392,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         _solved++;
         _combo++;
         if (_combo > _bestCombo) _bestCombo = _combo;
+        if (_comboOn) _comboXp.onCorrect(_combo);
         final metric = switch (_current.ex.type) {
           ExerciseType.listen => QuestMetric.listen,
           ExerciseType.translate => QuestMetric.translate,
@@ -593,7 +605,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     notifier.addReading(widget.readingWords);
     final reward = notifier.completeNode(
       widget.nodeId,
-      xp: xp,
+      xp: xp + _comboXp.earned,
       correct: _answered - _mistakes,
       answered: _answered,
       perfect: perfect,
@@ -651,6 +663,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         duration: duration,
         perfect: perfect,
         bestCombo: _bestCombo,
+        comboBonus: _comboXp.earned,
+        comboMultiplier: _comboXp.bestMultiplier,
         quote: resultQuote,
         stoicStats: stoicStats,
         showStreak: !reward.streakExtended,
@@ -957,7 +971,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       color: widget.color,
       combo: _combo,
       onClose: _confirmQuit,
-      trailing: badge,
+      trailing: ComboTrailing(combo: _comboOn ? _combo : 0, child: badge),
       caption: switch (widget.mode) {
         LessonMode.lesson => null,
         LessonMode.test => widget.badge ?? 'ÜNİTE SINAVI',
