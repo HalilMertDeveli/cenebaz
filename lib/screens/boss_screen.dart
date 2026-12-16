@@ -264,7 +264,7 @@ class _BossScreenState extends ConsumerState<BossScreen> {
       const Center(child: Mascot(mood: Mood.think, size: 120, decorative: true)),
       const SizedBox(height: 16),
       Text(
-        "${widget.unitTitle}\nboss'u seni bekliyor!",
+        "“${widget.unitTitle}” ünitesinin\nboss'u seni bekliyor!",
         textAlign: TextAlign.center,
         style: Theme.of(context).textTheme.titleLarge,
       ),
@@ -318,7 +318,7 @@ class _BossScreenState extends ConsumerState<BossScreen> {
         Text(
           won
               ? (_firstWin
-                    ? '$total soruda $_correct doğru. ${widget.unitTitle} rozeti artık senin.'
+                    ? '$total soruda $_correct doğru. “${widget.unitTitle}” rozeti artık senin.'
                     : '$total soruda $_correct doğru. Bu rozet zaten sendeydi, formunu korudun.')
               : '$total soruda $_correct doğru; $bossPassCorrect doğru gerekiyordu. '
                     'Hiçbir şey kaybetmedin, bir daha dene!',
