@@ -37,7 +37,8 @@
               "examples": [
                 "The passage is mainly about ----. — Parça esas olarak ---- hakkındadır.",
                 "The word 'it' in paragraph 2 refers to ----. — 2. paragraftaki 'it' sözcüğü ---- gösterir."
-              ]
+              ],
+              "tip": "Soru kökü bir yol tabelası: mainly about → bütün metin, refers to → yakın isim, inferred → satır arası."
             },
             {
               "id": "r2",
@@ -46,7 +47,8 @@
               "examples": [
                 "According to the passage, the colour of the shell ----. — Parçaya göre kabuğun rengi ----. (Anahtar kelime: colour)",
                 "The colour of the shell depends on the food the animal eats. — Kabuğun rengi hayvanın yediği besine bağlıdır."
-              ]
+              ],
+              "tip": "\"According to\" = bulmaca değil hazine avı: anahtar kelimeyi bul, o cümle ve bir öncesi hazineyi saklar."
             }
           ],
           "reading": {
@@ -272,7 +274,8 @@
               "examples": [
                 "The main purpose of the passage is to explain why cats sleep so much. — Parçanın asıl amacı kedilerin neden bu kadar çok uyuduğunu açıklamaktır.",
                 "Every paragraph describes a different reason for long sleep. — Her paragraf uzun uykunun farklı bir nedenini anlatır."
-              ]
+              ],
+              "tip": "Purpose sorusunda şıkların fiillerine bak: explain, compare, warn; yazarın metni ne için yazdığı o fiildedir."
             },
             {
               "id": "r2",
@@ -281,7 +284,8 @@
               "examples": [
                 "Text: Short naps can improve memory. — Metin: Kısa şekerlemeler hafızayı geliştirebilir.",
                 "Wrong option: Short naps always damage memory. — Yanlış şık: Kısa şekerlemeler hafızaya her zaman zarar verir."
-              ]
+              ],
+              "tip": "Metnin kelimesini taşıyan şık papağan gibidir: aynı sesleri çıkarır ama aynı şeyi söylemeyebilir."
             }
           ],
           "reading": {
@@ -494,7 +498,8 @@
               "examples": [
                 "Many students use the library because they have no quiet room at home. — Birçok öğrenci evde sessiz odası olmadığı için kütüphaneyi kullanır.",
                 "Inference: For some students, the library is the only quiet place to study. — Çıkarım: Bazı öğrenciler için kütüphane çalışılacak tek sessiz yerdir."
-              ]
+              ],
+              "tip": "Yazar faydaları sayıyorsa yüzü güler, sorunları sayıyorsa kaşları çatılır: tutumu sıfatlarından oku."
             },
             {
               "id": "r2",
@@ -503,7 +508,8 @@
               "examples": [
                 "Question: some museums now lend ----. — Soru: bazı müzeler artık ---- ödünç veriyor.",
                 "Text: Visitors can now borrow old maps. — Metin: Ziyaretçiler artık eski haritaları ödünç alabiliyor."
-              ]
+              ],
+              "tip": "Metin \"lend\" demeyebilir, \"allow people to borrow\" der: anahtar kelimenin kuzenlerini de tara."
             }
           ],
           "reading": {
@@ -709,7 +715,8 @@
               "examples": [
                 "The scientists who studied the birds wrote a report. — Kuşları inceleyen bilim insanları bir rapor yazdı. (Ana fiil: wrote)",
                 "The bridge, which was built in 1900, is still used. — 1900'de yapılan köprü hâlâ kullanılıyor. (Ana fiil: is used)"
-              ]
+              ],
+              "tip": "who / which / that bölümünü kapat, iskeleti aç: The scientists … wrote. Ana fiil dışarıda kalandır."
             },
             {
               "id": "r2",
@@ -718,7 +725,8 @@
               "examples": [
                 "She bought fresh bread, which was still warm. — Taze ekmek aldı; ekmek hâlâ sıcaktı.",
                 "The data go to the city councils, which decide what to do. — Veriler ne yapılacağına karar veren belediye meclislerine gider."
-              ]
+              ],
+              "tip": "which'in yerine bulduğun ismi koy: \"the bread was still warm\" mantıklıysa bağlantı doğru."
             }
           ],
           "exercises": [
@@ -1116,7 +1124,8 @@
               "examples": [
                 "Octopuses have several surprising skills. — Ahtapotların birkaç şaşırtıcı becerisi vardır. (Ana fikir cümlesi)",
                 "For example, they can change colour in a second. — Örneğin bir saniyede renk değiştirebilirler. (Ayrıntı)"
-              ]
+              ],
+              "tip": "Bilgi metni ana fikri genelde ilk paragrafın son cümlesine saklar: kapının hemen arkasına bak."
             },
             {
               "id": "r2",
@@ -1125,7 +1134,8 @@
               "examples": [
                 "When the water gets cold, the fish swim deeper. — Su soğuduğunda balıklar daha derine yüzer.",
                 "Question: When the water gets cold, the fish ----. — Soru: Su soğuduğunda balıklar ----."
-              ]
+              ],
+              "tip": "Ayrıntı cevabı tek odada durur: doğru paragrafa gir, komşu odadan bilgi getiren şıkkı ele."
             }
           ],
           "reading": {
@@ -1333,7 +1343,8 @@
               "examples": [
                 "Salt can be harmful when we eat too much of it. — Fazla yediğimizde tuz zararlı olabilir. (Konu cümlesi)",
                 "It can raise blood pressure and hurt the kidneys. — Kan basıncını yükseltebilir ve böbreklere zarar verebilir. (Destek)"
-              ]
+              ],
+              "tip": "Konu cümlesi paragrafın başlığı gibidir: ilk cümleyi oku, gerisi onun kanıtı ve örneğidir."
             },
             {
               "id": "r2",
@@ -1342,7 +1353,8 @@
               "examples": [
                 "After the new tax, the company made its snacks less salty. — Yeni vergiden sonra şirket atıştırmalıklarını daha az tuzlu yaptı.",
                 "Inference: The tax changed the company's products. — Çıkarım: Vergi şirketin ürünlerini değiştirdi."
-              ]
+              ],
+              "tip": "Çıkarım için şu soruyu sor: \"Bu şıkkı hangi cümle destekliyor?\" Gösteremiyorsan şık uçuyor demektir."
             }
           ],
           "reading": {
@@ -1557,7 +1569,8 @@
               "examples": [
                 "Online classes worked well in the study, though not for young children. — Çevrim içi dersler çalışmada iyi sonuç verdi, ama küçük çocuklar için değil.",
                 "Main idea: Online classes can work, but not for everyone. — Ana fikir: Çevrim içi dersler işe yarayabilir ama herkes için değil."
-              ]
+              ],
+              "tip": "Son paragraftaki though ya da but, filmin son sahnesidir: ana fikir onu da içermeli."
             },
             {
               "id": "r2",
@@ -1566,7 +1579,8 @@
               "examples": [
                 "This result has been questioned by other scientists. — Bu sonuç başka bilim insanlarınca sorgulanmıştır.",
                 "Inference: Not every scientist accepts the result. — Çıkarım: Her bilim insanı bu sonucu kabul etmiyor."
-              ]
+              ],
+              "tip": "Yazar may/might diyorsa sen proved deme: temkinli metnin cevabı da temkinlidir."
             }
           ],
           "reading": {
@@ -1771,7 +1785,8 @@
               "examples": [
                 "As the sun rises, the flowers, which were closed, open. — Güneş doğarken kapalı olan çiçekler açılır. (Ana fiil: open)",
                 "In the village, where life is quiet, people sleep early. — Hayatın sakin olduğu köyde insanlar erken uyur. (Ana fiil: sleep)"
-              ]
+              ],
+              "tip": "Yan cümleleri paranteze al: As the sun rises, (which were closed) → the flowers open."
             },
             {
               "id": "r2",
@@ -1780,7 +1795,8 @@
               "examples": [
                 "The results of the test, which were surprising, came late. — Şaşırtıcı olan test sonuçları geç geldi. (were → results)",
                 "Cafés, bakeries and markets, which open early, are busy at 7 am. — Erken açılan kafeler, fırınlar ve pazarlar sabah 7'de kalabalıktır."
-              ]
+              ],
+              "tip": "which'ten sonraki fiil ipucudur: which were → çoğul isim (the results), which was → tekil (the test)."
             }
           ],
           "exercises": [
@@ -2178,7 +2194,8 @@
               "examples": [
                 "The tree loses its leaves; without them, it rests in winter. — Ağaç yapraklarını döker; onlar olmadan kışın dinlenir. (them = leaves, it = tree)",
                 "The robot reads the map. It then chooses the shortest road. — Robot haritayı okur. Sonra en kısa yolu seçer. (It = robot)"
-              ]
+              ],
+              "tip": "it tekil, they/them çoğul: aynı cümlede ikisi varsa iki farklı ismi işaret eder."
             },
             {
               "id": "r2",
@@ -2187,7 +2204,8 @@
               "examples": [
                 "Bees make honey. They collect nectar, and this takes many trips. — Arılar bal yapar. Nektar toplarlar ve bu birçok uçuş gerektirir.",
                 "Topic: how bees make honey. — Konu: arıların nasıl bal yaptığı."
-              ]
+              ],
+              "tip": "Metinde en çok it/they ile anılan isim baş roldür: ana fikir onun etrafında döner."
             }
           ],
           "reading": {
@@ -2409,7 +2427,8 @@
               "examples": [
                 "Most seeds die in the cold, but a few survive. These survivors grow in spring. — Tohumların çoğu soğukta ölür ama birkaçı yaşar. Hayatta kalanlar baharda büyür.",
                 "Loud music hurts some cells in the ear. These cells cannot grow back. — Yüksek müzik kulaktaki bazı hücrelere zarar verir. Bu hücreler yeniden büyüyemez."
-              ]
+              ],
+              "tip": "\"These survivors\" yeni bir isim değil, önceki cümledeki kahramanın lakabıdır: bir cümle geri dön."
             },
             {
               "id": "r2",
@@ -2418,7 +2437,8 @@
               "examples": [
                 "Plastic waste is a serious threat, but recycling can help. — Plastik atık ciddi bir tehdittir ama geri dönüşüm yardımcı olabilir. (Tutum: endişeli)",
                 "Noise can raise your heart rate even if you stay asleep. — Uyumaya devam etsen bile gürültü kalp atışını yükseltebilir."
-              ]
+              ],
+              "tip": "threat, worry gibi kelimeler + çözüm önerisi = endişeli ama umudunu kaybetmemiş yazar."
             }
           ],
           "reading": {
@@ -2640,7 +2660,8 @@
               "examples": [
                 "The bus was late, which made us miss the film. — Otobüs geç kaldı, bu da filmi kaçırmamıza yol açtı. (which = otobüsün geç kalması)",
                 "Many shops closed, which worried the residents. — Birçok dükkân kapandı ve bu, sakinleri endişelendirdi."
-              ]
+              ],
+              "tip": "Virgülden sonra gelen which bazen bütün olayı işaret eder: \"otobüs geç kaldı, which…\" = geç kalma olayı."
             },
             {
               "id": "r2",
@@ -2649,7 +2670,8 @@
               "examples": [
                 "On the positive side, new cafés opened. On the other hand, rents went up. — Olumlu yanından, yeni kafeler açıldı. Öte yandan kiralar yükseldi.",
                 "The effects of the festival were mixed. — Festivalin etkileri karışıktı (hem iyi hem kötü)."
-              ]
+              ],
+              "tip": "\"On the positive side … On the other hand\" = madalyonun iki yüzü; cevap genelde mixed."
             }
           ],
           "reading": {
@@ -2865,7 +2887,8 @@
               "examples": [
                 "My laptop, which is very old, still works well. — Çok eski olan dizüstü bilgisayarım hâlâ iyi çalışıyor. (Ana fiil: works)",
                 "Villages that had lost their schools opened new ones. — Okullarını kaybetmiş köyler yenilerini açtı. (Ana fiil: opened)"
-              ]
+              ],
+              "tip": "İki virgül arasındaki which bölümü cümlenin parantezidir: çıkar, özne ile fiil yan yana gelsin."
             },
             {
               "id": "r2",
@@ -2874,7 +2897,8 @@
               "examples": [
                 "Large parts of the forest, which covers the hill, were burned. — Tepeyi kaplayan ormanın büyük kısmı yandı. (covers → forest)",
                 "He ate apples or pears, which are rich in fibre. — Lif bakımından zengin olan elma ya da armut yedi."
-              ]
+              ],
+              "tip": "which'in fiili sahibini ele verir: covers tekil → the forest; were burned çoğul → large parts."
             }
           ],
           "exercises": [
@@ -3268,7 +3292,8 @@
               "examples": [
                 "The new battery is cheap. Still, experts warn that it is not safe yet. — Yeni pil ucuz. Yine de uzmanlar henüz güvenli olmadığı konusunda uyarıyor.",
                 "At first, the robot was slow. Since then, however, it has become much faster. — Başta robot yavaştı. Ancak o zamandan beri çok daha hızlı hâle geldi."
-              ]
+              ],
+              "tip": "Still = \"yine de\": bir keşfi alkışlayıp still ile uyaran yazar umutlu ama temkinlidir."
             },
             {
               "id": "r2",
@@ -3277,7 +3302,8 @@
               "examples": [
                 "Wooden houses can move a little. In contrast, stone houses often crack. — Ahşap evler biraz hareket edebilir. Buna karşılık taş evler sık sık çatlar.",
                 "Old shoes are stiff, but new ones bend easily. — Eski ayakkabılar serttir ama yenileri kolayca bükülür. (stiff = bükülmeyen)"
-              ]
+              ],
+              "tip": "In contrast karşı kaldırımdaki örneği getirir: ahşap esner, taş ise çatlar; zıtlıktan kelime tahmin edilir."
             }
           ],
           "reading": {
@@ -3497,7 +3523,8 @@
               "examples": [
                 "Many people blame sugar for bad teeth. However, poor brushing is also a cause. — Birçok kişi kötü dişler için şekeri suçlar. Ancak kötü fırçalama da bir nedendir.",
                 "The plan works well. If the budget falls, however, problems return. — Plan iyi işliyor. Ancak bütçe düşerse sorunlar geri döner."
-              ]
+              ],
+              "tip": "However'dan önce \"herkes şekeri suçlar\", sonra \"asıl sebep fırçalamak\": soru dönüşü soruyorsa cevap yeni yöndedir."
             },
             {
               "id": "r2",
@@ -3506,7 +3533,8 @@
               "examples": [
                 "The town needs more doctors because its population is growing fast. — Kasabanın nüfusu hızla arttığı için daha çok doktora ihtiyacı var.",
                 "Plants grow slowly in winter since there is less light. — Işık daha az olduğu için bitkiler kışın yavaş büyür."
-              ]
+              ],
+              "tip": "Neden sorusunda sonucu tekrar eden şık yuvarlak cevap verir: because'tan sonrasını ara."
             }
           ],
           "reading": {
@@ -3720,7 +3748,8 @@
               "examples": [
                 "Cheap flights are popular. However, their hidden costs are high. — Ucuz uçuşlar popüler. Ancak gizli maliyetleri yüksektir.",
                 "Main idea: the hidden costs of cheap flights. — Ana fikir: ucuz uçuşların gizli maliyetleri."
-              ]
+              ],
+              "tip": "Çekici bir girişten sonra However çıkıyorsa yazar asıl derdini şimdi açıyor: ana fikir oradadır."
             },
             {
               "id": "r2",
@@ -3729,7 +3758,8 @@
               "examples": [
                 "Some cities limit rents. In contrast, many experts want more houses built. — Bazı şehirler kiraları sınırlıyor. Buna karşılık birçok uzman daha çok ev yapılmasını istiyor.",
                 "The risks are well known. Nevertheless, sales keep rising. — Riskler iyi biliniyor. Buna rağmen satışlar artmaya devam ediyor."
-              ]
+              ],
+              "tip": "Nevertheless = \"her şeye rağmen sürüyor\": sorunlar sayıldıktan sonra gelir ve endişeyi taşır."
             }
           ],
           "reading": {
@@ -3936,7 +3966,8 @@
               "examples": [
                 "Prices rose. However, people kept buying. — Fiyatlar arttı. Buna karşın insanlar almaya devam etti. (zıtlık)",
                 "In contrast to cars, bicycles cost little. — Arabaların aksine bisikletler az paraya mal olur."
-              ]
+              ],
+              "tip": "still = yine de, in contrast to = -in aksine: çeviride bağlacın ilişkisini kaybetme."
             },
             {
               "id": "r2",
@@ -3945,7 +3976,8 @@
               "examples": [
                 "A small car, for example, may use less fuel. — Örneğin küçük bir araba daha az yakıt kullanabilir. (Ana fiil: may use)",
                 "Students who read every day are better writers. — Her gün okuyan öğrenciler daha iyi yazar. (Ana fiil: are)"
-              ]
+              ],
+              "tip": "\"for example\" ve \"called …\" araya girmiş misafirlerdir: onları geç, öznenin peşinden fiile ulaş."
             }
           ],
           "exercises": [
@@ -4340,7 +4372,8 @@
               "examples": [
                 "The seeds were scattered by the wind all over the field. — Tohumlar rüzgârla tarlanın her yerine dağıldı. (scattered = farklı yönlere yayılmış)",
                 "Although we know a lot, the cause is still debated. — Çok şey bilsek de nedeni hâlâ tartışılıyor. (debated = anlaşılmadan tartışılan)"
-              ]
+              ],
+              "tip": "Bilmediğin kelimede fren yapma: cümleyi bitir, so ve although sana kelimenin yönünü fısıldar."
             },
             {
               "id": "r2",
@@ -4349,7 +4382,8 @@
               "examples": [
                 "Noise hides bird songs, harms animals and can be reduced. — Gürültü kuş seslerini gizler, hayvanlara zarar verir ve azaltılabilir.",
                 "Wrong: Noise hides bird songs. (only paragraph 1) — Yanlış: Gürültü kuş seslerini gizler. (yalnızca 1. paragraf)"
-              ]
+              ],
+              "tip": "Her paragrafın ilk cümlesini art arda dizersen ana fikir kendiliğinden belirir: hepsini kapsayan şıkkı seç."
             }
           ],
           "reading": {
@@ -4568,7 +4602,8 @@
               "examples": [
                 "It was the coldest winter in fifty years. — Elli yılın en soğuk kışıydı. (-est = en)",
                 "The storm damaged old and new houses alike. — Fırtına eski ve yeni evlere aynı şekilde zarar verdi."
-              ]
+              ],
+              "tip": "deadliest = dead + -est = en ölümcül: kelimeyi parçalarına ayır, sonra örnekle doğrula."
             },
             {
               "id": "r2",
@@ -4577,7 +4612,8 @@
               "examples": [
                 "People who drink tea live longer, but a link is not a cause. — Çay içenler daha uzun yaşıyor ama bir bağlantı neden değildir.",
                 "Inference: It is not certain that tea makes people live longer. — Çıkarım: Çayın insanları daha uzun yaşattığı kesin değil."
-              ]
+              ],
+              "tip": "\"A link is not a cause\" uyarısını gördüysen çıkarım şıkkı da \"kesin sebep\" diyemez."
             }
           ],
           "reading": {
@@ -4810,7 +4846,8 @@
               "examples": [
                 "Supporters say the app saves time. Critics say it hurts privacy. — Destekçiler uygulamanın zaman kazandırdığını söylüyor. Eleştirmenler mahremiyete zarar verdiğini söylüyor.",
                 "The author's attitude: balanced. — Yazarın tutumu: dengeli."
-              ]
+              ],
+              "tip": "Destekçiler + eleştirmenler = terazi: tutum balanced; tek kefeli şıklar (strongly, completely) düşer."
             },
             {
               "id": "r2",
@@ -4819,7 +4856,8 @@
               "examples": [
                 "Old cars are hard to maintain, since parts must be replaced often. — Eski arabaların bakımı zordur, çünkü parçaların sık sık değişmesi gerekir. (maintain = iyi durumda tutmak)",
                 "The bridge is fragile, so heavy trucks cannot cross it. — Köprü kırılgandır, bu yüzden ağır kamyonlar geçemez. (fragile = kolay kırılan)"
-              ]
+              ],
+              "tip": "Bilinmeyen kelimenin açıklaması genelde since ya da because ile hemen arkasından gelir: bir sonraki kelimelere bak."
             }
           ],
           "reading": {
@@ -5044,7 +5082,8 @@
               "examples": [
                 "What she said surprised everyone. — Söylediği şey herkesi şaşırttı. (Ana fiil: surprised)",
                 "Doctors think that fresh air may help. — Doktorlar temiz havanın yardımcı olabileceğini düşünüyor. (Ana fiil: think)"
-              ]
+              ],
+              "tip": "What she said surprised everyone: özne bir kelime değil koca bir paket olabilir; paketi tek özne say."
             },
             {
               "id": "r2",
@@ -5053,7 +5092,8 @@
               "examples": [
                 "Most students work part-time, so they have little free time. — Öğrencilerin çoğu yarı zamanlı çalışır, bu yüzden az boş vakitleri olur. (they = students)",
                 "Vitamins, which help the body, should not be overused. — Vücuda yardım eden vitaminler aşırı kullanılmamalıdır. (which = vitamins)"
-              ]
+              ],
+              "tip": "so ile bağlanan ikinci yarıdaki they genelde ilk cümlenin öznesidir: aynı oyuncu sahnede kalır."
             }
           ],
           "exercises": [
@@ -5447,7 +5487,8 @@
               "examples": [
                 "Paragraph 1: Rocks keep a record of Earth's past. — 1. paragraf: Kayalar Dünya'nın geçmişinin kaydını tutar.",
                 "Paragraph 2: Scientists read these layers. — 2. paragraf: Bilim insanları bu katmanları okur."
-              ]
+              ],
+              "tip": "İlk dakika keşif turu: soru kökleri + paragraf ilk cümleleri. Harita çıkınca yol kısalır."
             },
             {
               "id": "r2",
@@ -5456,7 +5497,8 @@
               "examples": [
                 "Note: P2 = mirror, P3 = distance. — Not: 2. paragraf = ayna, 3. paragraf = uzaklık.",
                 "The mirror was made from six smaller parts. — Ayna altı küçük parçadan yapıldı."
-              ]
+              ],
+              "tip": "Her paragrafa iki kelimelik etiket yapıştır (P2 = ayna): ayrıntı sorusunda doğrudan o rafa git."
             }
           ],
           "reading": {
@@ -5679,7 +5721,8 @@
               "examples": [
                 "The text explains a new law and gives views for and against it. — Metin yeni bir yasayı açıklıyor ve lehte ve aleyhte görüşleri veriyor.",
                 "Purpose: to describe the law and present the debate. — Amaç: yasayı anlatmak ve tartışmayı sunmak."
-              ]
+              ],
+              "tip": "Amaç sorusu bütün metne bakar: lehte ve aleyhte görüş varsa amaç \"tanıtmak ve tartışmayı sunmak\"."
             },
             {
               "id": "r2",
@@ -5688,7 +5731,8 @@
               "examples": [
                 "Text: Big pieces are stopped in the nose. — Metin: Büyük parçalar burunda durdurulur.",
                 "Wrong option: Big pieces go deep into the lungs. — Yanlış şık: Büyük parçalar akciğerlerin derinine gider."
-              ]
+              ],
+              "tip": "larger ↔ smaller: metnin kelimesini ters çeviren şık en hızlı elenen çeldiricidir."
             }
           ],
           "reading": {
@@ -5902,7 +5946,8 @@
               "examples": [
                 "The results were good, but the study was small. — Sonuçlar iyiydi ama çalışma küçüktü. (Tutum: nesnel)",
                 "Longer lives are a sign of progress. — Daha uzun yaşamlar ilerlemenin bir işaretidir. (Tutum: olumlu)"
-              ]
+              ],
+              "tip": "İyi sonuç + \"ama çalışma küçük\" = nesnel ve dikkatli yazar; tutumu değer kelimelerinden çıkar."
             },
             {
               "id": "r2",
@@ -5911,7 +5956,8 @@
               "examples": [
                 "Free buses helped many people, but the cost is still a question. — Ücretsiz otobüsler birçok kişiye yardım etti ama maliyet hâlâ bir soru işareti.",
                 "Cities are growing, which brings problems but also chances. — Şehirler büyüyor; bu sorunlar ama aynı zamanda fırsatlar da getiriyor."
-              ]
+              ],
+              "tip": "Ana fikir çoğu zaman \"iyi sonuç + but + soru işareti\" ikilisidir: but'tan sonrasını atlayan şık eksiktir."
             }
           ],
           "reading": {
@@ -6127,7 +6173,8 @@
               "examples": [
                 "He has a big dog, about the size of a sofa, which sleeps all day. — Bütün gün uyuyan, kanepe büyüklüğünde büyük bir köpeği var. (which = dog)",
                 "Prices hit small shops, which have fewer customers. — Fiyatlar daha az müşterisi olan küçük dükkânları vurdu. (which = small shops)"
-              ]
+              ],
+              "tip": "Araya \"about the size of a sofa\" girse de which köpeğe bağlıdır: araya gireni atla, anlamı sına."
             },
             {
               "id": "r2",
@@ -6136,7 +6183,8 @@
               "examples": [
                 "Walking to work every day keeps him fit. — Her gün işe yürümek onu formda tutar. (Ana fiil: keeps)",
                 "The museum, which opened in 2010, is visited by many tourists. — 2010'da açılan müze birçok turist tarafından ziyaret edilir. (Ana fiil: is visited)"
-              ]
+              ],
+              "tip": "Ana fiili 10 saniyede bul: özne (bazen -ing paketi) + ilk çekimli fiil; which/that içindekiler sayılmaz."
             }
           ],
           "exercises": [

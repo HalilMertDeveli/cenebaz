@@ -41,7 +41,8 @@
               "examples": [
                 "The text describes how glaciers form, move and finally melt. — Metin buzulların nasıl oluştuğunu, hareket ettiğini ve sonunda eridiğini anlatıyor.",
                 "A title such as 'Glaciers in Alaska' covers only one example. — 'Alaska'daki Buzullar' gibi bir başlık yalnızca bir örneği kapsar."
-              ]
+              ],
+              "tip": "Her paragrafa etiket yapıştır; hepsini örten başlık doğrudur. Metinde olmayan bir sıfat (dangerous) taşıyan başlık düşer."
             },
             {
               "id": "r2",
@@ -50,7 +51,8 @@
               "examples": [
                 "Passage: The device expands at body temperature. — Metin: Cihaz vücut ısısında genişler.",
                 "Correct option: It becomes larger inside the body. — Doğru şık: Vücudun içinde büyür."
-              ]
+              ],
+              "tip": "Metindeki kelimeyi aynen taşıyan şık en tehlikelisi: aynı kelime, başka bilgi olabilir."
             }
           ],
           "reading": {
@@ -311,7 +313,8 @@
               "examples": [
                 "'Graphene in Smartphones' mentions only one use of the material. — 'Akıllı Telefonlarda Grafen' malzemenin yalnızca bir kullanımından söz eder.",
                 "'Graphene: Strong, Useful but Hard to Produce' covers the whole text. — 'Grafen: Güçlü, Yararlı ama Üretimi Zor' metnin tamamını kapsar."
-              ]
+              ],
+              "tip": "Doğru ama dar: tek görev, tek deney anlatan başlık tanıdık gelir ama metnin yalnızca bir odasıdır."
             },
             {
               "id": "r2",
@@ -320,7 +323,8 @@
               "examples": [
                 "The telescope is placed on a mountain, since the air there is thinner. — Teleskop dağa yerleştirilir, çünkü orada hava daha incedir.",
                 "The thick walls protect the samples from sudden heat. — Kalın duvarlar örnekleri ani ısıdan korur."
-              ]
+              ],
+              "tip": "\"because\" sorusunda since, protects … from gibi neden sinyallerini avla; cevap sinyalin hemen yanındadır."
             }
           ],
           "reading": {
@@ -585,7 +589,8 @@
               "examples": [
                 "'Solar Sails: Cheap Travel, Slow Progress' fits only if the text mentions both cost and speed. — 'Güneş Yelkenleri: Ucuz Yolculuk, Yavaş İlerleme' ancak metin hem maliyetten hem hızdan söz ediyorsa uyar.",
                 "If the last paragraph only praises the idea, a title with 'limits' is wrong. — Son paragraf yalnızca fikri övüyorsa 'sınırlar' içeren başlık yanlıştır."
-              ]
+              ],
+              "tip": "X: Y başlığında iki yarı da metinde karşılık bulmalı; \"Promise and Limits\" sadece iki yönü anlatan metne yakışır."
             },
             {
               "id": "r2",
@@ -594,7 +599,8 @@
               "examples": [
                 "None of these claims has been confirmed by other laboratories. — Bu iddiaların hiçbiri başka laboratuvarlarca doğrulanmadı.",
                 "So the author is cautious, not convinced. — Bu yüzden yazar temkinlidir, ikna olmuş değildir."
-              ]
+              ],
+              "tip": "Şık metinden daha emin konuşamaz: metin \"not confirmed\" diyorsa proved diyen şık yalan söyler."
             }
           ],
           "reading": {
@@ -853,7 +859,8 @@
               "examples": [
                 "The bridge, which was built in 1890, still carries traffic. — 1890'da yapılan köprü hâlâ trafik taşıyor.",
                 "Main verb: carries; 'was built' belongs to the which clause. — Ana fiil: carries; 'was built' which yan cümlesine aittir."
-              ]
+              ],
+              "tip": "was proposed, was discovered tek parça ana fiildir: edilgeni ikiye bölme, yan cümleleri paranteze al."
             },
             {
               "id": "r2",
@@ -862,7 +869,8 @@
               "examples": [
                 "The delay is likely to be caused by the weather. — Gecikmenin hava koşullarından kaynaklanıyor olması muhtemeldir.",
                 "Whether the plan will work remains uncertain. — Planın işe yarayıp yaramayacağı belirsizliğini koruyor."
-              ]
+              ],
+              "tip": "is likely to = \"muhtemelen\", none of = \"hiçbiri\": kesinliği yükselten ya da olumsuzu silen şık düşer."
             }
           ],
           "exercises": [
@@ -1260,7 +1268,8 @@
               "examples": [
                 "Sales fell after the price rise, and loyal customers complained about cost. — Fiyat artışından sonra satışlar düştü ve sadık müşteriler maliyetten şikâyet etti.",
                 "Inference: the higher price may have driven some buyers away. — Çıkarım: yüksek fiyat bazı alıcıları uzaklaştırmış olabilir."
-              ]
+              ],
+              "tip": "Çıkarım = 1 + 1: iki ayrı cümleyi birleştir, yeni ama zorunlu bir sonuç çıkar."
             },
             {
               "id": "r2",
@@ -1269,7 +1278,8 @@
               "examples": [
                 "The final paragraph opens with: 'Too much sleep has its own risks.' — Son paragraf şöyle açılıyor: 'Fazla uykunun da kendi riskleri var.'",
                 "So its purpose is to warn, not to recommend more sleep. — Bu yüzden amacı uyarmaktır, daha çok uyku önermek değil."
-              ]
+              ],
+              "tip": "Paragrafın amacı sorulduysa o paragrafın ilk cümlesine bak: genelde amaç orada ilan edilir."
             }
           ],
           "reading": {
@@ -1530,7 +1540,8 @@
               "examples": [
                 "Some studies report a link, but the results are inconsistent. — Bazı çalışmalar bir bağlantı bildiriyor, ama sonuçlar tutarsız.",
                 "Inference: the link is possible but not certain. — Çıkarım: bağlantı mümkündür ama kesin değildir."
-              ]
+              ],
+              "tip": "Metin \"inconsistent\" diyorsa cevap da \"may, partly\" der: kesinlik seviyesini metinle eşle."
             },
             {
               "id": "r2",
@@ -1539,7 +1550,8 @@
               "examples": [
                 "The first group was given tea; a separate study used coffee. — İlk gruba çay verildi; ayrı bir çalışmada kahve kullanıldı.",
                 "A question about the first group cannot be answered with 'coffee'. — İlk grupla ilgili bir soru 'kahve' ile cevaplanamaz."
-              ]
+              ],
+              "tip": "Doğru bilgi, yanlış adres: şık metinde geçiyor ama başka deneyden; sorudaki grubun sokağından çıkma."
             }
           ],
           "reading": {
@@ -1793,7 +1805,8 @@
               "examples": [
                 "People who sleep little are often ill, but illness may also disturb sleep. — Az uyuyan insanlar sıklıkla hastadır, ama hastalık da uykuyu bozabilir.",
                 "So short sleep does not necessarily cause illness. — Yani kısa uyku mutlaka hastalığa yol açmaz."
-              ]
+              ],
+              "tip": "Birlikte görülmek ≠ sebep olmak: uykusuz hasta mı, hasta uykusuz mu? Cevap çoğu zaman \"not necessarily\"."
             },
             {
               "id": "r2",
@@ -1802,7 +1815,8 @@
               "examples": [
                 "Exercise is healthy, but extreme training can harm the heart. — Egzersiz sağlıklıdır, ama aşırı antrenman kalbe zarar verebilir.",
                 "The option 'Exercise is always good for the heart' misses the second half. — 'Egzersiz kalbe her zaman iyidir' şıkkı ikinci yarıyı atlar."
-              ]
+              ],
+              "tip": "\"Önemli ama sınırlı\" iki yarıdır: yarısını söyleyen şık eksik, yarısını şişiren şık yanlış."
             }
           ],
           "reading": {
@@ -2058,7 +2072,8 @@
               "examples": [
                 "The survey, in which 500 farmers took part, showed clear results. — 500 çiftçinin katıldığı anket net sonuçlar gösterdi.",
                 "Main verb: showed; 'took part' belongs to the in which clause. — Ana fiil: showed; 'took part' in which yan cümlesine aittir."
-              ]
+              ],
+              "tip": "Akademik özne uzun bir tren gibidir: in which vagonları bitince lokomotif (ana fiil) görünür."
             },
             {
               "id": "r2",
@@ -2067,7 +2082,8 @@
               "examples": [
                 "Children should be seen by a nurse first. — Çocukların önce bir hemşire tarafından görülmesi gerekir.",
                 "Cheap tools are not always safe either. — Ucuz aletler de her zaman güvenli değildir."
-              ]
+              ],
+              "tip": "should, may, not … either çeviride kaybolursa cümle başka bir şey söyler: küçük kelimeleri tek tek say."
             }
           ],
           "exercises": [
@@ -2465,7 +2481,8 @@
               "examples": [
                 "The evidence for this claim is surprisingly weak. — Bu iddianın kanıtı şaşırtıcı derecede zayıf.",
                 "A mix of both systems seems a sensible compromise. — İki sistemin karışımı makul bir uzlaşma gibi görünüyor."
-              ]
+              ],
+              "tip": "surprisingly weak, largely unfair = yazarın kaşı kalkık; desteklediği şey son paragraftaki \"should\" cümlesinde."
             },
             {
               "id": "r2",
@@ -2474,7 +2491,8 @@
               "examples": [
                 "Admittedly, the new system is cheaper. — Kabul etmek gerekir ki yeni sistem daha ucuz.",
                 "Nevertheless, it has made the service slower. — Yine de hizmeti yavaşlattı."
-              ]
+              ],
+              "tip": "Admittedly = \"kabul, haklısın…\" ama Nevertheless geliyor: yazarın asıl sözü hep o \"ama\"dan sonradır."
             }
           ],
           "reading": {
@@ -2723,7 +2741,8 @@
               "examples": [
                 "This is not to say that homework should be abolished. — Bu, ödevin kaldırılması gerektiği anlamına gelmez.",
                 "So the author criticises homework but does not reject it entirely. — Yani yazar ödevi eleştirir ama tamamen reddetmez."
-              ]
+              ],
+              "tip": "\"This is not to say…\" frene basar: eleştiri var ama düşmanlık yok; cevap \"critical but not opposed\"."
             },
             {
               "id": "r2",
@@ -2732,7 +2751,8 @@
               "examples": [
                 "Small details can reveal a lot, such as a menu full of spelling errors. — Küçük ayrıntılar çok şey ortaya koyabilir; örneğin yazım hatalarıyla dolu bir menü.",
                 "The menu is mentioned to support the first claim, not as a complaint. — Menüden şikâyet için değil, ilk iddiayı desteklemek için söz edilir."
-              ]
+              ],
+              "tip": "Örnek bir avukat gibidir, kendisi için değil bir iddia için konuşur: önceki cümledeki iddiayı bul."
             }
           ],
           "reading": {
@@ -2976,7 +2996,8 @@
               "examples": [
                 "I accept that online classes are flexible. — Çevrimiçi derslerin esnek olduğunu kabul ediyorum.",
                 "However, they cannot replace a real classroom. — Ancak gerçek bir sınıfın yerini tutamazlar."
-              ]
+              ],
+              "tip": "\"I accept…, but…\" yazarın tavizi ve hamlesi: taviz verilen kısım fikri değil, but'tan sonrası fikridir."
             },
             {
               "id": "r2",
@@ -2985,7 +3006,8 @@
               "examples": [
                 "This justification is increasingly hard to believe. — Bu gerekçeye inanmak giderek zorlaşıyor.",
                 "The author is therefore disapproving, not neutral. — Bu yüzden yazar onaylamıyor, tarafsız değil."
-              ]
+              ],
+              "tip": "\"hard to believe, unfair\" diyen yazar tribünde değil sahadadır: neutral ve indifferent şıkları düşer."
             }
           ],
           "reading": {
@@ -3231,7 +3253,8 @@
               "examples": [
                 "When the data is collected, a clear pattern appears. — Veri toplandığında net bir örüntü ortaya çıkar.",
                 "Main verb: appears; 'is collected' belongs to the When clause. — Ana fiil: appears; 'is collected' When yan cümlesine aittir."
-              ]
+              ],
+              "tip": "ends up + -ing tek fiil gibi oku: \"sonunda … yapar hâle gelir\"; yan cümleler paranteze, iskelet ortaya."
             },
             {
               "id": "r2",
@@ -3240,7 +3263,8 @@
               "examples": [
                 "The plan was rejected on the grounds that it was too costly. — Plan çok maliyetli olduğu gerekçesiyle reddedildi.",
                 "Sales were only slightly affected by the change. — Satışlar değişiklikten yalnızca biraz etkilendi."
-              ]
+              ],
+              "tip": "on the grounds that = \"-diği gerekçesiyle\": kalıbın gücünü artıran (strongly) ya da azaltan şık düşer."
             }
           ],
           "exercises": [
@@ -3638,7 +3662,8 @@
               "examples": [
                 "Owls hunt at night, whereas hawks hunt by day. — Baykuşlar gece avlanır, şahinler ise gündüz.",
                 "Unlike the earlier model, the new one could explain the data. — Önceki modelin aksine yeni model verileri açıklayabiliyordu."
-              ]
+              ],
+              "tip": "Karşılaştırmada defter ikiye bölünür: X | Y. Tuzak X'in özelliğini Y'nin sütununa yazar."
             },
             {
               "id": "r2",
@@ -3647,7 +3672,8 @@
               "examples": [
                 "Paper or Screens: Which Helps Students Remember More? — Kâğıt mı Ekran mı: Öğrencilerin Daha Çok Hatırlamasına Hangisi Yardım Eder?",
                 "A title about screens alone would cover only half of the text. — Yalnızca ekranlarla ilgili bir başlık metnin yarısını kapsar."
-              ]
+              ],
+              "tip": "İki taraflı metne iki taraflı başlık: \"A or B?\" Sadece birini anan başlık yarım kalır."
             }
           ],
           "reading": {
@@ -3897,7 +3923,8 @@
               "examples": [
                 "Bats find food by sound rather than by sight. — Yarasalar yiyeceklerini görerek değil, sesle bulur.",
                 "An option saying bats rely on sight puts the feature in the wrong column. — Yarasaların görmeye dayandığını söyleyen şık özelliği yanlış sütuna koyar."
-              ]
+              ],
+              "tip": "A rather than B = \"B değil, A\": rather than'ın arkasındaki şey reddedilendir, sütunları karıştırma."
             },
             {
               "id": "r2",
@@ -3906,7 +3933,8 @@
               "examples": [
                 "The two metals look the same but differ in weight and price. — İki metal aynı görünür ama ağırlık ve fiyat bakımından farklıdır.",
                 "So colour is not one of the differences mentioned. — Yani renk, sözü edilen farklardan biri değildir."
-              ]
+              ],
+              "tip": "\"look the same\" bir benzerliktir, fark değil: NOT mentioned as a difference sorusunda cevap genelde budur."
             }
           ],
           "reading": {
@@ -4150,7 +4178,8 @@
               "examples": [
                 "One advantage of trains over planes is that they produce less carbon. — Trenlerin uçaklara göre bir üstünlüğü daha az karbon üretmeleridir.",
                 "'They are faster' describes planes, so it cannot be the answer. — 'Daha hızlıdırlar' uçakları anlatır, bu yüzden cevap olamaz."
-              ]
+              ],
+              "tip": "\"advantage of X over Y\" yalnızca X'in madalyası: ortak özellik ya da Y'nin artısı yanlış podyumdadır."
             },
             {
               "id": "r2",
@@ -4159,7 +4188,8 @@
               "examples": [
                 "In theory, the rock dissolves in rainwater, but it takes thousands of years. — Kuramda kaya yağmur suyunda çözünür, ama bu binlerce yıl sürer.",
                 "The test worked, yet the system still uses more power than it makes. — Deney işe yaradı, ama sistem hâlâ ürettiğinden fazla enerji harcıyor."
-              ]
+              ],
+              "tip": "Bilim \"teoride evet, pratikte henüz değil\" der: süreci hızlandıran ya da bitmiş sayan şık acele ediyor."
             }
           ],
           "reading": {
@@ -4411,7 +4441,8 @@
               "examples": [
                 "Prices rose sharply, which surprised many buyers. — Fiyatlar keskin biçimde yükseldi; bu da birçok alıcıyı şaşırttı.",
                 "The village, whose school closed last year, is losing young families. — Okulu geçen yıl kapanan köy genç aileleri kaybediyor."
-              ]
+              ],
+              "tip": "\", which\" bazen \"bu da\" demektir: bütün cümleyi işaret eder; whose ise \"-in …-sı\" sahipliğidir."
             },
             {
               "id": "r2",
@@ -4420,7 +4451,8 @@
               "examples": [
                 "Cycling rather than driving is the cheaper option. — Daha ucuz seçenek araba kullanmak değil, bisiklete binmektir.",
                 "The town is small, yet it attracts many visitors. — Kasaba küçük, ancak birçok ziyaretçi çekiyor."
-              ]
+              ],
+              "tip": "Cycling rather than driving: \"araba değil bisiklet\"; çeviri yönü tersine dönerse anlam ters yüz olur."
             }
           ],
           "exercises": [
@@ -4818,7 +4850,8 @@
               "examples": [
                 "Villages using the river had many cases; those with wells had almost none. — Nehri kullanan köylerde çok vaka vardı; kuyusu olanlarda ise neredeyse hiç yoktu.",
                 "The comparison, not the total, points to the river. — Nehri işaret eden toplam sayı değil, karşılaştırmadır."
-              ]
+              ],
+              "tip": "Bir sayı tek başına susar, kıyasla konuşur: pompa çevresinde çok ölüm vs kuyu kullananlarda az."
             },
             {
               "id": "r2",
@@ -4827,7 +4860,8 @@
               "examples": [
                 "Stage one involves 20 workers; stage two involves 300. — Birinci aşamada 20 işçi, ikinci aşamada 300 işçi yer alır.",
                 "An option giving 20 workers for stage two mixes the numbers. — İkinci aşama için 20 işçi veren şık rakamları karıştırır."
-              ]
+              ],
+              "tip": "Her rakam kendi evresinde oturur: 20 gönüllü 1. evre, 300 hasta 2. evre; rakamı başka evreye taşıyan şık tuzak."
             }
           ],
           "reading": {
@@ -5082,7 +5116,8 @@
               "examples": [
                 "Of all students, one in four reads daily; among girls, the figure is one in three. — Tüm öğrencilerin dörtte biri her gün okur; kızlarda bu oran üçte birdir.",
                 "The number of cases doubled, but the rate stayed the same. — Vaka sayısı ikiye katlandı, ama oran aynı kaldı."
-              ]
+              ],
+              "tip": "\"one in five\" kimin beşte biri? Önce paydayı bul: tüm hastalar mı, teşhis konanlar mı?"
             },
             {
               "id": "r2",
@@ -5091,7 +5126,8 @@
               "examples": [
                 "Average use is 12 litres, while the advice is under 5. — Ortalama kullanım 12 litre, öneri ise 5'in altında.",
                 "So use is more than twice the recommended amount. — Yani kullanım önerilen miktarın iki katından fazladır."
-              ]
+              ],
+              "tip": "\"more than twice\" diyen şıkta hesap makineni çıkar: 11'e 5 iki katı geçer mi? Kendin böl, sonra seç."
             }
           ],
           "reading": {
@@ -5333,7 +5369,8 @@
               "examples": [
                 "About 2 million people fell ill, and 200,000 of them died. — Yaklaşık 2 milyon kişi hastalandı ve bunların 200.000'i öldü.",
                 "An option saying 2 million died uses the wrong measure. — 2 milyon kişinin öldüğünü söyleyen şık yanlış ölçüyü kullanır."
-              ]
+              ],
+              "tip": "10,8 milyon hastalanan mı, ölen mi? Doğru rakam yanlış etikete yapıştırılırsa şık çöker."
             },
             {
               "id": "r2",
@@ -5342,7 +5379,8 @@
               "examples": [
                 "These countries have 20% of the cars but 50% of the accidents. — Bu ülkelerde araçların yüzde 20'si ama kazaların yüzde 50'si var.",
                 "Their share of accidents is disproportionately large. — Kazalardaki payları orantısız biçimde büyüktür."
-              ]
+              ],
+              "tip": "Araçların %60'ı ama ölümlerin %90'ı = orantısız pay: iki yüzdeyi yan yana koy, rakamın görevini gör."
             }
           ],
           "reading": {
@@ -5583,7 +5621,8 @@
               "examples": [
                 "Among those who applied, few were accepted. — Başvuranlar arasında çok azı kabul edildi.",
                 "Main verb: were accepted; 'applied' belongs to the who clause. — Ana fiil: were accepted; 'applied' who yan cümlesine aittir."
-              ]
+              ],
+              "tip": "\"Among those who…\" bir kapı eşiğidir, özne değil: asıl özne kapıdan sonra gelir (many do not…)."
             },
             {
               "id": "r2",
@@ -5592,7 +5631,8 @@
               "examples": [
                 "It is estimated that about one in five homes has no internet. — Evlerin yaklaşık beşte birinde internet olmadığı tahmin edilmektedir.",
                 "The rise is attributed to better testing rather than more disease. — Artış daha fazla hastalığa değil, daha iyi testlere bağlanıyor."
-              ]
+              ],
+              "tip": "about one in ten = \"yaklaşık onda biri\": \"about\"u silen şık kesinlik uydurur."
             }
           ],
           "exercises": [
@@ -5990,7 +6030,8 @@
               "examples": [
                 "Procrastination refers to delaying tasks despite knowing the cost. — Erteleme, bedelini bildiği hâlde işleri geciktirmeyi ifade eder.",
                 "Someone who always works at the last minute shows this behaviour. — İşini hep son dakikada yapan biri bu davranışı gösterir."
-              ]
+              ],
+              "tip": "Tanımı kendi Türkçe cümlenle kenara yaz: sorular hep o tanımı sınar; iç/dış kavramları iki sütuna ayır."
             },
             {
               "id": "r2",
@@ -5999,7 +6040,8 @@
               "examples": [
                 "Praise can motivate children, but its effects appear modest. — Övgü çocukları motive edebilir, ama etkileri küçük görünüyor.",
                 "Too much self-blame is not always helpful. — Aşırı öz suçlama her zaman yararlı değildir."
-              ]
+              ],
+              "tip": "Tanımdan sonra gelen \"not always, modest\" yazarın frenidir: enthusiastic değil cautious."
             }
           ],
           "reading": {
@@ -6242,7 +6284,8 @@
               "examples": [
                 "Even experts make this error. Consider a pilot who ignores a warning light. — Uzmanlar bile bu hatayı yapar. Bir uyarı ışığını görmezden gelen bir pilotu düşünün.",
                 "The pilot is mentioned to show that training does not prevent the error. — Pilottan, eğitimin hatayı önlemediğini göstermek için söz edilir."
-              ]
+              ],
+              "tip": "\"Even professionals are affected\" iddiası, pilot örneği kanıtı: örnek neden var, önceki cümle söyler."
             },
             {
               "id": "r2",
@@ -6251,7 +6294,8 @@
               "examples": [
                 "She paints for pleasure, not for money. — Para için değil, zevk için resim yapıyor.",
                 "Paying people to do dull tasks often works well. — Sıkıcı işler için insanlara para ödemek çoğu zaman işe yarar."
-              ]
+              ],
+              "tip": "intrinsic içten (zevk için), extrinsic dıştan (ödül için): \"in\" içeride, \"ex\" dışarıda."
             }
           ],
           "reading": {
@@ -6492,7 +6536,8 @@
               "examples": [
                 "Left-handedness was once seen as a problem to be corrected. — Solaklık bir zamanlar düzeltilmesi gereken bir sorun olarak görülüyordu.",
                 "Today it is regarded as a natural variation. — Bugün doğal bir farklılık olarak kabul ediliyor."
-              ]
+              ],
+              "tip": "\"once seen as\" eski fotoğraf, \"now, however\" yeni fotoğraf: cevaplar hep yeni fotoğraftan çıkar."
             },
             {
               "id": "r2",
@@ -6501,7 +6546,8 @@
               "examples": [
                 "A calque is a phrase translated word by word from another language. — Kalke, başka bir dilden kelime kelime çevrilmiş bir ifadedir.",
                 "'Skyscraper' and 'gökdelen' are an example of it. — 'Skyscraper' ve 'gökdelen' bunun bir örneğidir."
-              ]
+              ],
+              "tip": "Terimi ve süreci anan başlık kazanır; tek bir dilden örnek veren başlık albümden tek fotoğraftır."
             }
           ],
           "reading": {
@@ -6744,7 +6790,8 @@
               "examples": [
                 "The town where I grew up has changed a lot. — Büyüdüğüm kasaba çok değişti.",
                 "Writers whose books sell well get more offers. — Kitapları iyi satan yazarlar daha çok teklif alır."
-              ]
+              ],
+              "tip": "where, in which, whose kapı açar ama oda yan cümledir: ana fiil koridorda, virgülden sonra."
             },
             {
               "id": "r2",
@@ -6753,7 +6800,8 @@
               "examples": [
                 "Sleep is regarded as a basic need. — Uyku temel bir ihtiyaç olarak görülür.",
                 "Nurses are trained to notice early signs. — Hemşireler erken belirtileri fark etmek üzere eğitilir."
-              ]
+              ],
+              "tip": "is regarded as = \"olarak görülür\": not eklenirse \"görülmez\" olur; edilgeni ve olumsuzu birlikte taşı."
             }
           ],
           "exercises": [
@@ -7151,7 +7199,8 @@
               "examples": [
                 "Weeds cannot be removed completely, but their spread can be slowed. — Yabani otlar tamamen yok edilemez, ama yayılmaları yavaşlatılabilir.",
                 "So 'Slowing the Spread of Weeds' is better than 'How Weeds Were Defeated'. — Bu yüzden 'Yabani Otların Yayılmasını Yavaşlatmak', 'Yabani Otlar Nasıl Yenildi'den daha iyidir."
-              ]
+              ],
+              "tip": "Problem–çözüm başlığı iki ayaklıdır: sorun + yaklaşım. \"Tamamen çözüldü\" diyen şık metinden hızlı koşar."
             },
             {
               "id": "r2",
@@ -7160,7 +7209,8 @@
               "examples": [
                 "The fish were brought in to control mosquitoes. — Balıklar sivrisinekleri kontrol etmek için getirildi.",
                 "The plan teaches birds to avoid the nets rather than removing the nets. — Plan ağları kaldırmak yerine kuşlara ağlardan uzak durmayı öğretiyor."
-              ]
+              ],
+              "tip": "rather than'dan sonra gelen, yeni yöntemin YAPMADIĞI şeydir: çözüm sorusunda o kısmı ters oku."
             }
           ],
           "reading": {
@@ -7415,7 +7465,8 @@
               "examples": [
                 "Each rumour creates more fear, which spreads more rumours. — Her söylenti daha çok korku yaratır, bu da daha çok söylenti yayar.",
                 "The more people leave, the less attractive the town becomes. — Ne kadar çok insan ayrılırsa kasaba o kadar az çekici olur."
-              ]
+              ],
+              "tip": "Kar topu etkisi: \"each … makes further … more likely\" = kendini büyüten döngü; tehlike sorusunun cevabı budur."
             },
             {
               "id": "r2",
@@ -7424,7 +7475,8 @@
               "examples": [
                 "The leak was fixed with a small valve instead of a new pipe. — Sızıntı yeni bir boru yerine küçük bir vanayla giderildi.",
                 "Main idea: a cheap fix solved the problem without major work. — Ana fikir: ucuz bir onarım sorunu büyük bir iş gerektirmeden çözdü."
-              ]
+              ],
+              "tip": "Çözümün türü önemli: \"yeniden inşa etmeden\" çözüldüyse \"permanently, completely\" abartıdır."
             }
           ],
           "reading": {
@@ -7672,7 +7724,8 @@
               "examples": [
                 "The new wall saved the eastern beach, but the west kept eroding. — Yeni duvar doğu plajını kurtardı, ama batı aşınmaya devam etti.",
                 "An option saying the whole coast was saved overgeneralises. — Bütün kıyının kurtarıldığını söyleyen şık aşırı genelleme yapar."
-              ]
+              ],
+              "tip": "Baraj gölün sadece kuzeyini kurtardı: kısmi başarıyı bütüne yayan şık haritayı yanlış boyar."
             },
             {
               "id": "r2",
@@ -7681,7 +7734,8 @@
               "examples": [
                 "The forest shrank because land was cleared for cattle, not because of fire. — Orman yangın yüzünden değil, arazi sığırlar için açıldığı için küçüldü.",
                 "Prevention remains the most cost-effective approach. — Önleme en uygun maliyetli yaklaşım olmayı sürdürüyor."
-              ]
+              ],
+              "tip": "\"the most cost-effective approach\" yazarın oyudur: tercih sorusunda bu değer ifadesini ara."
             }
           ],
           "reading": {
@@ -7941,7 +7995,8 @@
               "examples": [
                 "To save water, the city installed new meters. — Su tasarrufu yapmak için şehir yeni sayaçlar taktı.",
                 "The storm brought heavy rains, which damage crops. — Fırtına ekinlere zarar veren şiddetli yağmurlar getirdi."
-              ]
+              ],
+              "tip": "Cümle \"To + fiil\" ile açılıyorsa bu \"-mek için\"dir: amaç kapıda bekler, ana fiil özneden sonra gelir."
             },
             {
               "id": "r2",
@@ -7950,7 +8005,8 @@
               "examples": [
                 "The virus is believed to have come from bats. — Virüsün yarasalardan geldiğine inanılmaktadır.",
                 "The old method is no longer considered safe. — Eski yöntem artık güvenli görülmemektedir."
-              ]
+              ],
+              "tip": "no longer = \"artık değil\", never değil: dün vardı, bugün yok. \"Hiç\" diye çeviren şık geçmişi siler."
             }
           ],
           "exercises": [
@@ -8348,7 +8404,8 @@
               "examples": [
                 "Poor sleep raises stress hormones, which in turn weaken the immune system. — Kötü uyku stres hormonlarını yükseltir, bu da bağışıklık sistemini zayıflatır.",
                 "Chain: poor sleep → stress hormones → weaker immunity. — Zincir: kötü uyku → stres hormonları → zayıf bağışıklık."
-              ]
+              ],
+              "tip": "Neden–sonuç zincirini oklarla çiz: A → B → C → D. Ana fikir A ile D'yi bağlar, ortadaki tek halkayı değil."
             },
             {
               "id": "r2",
@@ -8357,7 +8414,8 @@
               "examples": [
                 "The drug slowed memory loss but did not reverse it. — İlaç hafıza kaybını yavaşlattı ama geri çevirmedi.",
                 "Being linked to a disease is not the same as causing it. — Bir hastalıkla ilişkili olmak ona yol açmakla aynı şey değildir."
-              ]
+              ],
+              "tip": "slowed ≠ cured: yavaşlatmak iyileştirmek değildir; ölçüyü büyüten şık metinden kaçar."
             }
           ],
           "reading": {
@@ -8611,7 +8669,8 @@
               "examples": [
                 "Avoiding stairs feels safer, but it weakens the legs. — Merdivenden kaçınmak daha güvenli gelir, ama bacakları zayıflatır.",
                 "Weaker legs then make a fall more likely. — Zayıflayan bacaklar da düşmeyi daha olası kılar."
-              ]
+              ],
+              "tip": "Kısır döngü bir kedinin kuyruğunu kovalaması gibidir: kısa rahatlama değil, döngünün sonu sorulur."
             },
             {
               "id": "r2",
@@ -8620,7 +8679,8 @@
               "examples": [
                 "Rust weakens the metal, so a light load can bend it. — Pas metali zayıflatır, bu yüzden hafif bir yük onu bükebilir.",
                 "Weak metal does not cause rust; the direction is the reverse. — Zayıf metal pasa yol açmaz; yön tam tersidir."
-              ]
+              ],
+              "tip": "A causes B = B is caused by A; ama B causes A tersidir: oku çevirip yönü kontrol et."
             }
           ],
           "reading": {
@@ -8875,7 +8935,8 @@
               "examples": [
                 "At first the body compensates, so no symptoms appear. — Başta vücut açığı kapatır, bu yüzden belirti görülmez.",
                 "The damage becomes visible only after years. — Hasar ancak yıllar sonra görünür hâle gelir."
-              ]
+              ],
+              "tip": "immediately, at once halkaları atlayan çeldiricilerdir: hastalık merdiveni basamak basamak inilir."
             },
             {
               "id": "r2",
@@ -8884,7 +8945,8 @@
               "examples": [
                 "The problem begins when a cough caused by one pill is treated with another pill. — Sorun, bir hapın yol açtığı öksürük başka bir hapla tedavi edildiğinde başlar.",
                 "The later dizziness is a result, not the starting point. — Sonraki baş dönmesi başlangıç değil, bir sonuçtur."
-              ]
+              ],
+              "tip": "\"begins when\" zincirin ilk domino taşını ister: ardından devrilen taşlar sonuçtur, başlangıç değil."
             }
           ],
           "reading": {
@@ -9138,7 +9200,8 @@
               "examples": [
                 "Patients treated early recovered faster. — Erken tedavi edilen hastalar daha hızlı iyileşti.",
                 "Main verb: recovered; 'treated' describes the patients. — Ana fiil: recovered; 'treated' hastaları niteler."
-              ]
+              ],
+              "tip": "-ed ile biten her kelime fiil değil: \"patients treated early\" içinde treated sıfat görevli; ana fiil recovered."
             },
             {
               "id": "r2",
@@ -9147,7 +9210,8 @@
               "examples": [
                 "Tired drivers are more likely to make mistakes. — Yorgun sürücülerin hata yapma olasılığı daha yüksektir.",
                 "The noise was mistaken for thunder. — Ses gök gürültüsü sanıldı."
-              ]
+              ],
+              "tip": "more likely to = \"olasılığı daha yüksek\", \"kesin\" değil: olasılığı kesinliğe çeviren şık düşer."
             }
           ],
           "exercises": [
@@ -9545,7 +9609,8 @@
               "examples": [
                 "Paragraph 2: 'old view'; paragraph 3: 'new evidence'. — 2. paragraf: 'eski görüş'; 3. paragraf: 'yeni kanıt'.",
                 "A question about the new evidence sends you to paragraph 3. — Yeni kanıtla ilgili bir soru seni 3. paragrafa gönderir."
-              ]
+              ],
+              "tip": "Her paragrafa iki kelimelik künye yaz (keşif, mimari, tartışma): ayrıntı sorusunda direkt o kapıyı çal."
             },
             {
               "id": "r2",
@@ -9554,7 +9619,8 @@
               "examples": [
                 "Some historians take the lack of weapons as a sign of peace. — Bazı tarihçiler silah yokluğunu barışın işareti olarak görüyor.",
                 "Others say the evidence is too limited to be sure. — Diğerleri kanıtın emin olmak için fazla sınırlı olduğunu söylüyor."
-              ]
+              ],
+              "tip": "\"Some researchers argue\" bir yorumdur, mahkeme kararı değil: kanıtlanmış gibi sunan şık mesafeyi siler."
             }
           ],
           "reading": {
@@ -9801,7 +9867,8 @@
               "examples": [
                 "The bicycle went from a rich man's toy to everyday transport. — Bisiklet zengin oyuncağından gündelik ulaşım aracına dönüştü.",
                 "A title with only 'toy' covers just the first paragraph. — Yalnızca 'oyuncak' içeren bir başlık sadece ilk paragrafı kapsar."
-              ]
+              ],
+              "tip": "From … to … başlığı dönüşümün iki ucunu tutar: \"şüphe → simge\"; tek ucu anlatan başlık dardır."
             },
             {
               "id": "r2",
@@ -9810,7 +9877,8 @@
               "examples": [
                 "Farmers swapped seeds, tools and news. In this way, markets became social centres. — Çiftçiler tohum, alet ve haber takas ediyordu. Bu şekilde pazarlar sosyal merkezlere dönüştü.",
                 "'In this way' refers to the swapping described before it. — 'In this way' önceden anlatılan takası gösterir."
-              ]
+              ],
+              "tip": "\"In this way, such, this\" bir cümle geri bakan aynalardır: cevap hemen öncesinde yansır."
             }
           ],
           "reading": {
@@ -10061,7 +10129,8 @@
               "examples": [
                 "Early divers lifted the ship by hand and broke it. — İlk dalgıçlar gemiyi elle kaldırıp kırdılar.",
                 "Today scanners map the wreck without touching it. — Bugün tarayıcılar enkazın haritasını ona dokunmadan çıkarıyor."
-              ]
+              ],
+              "tip": "Eski yöntemin sonucu yeniye, yeninin aleti eskiye verilirse şık zaman yolculuğu yapar: önce dönemi eşle."
             },
             {
               "id": "r2",
@@ -10070,7 +10139,8 @@
               "examples": [
                 "For years, the town's decline was blamed on its own people. — Yıllarca kasabanın çöküşü kendi halkına yüklendi.",
                 "New records show that a distant war was the real cause. — Yeni kayıtlar asıl nedenin uzak bir savaş olduğunu gösteriyor."
-              ]
+              ],
+              "tip": "Son paragraf hikâyeyi çevirir: \"Rethinking\" başlıklı metinde eski anlatıyı veren şık tuzaktır."
             }
           ],
           "reading": {
@@ -10333,7 +10403,8 @@
               "examples": [
                 "What surprised the team was the speed of the change. — Ekibi şaşırtan şey değişimin hızıydı.",
                 "Main verb: was; 'surprised' belongs to the What clause. — Ana fiil: was; 'surprised' What cümleciğine aittir."
-              ]
+              ],
+              "tip": "What made X influential bir özne paketidir: paketi tek parça say, ana fiil (was) arkasından gelir."
             },
             {
               "id": "r2",
@@ -10342,7 +10413,8 @@
               "examples": [
                 "The water was too cold to swim in. — Su yüzülemeyecek kadar soğuktu.",
                 "The plan was viewed with doubt by local farmers. — Plan yerel çiftçiler tarafından kuşkuyla karşılandı."
-              ]
+              ],
+              "tip": "too fragile to touch = \"dokunulamayacak kadar kırılgan\": too olumsuz sonuç taşır, \"çok kırılgan\" yetmez."
             }
           ],
           "exercises": [
@@ -10740,7 +10812,8 @@
               "examples": [
                 "Electric buses are clean, but charging them is still costly. — Elektrikli otobüsler temizdir, ama şarj etmek hâlâ maliyetlidir.",
                 "This raises the question of who should pay for the chargers. — Bu, şarj istasyonlarının parasını kimin ödemesi gerektiği sorusunu gündeme getiriyor."
-              ]
+              ],
+              "tip": "İlk cümle metnin türünü söyler: ilke + fayda + engel mi? Son cümle bir soru atıyorsa amaç gündeme getirmektir."
             },
             {
               "id": "r2",
@@ -10749,7 +10822,8 @@
               "examples": [
                 "The benefit of solar panels depends on how sunny the region is. — Güneş panellerinin faydası bölgenin ne kadar güneşli olduğuna bağlıdır.",
                 "So panels would help more in a sunny country. — Yani paneller güneşli bir ülkede daha çok işe yarar."
-              ]
+              ],
+              "tip": "depends on = koşul düğmesi: düğme açıksa (temiz elektrik) fayda büyür; koşulu yok sayan \"always\" şıkkı düşer."
             }
           ],
           "reading": {
@@ -11008,7 +11082,8 @@
               "examples": [
                 "Online banking saves time; however, some older customers find it difficult. — İnternet bankacılığı zaman kazandırır; ancak bazı yaşlı müşteriler onu zor bulur.",
                 "If branches closed, these customers might be left behind. — Şubeler kapanırsa bu müşteriler geride kalabilir."
-              ]
+              ],
+              "tip": "Önce faydalar, sonra sınırlar = evaluate: tek yönlü şıklar (unnecessary, perfect) terazinin bir kefesidir."
             },
             {
               "id": "r2",
@@ -11017,7 +11092,8 @@
               "examples": [
                 "Some experts have even suggested that music improves maths scores. — Bazı uzmanlar müziğin matematik puanlarını artırdığını bile öne sürdü.",
                 "This idea, however, remains highly controversial. — Ancak bu fikir hâlâ oldukça tartışmalı."
-              ]
+              ],
+              "tip": "\"even suggested … highly controversial\": yazar fikri uzaktan, maşayla tutuyor; tutum cautious."
             }
           ],
           "reading": {
@@ -11277,7 +11353,8 @@
               "examples": [
                 "At first the new rule cut noise, but in the long term the effect faded. — Yeni kural başta gürültüyü azalttı, ama uzun vadede etkisi kayboldu.",
                 "A summary must include both the early gain and the later decline. — Özet hem ilk kazancı hem sonraki düşüşü içermelidir."
-              ]
+              ],
+              "tip": "Özet şıkkı bütün film şeridini taşır: at first → in the long term → later; tek kare veren şık eksik."
             },
             {
               "id": "r2",
@@ -11286,7 +11363,8 @@
               "examples": [
                 "Crime fell after the park opened, but police numbers also rose that year. — Park açıldıktan sonra suç azaldı, ama o yıl polis sayısı da arttı.",
                 "So the park was not necessarily the main cause. — Yani asıl neden mutlaka park değildi."
-              ]
+              ],
+              "tip": "Aynı yıl polis sayısı da arttıysa düşüşü sadece parka bağlayamazsın: başka etken varsa neden kesin değil."
             }
           ],
           "reading": {
@@ -11533,7 +11611,8 @@
               "examples": [
                 "Water taken from the river is cleaned before use. — Nehirden alınan su kullanılmadan önce temizlenir.",
                 "Main verb: is cleaned; 'taken' describes the water. — Ana fiil: is cleaned; 'taken' suyu niteler."
-              ]
+              ],
+              "tip": "\"Water taken from the river\" = \"nehirden alınan su\": V3 gizli bir which was'tır, ana fiil arkadan gelir."
             },
             {
               "id": "r2",
@@ -11542,7 +11621,8 @@
               "examples": [
                 "This method remains largely untested. — Bu yöntem hâlâ büyük ölçüde denenmemiş durumda.",
                 "Most teachers do not regard tests as the only measure. — Öğretmenlerin çoğu sınavları tek ölçüt olarak görmez."
-              ]
+              ],
+              "tip": "Tek kelime yüzü çevirir: remains (hâlâ), unequally (eşitsiz); controversial ↔ accepted farkı tüm cümleyi değiştirir."
             }
           ],
           "exercises": [
