@@ -77,6 +77,8 @@ flutter:
     - assets/reading/
     - assets/quotes/
     - assets/placement/
+    # "Tuzağı yakala" sentences (lib/data/tuzak.dart).
+    - assets/practice/
     # The 52-week YDS plan read by "Bugün" (lib/study/year_plan.dart).
     - assets/plans/
     - assets/vocab/

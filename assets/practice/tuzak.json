@@ -1,0 +1,1005 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "t001",
+      "level": "A1",
+      "sentence": "She go to school by bus every day.",
+      "wrongIndex": 1,
+      "correct": "goes",
+      "why": "He/she/it ile geniş zamanda fiil -s alır: she goes."
+    },
+    {
+      "id": "t002",
+      "level": "A1",
+      "sentence": "I have a apple in my bag.",
+      "wrongIndex": 2,
+      "correct": "an",
+      "why": "Sesli harfle başlayan kelimeden önce \"a\" değil \"an\" gelir."
+    },
+    {
+      "id": "t003",
+      "level": "A1",
+      "sentence": "He don't like coffee.",
+      "wrongIndex": 1,
+      "correct": "doesn't",
+      "why": "He/she/it olumsuzu \"doesn't\" ile kurulur."
+    },
+    {
+      "id": "t004",
+      "level": "A1",
+      "sentence": "My birthday is in May 5th.",
+      "wrongIndex": 3,
+      "correct": "on",
+      "why": "Tarihten önce \"on\" gelir; yalnız ay için \"in\" (in May)."
+    },
+    {
+      "id": "t005",
+      "level": "A1",
+      "sentence": "There is two cats in the garden.",
+      "wrongIndex": 1,
+      "correct": "are",
+      "why": "Çoğul isimle \"there are\" kullanılır."
+    },
+    {
+      "id": "t006",
+      "level": "A1",
+      "sentence": "It takes a hour to get there.",
+      "wrongIndex": 2,
+      "correct": "an",
+      "why": "\"hour\"da h okunmaz, sesli harfle başlar: an hour."
+    },
+    {
+      "id": "t007",
+      "level": "A1",
+      "sentence": "I has a brother and a sister.",
+      "wrongIndex": 1,
+      "correct": "have",
+      "why": "\"I\" ile \"has\" değil \"have\" kullanılır."
+    },
+    {
+      "id": "t008",
+      "level": "A1",
+      "sentence": "We play football in Sundays.",
+      "wrongIndex": 3,
+      "correct": "on",
+      "why": "Günlerden önce \"on\" gelir: on Sundays."
+    },
+    {
+      "id": "t009",
+      "level": "A1",
+      "sentence": "Can you helps me?",
+      "wrongIndex": 2,
+      "correct": "help",
+      "why": "Can, must gibi modal fiillerden sonra fiil yalın kalır."
+    },
+    {
+      "id": "t010",
+      "level": "A1",
+      "sentence": "How much brothers do you have?",
+      "wrongIndex": 1,
+      "correct": "many",
+      "why": "Sayılabilen çoğul isimle \"much\" değil \"many\" kullanılır."
+    },
+    {
+      "id": "t011",
+      "level": "A1",
+      "sentence": "Who is your name?",
+      "wrongIndex": 0,
+      "correct": "What",
+      "why": "İsim sorulurken \"what\" kullanılır: What is your name?"
+    },
+    {
+      "id": "t012",
+      "level": "A1",
+      "sentence": "I have 20 years old.",
+      "wrongIndex": 1,
+      "correct": "am",
+      "why": "\"20 yaşım var\" kalıbı geçmez; yaş \"be\" ile söylenir: I am 20."
+    },
+    {
+      "id": "t013",
+      "level": "A1",
+      "sentence": "She are my sister.",
+      "wrongIndex": 1,
+      "correct": "is",
+      "why": "She/he/it ile \"are\" değil \"is\" kullanılır."
+    },
+    {
+      "id": "t014",
+      "level": "A1",
+      "sentence": "They lives in Izmir.",
+      "wrongIndex": 1,
+      "correct": "live",
+      "why": "Çoğul öznede (they) fiil -s almaz."
+    },
+    {
+      "id": "t015",
+      "level": "A1",
+      "sentence": "I wake up on 7 o'clock.",
+      "wrongIndex": 3,
+      "correct": "at",
+      "why": "Saatten önce \"at\" gelir: at 7 o'clock."
+    },
+    {
+      "id": "t016",
+      "level": "A1",
+      "sentence": "Look at this shoes.",
+      "wrongIndex": 2,
+      "correct": "these",
+      "why": "Çoğul isimle \"this\" değil \"these\" kullanılır."
+    },
+    {
+      "id": "t017",
+      "level": "A1",
+      "sentence": "My mother cook dinner every evening.",
+      "wrongIndex": 2,
+      "correct": "cooks",
+      "why": "He/she/it ile geniş zamanda fiil -s alır."
+    },
+    {
+      "id": "t018",
+      "level": "A1",
+      "sentence": "I like swim in the sea.",
+      "wrongIndex": 2,
+      "correct": "swimming",
+      "why": "\"like\"tan sonra ikinci fiil -ing alır (ya da to + fiil)."
+    },
+    {
+      "id": "t019",
+      "level": "A1",
+      "sentence": "There are three childs in the park.",
+      "wrongIndex": 3,
+      "correct": "children",
+      "why": "\"child\" düzensizdir; çoğulu children."
+    },
+    {
+      "id": "t020",
+      "level": "A1",
+      "sentence": "I don't have some money.",
+      "wrongIndex": 3,
+      "correct": "any",
+      "why": "Olumsuz cümlede \"some\" değil \"any\" kullanılır."
+    },
+    {
+      "id": "t021",
+      "level": "A1",
+      "sentence": "Does they speak English?",
+      "wrongIndex": 0,
+      "correct": "Do",
+      "why": "They ile soru \"do\" ile kurulur."
+    },
+    {
+      "id": "t022",
+      "level": "A1",
+      "sentence": "We was at home yesterday.",
+      "wrongIndex": 1,
+      "correct": "were",
+      "why": "We/you/they ile geçmişte \"were\" kullanılır."
+    },
+    {
+      "id": "t023",
+      "level": "A1",
+      "sentence": "Two womans are waiting outside.",
+      "wrongIndex": 1,
+      "correct": "women",
+      "why": "\"woman\" düzensizdir; çoğulu women."
+    },
+    {
+      "id": "t024",
+      "level": "A1",
+      "sentence": "Where does you live?",
+      "wrongIndex": 1,
+      "correct": "do",
+      "why": "You ile soru \"do\" ile kurulur."
+    },
+    {
+      "id": "t025",
+      "level": "A1",
+      "sentence": "Ali have a big dog.",
+      "wrongIndex": 1,
+      "correct": "has",
+      "why": "He/she/it ile \"have\" değil \"has\" kullanılır."
+    },
+    {
+      "id": "t026",
+      "level": "A2",
+      "sentence": "I have went there twice.",
+      "wrongIndex": 2,
+      "correct": "gone",
+      "why": "Have'den sonra fiilin 3. hali gelir: go-went-gone."
+    },
+    {
+      "id": "t027",
+      "level": "A2",
+      "sentence": "She didn't went to the party.",
+      "wrongIndex": 2,
+      "correct": "go",
+      "why": "\"Didn't\"ten sonra fiil yalın kalır; geçmişi did zaten gösterir."
+    },
+    {
+      "id": "t028",
+      "level": "A2",
+      "sentence": "I have lived here for 2019.",
+      "wrongIndex": 4,
+      "correct": "since",
+      "why": "Başlangıç anıyla (2019) \"since\", süreyle \"for\" kullanılır."
+    },
+    {
+      "id": "t029",
+      "level": "A2",
+      "sentence": "She has worked here since six years.",
+      "wrongIndex": 4,
+      "correct": "for",
+      "why": "Süre (six years) \"for\" ile söylenir."
+    },
+    {
+      "id": "t030",
+      "level": "A2",
+      "sentence": "He is good in maths.",
+      "wrongIndex": 3,
+      "correct": "at",
+      "why": "\"-de iyi\" diye \"in\" deme; kalıp \"good at\"."
+    },
+    {
+      "id": "t031",
+      "level": "A2",
+      "sentence": "I'm interested on history.",
+      "wrongIndex": 2,
+      "correct": "in",
+      "why": "Kalıp \"interested in\"dir."
+    },
+    {
+      "id": "t032",
+      "level": "A2",
+      "sentence": "It depends of the weather.",
+      "wrongIndex": 2,
+      "correct": "on",
+      "why": "\"-e bağlı\" İngilizcede \"depend on\"dır."
+    },
+    {
+      "id": "t033",
+      "level": "A2",
+      "sentence": "She is married with a doctor.",
+      "wrongIndex": 3,
+      "correct": "to",
+      "why": "\"ile evli\" tuzağı: married to someone."
+    },
+    {
+      "id": "t034",
+      "level": "A2",
+      "sentence": "Thank you for help me.",
+      "wrongIndex": 3,
+      "correct": "helping",
+      "why": "Edattan (for) sonra fiil -ing alır."
+    },
+    {
+      "id": "t035",
+      "level": "A2",
+      "sentence": "I'm looking forward to see you.",
+      "wrongIndex": 4,
+      "correct": "seeing",
+      "why": "Buradaki \"to\" edattır; ardından -ing gelir."
+    },
+    {
+      "id": "t036",
+      "level": "A2",
+      "sentence": "Can you give me some advices?",
+      "wrongIndex": 5,
+      "correct": "advice",
+      "why": "\"advice\" sayılamaz, -s almaz."
+    },
+    {
+      "id": "t037",
+      "level": "A2",
+      "sentence": "I need an information about the course.",
+      "wrongIndex": 2,
+      "correct": "some",
+      "why": "\"information\" sayılamaz; \"an\" almaz, \"some\" ile kullanılır."
+    },
+    {
+      "id": "t038",
+      "level": "A2",
+      "sentence": "We bought new furnitures for the flat.",
+      "wrongIndex": 3,
+      "correct": "furniture",
+      "why": "\"furniture\" sayılamaz, -s almaz."
+    },
+    {
+      "id": "t039",
+      "level": "A2",
+      "sentence": "I always make my homework after dinner.",
+      "wrongIndex": 2,
+      "correct": "do",
+      "why": "Ödev \"yapılır\" ama İngilizcede kalıp \"do homework\"tür."
+    },
+    {
+      "id": "t040",
+      "level": "A2",
+      "sentence": "Can you say me the time?",
+      "wrongIndex": 2,
+      "correct": "tell",
+      "why": "Birine söylemek \"tell someone\"; \"say\" kişiyi doğrudan almaz."
+    },
+    {
+      "id": "t041",
+      "level": "A2",
+      "sentence": "Today is hoter than yesterday.",
+      "wrongIndex": 2,
+      "correct": "hotter",
+      "why": "Tek heceli hot'ta son harf ikilenir: hotter."
+    },
+    {
+      "id": "t042",
+      "level": "A2",
+      "sentence": "This is the goodest pizza in town.",
+      "wrongIndex": 3,
+      "correct": "best",
+      "why": "\"good\" düzensizdir: good, better, best."
+    },
+    {
+      "id": "t043",
+      "level": "A2",
+      "sentence": "There isn't many people here.",
+      "wrongIndex": 1,
+      "correct": "aren't",
+      "why": "\"many people\" çoğuldur: there aren't."
+    },
+    {
+      "id": "t044",
+      "level": "A2",
+      "sentence": "I am boring, let's go out!",
+      "wrongIndex": 2,
+      "correct": "bored",
+      "why": "Kendi hissin -ed ile (bored); -ing sıkan şeyi anlatır."
+    },
+    {
+      "id": "t045",
+      "level": "A2",
+      "sentence": "The film was very interested.",
+      "wrongIndex": 4,
+      "correct": "interesting",
+      "why": "Şeyin özelliği -ing ile söylenir: an interesting film."
+    },
+    {
+      "id": "t046",
+      "level": "A2",
+      "sentence": "I'm listening at the radio.",
+      "wrongIndex": 2,
+      "correct": "to",
+      "why": "\"listen\" nesneyle \"to\" ister: listen to the radio."
+    },
+    {
+      "id": "t047",
+      "level": "A2",
+      "sentence": "We arrived to Ankara at night.",
+      "wrongIndex": 2,
+      "correct": "in",
+      "why": "Şehre varmak \"arrive in\", binaya \"arrive at\"; \"to\" olmaz."
+    },
+    {
+      "id": "t048",
+      "level": "A2",
+      "sentence": "He borrowed me his pen.",
+      "wrongIndex": 1,
+      "correct": "lent",
+      "why": "Ödünç vermek \"lend\", ödünç almak \"borrow\"."
+    },
+    {
+      "id": "t049",
+      "level": "A2",
+      "sentence": "Where did you born?",
+      "wrongIndex": 1,
+      "correct": "were",
+      "why": "Doğmak edilgendir: be born; \"did\" kullanılmaz."
+    },
+    {
+      "id": "t050",
+      "level": "A2",
+      "sentence": "Who car is this?",
+      "wrongIndex": 0,
+      "correct": "Whose",
+      "why": "Sahiplik sorulurken \"whose\" kullanılır."
+    },
+    {
+      "id": "t051",
+      "level": "A2",
+      "sentence": "She speaks English very good.",
+      "wrongIndex": 4,
+      "correct": "well",
+      "why": "Fiili niteleyen zarf \"well\"dir; \"good\" sıfattır."
+    },
+    {
+      "id": "t052",
+      "level": "A2",
+      "sentence": "I haven't finished it already.",
+      "wrongIndex": 4,
+      "correct": "yet",
+      "why": "Olumsuz ve soruda \"henüz\" için \"yet\" kullanılır."
+    },
+    {
+      "id": "t053",
+      "level": "A2",
+      "sentence": "How long does it cost?",
+      "wrongIndex": 1,
+      "correct": "much",
+      "why": "Fiyat \"how much\" ile sorulur."
+    },
+    {
+      "id": "t054",
+      "level": "A2",
+      "sentence": "It's an useful tool.",
+      "wrongIndex": 1,
+      "correct": "a",
+      "why": "\"useful\" \"yu\" sesiyle başlar; harfe değil sese bak: a useful."
+    },
+    {
+      "id": "t055",
+      "level": "A2",
+      "sentence": "I've got few money left.",
+      "wrongIndex": 2,
+      "correct": "little",
+      "why": "Sayılamayan isimle \"few\" değil \"little\" kullanılır."
+    },
+    {
+      "id": "t056",
+      "level": "A2",
+      "sentence": "Let's meet in the bus stop.",
+      "wrongIndex": 2,
+      "correct": "at",
+      "why": "Belirli bir nokta (durak, kapı) için \"at\" kullanılır."
+    },
+    {
+      "id": "t057",
+      "level": "B1",
+      "sentence": "I'm used to wake up early.",
+      "wrongIndex": 3,
+      "correct": "waking",
+      "why": "\"be used to\" (alışkın olmak) edatlıdır; ardından -ing gelir."
+    },
+    {
+      "id": "t058",
+      "level": "B1",
+      "sentence": "I can't stand wait in long queues.",
+      "wrongIndex": 3,
+      "correct": "waiting",
+      "why": "\"can't stand\" (dayanamamak) -ing ister."
+    },
+    {
+      "id": "t059",
+      "level": "B1",
+      "sentence": "I've known her since a long time.",
+      "wrongIndex": 3,
+      "correct": "for",
+      "why": "\"a long time\" bir süredir; süre \"for\" ile söylenir."
+    },
+    {
+      "id": "t060",
+      "level": "B1",
+      "sentence": "If I have more money, I would buy a car.",
+      "wrongIndex": 2,
+      "correct": "had",
+      "why": "\"would\"lu koşulda if'li taraf geçmiş zamandadır."
+    },
+    {
+      "id": "t061",
+      "level": "B1",
+      "sentence": "If it rain tomorrow, we will stay home.",
+      "wrongIndex": 2,
+      "correct": "rains",
+      "why": "Birinci tip koşulda if'li taraf geniş zamandır: if it rains."
+    },
+    {
+      "id": "t062",
+      "level": "B1",
+      "sentence": "The man which lives next door is a pilot.",
+      "wrongIndex": 2,
+      "correct": "who",
+      "why": "İnsanlar için \"who\", şeyler için \"which\" kullanılır."
+    },
+    {
+      "id": "t063",
+      "level": "B1",
+      "sentence": "This is the house who I grew up in.",
+      "wrongIndex": 4,
+      "correct": "which",
+      "why": "Şeyler ve yerler için \"who\" değil \"which\" kullanılır."
+    },
+    {
+      "id": "t064",
+      "level": "B1",
+      "sentence": "Everybody know the answer.",
+      "wrongIndex": 1,
+      "correct": "knows",
+      "why": "\"Everybody\" tekildir: everybody knows."
+    },
+    {
+      "id": "t065",
+      "level": "B1",
+      "sentence": "The news are very good today.",
+      "wrongIndex": 2,
+      "correct": "is",
+      "why": "\"news\" sondaki -s'e rağmen tekildir."
+    },
+    {
+      "id": "t066",
+      "level": "B1",
+      "sentence": "He made me laughing.",
+      "wrongIndex": 3,
+      "correct": "laugh",
+      "why": "\"make someone do\": make'ten sonra fiil yalın gelir."
+    },
+    {
+      "id": "t067",
+      "level": "B1",
+      "sentence": "I'd rather staying at home tonight.",
+      "wrongIndex": 2,
+      "correct": "stay",
+      "why": "\"would rather\"dan sonra fiil yalın gelir."
+    },
+    {
+      "id": "t068",
+      "level": "B1",
+      "sentence": "She has left when I arrived.",
+      "wrongIndex": 1,
+      "correct": "had",
+      "why": "Geçmişteki bir andan önce olan için past perfect: had left."
+    },
+    {
+      "id": "t069",
+      "level": "B1",
+      "sentence": "When I arrive home yesterday, my parents were sleeping.",
+      "wrongIndex": 2,
+      "correct": "arrived",
+      "why": "\"yesterday\" geçmişi gösterir: arrived."
+    },
+    {
+      "id": "t070",
+      "level": "B1",
+      "sentence": "He said me that he was tired.",
+      "wrongIndex": 1,
+      "correct": "told",
+      "why": "\"say\" kişiyi doğrudan almaz: told me ya da said to me."
+    },
+    {
+      "id": "t071",
+      "level": "B1",
+      "sentence": "The actual president of the company is a woman.",
+      "wrongIndex": 1,
+      "correct": "current",
+      "why": "\"actual\" gerçek demektir; \"şimdiki, mevcut\" için current."
+    },
+    {
+      "id": "t072",
+      "level": "B1",
+      "sentence": "My brother is very sympathetic, everyone likes him.",
+      "wrongIndex": 4,
+      "correct": "likeable",
+      "why": "\"sympathetic\" anlayışlı demektir; Türkçedeki sempatik için likeable."
+    },
+    {
+      "id": "t073",
+      "level": "B1",
+      "sentence": "I bought three novels at the library next to the school.",
+      "wrongIndex": 6,
+      "correct": "bookshop",
+      "why": "\"library\" kütüphanedir; kitap satın alınan yer bookshop."
+    },
+    {
+      "id": "t074",
+      "level": "B1",
+      "sentence": "It's worth visit the old town.",
+      "wrongIndex": 2,
+      "correct": "visiting",
+      "why": "\"be worth\"tan sonra -ing gelir."
+    },
+    {
+      "id": "t075",
+      "level": "B1",
+      "sentence": "She's been learning English during three years.",
+      "wrongIndex": 4,
+      "correct": "for",
+      "why": "\"during\" ne zaman, \"for\" ne kadar süre olduğunu söyler."
+    },
+    {
+      "id": "t076",
+      "level": "B1",
+      "sentence": "Instead of take the bus, we walked.",
+      "wrongIndex": 2,
+      "correct": "taking",
+      "why": "Edattan (instead of) sonra fiil -ing alır."
+    },
+    {
+      "id": "t077",
+      "level": "B1",
+      "sentence": "He's very good at make jokes.",
+      "wrongIndex": 4,
+      "correct": "making",
+      "why": "Edattan (at) sonra fiil -ing alır."
+    },
+    {
+      "id": "t078",
+      "level": "B1",
+      "sentence": "I wish I can speak Japanese.",
+      "wrongIndex": 3,
+      "correct": "could",
+      "why": "Şimdiki istek \"wish\" + geçmiş biçimle söylenir: I wish I could."
+    },
+    {
+      "id": "t079",
+      "level": "B1",
+      "sentence": "There are less cars on the road today.",
+      "wrongIndex": 2,
+      "correct": "fewer",
+      "why": "Sayılabilen çoğul isimle \"less\" değil \"fewer\" kullanılır."
+    },
+    {
+      "id": "t080",
+      "level": "B1",
+      "sentence": "Despite it was raining, we went out.",
+      "wrongIndex": 0,
+      "correct": "Although",
+      "why": "Despite'tan sonra isim ya da -ing gelir; cümle için although."
+    },
+    {
+      "id": "t081",
+      "level": "B1",
+      "sentence": "It was such hot that we stayed inside.",
+      "wrongIndex": 2,
+      "correct": "so",
+      "why": "Yalnız sıfattan önce \"so\", isim öbeğinden önce \"such\" gelir."
+    },
+    {
+      "id": "t082",
+      "level": "B1",
+      "sentence": "My parents don't let me staying out late.",
+      "wrongIndex": 5,
+      "correct": "stay",
+      "why": "\"let someone do\": let'ten sonra fiil yalın gelir."
+    },
+    {
+      "id": "t083",
+      "level": "B1",
+      "sentence": "Your English is quiet good.",
+      "wrongIndex": 3,
+      "correct": "quite",
+      "why": "\"quiet\" sessiz, \"quite\" oldukça demektir."
+    },
+    {
+      "id": "t084",
+      "level": "B1",
+      "sentence": "She's the more intelligent student in the class.",
+      "wrongIndex": 2,
+      "correct": "most",
+      "why": "Üç ve daha fazlası arasında \"the most\" kullanılır."
+    },
+    {
+      "id": "t085",
+      "level": "B1",
+      "sentence": "I use to play the guitar when I was a child.",
+      "wrongIndex": 1,
+      "correct": "used",
+      "why": "Geçmişteki alışkanlık \"used to\" ile anlatılır."
+    },
+    {
+      "id": "t086",
+      "level": "B1",
+      "sentence": "Would you mind open the window?",
+      "wrongIndex": 3,
+      "correct": "opening",
+      "why": "\"mind\" -ing ister: Would you mind opening...?"
+    },
+    {
+      "id": "t087",
+      "level": "B1",
+      "sentence": "I prefer tea than coffee.",
+      "wrongIndex": 3,
+      "correct": "to",
+      "why": "Kalıp \"prefer A to B\"dir; \"than\" kullanılmaz."
+    },
+    {
+      "id": "t088",
+      "level": "B1",
+      "sentence": "Could you control my essay for mistakes?",
+      "wrongIndex": 2,
+      "correct": "check",
+      "why": "\"kontrol etmek\" (hata aramak) check'tir; control yönetmek, denetim altında tutmaktır."
+    },
+    {
+      "id": "t089",
+      "level": "B2",
+      "sentence": "By the time we arrived, the film has already started.",
+      "wrongIndex": 7,
+      "correct": "had",
+      "why": "Geçmişteki bir andan önce biten iş past perfect'tir: had started."
+    },
+    {
+      "id": "t090",
+      "level": "B2",
+      "sentence": "I'd rather you don't tell anyone.",
+      "wrongIndex": 3,
+      "correct": "didn't",
+      "why": "\"would rather + başka özne\"den sonra geçmiş zaman gelir."
+    },
+    {
+      "id": "t091",
+      "level": "B2",
+      "sentence": "It's high time we leave.",
+      "wrongIndex": 4,
+      "correct": "left",
+      "why": "\"It's (high) time + özne\" kalıbında fiil geçmiş zamandadır."
+    },
+    {
+      "id": "t092",
+      "level": "B2",
+      "sentence": "No sooner had I sat down when the phone rang.",
+      "wrongIndex": 6,
+      "correct": "than",
+      "why": "\"No sooner ... than\"; \"when\" hardly/scarcely ile gelir."
+    },
+    {
+      "id": "t093",
+      "level": "B2",
+      "sentence": "The number of students have increased.",
+      "wrongIndex": 4,
+      "correct": "has",
+      "why": "\"The number of\" tekildir; \"a number of\" çoğuldur."
+    },
+    {
+      "id": "t094",
+      "level": "B2",
+      "sentence": "He denied take the money.",
+      "wrongIndex": 2,
+      "correct": "taking",
+      "why": "\"deny\" -ing ister."
+    },
+    {
+      "id": "t095",
+      "level": "B2",
+      "sentence": "I'm looking for an economic car that uses little fuel.",
+      "wrongIndex": 4,
+      "correct": "economical",
+      "why": "\"economic\" ekonomiyle ilgili; tasarruflu \"economical\"dır."
+    },
+    {
+      "id": "t096",
+      "level": "B2",
+      "sentence": "He's very sensible; he cries at every film.",
+      "wrongIndex": 2,
+      "correct": "sensitive",
+      "why": "\"sensible\" aklı başında; duygusal, hassas \"sensitive\"tir."
+    },
+    {
+      "id": "t097",
+      "level": "B2",
+      "sentence": "I'll lend you the money unless you pay me back next week.",
+      "wrongIndex": 5,
+      "correct": "provided",
+      "why": "\"unless\" -mezse demektir; \"-mek şartıyla\" için provided."
+    },
+    {
+      "id": "t098",
+      "level": "B2",
+      "sentence": "Although the rain, the match went on.",
+      "wrongIndex": 0,
+      "correct": "Despite",
+      "why": "Although'dan sonra cümle gelir; isimle (the rain) despite."
+    },
+    {
+      "id": "t099",
+      "level": "B2",
+      "sentence": "Neither John nor his brothers was at the party.",
+      "wrongIndex": 5,
+      "correct": "were",
+      "why": "\"Neither...nor\"da fiil yakındaki özneye uyar: brothers were."
+    },
+    {
+      "id": "t100",
+      "level": "B2",
+      "sentence": "She objected to be treated like a child.",
+      "wrongIndex": 3,
+      "correct": "being",
+      "why": "\"object to\" edatlıdır; ardından -ing gelir."
+    },
+    {
+      "id": "t101",
+      "level": "B2",
+      "sentence": "The police is investigating the case.",
+      "wrongIndex": 2,
+      "correct": "are",
+      "why": "\"police\" her zaman çoğul fiil alır."
+    },
+    {
+      "id": "t102",
+      "level": "B2",
+      "sentence": "If she had studied harder, she will have passed.",
+      "wrongIndex": 6,
+      "correct": "would",
+      "why": "Üçüncü tip koşulda sonuç \"would have + V3\"tür."
+    },
+    {
+      "id": "t103",
+      "level": "B2",
+      "sentence": "The book, that I bought yesterday, is great.",
+      "wrongIndex": 2,
+      "correct": "which",
+      "why": "Virgüllü ek bilgi cümlesinde \"that\" kullanılmaz; which gelir."
+    },
+    {
+      "id": "t104",
+      "level": "B2",
+      "sentence": "The more you read, the best your vocabulary gets.",
+      "wrongIndex": 5,
+      "correct": "better",
+      "why": "\"The more..., the better\" kalıbında karşılaştırma biçimi gelir."
+    },
+    {
+      "id": "t105",
+      "level": "B2",
+      "sentence": "She wants a carrier in law.",
+      "wrongIndex": 3,
+      "correct": "career",
+      "why": "Meslek hayatı \"career\"dır; \"carrier\" taşıyıcı demektir."
+    },
+    {
+      "id": "t106",
+      "level": "B2",
+      "sentence": "We need to rise prices.",
+      "wrongIndex": 3,
+      "correct": "raise",
+      "why": "Bir şeyi yükseltmek \"raise\" (nesne alır); \"rise\" nesne almaz."
+    },
+    {
+      "id": "t107",
+      "level": "B2",
+      "sentence": "Prices have raised sharply this year.",
+      "wrongIndex": 2,
+      "correct": "risen",
+      "why": "Fiyatlar kendiliğinden yükselir: rise-rose-risen."
+    },
+    {
+      "id": "t108",
+      "level": "B2",
+      "sentence": "I wish I didn't say that yesterday.",
+      "wrongIndex": 3,
+      "correct": "hadn't",
+      "why": "Geçmişe pişmanlık \"wish + had/hadn't + V3\" ile söylenir."
+    },
+    {
+      "id": "t109",
+      "level": "B2",
+      "sentence": "He accused me for lying.",
+      "wrongIndex": 3,
+      "correct": "of",
+      "why": "Kalıp \"accuse someone of\"tur."
+    },
+    {
+      "id": "t110",
+      "level": "C1",
+      "sentence": "Owing of the strike, all flights were cancelled.",
+      "wrongIndex": 1,
+      "correct": "to",
+      "why": "\"-den dolayı\" kalıbı \"owing to\"dur."
+    },
+    {
+      "id": "t111",
+      "level": "C1",
+      "sentence": "The phenomenons were studied for years.",
+      "wrongIndex": 1,
+      "correct": "phenomena",
+      "why": "\"phenomenon\" Yunanca kökenlidir; çoğulu phenomena."
+    },
+    {
+      "id": "t112",
+      "level": "C1",
+      "sentence": "Had I known the truth, I will have acted differently.",
+      "wrongIndex": 6,
+      "correct": "would",
+      "why": "Devrik üçüncü tip koşulda da sonuç \"would have + V3\"tür."
+    },
+    {
+      "id": "t113",
+      "level": "C1",
+      "sentence": "The government's decision had a big affect on prices.",
+      "wrongIndex": 6,
+      "correct": "effect",
+      "why": "\"affect\" fiil, \"effect\" isimdir: have an effect on."
+    },
+    {
+      "id": "t114",
+      "level": "C1",
+      "sentence": "The candidate whom I think will win is from Izmir.",
+      "wrongIndex": 2,
+      "correct": "who",
+      "why": "Araya giren \"I think\"e kanma; \"will win\"in öznesi who'dur."
+    },
+    {
+      "id": "t115",
+      "level": "C1",
+      "sentence": "Scarcely had we left than it started to snow.",
+      "wrongIndex": 4,
+      "correct": "when",
+      "why": "\"Scarcely/Hardly ... when\"; \"than\" no sooner ile gelir."
+    },
+    {
+      "id": "t116",
+      "level": "C1",
+      "sentence": "The criteria is not clear enough.",
+      "wrongIndex": 2,
+      "correct": "are",
+      "why": "\"criteria\" çoğuldur; tekili criterion."
+    },
+    {
+      "id": "t117",
+      "level": "C1",
+      "sentence": "She must have forgot her keys.",
+      "wrongIndex": 3,
+      "correct": "forgotten",
+      "why": "\"must have\"ten sonra V3 gelir: forget-forgot-forgotten."
+    },
+    {
+      "id": "t118",
+      "level": "C1",
+      "sentence": "We hardly never go out these days.",
+      "wrongIndex": 2,
+      "correct": "ever",
+      "why": "\"hardly\" zaten olumsuzdur; \"never\" değil \"ever\" ile gelir."
+    },
+    {
+      "id": "t119",
+      "level": "C1",
+      "sentence": "This plan is preferable than the old one.",
+      "wrongIndex": 4,
+      "correct": "to",
+      "why": "Kalıp \"preferable to\"dur; \"than\" kullanılmaz."
+    },
+    {
+      "id": "t120",
+      "level": "C1",
+      "sentence": "Who is responsible of this mess?",
+      "wrongIndex": 3,
+      "correct": "for",
+      "why": "Kalıp \"responsible for\"dur."
+    },
+    {
+      "id": "t121",
+      "level": "C1",
+      "sentence": "The book has been laying on the table all week.",
+      "wrongIndex": 4,
+      "correct": "lying",
+      "why": "Durmak, uzanmak \"lie-lying\" nesnesizdir; \"lay\" koymaktır."
+    },
+    {
+      "id": "t122",
+      "level": "C1",
+      "sentence": "Each of the participants were given a certificate.",
+      "wrongIndex": 4,
+      "correct": "was",
+      "why": "\"Each of\" tekil fiil alır."
+    },
+    {
+      "id": "t123",
+      "level": "C1",
+      "sentence": "The new policy will effect everyone in the company.",
+      "wrongIndex": 4,
+      "correct": "affect",
+      "why": "Etkilemek fiili \"affect\"tir; \"effect\" sonuç, etki (isim)."
+    },
+    {
+      "id": "t124",
+      "level": "C1",
+      "sentence": "The hotel personal was very friendly.",
+      "wrongIndex": 2,
+      "correct": "staff",
+      "why": "Türkçedeki \"personel\" staff'tır; \"personal\" kişisel demektir."
+    },
+    {
+      "id": "t125",
+      "level": "C1",
+      "sentence": "The report consist of three main parts.",
+      "wrongIndex": 2,
+      "correct": "consists",
+      "why": "Tekil özneyle (the report) fiil -s alır: consists of."
+    }
+  ]
+}

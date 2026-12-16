@@ -47,6 +47,7 @@ class LessonSnapshot {
     this.mistakes = 0,
     this.combo = 0,
     this.bestCombo = 0,
+    this.comboXp = 0,
     this.questStats = const {},
     this.elapsedSeconds = 0,
     this.hearts,
@@ -70,6 +71,9 @@ class LessonSnapshot {
   final int mistakes;
   final int combo;
   final int bestCombo;
+
+  /// Combo XP earned so far in the session (lib/data/combo_xp.dart).
+  final int comboXp;
   final Map<String, int> questStats;
   final int elapsedSeconds;
 
@@ -97,6 +101,7 @@ class LessonSnapshot {
     'mistakes': mistakes,
     'combo': combo,
     'bestCombo': bestCombo,
+    if (comboXp > 0) 'comboXp': comboXp,
     'questStats': questStats,
     'elapsedSeconds': elapsedSeconds,
     'hearts': ?hearts,
@@ -134,6 +139,7 @@ class LessonSnapshot {
       mistakes: j['mistakes'] as int? ?? 0,
       combo: j['combo'] as int? ?? 0,
       bestCombo: j['bestCombo'] as int? ?? 0,
+      comboXp: j['comboXp'] as int? ?? 0,
       questStats: {
         for (final e in ((j['questStats'] as Map?) ?? const {}).entries) e.key as String: e.value as int,
       },
