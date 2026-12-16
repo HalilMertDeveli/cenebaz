@@ -29,9 +29,23 @@
           "type": "lesson",
           "title": "Aslında…",
           "description": "actually, I mean, to be honest",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "actually = aslında, currently = şu anda",
+              "body": "**actually** 'şu anda' demek değildir; 'gerçekte, aslında' demektir ve çoğu zaman bir yanlışı kibarca düzeltir. Türkçedeki *aktüel* kelimesi yüzünden yapılan klasik hata budur: 'şu sıralar' için **currently** ya da **at the moment** kullanılır. **I mean** az önce söylediğini netleştirir, **to be honest** ise açık sözlü bir itirafı haber verir.",
+              "examples": [
+                "I thought it was Monday, but actually it's Tuesday. — Pazartesi sanıyordum ama aslında salıymış.",
+                "She's currently working in Ankara. — Şu sıralar Ankara'da çalışıyor.",
+                "She isn't rude. I mean, she's just very direct. — Kaba değil. Yani, sadece çok dolaysız."
+              ],
+              "tip": "actually aktüel değildir: 'aslında' der ve düzeltir. 'Şu anda' istiyorsan currently."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "bir yanlışı kibarca düzeltirken (aslında)",
               "answer": "actually",
               "choices": [
@@ -55,6 +69,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "şu anda, şu sıralar ('actually' değil!)",
               "answer": "currently",
               "choices": [
@@ -78,6 +93,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I thought the meeting was on Monday, but ___ it's on Tuesday.",
               "translation": "Toplantının pazartesi olduğunu sanıyordum ama aslında salıymış.",
               "answer": "actually",
@@ -89,6 +105,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She isn't rude. ___, she's just very direct.",
               "translation": "Kaba değil. Yani, sadece çok dolaysız biri.",
               "answer": "I mean",
@@ -100,6 +117,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___, I didn't enjoy the film at all.",
               "translation": "Açıkçası filmden hiç hoşlanmadım. ('Honestly saying' ya da 'To say honest' denmez)",
               "answer": "To be honest",
@@ -111,6 +129,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Aslında yeni işimi seviyorum.",
               "lang": "tr",
               "answers": [
@@ -133,6 +152,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "To be honest, I'm a bit tired of meetings.",
               "lang": "en",
               "answers": [
@@ -153,6 +173,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Actually, I've changed my mind.",
               "answers": [
                 "Actually, I've changed my mind",
@@ -161,6 +182,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "aslında",
@@ -186,6 +208,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I mean, it's not a bad idea.",
               "translation": "Yani, kötü bir fikir değil."
             }
@@ -196,9 +219,23 @@
           "type": "lesson",
           "title": "Bu arada…",
           "description": "by the way, anyway, speaking of, as I was saying",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Konu açmak, konuya dönmek",
+              "body": "**by the way** yeni ve ilgisiz bir konuyu açar (bu arada). **speaking of X** az önce geçen bir kelimeden yeni konuya köprü kurar (X demişken). **anyway** gereksiz ayrıntıyı keser ve asıl konuya ya da vedaya geçer; **as I was saying** ise araya giren konudan sonra kaldığın yere döndürür.",
+              "examples": [
+                "Speaking of coffee, have you tried the new place? — Kahve demişken, yeni yeri denedin mi?",
+                "The taxi was expensive. Anyway, I'm here now. — Taksi pahalıydı. Neyse, artık buradayım.",
+                "As I was saying, the second branch needs staff. — Dediğim gibi, ikinci şubenin elemana ihtiyacı var."
+              ],
+              "tip": "by the way kapı açar, speaking of köprü kurar, anyway makas atar, as I was saying geri sarar."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "aklına gelen yeni bir konuyu açarken",
               "answer": "by the way",
               "choices": [
@@ -222,6 +259,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "araya giren konudan sonra asıl konuya dönerken",
               "answer": "as I was saying",
               "choices": [
@@ -245,6 +283,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ coffee, have you tried the new place in Kadıköy?",
               "translation": "Kahve demişken, Kadıköy'deki yeni yeri denedin mi?",
               "answer": "Speaking of",
@@ -256,6 +295,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The train was late and the taxi was expensive. ___, I'm here now.",
               "translation": "Tren gecikti, taksi de pahalıydı. Neyse, şimdi buradayım.",
               "answer": "Anyway",
@@ -267,6 +307,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Oh, by the ___, Mia called while you were out.",
               "translation": "Ha, bu arada, sen yokken Mia aradı.",
               "answer": "way",
@@ -278,6 +319,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu arada yarın toplantı var mı?",
               "lang": "tr",
               "answers": [
@@ -302,6 +344,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Anyway, let's get back to the budget.",
               "lang": "en",
               "answers": [
@@ -322,6 +365,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "As I was saying, the second branch needs more staff.",
               "answers": [
                 "As I was saying, the second branch needs more staff"
@@ -329,6 +373,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "bu arada",
@@ -354,6 +399,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Anyway, let's move on.",
               "translation": "Neyse, devam edelim."
             }
@@ -481,9 +527,22 @@
           "type": "lesson",
           "title": "Gerçi…",
           "description": "mind you, well, so, in my opinion",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "mind you = gerçi, well = şey…",
+              "body": "**mind you** az önce söylediğine bir çekince ya da karşı nokta ekler; Türkçedeki 'gerçi' ile birebir örtüşür ve genelde cümle başında, ardından virgülle gelir. **well** ise cevap vermeden önce düşünme payı bırakır ya da cevabın beklenenden farklı olacağını sezdirir. **so** soru sorarken ya da konuyu toparlarken 'eee, peki' işlevi görür.",
+              "examples": [
+                "The hotel was expensive. Mind you, the view was amazing. — Otel pahalıydı. Gerçi manzara harikaydı.",
+                "'Do you like your boss?' 'Well, she's organised…' — 'Patronunu seviyor musun?' 'Şey, düzenli biri…'"
+              ],
+              "tip": "Türkçede 'gerçi' nereye geliyorsa, İngilizcede oraya mind you koy."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "söylediğine küçük bir çekince eklerken (gerçi)",
               "answer": "mind you",
               "choices": [
@@ -507,6 +566,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "cevap vermeden önce düşünürken (şey…)",
               "answer": "well",
               "choices": [
@@ -530,6 +590,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The hotel was expensive. ___, the view was amazing.",
               "translation": "Otel pahalıydı. Gerçi manzara harikaydı.",
               "answer": "Mind you",
@@ -541,6 +602,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "'Do you like your new boss?' '___, she's very organised, but she never smiles.'",
               "translation": "'Yeni patronunu seviyor musun?' 'Şey, çok düzenli ama hiç gülümsemiyor.'",
               "answer": "Well",
@@ -563,6 +625,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Gerçi o çok pahalı.",
               "lang": "tr",
               "answers": [
@@ -584,6 +647,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Well, I'm not sure about that.",
               "lang": "en",
               "answers": [
@@ -604,6 +668,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "So, what did the manager say?",
               "answers": [
                 "So, what did the manager say"
@@ -611,6 +676,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "gerçi",
@@ -636,6 +702,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Mind you, it was worth it.",
               "translation": "Gerçi buna değdi."
             }
@@ -646,9 +713,22 @@
           "type": "lesson",
           "title": "Akıcı bir sohbet",
           "description": "Belirteçleri bağlama göre seçmek",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Doğru belirteci işlevine göre seç",
+              "body": "Konuşma belirteçlerini anlamına göre değil, **cümlede yaptığı işe** göre seç: düzeltme için **actually**, netleştirme için **I mean**, çekince için **mind you**, itiraf için **to be honest**, dönüş için **as I was saying**, kapanış için **anyway**. **to be fair** (hakkını vermek gerekirse) ise eleştirdiğin birine adil davranmak için kullanılır. Hepsi genelde cümle başında durur ve virgülle ayrılır.",
+              "examples": [
+                "He's a great developer. Mind you, he's terrible with deadlines. — Harika bir yazılımcı. Gerçi teslim tarihlerinde berbat.",
+                "To be fair, it was her first week. — Hakkını vermek gerekirse, onun ilk haftasıydı."
+              ],
+              "tip": "Sor: düzeltiyor muyum, ekliyor muyum, itiraf mı ediyorum, kapatıyor muyum? İşlev belirteci seçer."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "açık sözlü bir itiraftan önce (açıkçası)",
               "answer": "to be honest",
               "choices": [
@@ -672,6 +752,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "sohbeti kapatmaya geçerken (neyse, ben kaçayım)",
               "answer": "anyway",
               "choices": [
@@ -695,6 +776,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He's a great developer. ___, he's terrible with deadlines.",
               "translation": "Harika bir yazılımcı. Gerçi teslim tarihleri konusunda berbat.",
               "answer": "Mind you",
@@ -706,6 +788,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I don't hate the plan. ___, I just think it's too early.",
               "translation": "Plandan nefret etmiyorum. Yani, sadece fazla erken olduğunu düşünüyorum.",
               "answer": "I mean",
@@ -717,6 +800,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sorry, where was I? Oh yes, ___ I was saying, the deadline is Friday.",
               "translation": "Pardon, nerede kalmıştım? Ha evet, dediğim gibi teslim tarihi cuma.",
               "answer": "as",
@@ -728,6 +812,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Açıkçası bu planı anlamadım.",
               "lang": "tr",
               "answers": [
@@ -752,6 +837,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Speaking of Deniz, is he coming tonight?",
               "lang": "en",
               "answers": [
@@ -773,6 +859,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "To be honest, I'd rather stay at home.",
               "answers": [
                 "To be honest, I'd rather stay at home",
@@ -781,6 +868,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "hakkını vermek gerekirse",
@@ -806,6 +894,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "To be honest, I'm not sure.",
               "translation": "Açıkçası emin değilim."
             }
@@ -871,9 +960,22 @@
           "type": "lesson",
           "title": "Ayrıca, üstelik",
           "description": "furthermore, moreover, in addition to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Furthermore, moreover, in addition to",
+              "body": "**furthermore** ve **moreover** resmî yazıda yeni bir bilgi ekler; ikisi de cümle başında virgülle ya da noktalı virgülden sonra gelir. **moreover** biraz daha güçlüdür, 'üstelik, dahası' havası taşır. **in addition to** ise bir edattır: ardından isim ya da **-ing** gelir, cümle değil.",
+              "examples": [
+                "The office is cheaper. Furthermore, it is closer to the port. — Ofis daha ucuz. Ayrıca limana daha yakın.",
+                "In addition to the salary, they offer health insurance. — Maaşa ek olarak sağlık sigortası da sunuyorlar."
+              ],
+              "tip": "in addition TO bir kapıdır: arkasından isim ya da -ing girer, tam cümle giremez."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî yazıda bilgi eklerken (ayrıca)",
               "answer": "furthermore",
               "choices": [
@@ -897,6 +999,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "üstelik, dahası (güçlü ekleme)",
               "answer": "moreover",
               "choices": [
@@ -920,6 +1023,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The new office is cheaper. ___, it is closer to the port.",
               "translation": "Yeni ofis daha ucuz. Ayrıca limana daha yakın.",
               "answer": "Furthermore",
@@ -931,6 +1035,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The software is reliable; ___, it is easy to use.",
               "translation": "Yazılım güvenilir; üstelik kullanımı kolay.",
               "answer": "moreover",
@@ -942,6 +1047,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "In addition ___ the salary, the company offers private health insurance.",
               "translation": "Maaşa ek olarak şirket özel sağlık sigortası sunuyor.",
               "answer": "to",
@@ -964,6 +1070,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ayrıca proje bütçeyi aşmadı.",
               "lang": "tr",
               "answers": [
@@ -989,6 +1096,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Moreover, the results were published online.",
               "lang": "en",
               "answers": [
@@ -1009,6 +1117,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Furthermore, the deadline has been extended.",
               "answers": [
                 "Furthermore, the deadline has been extended"
@@ -1016,6 +1125,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "ayrıca",
@@ -1046,9 +1156,23 @@
           "type": "lesson",
           "title": "Yine de",
           "description": "nevertheless, however, although, despite, in contrast",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Although + cümle, despite + isim",
+              "body": "Zıtlık bildirenlerin dilbilgisi farklıdır. **although** bir bağlaçtır ve ardından tam cümle gelir; **despite** bir edattır, ardından isim ya da **-ing** gelir (*despite of* yoktur). **however** ve **nevertheless** ise iki ayrı cümleyi bağlar: nokta ya da noktalı virgülden sonra, virgülle. **in contrast** iki şeyi karşılaştırıp farkı vurgular.",
+              "examples": [
+                "Although the figures were good, the board wasn't satisfied. — Rakamlar iyi olmasına rağmen yönetim memnun değildi.",
+                "Despite the heavy rain, the event went ahead. — Şiddetli yağmura rağmen etkinlik yapıldı.",
+                "Sales rose in Istanbul. In contrast, they fell in Ankara. — Satışlar İstanbul'da arttı. Buna karşılık Ankara'da düştü."
+              ],
+              "tip": "Despite'in arkasında of yok, fiil de yok: despite the rain, despite being late."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî yazıda 'buna rağmen, yine de'",
               "answer": "nevertheless",
               "choices": [
@@ -1072,6 +1196,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "iki şeyi karşılaştırıp farkı vurgularken",
               "answer": "in contrast",
               "choices": [
@@ -1095,6 +1220,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ the heavy rain, the event went ahead.",
               "translation": "Şiddetli yağmura rağmen etkinlik yapıldı.",
               "answer": "Despite",
@@ -1106,6 +1232,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ the figures were good, the board was not satisfied.",
               "translation": "Rakamlar iyi olmasına rağmen yönetim kurulu memnun değildi.",
               "answer": "Although",
@@ -1117,6 +1244,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The figures were good. ___, the board was not satisfied.",
               "translation": "Rakamlar iyiydi. Ancak yönetim kurulu memnun değildi.",
               "answer": "However",
@@ -1128,6 +1256,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sales rose in Istanbul. ___, they fell sharply in Ankara.",
               "translation": "Satışlar İstanbul'da arttı. Buna karşılık Ankara'da sert düştü.",
               "answer": "In contrast",
@@ -1139,6 +1268,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Buna rağmen ekip projeyi zamanında bitirdi.",
               "lang": "tr",
               "answers": [
@@ -1163,6 +1293,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Despite the delay, the client was happy.",
               "lang": "en",
               "answers": [
@@ -1182,6 +1313,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Nevertheless, we decided to continue.",
               "answers": [
                 "Nevertheless, we decided to continue"
@@ -1189,6 +1321,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "buna rağmen",
@@ -1329,9 +1462,22 @@
           "type": "lesson",
           "title": "Bu nedenle",
           "description": "consequently, as a result (of), because of",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Consequently = sonuç, subsequently = sıra",
+              "body": "**consequently** ve **as a result** bir sebebin sonucunu verir ve iki cümleyi bağlar. **as a result of** ve **because of** ise edattır, ardından isim gelir. Sık karıştırılan **subsequently** sonuç değil yalnızca zaman sırası bildirir: 'ardından, daha sonra'.",
+              "examples": [
+                "The road was closed; consequently, the trucks took a longer route. — Yol kapalıydı; bu nedenle kamyonlar daha uzun bir yol kullandı.",
+                "Fuel prices rose as a result of the crisis. — Kriz sonucunda yakıt fiyatları arttı."
+              ],
+              "tip": "conSEQUENCE = sonuç, SUBsequent = sonraki. Biri neden-sonuç, öbürü sadece takvim."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "neden-sonuç bağlarken resmî 'bu nedenle'",
               "answer": "consequently",
               "choices": [
@@ -1355,6 +1501,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ardından, daha sonra (sonuç değil, sıra)",
               "answer": "subsequently",
               "choices": [
@@ -1374,6 +1521,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The supplier went bankrupt. ___, our deliveries were delayed.",
               "translation": "Tedarikçi iflas etti. Bunun sonucunda teslimatlarımız gecikti.",
               "answer": "As a result",
@@ -1385,6 +1533,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Fuel prices rose ___ a result of the crisis.",
               "translation": "Krizin sonucu olarak yakıt fiyatları arttı.",
               "answer": "as",
@@ -1396,6 +1545,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The road was closed; ___, the trucks took a longer route.",
               "translation": "Yol kapalıydı; bu nedenle kamyonlar daha uzun bir güzergâh izledi.",
               "answer": "consequently",
@@ -1407,6 +1557,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The meeting was cancelled ___ the strike.",
               "translation": "Toplantı grev yüzünden iptal edildi.",
               "answer": "because of",
@@ -1418,6 +1569,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sonuç olarak müşteri sayısı arttı.",
               "lang": "tr",
               "answers": [
@@ -1442,6 +1594,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Consequently, the price of coffee went up.",
               "lang": "en",
               "answers": [
@@ -1463,6 +1616,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "As a result, the shop closed early.",
               "answers": [
                 "As a result, the shop closed early"
@@ -1470,6 +1624,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "bu nedenle",
@@ -1500,9 +1655,22 @@
           "type": "lesson",
           "title": "Toparlarken",
           "description": "on the whole, to sum up, in the end",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "To sum up, on the whole, in the end",
+              "body": "**to sum up** yazının sonunda ana noktaları özetler. **on the whole** ayrıntıları bir kenara bırakıp genel değerlendirme yapar (küçük sorunlar olsa da). **in the end** ise 'sonunda, uzun bir süreçten sonra' demektir; **at the end (of)** ise bir şeyin fiziksel ya da zamansal sonunu gösterir.",
+              "examples": [
+                "There were a few problems, but on the whole it was a success. — Birkaç sorun vardı ama genel olarak başarılıydı.",
+                "In the end, we chose the cheaper supplier. — Sonunda daha ucuz tedarikçiyi seçtik."
+              ],
+              "tip": "in the end = nihayetinde (karar); at the end of = bir şeyin ucunda (film, ay, koridor)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "bir yazının sonunda özet yaparken",
               "answer": "to sum up",
               "choices": [
@@ -1526,6 +1694,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ayrıntıları bırakıp genel olarak bakınca",
               "answer": "on the whole",
               "choices": [
@@ -1549,6 +1718,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There were a few problems, but ___ the conference was a success.",
               "translation": "Birkaç sorun oldu ama genel olarak konferans başarılıydı.",
               "answer": "on the whole",
@@ -1560,6 +1730,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___, the data shows three main trends.",
               "translation": "Özetlemek gerekirse veriler üç ana eğilim gösteriyor.",
               "answer": "To sum up",
@@ -1571,6 +1742,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ the end, we chose the cheaper supplier.",
               "translation": "Sonunda daha ucuz tedarikçiyi seçtik. ('sonunda' = in the end)",
               "answer": "In",
@@ -1593,6 +1765,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Özetlemek gerekirse plan işe yaradı.",
               "lang": "tr",
               "answers": [
@@ -1614,6 +1787,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "On the whole, it was a good year for the company.",
               "lang": "en",
               "answers": [
@@ -1636,6 +1810,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "On the whole, I agree with the report.",
               "answers": [
                 "On the whole, I agree with the report"
@@ -1643,6 +1818,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "genel olarak",
@@ -1727,9 +1903,22 @@
           "type": "lesson",
           "title": "Mesele şu ki",
           "description": "The thing is…, What matters is…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "The thing is… / What matters is…",
+              "body": "**The thing is, …** bir sorunu ya da bahaneyi açıklamaya başlarken kullanılır; Türkçedeki 'mesele şu ki' karşılığıdır. **What matters is …** ise 'önemli olan …' demektir ve önemli olan şeyi cümlenin sonuna, vurgu noktasına taşır. Her iki kalıpta da fiil **is**'tir.",
+              "examples": [
+                "I'd love to come. The thing is, I've got a deadline. — Gelmeyi çok isterim. Mesele şu ki bir teslim tarihim var.",
+                "What matters is that we finish on time. — Önemli olan zamanında bitirmemiz."
+              ],
+              "tip": "Türkçede 'önemli olan' nasıl başlıyorsa İngilizcede de öyle: What matters is…"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "bir sorunu açıklamaya başlarken (mesele şu ki)",
               "answer": "the thing is",
               "choices": [
@@ -1776,6 +1965,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'd love to come. The thing ___, I've got a deadline tomorrow.",
               "translation": "Gelmeyi çok isterdim. Mesele şu ki yarın teslim tarihim var.",
               "answer": "is",
@@ -1787,6 +1977,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What ___ is the quality, not the price.",
               "translation": "Önemli olan fiyat değil, kalite. ('What important is' denmez)",
               "answer": "matters",
@@ -1809,6 +2000,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Önemli olan müşterinin mutlu olması.",
               "lang": "tr",
               "answers": [
@@ -1833,6 +2025,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The thing is, we don't have enough staff.",
               "lang": "en",
               "answers": [
@@ -1854,6 +2047,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "What matters is that we finish on time.",
               "answers": [
                 "What matters is that we finish on time"
@@ -1886,6 +2080,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "The thing is, I'm really busy.",
               "translation": "Mesele şu ki gerçekten çok meşgulüm."
             }
@@ -1896,9 +2091,23 @@
           "type": "lesson",
           "title": "Tek istediğim",
           "description": "All I want is…, What I need is…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "All I want is… = tek istediğim",
+              "body": "**All** + özne + fiil + **is** kalıbı 'tek …' anlamı verir: *All I want is* (tek istediğim), *All he does is* (tek yaptığı). Burada **all** 'hepsi' değil 'sadece, yalnızca' demektir ve fiil tekildir. Ardından eylem gelirse **to**'suz yalın fiil de kullanılabilir: *All he does is complain.*",
+              "examples": [
+                "All I want is a quiet weekend. — Tek istediğim sakin bir hafta sonu.",
+                "All he does is complain. — Tek yaptığı şikâyet etmek.",
+                "What I need is more time, not more money. — İhtiyacım olan daha fazla zaman, para değil."
+              ],
+              "tip": "All I want IS: istek ne kadar çok olsa da fiil tekil kalır, çünkü 'tek' bir şey istiyorsun."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "tek istediğim (başka bir şey değil)",
               "answer": "all I want",
               "choices": [
@@ -1918,6 +2127,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Tek yaptığı şikâyet etmek.'",
               "answer": "All he does is complain.",
               "choices": [
@@ -1937,6 +2147,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "All I want ___ a quiet weekend.",
               "translation": "Tek istediğim sakin bir hafta sonu.",
               "answer": "is",
@@ -1948,6 +2159,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "All you need ___ do is sign the contract.",
               "translation": "Tek yapman gereken sözleşmeyi imzalamak.",
               "answer": "to",
@@ -1959,6 +2171,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "All ___ want is a bit of respect.",
               "translation": "Tek istedikleri biraz saygı.",
               "answer": "they",
@@ -1970,6 +2183,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What I need ___ more time, not more money.",
               "translation": "İhtiyacım olan şey daha çok para değil, daha çok zaman.",
               "answer": "is",
@@ -1981,6 +2195,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Tek istediğim biraz uyku.",
               "lang": "tr",
               "answers": [
@@ -2001,6 +2216,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "All we need is a good plan.",
               "lang": "en",
               "answers": [
@@ -2021,6 +2237,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "All I want is a cup of coffee.",
               "answers": [
                 "All I want is a cup of coffee"
@@ -2028,6 +2245,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "All I need is a holiday.",
               "translation": "Tek ihtiyacım bir tatil."
             }
@@ -2155,9 +2373,23 @@
           "type": "lesson",
           "title": "Bunu yapan oydu",
           "description": "It was … that/who …",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "It was X that/who…: vurgulu cümle",
+              "body": "Türkçede vurguyu ekle ve sırayla yaparız: '**Deniz'di** iptal eden'. İngilizcede bunun yolu **It was + vurgulanan öğe + that/who + cümlenin geri kalanı** kalıbıdır. Kişi için **who** ya da **that**, şey, yer ve zaman için **that** kullanılır. *It wasn't until … that* ise 'ancak … -de' anlamı verir.",
+              "examples": [
+                "It was Deniz who cancelled the meeting. — Toplantıyı iptal eden Deniz'di.",
+                "It was in Izmir that we first met. — İlk tanıştığımız yer İzmir'di.",
+                "It wasn't until midnight that the email arrived. — E-posta ancak gece yarısı geldi."
+              ],
+              "tip": "Spot ışığı It was ile that arasına düşer: neyi vurgulamak istiyorsan oraya koy."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "vurgu: 'Toplantıyı iptal eden Deniz'di.'",
               "answer": "It was Deniz who cancelled it.",
               "choices": [
@@ -2177,6 +2409,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It ___ in Izmir that we first met.",
               "translation": "İlk tanıştığımız yer İzmir'di.",
               "answer": "was",
@@ -2188,6 +2421,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It was the price ___ made me change my mind.",
               "translation": "Fikrimi değiştiren şey fiyattı.",
               "answer": "that",
@@ -2199,6 +2433,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It was Sam ___ told me about the job.",
               "translation": "Bana o işten bahseden Sam'di.",
               "answer": "who",
@@ -2210,6 +2445,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It wasn't until midnight ___ the email finally arrived.",
               "translation": "E-posta ancak gece yarısı geldi.",
               "answer": "that",
@@ -2232,6 +2468,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Projeyi kurtaran Kerem'di.",
               "lang": "tr",
               "answers": [
@@ -2253,6 +2490,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "It was the location that convinced Elif.",
               "lang": "en",
               "answers": [
@@ -2272,6 +2510,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It was my manager who suggested it.",
               "answers": [
                 "It was my manager who suggested it"
@@ -2279,6 +2518,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "It was you who said that.",
               "translation": "Onu söyleyen sendin."
             }
@@ -2289,9 +2529,22 @@
           "type": "lesson",
           "title": "Sebebi şu",
           "description": "The reason why … is that…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "The reason (why) … is that…",
+              "body": "Sebebi açıklarken doğru kalıp **The reason (why) + cümle + is that + cümle**'dir. Türkçedeki '…-ın sebebi … olmasıydı' yüzünden *The reason is because* demek yaygın bir hatadır; *reason* zaten 'sebep' demektir, ikinci kez *because* gerekmez. **why** atılabilir ama **that** kalmalıdır.",
+              "examples": [
+                "The reason why I left is that the salary was too low. — Ayrılmamın sebebi maaşın çok düşük olmasıydı.",
+                "The reason I called is that I need your help. — Aramamın sebebi yardımına ihtiyacım olması."
+              ],
+              "tip": "reason ile because aynı cümlede çift sebeptir: The reason … is THAT."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "sebebi açıklarken doğru kalıp",
               "answer": "The reason is that…",
               "choices": [
@@ -2334,6 +2587,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The reason ___ I left is that the salary was too low.",
               "translation": "Ayrılmamın sebebi maaşın çok düşük olması.",
               "answer": "why",
@@ -2345,6 +2599,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The reason why we're late ___ that the bridge was closed.",
               "translation": "Geç kalmamızın sebebi köprünün kapalı olması.",
               "answer": "is",
@@ -2367,6 +2622,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ayrılmamın sebebi şehrin çok pahalı olmasıydı.",
               "lang": "tr",
               "answers": [
@@ -2394,6 +2650,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "What I really need is a day off.",
               "lang": "en",
               "answers": [
@@ -2416,6 +2673,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The reason why I called is that I need your help.",
               "answers": [
                 "The reason why I called is that I need your help"
@@ -2448,6 +2706,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "What matters is the team.",
               "translation": "Önemli olan takım."
             }
@@ -2513,9 +2772,23 @@
           "type": "lesson",
           "title": "Gerçekten yaptım!",
           "description": "do/does/did + V1, genuinely",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Vurgulu do/does/did + yalın fiil",
+              "body": "Olumlu bir cümleyi güçlendirmek ya da karşı çıkmak için fiilin önüne **do/does/did** koyarız; ardından fiil **yalın** hâle döner (*I did call*, *I did called* değil). Konuşmada bu yardımcı fiil vurgulu okunur ve 'ama gerçekten …' anlamı verir. Daha sakin bir yol **genuinely** (içtenlikle) gibi bir zarftır.",
+              "examples": [
+                "I did call you! — Seni aradım ama!",
+                "I do like your idea. I just think it's expensive. — Fikrini gerçekten beğeniyorum. Sadece pahalı buluyorum.",
+                "He does work hard; he just doesn't show it. — Gerçekten çok çalışıyor; sadece belli etmiyor."
+              ],
+              "tip": "Zaman do/does/did'e geçer, fiil çıplak kalır: She did know, She did knew değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "itiraz ederken vurgulu 'Seni aradım ama!'",
               "answer": "I did call you!",
               "choices": [
@@ -2535,6 +2808,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "içtenlikle, gerçekten (samimi olarak)",
               "answer": "genuinely",
               "choices": [
@@ -2558,6 +2832,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ like your idea. I just think it's expensive.",
               "translation": "Fikrini gerçekten beğeniyorum. Sadece pahalı olduğunu düşünüyorum.",
               "answer": "do",
@@ -2569,6 +2844,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She ___ know the answer, but she didn't say it.",
               "translation": "Cevabı gerçekten biliyordu ama söylemedi.",
               "answer": "did",
@@ -2580,6 +2856,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He does ___ hard; he just doesn't show it.",
               "translation": "Gerçekten çok çalışıyor; sadece belli etmiyor.",
               "answer": "work",
@@ -2591,6 +2868,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ appreciate your help with the move.",
               "translation": "Taşınmadaki yardımın için gerçekten minnettarım.",
               "answer": "genuinely",
@@ -2602,6 +2880,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ama ben kapıyı kilitledim!",
               "lang": "tr",
               "answers": [
@@ -2623,6 +2902,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I genuinely believe this is the right decision.",
               "lang": "en",
               "answers": [
@@ -2644,6 +2924,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "We did try to call you.",
               "answers": [
                 "We did try to call you"
@@ -2651,6 +2932,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I do understand.",
               "translation": "Gerçekten anlıyorum."
             }
@@ -2661,9 +2943,23 @@
           "type": "lesson",
           "title": "Hiç ama hiç",
           "description": "at all, whatsoever, absolutely, utterly",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "at all, whatsoever; absolutely + güçlü sıfat",
+              "body": "**at all** ve **whatsoever** olumsuz cümleyi güçlendirir ('hiç, hiçbir'); **whatsoever** isimden sonra gelir: *no idea whatsoever*. **absolutely** ve **utterly** ise zaten uç anlamlı sıfatlarla (*brilliant, exhausted, fantastic*) kullanılır. *very exhausted* ya da *absolutely good* doğal değildir.",
+              "examples": [
+                "I have no idea whatsoever. — Hiçbir fikrim yok.",
+                "I don't mind at all. — Hiç sorun değil.",
+                "After the night shift, I was utterly exhausted. — Gece vardiyasından sonra tamamen bitkindim."
+              ],
+              "tip": "very good, absolutely brilliant: sıradan sıfata very, uç sıfata absolutely."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "olumsuz cümlede güçlü 'hiçbir'",
               "answer": "whatsoever",
               "choices": [
@@ -2687,6 +2983,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'absolutely' ile doğal kullanılan sıfat",
               "answer": "brilliant",
               "choices": [
@@ -2710,6 +3007,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have no idea ___. Ask Kerem.",
               "translation": "Hiçbir fikrim yok. Kerem'e sor.",
               "answer": "whatsoever",
@@ -2721,6 +3019,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I don't mind ___ all.",
               "translation": "Hiç sorun etmiyorum.",
               "answer": "at",
@@ -2732,6 +3031,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "After the night shift, I was ___ exhausted.",
               "translation": "Gece vardiyasından sonra tamamen bitkindim.",
               "answer": "utterly",
@@ -2743,6 +3043,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The concert was ___ fantastic!",
               "translation": "Konser kesinlikle harikaydı!",
               "answer": "absolutely",
@@ -2754,6 +3055,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu konuda hiçbir şüphem yok.",
               "lang": "tr",
               "answers": [
@@ -2778,6 +3080,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "It makes no difference at all.",
               "lang": "en",
               "answers": [
@@ -2796,6 +3099,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "That's absolutely right.",
               "answers": [
                 "That's absolutely right",
@@ -2804,6 +3108,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "hiçbir (vurgulu)",
@@ -2951,9 +3256,23 @@
           "type": "lesson",
           "title": "Açık ara",
           "description": "by far, even, such / so",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "by far, even; such a + isim, so + sıfat",
+              "body": "**by far** üstünlük derecesini güçlendirir: *by far the best*. **even** hem 'bile' (*Even Kerem was surprised*) hem de karşılaştırmayı güçlendiren 'daha da' (*even better*) anlamındadır. 'O kadar … ki' için isim varsa **such (a) + sıfat + isim**, yalnız sıfat varsa **so + sıfat** kullanılır.",
+              "examples": [
+                "This is by far the best baklava in the city. — Bu açık ara şehrin en iyi baklavası.",
+                "It was such a nice day that we walked to Bebek. — O kadar güzel bir gündü ki Bebek'e kadar yürüdük.",
+                "The traffic was so bad that I missed the meeting. — Trafik o kadar kötüydü ki toplantıyı kaçırdım."
+              ],
+              "tip": "İsim görürsen such, sadece sıfat görürsen so: such a long day, so long."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "üstünlüğü vurgularken (açık ara)",
               "answer": "by far",
               "choices": [
@@ -2977,6 +3296,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This is ___ the best baklava in the city.",
               "translation": "Bu, şehirdeki açık ara en iyi baklava.",
               "answer": "by far",
@@ -2988,6 +3308,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It was ___ a nice day that we walked all the way to Bebek.",
               "translation": "Öyle güzel bir gündü ki Bebek'e kadar yürüdük.",
               "answer": "such",
@@ -2999,6 +3320,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The traffic was ___ bad that I missed the meeting.",
               "translation": "Trafik o kadar kötüydü ki toplantıyı kaçırdım.",
               "answer": "so",
@@ -3010,6 +3332,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ my grandmother uses a smartphone now.",
               "translation": "Artık babaannem bile akıllı telefon kullanıyor.",
               "answer": "Even",
@@ -3021,6 +3344,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Her new book is ___ better than the first one.",
               "translation": "Yeni kitabı ilkinden bile daha iyi. ('more better' denmez)",
               "answer": "even",
@@ -3032,6 +3356,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu açık ara en iyi kafe.",
               "lang": "tr",
               "answers": [
@@ -3054,6 +3379,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Even Kerem was surprised.",
               "lang": "en",
               "answers": [
@@ -3072,6 +3398,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It was such a long meeting.",
               "answers": [
                 "It was such a long meeting"
@@ -3079,6 +3406,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "She's by far the best candidate.",
               "translation": "O, açık ara en iyi aday."
             }
@@ -3089,9 +3417,23 @@
           "type": "lesson",
           "title": "Tam da bu",
           "description": "the very, indeed, -self",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "the very, indeed, vurgulu -self",
+              "body": "**the very + isim** 'tam da o' demektir: *the very thing*, *at that very moment*. **indeed** *very* ile güçlendirilmiş bir sıfat ya da ifadeden sonra gelir: *very good indeed*, *thank you very much indeed*. **-self** zamirleri ya bir işi kişinin bizzat yaptığını vurgular (*The CEO himself*) ya da özne ile nesne aynı kişiyse kullanılır (*enjoy myself*).",
+              "examples": [
+                "That's the very reason I came. — Gelmemin sebebi tam da bu.",
+                "The CEO himself answered my email. — E-postama genel müdürün kendisi cevap verdi.",
+                "I really enjoyed myself at the party. — Partide çok eğlendim."
+              ],
+              "tip": "enjoy tek başına durmaz: enjoy myself, enjoy the party. Türkçedeki 'eğlendim' İngilizcede nesne ister."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "tam o anda",
               "answer": "at that very moment",
               "choices": [
@@ -3111,6 +3453,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî bir teşekkürü güçlendirirken",
               "answer": "Thank you very much indeed.",
               "choices": [
@@ -3130,6 +3473,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "That's the ___ thing I was worried about.",
               "translation": "Tam da endişelendiğim şey buydu.",
               "answer": "very",
@@ -3141,6 +3485,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The CEO ___ answered my email.",
               "translation": "CEO bizzat e-postama cevap verdi.",
               "answer": "himself",
@@ -3152,6 +3497,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We designed the new menu ___.",
               "translation": "Yeni menüyü kendimiz tasarladık.",
               "answer": "ourselves",
@@ -3163,6 +3509,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I really enjoyed ___ at the party.",
               "translation": "Partide çok eğlendim. ('enjoy' tek başına kullanılmaz)",
               "answer": "myself",
@@ -3174,6 +3521,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Müdürün kendisi bizi aradı.",
               "lang": "tr",
               "answers": [
@@ -3195,6 +3543,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The results were very good indeed.",
               "lang": "en",
               "answers": [
@@ -3214,6 +3563,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "That's the very reason I came.",
               "answers": [
                 "That's the very reason I came",
@@ -3222,6 +3572,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "tam da",
@@ -3307,9 +3658,22 @@
           "type": "lesson",
           "title": "Çocuk oyuncağı",
           "description": "a piece of cake, break the ice",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "a piece of cake, break the ice",
+              "body": "Deyimlerin kelimeleri değiştirilmez: **a piece of cake** (çok kolay iş) ve **break the ice** (ilk tanışmada gerginliği gidermek). Türkçedeki 'çocuk oyuncağı' ve 'buzları eritmek' ile anlam aynı ama kelimeler farklıdır. *melt the ice* ya da *a child's toy* dersen deyim anlaşılmaz.",
+              "examples": [
+                "The interview was a piece of cake. — Mülakat çocuk oyuncağıydı.",
+                "A quick game helped to break the ice. — Kısa bir oyun buzları kırmaya yardım etti."
+              ],
+              "tip": "Türkçede buzu eritiriz, İngilizcede kırarız: break the ice."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "çok kolay iş (çocuk oyuncağı)",
               "answer": "a piece of cake",
               "choices": [
@@ -3333,6 +3697,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ilk tanışmada ortamı yumuşatmak (buzları eritmek)",
               "answer": "break the ice",
               "choices": [
@@ -3356,6 +3721,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Don't worry about the test. It's a piece of ___.",
               "translation": "Sınav için endişelenme. Çocuk oyuncağı.",
               "answer": "cake",
@@ -3367,6 +3733,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sam told a funny story to ___ the ice.",
               "translation": "Sam ortamı yumuşatmak için komik bir hikâye anlattı.",
               "answer": "break",
@@ -3378,6 +3745,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Setting up the new coffee machine was a ___ of cake.",
               "translation": "Yeni kahve makinesini kurmak çocuk oyuncağıydı.",
               "answer": "piece",
@@ -3389,6 +3757,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu iş çocuk oyuncağı.",
               "lang": "tr",
               "answers": [
@@ -3411,6 +3780,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "A quick game helped to break the ice.",
               "lang": "en",
               "answers": [
@@ -3433,6 +3803,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The interview was a piece of cake.",
               "answers": [
                 "The interview was a piece of cake"
@@ -3440,6 +3811,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "çocuk oyuncağı",
@@ -3465,6 +3837,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Let's break the ice.",
               "translation": "Haydi buzları eritelim."
             }
@@ -3475,9 +3848,22 @@
           "type": "lesson",
           "title": "Top sende",
           "description": "on the same page, the ball is in your court",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "on the same page, the ball is in your court",
+              "body": "**be on the same page** 'aynı şeyi anlamak, aynı noktada olmak' demektir ve edatı **on**'dur. **The ball is in your court** 'top sende, hamle sırası sende' anlamına gelir; tenisteki *court* (kort) kelimesiyle kurulur. **be in the same boat** ise 'aynı gemide olmak, aynı zor durumu paylaşmak' demektir.",
+              "examples": [
+                "Let's make sure we're all on the same page. — Hepimizin aynı şeyi anladığından emin olalım.",
+                "We've sent our offer. The ball is in their court now. — Teklifimizi gönderdik. Top artık onlarda."
+              ],
+              "tip": "Top futbol sahasında değil tenis kortunda: the ball is in your COURT."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "herkesin aynı şeyi anlaması, aynı noktada olmak",
               "answer": "on the same page",
               "choices": [
@@ -3501,6 +3887,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "karar artık onda (sıra onun hamlesinde)",
               "answer": "the ball is in his court",
               "choices": [
@@ -3520,6 +3907,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Before we start, let's make sure we're all on the same ___.",
               "translation": "Başlamadan önce hepimizin aynı şeyi anladığından emin olalım.",
               "answer": "page",
@@ -3531,6 +3919,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We've sent our offer. The ball is in their ___ now.",
               "translation": "Teklifimizi gönderdik. Artık top onlarda.",
               "answer": "court",
@@ -3542,6 +3931,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I think we're ___ the same page about the budget.",
               "translation": "Bence bütçe konusunda aynı fikirdeyiz.",
               "answer": "on",
@@ -3553,6 +3943,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Everyone is struggling with the new rules; we're all in the same ___.",
               "translation": "Yeni kurallarla herkes zorlanıyor; hepimiz aynı gemideyiz.",
               "answer": "boat",
@@ -3564,6 +3955,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Top artık sende.",
               "lang": "tr",
               "answers": [
@@ -3585,6 +3977,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Are we on the same page?",
               "lang": "en",
               "answers": [
@@ -3604,6 +3997,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The ball is in your court now.",
               "answers": [
                 "The ball is in your court now",
@@ -3612,6 +4006,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "aynı gemide olmak",
@@ -3752,9 +4147,22 @@
           "type": "lesson",
           "title": "Tam üstüne bastın",
           "description": "hit the nail on the head, cut corners",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "hit the nail on the head, cut corners",
+              "body": "**hit the nail on the head** bir sorunu tam doğru tespit etmek demektir; Türkçedeki 'tam üstüne basmak' gibi. **cut corners** ise zamandan ya da paradan tasarruf için işi baştan savma yapmaktır ve hep olumsuzdur. **turn the corner** ise zor bir dönemi atlatıp düzelmeye başlamak anlamına gelir.",
+              "examples": [
+                "You've hit the nail on the head. — Tam üstüne bastın.",
+                "Good companies don't cut corners on safety. — İyi şirketler güvenlikten taviz vermez."
+              ],
+              "tip": "Köşe kesen yolu kısaltır ama işi bozar: cut corners hep kötüdür; turn the corner ise iyiye dönüştür."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "sorunu tam doğru tespit etmek (tam üstüne basmak)",
               "answer": "hit the nail on the head",
               "choices": [
@@ -3774,6 +4182,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "işi ucuza ve hızlı bitirmek için özensiz davranmak",
               "answer": "cut corners",
               "choices": [
@@ -3797,6 +4206,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You've hit the ___ on the head. The real problem is communication.",
               "translation": "Tam üstüne bastın. Asıl sorun iletişim.",
               "answer": "nail",
@@ -3808,6 +4218,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We can't ___ corners when it comes to safety.",
               "translation": "Söz konusu güvenlik olunca işi baştan savma yapamayız.",
               "answer": "cut",
@@ -3819,6 +4230,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The builders cut ___, and now the roof leaks.",
               "translation": "İnşaatçılar işi baştan savma yaptı, şimdi de çatı akıtıyor.",
               "answer": "corners",
@@ -3830,6 +4242,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "After a difficult year, the company has finally ___ the corner.",
               "translation": "Zor bir yılın ardından şirket sonunda kötü günleri geride bıraktı.",
               "answer": "turned",
@@ -3841,6 +4254,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Tam üstüne bastın.",
               "lang": "tr",
               "answers": [
@@ -3863,6 +4277,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Good companies don't cut corners.",
               "lang": "en",
               "answers": [
@@ -3884,6 +4299,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Don't cut corners on quality.",
               "answers": [
                 "Don't cut corners on quality",
@@ -3892,6 +4308,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "tam üstüne basmak",
@@ -3922,9 +4339,22 @@
           "type": "lesson",
           "title": "Bugünlük bu kadar",
           "description": "a long shot, call it a day",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "call it a day, a long shot",
+              "body": "**call it a day** 'bugünlük bu kadar' deyip işi bırakmaktır; Türkçe gibi *finish today* demek yerine bu deyim çok daha doğaldır. **a long shot** başarı şansı düşük bir girişimdir (zayıf ihtimal) ama genellikle 'yine de denemeye değer' tonu taşır. İki deyim de kalıptır: *a long shoot* ya da *call it day* olmaz.",
+              "examples": [
+                "We're all tired. Let's call it a day. — Hepimiz yorulduk. Bugünlük bu kadar diyelim.",
+                "It's a long shot, but it's worth trying. — Zayıf bir ihtimal ama denemeye değer."
+              ],
+              "tip": "Uzaktan atılan şut nadiren girer: a long shot = zayıf ihtimal."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "işi bırakıp 'bugünlük bu kadar' demek",
               "answer": "call it a day",
               "choices": [
@@ -3948,6 +4378,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "başarı şansı düşük girişim (zayıf ihtimal)",
               "answer": "a long shot",
               "choices": [
@@ -3971,6 +4402,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It's late and we're all tired. Let's call it a ___.",
               "translation": "Geç oldu ve hepimiz yorgunuz. Bugünlük bu kadar diyelim.",
               "answer": "day",
@@ -3982,6 +4414,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Getting a table there on Saturday is a long ___, but I'll try.",
               "translation": "Oraya cumartesi masa bulmak zayıf ihtimal ama deneyeceğim.",
               "answer": "shot",
@@ -3993,6 +4426,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Winning the contract was a long shot, but we ___ manage it.",
               "translation": "Sözleşmeyi kazanmak zayıf ihtimaldi ama gerçekten başardık.",
               "answer": "did",
@@ -4004,6 +4438,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Getting the permit was ___; it only took a day.",
               "translation": "İzni almak çocuk oyuncağıydı; sadece bir gün sürdü.",
               "answer": "a piece of cake",
@@ -4015,6 +4450,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bugünlük bu kadar diyelim.",
               "lang": "tr",
               "answers": [
@@ -4034,6 +4470,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "It's a long shot, but it's worth trying.",
               "lang": "en",
               "answers": [
@@ -4054,6 +4491,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I think we should call it a day.",
               "answers": [
                 "I think we should call it a day"
@@ -4061,6 +4499,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "bugünlük bu kadar demek",
@@ -4146,9 +4585,23 @@
           "type": "lesson",
           "title": "Satın almak mı, almak mı?",
           "description": "purchase / buy, assist / help, require / need",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "purchase, assist, require: resmî kardeşler",
+              "body": "Günlük **buy, help, need** fiillerinin resmî karşılıkları **purchase, assist, require**'dır; duyurularda, sözleşmelerde ve müşteri hizmetlerinde bunları duyarsın. **assist** genellikle **with** alır: *assist you with your booking*. Edilgen **be required to** 'zorunda olmak' anlamı verir: *Visitors are required to show ID.*",
+              "examples": [
+                "Tickets can be purchased online. — Biletler internetten satın alınabilir.",
+                "All visitors are required to show ID. — Tüm ziyaretçilerin kimlik göstermesi zorunludur.",
+                "How may I assist you today? — Bugün size nasıl yardımcı olabilirim?"
+              ],
+              "tip": "Arkadaşa buy, resepsiyonda purchase. Aynı iş, farklı kıyafet."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî dilde 'satın almak'",
               "answer": "purchase",
               "choices": [
@@ -4172,6 +4625,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "müşteriye resmî 'yardım edebilir miyim?'",
               "answer": "How may I assist you?",
               "choices": [
@@ -4195,6 +4649,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Customers can ___ tickets online or at the box office.",
               "translation": "Müşteriler biletleri internetten ya da gişeden satın alabilir. (resmî duyuru)",
               "answer": "purchase",
@@ -4206,6 +4661,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "All visitors are ___ to show ID at reception.",
               "translation": "Tüm ziyaretçilerin resepsiyonda kimlik göstermesi gerekmektedir.",
               "answer": "required",
@@ -4217,6 +4673,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Our staff will be happy to ___ you with your booking.",
               "translation": "Personelimiz rezervasyonunuzda size memnuniyetle yardımcı olacaktır. ('size' için 'to' gerekmez)",
               "answer": "assist",
@@ -4228,6 +4685,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu iş deneyim gerektiriyor.",
               "lang": "tr",
               "answers": [
@@ -4248,6 +4706,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Tickets can be purchased online.",
               "lang": "en",
               "answers": [
@@ -4268,6 +4727,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "We require a deposit for all bookings.",
               "answers": [
                 "We require a deposit for all bookings"
@@ -4275,6 +4735,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "satın almak (resmî)",
@@ -4300,6 +4761,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "How may I assist you today?",
               "translation": "Bugün size nasıl yardımcı olabilirim?"
             }
@@ -4310,9 +4772,23 @@
           "type": "lesson",
           "title": "Sormak ve başlamak",
           "description": "inquire, obtain, commence, regarding, cheers",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "commence, inquire, obtain ↔ cheers",
+              "body": "Resmî metinlerde **begin** yerine **commence**, **ask** yerine **inquire (about)**, **get** yerine **obtain**, **about** yerine **regarding** kullanılır. Yelpazenin öbür ucunda İngiliz İngilizcesinde samimi **Cheers!** vardır: 'sağ ol' ve 'şerefe' anlamına gelir. Bir arkadaşa *commence* demek ne kadar tuhafsa, resmî bir mektupta *cheers* da o kadar tuhaftır.",
+              "examples": [
+                "The ceremony will commence at 9 a.m. — Tören sabah 9'da başlayacak.",
+                "I'd like to inquire about your opening hours. — Açılış saatleriniz hakkında bilgi almak istiyorum.",
+                "Cheers for the coffee! — Kahve için sağ ol!"
+              ],
+              "tip": "Resmî dil Latince kökü sever: commence, inquire, obtain. Samimi dil kısa kelimeyi: start, ask, get."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî dilde 'başlamak'",
               "answer": "commence",
               "choices": [
@@ -4336,6 +4812,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "samimi bir teşekkür (İngiltere)",
               "answer": "Cheers!",
               "choices": [
@@ -4359,6 +4836,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The ceremony will ___ at 9 a.m. sharp.",
               "translation": "Tören tam sabah 9'da başlayacaktır. (resmî duyuru)",
               "answer": "commence",
@@ -4370,6 +4848,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'd like to ___ about your opening hours.",
               "translation": "Açılış saatlerinizi sormak istiyorum. (resmî)",
               "answer": "inquire",
@@ -4381,6 +4860,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "More information can be ___ from the town hall.",
               "translation": "Daha fazla bilgi belediyeden edinilebilir.",
               "answer": "obtained",
@@ -4392,6 +4872,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Siparişinizle ilgili yazıyorum.",
               "lang": "tr",
               "answers": [
@@ -4416,6 +4897,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The course will commence in October.",
               "lang": "en",
               "answers": [
@@ -4435,6 +4917,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Cheers, mate. See you at the pub.",
               "answers": [
                 "Cheers, mate. See you at the pub."
@@ -4442,6 +4925,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "bilgi istemek (resmî)",
@@ -4467,6 +4951,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Cheers for the coffee!",
               "translation": "Kahve için sağ ol!"
             }
@@ -4594,9 +5079,23 @@
           "type": "lesson",
           "title": "Phrasal verb mi, tek fiil mi?",
           "description": "put off / postpone, find out / discover, look into / investigate",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Phrasal verb günlük, tek fiil resmî",
+              "body": "Aynı anlamın genelde iki karşılığı vardır: günlük bir phrasal verb ve resmî tek bir fiil. **put off / postpone** (ertelemek), **find out / discover** (öğrenmek), **look into / investigate** (araştırmak). Resmî duyuru ve e-postada tek fiil, arkadaşla konuşurken phrasal verb doğal durur. Ayrıca **explain** dolaylı nesneyi **to** ile alır: *explain the rules to me*, *explain me* değil.",
+              "examples": [
+                "The flight has been postponed due to fog. — Uçuş sis nedeniyle ertelendi.",
+                "Can we put off the drinks till next week? — İçki işini haftaya erteleyebilir miyiz?",
+                "We are investigating the matter. — Konuyu araştırıyoruz."
+              ],
+              "tip": "Duyuru tahtasında postpone, WhatsApp'ta put off."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî dilde 'ertelemek'",
               "answer": "postpone",
               "choices": [
@@ -4620,6 +5119,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Due to the weather, the event has been ___ until Friday.",
               "translation": "Hava koşulları nedeniyle etkinlik cumaya ertelenmiştir. (resmî duyuru)",
               "answer": "postponed",
@@ -4631,6 +5131,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We are ___ the matter and will reply shortly.",
               "translation": "Konuyu araştırıyoruz ve kısa süre içinde yanıt vereceğiz. (resmî)",
               "answer": "investigating",
@@ -4642,6 +5143,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could you ___ the new rules?",
               "translation": "Bana yeni kuralları açıklayabilir misiniz?",
               "answer": "explain to me",
@@ -4653,6 +5155,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Hey, can we ___ the drinks till next week? I'm swamped.",
               "translation": "Selam, içkiyi haftaya mı ertelesek? İşim başımdan aşkın. (arkadaşa mesaj)",
               "answer": "put off",
@@ -4664,6 +5167,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Toplantıyı gelecek haftaya erteledik.",
               "lang": "tr",
               "answers": [
@@ -4689,6 +5193,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Could you find out when the train leaves?",
               "lang": "en",
               "answers": [
@@ -4709,6 +5214,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The flight has been postponed due to fog.",
               "answers": [
                 "The flight has been postponed due to fog"
@@ -4716,6 +5222,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "ertelemek (günlük)",
@@ -4741,6 +5248,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Let's put it off until Monday.",
               "translation": "Bunu pazartesiye erteleyelim."
             }
@@ -4751,9 +5259,22 @@
           "type": "lesson",
           "title": "Kısaltmalar ve selamlar",
           "description": "can't / cannot, Dear… / Hi…, Yours sincerely / Cheers",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kısaltma ve selamlarda üslup",
+              "body": "Resmî yazıda kısaltma yapılmaz: **cannot, will not, have not**; *can't, won't* konuşma ve samimi e-posta içindir. Açılış ve kapanış birlikte seçilir: **Dear Ms Yılmaz** ile **Yours sincerely** (ad biliniyorsa), **Dear Sir or Madam** ile **Yours faithfully** (ad bilinmiyorsa), arkadaşa ise **Hi Kerem** ve **Cheers**. Ayrıca *agree* bir fiildir: *I agree*, Türkçedeki 'katılıyorum' gibi *I am agree* denmez.",
+              "examples": [
+                "I regret that I will not be able to attend. — Maalesef katılamayacağım.",
+                "Sorry, I can't come tonight. — Kusura bakma, bu akşam gelemiyorum."
+              ],
+              "tip": "Sincerely ismi bilene, faithfully yabancıya. S ile S: Sincerely, Surname (soyadı) bildiğinde."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî e-posta açılışı",
               "answer": "Dear Ms Yılmaz,",
               "choices": [
@@ -4777,6 +5298,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "arkadaşa e-posta kapanışı",
               "answer": "Cheers, Kerem",
               "choices": [
@@ -4800,6 +5322,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I regret that I ___ attend the meeting on Friday.",
               "translation": "Cuma günkü toplantıya katılamayacağım için üzgünüm. (resmî yazıda kısaltma kullanılmaz)",
               "answer": "will not be able to",
@@ -4811,6 +5334,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ received your payment yet.",
               "translation": "Ödemenizi henüz almadık. (resmî)",
               "answer": "have not",
@@ -4822,6 +5346,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ with your proposal.",
               "translation": "Önerinize katılıyorum.",
               "answer": "agree",
@@ -4833,6 +5358,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Herhangi bir sorunuz olursa lütfen bize bildirin.",
               "lang": "tr",
               "answers": [
@@ -4857,6 +5383,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sorry, I can't come tonight.",
               "lang": "en",
               "answers": [
@@ -4878,6 +5405,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I'm afraid we can't make it on Friday.",
               "answers": [
                 "I'm afraid we can't make it on Friday",
@@ -4887,6 +5415,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "Sayın / Sevgili",
@@ -4912,6 +5441,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Cheers, see you tomorrow!",
               "translation": "Sağ ol, yarın görüşürüz!"
             }
@@ -4977,9 +5507,22 @@
           "type": "lesson",
           "title": "Gibi görünüyor",
           "description": "seem to, appear to, It seems that…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "seem to / appear to: yumuşatarak iddia",
+              "body": "Bir şeyi kesin bilmiyorsan ya da kibar olmak istiyorsan iddiayı **seem/appear + to + fiil** ile yumuşat: *The plan seems to have problems.* Aynı anlam **It seems/appears that + cümle** ile de verilir. **appear** daha resmîdir; ikisinden sonra durum bildiren **to be** gelebilir: *The figures appear to be incorrect.*",
+              "examples": [
+                "There seems to be a problem with the delivery. — Teslimatta bir sorun var gibi görünüyor.",
+                "It appears that the client is not happy. — Müşteri memnun değil gibi görünüyor."
+              ],
+              "tip": "Türkçedeki '-mış gibi görünüyor' = seems to. Suçlamadan söylemenin en kısa yolu."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "daha temkinli bir ifade",
               "answer": "The plan seems to have problems.",
               "choices": [
@@ -5026,6 +5569,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The new system ___ to be working well.",
               "translation": "Yeni sistem iyi çalışıyor gibi görünüyor.",
               "answer": "seems",
@@ -5037,6 +5581,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It ___ that the client is not happy.",
               "translation": "Müşteri memnun değil gibi görünüyor.",
               "answer": "appears",
@@ -5048,6 +5593,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The figures appear ___ incorrect.",
               "translation": "Rakamlar hatalı görünüyor.",
               "answer": "to be",
@@ -5059,6 +5605,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem yorgun görünüyor.",
               "lang": "tr",
               "answers": [
@@ -5079,6 +5626,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "There seems to be a problem with the delivery.",
               "lang": "en",
               "answers": [
@@ -5100,6 +5648,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It seems that we have made a small mistake.",
               "answers": [
                 "It seems that we have made a small mistake",
@@ -5108,6 +5657,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "gibi görünmek",
@@ -5133,6 +5683,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "It seems we're running late.",
               "translation": "Galiba geç kalıyoruz."
             }
@@ -5143,9 +5694,23 @@
           "type": "lesson",
           "title": "Genelde öyledir",
           "description": "tend to, be likely to, I'd say",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "tend to, be likely to, I'd say",
+              "body": "Genelleme yaparken **tend to + fiil** (-me eğiliminde olmak), tahmin yürütürken **be likely to + fiil** (-mesi muhtemel) kullan; ikisi de iddianı kesinlikten kurtarır. **I'd say** (diyebilirim ki) kendi görüşünü yumuşak sunar. Eleştiriyi de **slightly, a bit** gibi küçültücülerle yumuşatırız: *slightly long*.",
+              "examples": [
+                "People tend to spend more in December. — İnsanlar aralıkta daha çok harcama eğilimindedir.",
+                "Prices are likely to rise again. — Fiyatların yine artması muhtemel.",
+                "I'd say we need two more weeks. — Bence iki hafta daha lazım."
+              ],
+              "tip": "likely bir sıfattır: be likely to. 'Muhtemelen' diye zarf istersen probably."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "daha kibar bir eleştiri",
               "answer": "Your report is slightly long.",
               "choices": [
@@ -5169,6 +5734,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "People ___ to spend more in December.",
               "translation": "İnsanlar aralıkta daha çok harcama eğilimindedir.",
               "answer": "tend",
@@ -5180,6 +5746,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'd ___ we need about two more weeks.",
               "translation": "Bence iki hafta kadar daha lazım. (yumuşak bir tahmin)",
               "answer": "say",
@@ -5191,6 +5758,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Prices are ___ to rise again next year.",
               "translation": "Fiyatların gelecek yıl yine artması muhtemel.",
               "answer": "likely",
@@ -5202,6 +5770,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___, the price is a bit high.",
               "translation": "Bana göre fiyat biraz yüksek.",
               "answer": "In my opinion",
@@ -5213,6 +5782,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Genç insanlar haberleri telefonlarından okuma eğilimindedir.",
               "lang": "tr",
               "answers": [
@@ -5237,6 +5807,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She is likely to get the job.",
               "lang": "en",
               "answers": [
@@ -5257,6 +5828,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I'd say the meeting went quite well.",
               "answers": [
                 "I'd say the meeting went quite well",
@@ -5265,6 +5837,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "muhtemel",
@@ -5290,6 +5863,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Prices are likely to go up.",
               "translation": "Fiyatların artması muhtemel."
             }
@@ -5410,9 +5984,23 @@
           "type": "lesson",
           "title": "Bir ölçüde",
           "description": "somewhat, to some extent, slightly, arguably",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "somewhat, to some extent, arguably",
+              "body": "Bu kelimeler bir yargının dozunu ayarlar. **somewhat** ve **slightly** sıfatı yumuşatır (biraz), **to some extent** 'bir ölçüde' katıldığını gösterir. **arguably** ise 'tartışılabilir ama bence' demektir: güçlü bir iddiayı, itiraz edilebileceğini kabul ederek sunar.",
+              "examples": [
+                "The results are somewhat unclear. — Sonuçlar biraz belirsiz.",
+                "To some extent, she was right. — Bir ölçüde haklıydı.",
+                "Istanbul is arguably the most exciting city in Europe. — İstanbul belki de Avrupa'nın en heyecan verici şehri."
+              ],
+              "tip": "arguably = 'iddia edilebilir ki': kesin konuşur gibi yapıp kapıyı aralık bırakırsın."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "en yumuşak eleştiri",
               "answer": "The results are somewhat unclear.",
               "choices": [
@@ -5436,6 +6024,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I agree with you to some ___.",
               "translation": "Sana bir ölçüde katılıyorum.",
               "answer": "extent",
@@ -5447,6 +6036,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The new design is ___ better than the old one.",
               "translation": "Yeni tasarım eskisinden biraz daha iyi.",
               "answer": "slightly",
@@ -5458,6 +6048,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Istanbul is ___ the most exciting city in Europe.",
               "translation": "İstanbul, tartışmaya açık olsa da, Avrupa'nın en heyecan verici şehri.",
               "answer": "arguably",
@@ -5480,6 +6071,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sonuçlar biraz hayal kırıklığı yarattı.",
               "lang": "tr",
               "answers": [
@@ -5501,6 +6093,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "To some extent, she was right.",
               "lang": "en",
               "answers": [
@@ -5520,6 +6113,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The project was somewhat more expensive than planned.",
               "answers": [
                 "The project was somewhat more expensive than planned"
@@ -5527,6 +6121,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "oldukça, biraz (resmî)",
@@ -5552,6 +6147,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "To some extent, I agree.",
               "translation": "Bir ölçüde katılıyorum."
             }
@@ -5562,9 +6158,22 @@
           "type": "lesson",
           "title": "Şöyle denebilir",
           "description": "it could be argued that, it would appear that, may / might",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "It could be argued that…, may/might have",
+              "body": "Akademik ve resmî dilde iddiayı kişisizleştirerek yumuşatırız: **It could be argued that …** (… söylenebilir), **It would appear that …** (… gibi görünüyor). Geçmişle ilgili ihtimal için **may/might have + V3** kullanılır: *might have been caused*. Bunlar 'ben iddia ediyorum' yerine 'bir ihtimal olarak' der.",
+              "examples": [
+                "It could be argued that the plan is too risky. — Planın fazla riskli olduğu söylenebilir.",
+                "The delay might have been caused by the storm. — Gecikmeye fırtına sebep olmuş olabilir."
+              ],
+              "tip": "might have done = '-miş olabilir'. Geçmişe dair tahmin hep have + V3 ister."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "en temkinli iddia",
               "answer": "This may explain the drop.",
               "choices": [
@@ -5588,6 +6197,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It could be ___ that the city needs more parks.",
               "translation": "Şehrin daha fazla parka ihtiyacı olduğu ileri sürülebilir.",
               "answer": "argued",
@@ -5599,6 +6209,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It would ___ that the email never arrived.",
               "translation": "Görünüşe göre e-posta hiç ulaşmamış.",
               "answer": "appear",
@@ -5610,6 +6221,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The delay ___ have been caused by the storm.",
               "translation": "Gecikmeye fırtına sebep olmuş olabilir.",
               "answer": "might",
@@ -5632,6 +6244,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu yaklaşımın işe yaraması muhtemel.",
               "lang": "tr",
               "answers": [
@@ -5652,6 +6265,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "It could be argued that the plan is too risky.",
               "lang": "en",
               "answers": [
@@ -5673,6 +6287,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It would appear that prices have gone up.",
               "answers": [
                 "It would appear that prices have gone up"
@@ -5680,6 +6295,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "ileri sürmek",
@@ -5705,6 +6321,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "It could be argued that we need more time.",
               "translation": "Daha fazla zamana ihtiyacımız olduğu söylenebilir."
             }
@@ -5770,9 +6387,22 @@
           "type": "lesson",
           "title": "İnce mi, sıska mı?",
           "description": "slim / thin / skinny: olumlu, nötr, olumsuz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "slim, thin, skinny: aynı ince, farklı his",
+              "body": "Üçü de 'zayıf, ince' demektir ama çağrışımları farklıdır. **slim** olumludur, çekici ve sağlıklı bir incelik anlatır; **thin** nötrdür; **skinny** ise çoğu zaman olumsuzdur, 'sıska, cılız' demektir. Birine iltifat ederken *skinny* demek hakarete dönebilir.",
+              "examples": [
+                "She's tall and slim, like a model. — Uzun boylu ve ince, model gibi.",
+                "The poor dog was skinny and hungry. — Zavallı köpek sıska ve açtı."
+              ],
+              "tip": "Slim iltifat, thin bilgi, skinny dert: kime söylediğine dikkat et."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "olumlu çağrışımlı 'ince'",
               "answer": "slim",
               "choices": [
@@ -5796,6 +6426,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "olumsuz çağrışımlı 'zayıf, sıska'",
               "answer": "skinny",
               "choices": [
@@ -5819,6 +6450,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She's tall and ___, like a model.",
               "translation": "Bir manken gibi uzun boylu ve ince. (iltifat)",
               "answer": "slim",
@@ -5830,6 +6462,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The poor dog was ___ and hungry.",
               "translation": "Zavallı köpek sıska ve açtı.",
               "answer": "skinny",
@@ -5852,6 +6485,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kız kardeşim çok ince ve sportif.",
               "lang": "tr",
               "answers": [
@@ -5874,6 +6508,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "He is a bit too skinny.",
               "lang": "en",
               "answers": [
@@ -5895,6 +6530,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "She looks slim and healthy.",
               "answers": [
                 "She looks slim and healthy"
@@ -5902,6 +6538,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "ince (olumlu)",
@@ -5927,6 +6564,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "He's slim, not skinny.",
               "translation": "O ince, sıska değil."
             }
@@ -5937,9 +6575,23 @@
           "type": "lesson",
           "title": "Uygun mu, ucuz mu?",
           "description": "affordable / cheap, determined / stubborn",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "affordable/cheap, determined/stubborn",
+              "body": "Aynı özelliği övmek ya da yermek için farklı kelime seçilir. **affordable** 'uygun fiyatlı' diyerek över, **cheap** ise çoğu zaman 'ucuz, kalitesiz' çağrışımı taşır. Benzer şekilde **determined** kararlılığı över, **stubborn** ise aynı kararlılığı 'inatçılık' olarak eleştirir.",
+              "examples": [
+                "The café offers great coffee at affordable prices. — Kafe uygun fiyata harika kahve sunuyor.",
+                "The shoes were cheap and fell apart after a week. — Ayakkabılar ucuzdu, bir haftada dağıldı.",
+                "She's determined, not stubborn. — O kararlı, inatçı değil."
+              ],
+              "tip": "Reklam affordable der, şikâyet cheap. Kendin için determined, başkası için stubborn."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "olumlu çağrışımlı 'ucuz'",
               "answer": "affordable",
               "choices": [
@@ -5963,6 +6615,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "olumsuz çağrışımlı 'kararlı'",
               "answer": "stubborn",
               "choices": [
@@ -5986,6 +6639,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The café offers great coffee at ___ prices.",
               "translation": "Kafe, uygun fiyatlarla harika kahve sunuyor. (reklam metni)",
               "answer": "affordable",
@@ -5997,6 +6651,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The shoes were ___ and fell apart after a week.",
               "translation": "Ayakkabılar ucuz işiydi ve bir haftada dağıldı.",
               "answer": "cheap",
@@ -6008,6 +6663,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She was ___ to finish the marathon.",
               "translation": "Maratonu bitirmeye kararlıydı.",
               "answer": "determined",
@@ -6030,6 +6686,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Babam çok inatçı; fikrini asla değiştirmez.",
               "lang": "tr",
               "answers": [
@@ -6054,6 +6711,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We are looking for an affordable flat in Kadıköy.",
               "lang": "en",
               "answers": [
@@ -6100,6 +6758,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "She's determined, not stubborn.",
               "translation": "O kararlı, inatçı değil."
             }
@@ -6220,9 +6879,23 @@
           "type": "lesson",
           "title": "Bakmanın çeşitleri",
           "description": "glance / stare / gaze / watch",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "glance, stare, gaze, watch",
+              "body": "Türkçede hepsine 'bakmak' deriz ama İngilizce süreyi ve tavrı ayırır. **glance at** kısa bir göz atış, **stare at** uzun ve çoğu zaman kaba kaçan dik dik bakış, **gaze at** hayranlıkla ya da dalgınca uzun uzun bakıştır. **watch** hareket eden bir şeyi izlemektir ve **at** almaz: *watch the sunset*.",
+              "examples": [
+                "She glanced at her watch and left. — Saatine göz attı ve çıktı.",
+                "It's rude to stare at strangers. — Yabancılara dik dik bakmak kabalıktır.",
+                "We watched the sunset over the Bosphorus. — Boğaz'ın üstünde gün batımını seyrettik."
+              ],
+              "tip": "glance bir saniye, stare rahatsız edici, gaze rüya gibi. Hepsi at alır, watch almaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "kısaca göz atmak",
               "answer": "glance",
               "choices": [
@@ -6246,6 +6919,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "kaba kaçabilecek 'bakmak'",
               "answer": "stare",
               "choices": [
@@ -6269,6 +6943,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She ___ at her watch and left.",
               "translation": "Saatine şöyle bir göz attı ve çıktı.",
               "answer": "glanced",
@@ -6280,6 +6955,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It's rude to ___ at strangers on the metro.",
               "translation": "Metroda yabancılara dik dik bakmak kabalıktır.",
               "answer": "stare",
@@ -6291,6 +6967,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please look ___ me when I'm talking to you.",
               "translation": "Seninle konuşurken lütfen bana bak.",
               "answer": "at",
@@ -6302,6 +6979,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ the sunset over the Bosphorus for an hour.",
               "translation": "Bir saat boyunca Boğaz'da gün batımını seyrettik.",
               "answer": "watched",
@@ -6313,6 +6991,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Rapora hızlıca göz attım.",
               "lang": "tr",
               "answers": [
@@ -6335,6 +7014,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Why is that man staring at us?",
               "lang": "en",
               "answers": [
@@ -6357,6 +7037,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "He glanced at me and smiled.",
               "answers": [
                 "He glanced at me and smiled"
@@ -6394,9 +7075,23 @@
           "type": "lesson",
           "title": "Ünlü mü, adı çıkmış mı?",
           "description": "famous / notorious, claim / admit",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "famous/notorious, claim/admit",
+              "body": "**famous for** iyi bir şeyle ünlü olmaktır, **notorious for** ise kötü bir şeyle adı çıkmış olmaktır: *notorious for its traffic*. **claim** kanıtı olmayan bir şeyi iddia etmektir, **admit** ise bir hatayı ya da gerçeği istemeyerek kabul etmektir. **admit** ardından **-ing** ya da **that** cümlesi alır: *admitted making a mistake*.",
+              "examples": [
+                "This street is notorious for its traffic jams. — Bu cadde trafik sıkışıklığıyla kötü şöhretlidir.",
+                "He finally admitted making a mistake. — Sonunda hata yaptığını kabul etti.",
+                "She claimed to be a doctor. — Doktor olduğunu iddia etti."
+              ],
+              "tip": "notorious = adı çıkmış. Bir caddeye famous dersen över, notorious dersen yerersin."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "olumsuz çağrışımlı 'ünlü'",
               "answer": "notorious",
               "choices": [
@@ -6420,6 +7115,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "hatasını kabul etmek (itiraf)",
               "answer": "admit",
               "choices": [
@@ -6443,6 +7139,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This street is ___ for its traffic jams.",
               "translation": "Bu cadde trafik sıkışıklığıyla kötü şöhretlidir.",
               "answer": "notorious",
@@ -6454,6 +7151,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Istanbul is ___ for its historic mosques.",
               "translation": "İstanbul tarihi camileriyle ünlüdür.",
               "answer": "famous",
@@ -6465,6 +7163,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He finally ___ making a mistake.",
               "translation": "Sonunda hata yaptığını kabul etti.",
               "answer": "admitted",
@@ -6476,6 +7175,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She ___ to be a doctor, but nobody believed her.",
               "translation": "Doktor olduğunu iddia etti ama kimse ona inanmadı.",
               "answer": "claimed",
@@ -6487,6 +7187,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şirket hatasını kabul etti.",
               "lang": "tr",
               "answers": [
@@ -6508,6 +7209,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The bridge is notorious for accidents.",
               "lang": "en",
               "answers": [
@@ -6528,6 +7230,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "He finally admitted that he was wrong.",
               "answers": [
                 "He finally admitted that he was wrong"
@@ -6535,6 +7238,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "ünlü",
@@ -6620,9 +7324,22 @@
           "type": "lesson",
           "title": "E-postayı açmak",
           "description": "I am writing to…, Further to…, regarding",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I am writing to…, Further to…, regarding",
+              "body": "Resmî bir e-posta amacıyla açılır: **I am writing to + fiil** (… için yazıyorum) ya da **I am writing regarding + isim**. Önceki bir görüşmeye atıfta bulunmak için **Further to our call/meeting, …** kullanılır. **regarding** 'ile ilgili' demektir ve ardından isim gelir, *about*'un resmî karşılığıdır.",
+              "examples": [
+                "I am writing to confirm our meeting on Monday. — Pazartesi toplantımızı teyit etmek için yazıyorum.",
+                "Further to our meeting, here is the report. — Toplantımıza istinaden rapor ekte."
+              ],
+              "tip": "İlk cümle amacı söyler: I am writing TO + fiil. 'Merhaba nasılsınız' faslı resmî e-postada yok."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî e-posta açılışı",
               "answer": "I am writing to ask about…",
               "choices": [
@@ -6646,6 +7363,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "önceki görüşmeye atıfla (resmî)",
               "answer": "Further to our call,",
               "choices": [
@@ -6669,6 +7387,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I am writing ___ confirm our meeting on Monday.",
               "translation": "Pazartesi günkü toplantımızı teyit etmek için yazıyorum.",
               "answer": "to",
@@ -6680,6 +7399,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ to our conversation yesterday, I am sending you the price list.",
               "translation": "Dünkü görüşmemize istinaden size fiyat listesini gönderiyorum.",
               "answer": "Further",
@@ -6691,6 +7411,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have a question ___ the invoice.",
               "translation": "Faturayla ilgili bir sorum var.",
               "answer": "regarding",
@@ -6702,6 +7423,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Siparişinizi teyit etmek için yazıyorum.",
               "lang": "tr",
               "answers": [
@@ -6722,6 +7444,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Further to our meeting, here is the report.",
               "lang": "en",
               "answers": [
@@ -6742,6 +7465,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I am writing regarding your recent order.",
               "answers": [
                 "I am writing regarding your recent order",
@@ -6750,6 +7474,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "-e istinaden",
@@ -6775,6 +7500,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I am writing to confirm the details.",
               "translation": "Ayrıntıları teyit etmek için yazıyorum."
             }
@@ -6785,9 +7511,22 @@
           "type": "lesson",
           "title": "Ekte bulabilirsiniz",
           "description": "Please find attached, I have attached, as requested, reminder",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Please find attached…",
+              "body": "Ek gönderirken resmî kalıp **Please find attached + isim** ya da **Please find + isim + attached**'dır; daha samimi hâli **I've attached …**'tır. **As requested** (istendiği üzere) karşı tarafın isteğine atıf yapar. *The invoice is attached* da doğrudur; burada *attached* bir sıfat gibi davranır.",
+              "examples": [
+                "Please find attached a copy of the agreement. — Sözleşmenin bir kopyası ektedir.",
+                "As requested, I have attached the updated budget. — İstendiği üzere güncel bütçeyi ekledim."
+              ],
+              "tip": "Please find attached = 'Ekte bulabilirsiniz'. Ek yoksa bu cümleyi yazma, herkes dosyayı arar."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî 'dosyayı ekledim'",
               "answer": "Please find the file attached.",
               "choices": [
@@ -6811,6 +7550,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please find ___ the contract for your review.",
               "translation": "İncelemeniz için sözleşme ektedir.",
               "answer": "attached",
@@ -6822,6 +7562,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "As ___, I have attached the updated budget.",
               "translation": "İstediğiniz üzere güncel bütçeyi ekledim.",
               "answer": "requested",
@@ -6833,6 +7574,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The invoice is ___.",
               "translation": "Fatura ektedir.",
               "answer": "attached",
@@ -6855,6 +7597,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Faturayı bu e-postaya ekledim.",
               "lang": "tr",
               "answers": [
@@ -6877,6 +7620,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Please find attached a copy of the agreement.",
               "lang": "en",
               "answers": [
@@ -6897,6 +7641,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Please find the agenda attached.",
               "answers": [
                 "Please find the agenda attached"
@@ -6904,6 +7649,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "ekte",
@@ -6929,6 +7675,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I've attached the file you asked for.",
               "translation": "İstediğin dosyayı ekledim."
             }
@@ -7056,9 +7803,22 @@
           "type": "lesson",
           "title": "Kibarca rica etmek",
           "description": "I would appreciate it if…, Could you possibly…, at your earliest convenience",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I would appreciate it if…, Could you possibly…",
+              "body": "Kibar ricada **I would appreciate it if you could …** kalıbı kullanılır; buradaki **it** atlanmaz. **Could you possibly …?** sorusu ricayı daha da yumuşatır. Resmî 'en kısa zamanda' için **at your earliest convenience** denir; *as soon as possible* daha baskılı durur.",
+              "examples": [
+                "I would appreciate it if you could reply by Friday. — Cuma gününe kadar yanıt verirseniz memnun olurum.",
+                "Could you possibly call me back? — Beni geri arama imkânınız olur mu acaba?"
+              ],
+              "tip": "appreciate IT if: 'it' bir sonraki if cümlesini taşıyan kutudur, unutursan kutu düşer."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "en kibar rica",
               "answer": "I'd appreciate your help.",
               "choices": [
@@ -7082,6 +7842,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî 'en kısa zamanda'",
               "answer": "at your earliest convenience",
               "choices": [
@@ -7105,6 +7866,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I would appreciate ___ if you could reply by Friday.",
               "translation": "Cumaya kadar yanıt verirseniz memnun olurum.",
               "answer": "it",
@@ -7116,6 +7878,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could you ___ send me the figures today?",
               "translation": "Rakamları bugün gönderme imkânınız olur mu acaba?",
               "answer": "possibly",
@@ -7138,6 +7901,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please ___ your attendance by 10 June.",
               "translation": "Lütfen katılımınızı 10 Haziran'a kadar teyit edin.",
               "answer": "confirm",
@@ -7149,6 +7913,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "En kısa zamanda yanıt verirseniz memnun olurum.",
               "lang": "tr",
               "answers": [
@@ -7176,6 +7941,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Could you confirm the time of the meeting?",
               "lang": "en",
               "answers": [
@@ -7197,6 +7963,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I would appreciate a quick reply.",
               "answers": [
                 "I would appreciate a quick reply",
@@ -7205,6 +7972,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Could you possibly call me back?",
               "translation": "Beni geri arama imkânınız olur mu acaba?"
             }
@@ -7215,9 +7983,23 @@
           "type": "lesson",
           "title": "Kapanış",
           "description": "I look forward to…, Thank you in advance, Kind regards",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I look forward to + -ing",
+              "body": "**look forward to** kalıbındaki **to** bir edattır, mastar işareti değildir; bu yüzden ardından **-ing** ya da isim gelir: *I look forward to hearing from you.* *look forward to hear* çok yaygın bir hatadır. **Thank you in advance** ise 'şimdiden teşekkürler' demektir ve kapanışta **Kind regards** resmî ama sıcak bir imzadır.",
+              "examples": [
+                "I look forward to hearing from you soon. — Yakında sizden haber almayı dört gözle bekliyorum.",
+                "We look forward to working with you again. — Sizinle yeniden çalışmayı sabırsızlıkla bekliyoruz.",
+                "Thank you in advance for your help. — Yardımınız için şimdiden teşekkürler."
+              ],
+              "tip": "look forward TO meeting: bu to bir kapı değil bir duvar; fiil -ing giyip geçer."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî ama sıcak e-posta kapanışı",
               "answer": "Kind regards,",
               "choices": [
@@ -7241,6 +8023,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We look forward to ___ with you again.",
               "translation": "Sizinle yeniden çalışmayı dört gözle bekliyoruz.",
               "answer": "working",
@@ -7252,6 +8035,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Thank you in ___ for your help.",
               "translation": "Yardımınız için şimdiden teşekkürler.",
               "answer": "advance",
@@ -7263,6 +8047,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This is a friendly ___ that the payment is due tomorrow.",
               "translation": "Ödemenin yarın vadesinin dolduğunu nazikçe hatırlatırız.",
               "answer": "reminder",
@@ -7274,6 +8059,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please do not hesitate to ___ me if you need anything else.",
               "translation": "Başka bir şeye ihtiyacınız olursa benimle iletişime geçmekten çekinmeyin. ('benimle' için 'with' gerekmez)",
               "answer": "contact",
@@ -7285,6 +8071,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sizinle tanışmayı dört gözle bekliyorum.",
               "lang": "tr",
               "answers": [
@@ -7305,6 +8092,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Thank you for your patience.",
               "lang": "en",
               "answers": [
@@ -7325,6 +8113,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I look forward to hearing from you soon.",
               "answers": [
                 "I look forward to hearing from you soon"
@@ -7332,6 +8121,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "saygılarımla",
@@ -7357,6 +8147,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Thank you in advance for your help.",
               "translation": "Yardımınız için şimdiden teşekkürler."
             }
@@ -7421,9 +8212,22 @@
           "type": "lesson",
           "title": "Bu makale savunuyor ki",
           "description": "This essay argues that…, argue, emphasise",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "This essay argues that…",
+              "body": "Akademik yazıda tez cümlesi genellikle **This essay argues that + cümle** ya da **In this essay, I will argue that …** ile kurulur. **argue** burada 'kavga etmek' değil 'savunmak, ileri sürmek' demektir. **emphasise** (vurgulamak) ise doğrudan nesne alır: *emphasises the importance*, *emphasises on* değil.",
+              "examples": [
+                "This essay argues that cities should be greener. — Bu makale şehirlerin daha yeşil olması gerektiğini savunuyor.",
+                "The author emphasises the importance of sleep. — Yazar uykunun önemini vurguluyor."
+              ],
+              "tip": "Akademide argue kavga değil, savunmadır. emphasise ise on almaz: emphasise the point."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "akademik dilde 'savunmak, ileri sürmek'",
               "answer": "argue",
               "choices": [
@@ -7447,6 +8251,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "akademik bir giriş cümlesi",
               "answer": "This essay argues that…",
               "choices": [
@@ -7470,6 +8275,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This essay ___ that remote work improves productivity.",
               "translation": "Bu makale uzaktan çalışmanın verimliliği artırdığını savunuyor.",
               "answer": "argues",
@@ -7481,6 +8287,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The author ___ the importance of sleep.",
               "translation": "Yazar uykunun önemini vurguluyor.",
               "answer": "emphasises",
@@ -7503,6 +8310,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu makale şehirlerin daha yeşil olması gerektiğini savunuyor.",
               "lang": "tr",
               "answers": [
@@ -7527,6 +8335,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Many experts argue that the plan is unrealistic.",
               "lang": "en",
               "answers": [
@@ -7550,6 +8359,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "In this essay, I will argue that tourism needs limits.",
               "answers": [
                 "In this essay, I will argue that tourism needs limits",
@@ -7558,6 +8368,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "savunmak",
@@ -7583,6 +8394,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "This essay argues that change is possible.",
               "translation": "Bu makale değişimin mümkün olduğunu savunuyor."
             }
@@ -7593,9 +8405,22 @@
           "type": "lesson",
           "title": "Veriler ne diyor?",
           "description": "the data suggest, evidence, findings, significant",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "The data suggest…: kanıtı temkinli sun",
+              "body": "Akademik dilde veriler bir şeyi 'kanıtlamaz', ona **işaret eder**: **The data/results suggest that …**. **evidence** sayılamaz bir isimdir: *an evidence* ya da *evidences* denmez, *a piece of evidence* ya da *little evidence* denir. **significant** ise burada 'önemli' değil, 'kayda değer, anlamlı' (çoğu zaman istatistiksel) demektir.",
+              "examples": [
+                "The results suggest that the method works. — Sonuçlar yöntemin işe yaradığına işaret ediyor.",
+                "There is little evidence for this theory. — Bu teoriyi destekleyen pek kanıt yok."
+              ],
+              "tip": "prove yerine suggest: akademisyen asla 'kanıtladım' diye bağırmaz. evidence'a da asla -s gelmez."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "en temkinli akademik ifade",
               "answer": "The data suggest a link.",
               "choices": [
@@ -7619,6 +8444,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There is not enough ___ to support this claim.",
               "translation": "Bu iddiayı destekleyecek yeterli kanıt yok. (evidence sayılamaz)",
               "answer": "evidence",
@@ -7630,6 +8456,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Our ___ show that young people read less news.",
               "translation": "Bulgularımız gençlerin daha az haber okuduğunu gösteriyor.",
               "answer": "findings",
@@ -7641,6 +8468,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There was a ___ increase in sales after the campaign.",
               "translation": "Kampanyadan sonra satışlarda kayda değer bir artış oldu.",
               "answer": "significant",
@@ -7652,6 +8480,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The results ___ that the method works, but more research is needed.",
               "translation": "Sonuçlar yöntemin işe yaradığına işaret ediyor ama daha fazla araştırma gerekiyor. (temkinli ifade)",
               "answer": "suggest",
@@ -7663,6 +8492,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Veriler güçlü bir bağlantıya işaret ediyor.",
               "lang": "tr",
               "answers": [
@@ -7684,6 +8514,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "There is little evidence for this theory.",
               "lang": "en",
               "answers": [
@@ -7706,6 +8537,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The findings are statistically significant.",
               "answers": [
                 "The findings are statistically significant"
@@ -7713,6 +8545,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "kanıt",
@@ -7738,6 +8571,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "The evidence suggests otherwise.",
               "translation": "Kanıtlar aksini gösteriyor."
             }
@@ -7872,9 +8706,22 @@
           "type": "lesson",
           "title": "Sunumda yol göstermek",
           "description": "First of all, Let me turn to…, Moving on to…, To conclude…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sunumda yol tabelaları",
+              "body": "İyi bir sunum dinleyiciye nerede olduğunu söyler: **First of all** ile başla, **Let me turn to …** ya da **Moving on to …** ile yeni konuya geç, **To conclude / To sum up** ile bitir. **Moving on to** ve **turn to** ardından isim alır. Bu ifadeler bir haritanın tabelaları gibidir; içerik ne kadar iyi olursa olsun tabelasız sunum kaybolur.",
+              "examples": [
+                "Let me now turn to the main findings. — Şimdi ana bulgulara geçmek istiyorum.",
+                "Moving on to the next slide, you can see the results. — Bir sonraki slayta geçersek sonuçları görebilirsiniz."
+              ],
+              "tip": "Başla, geç, bitir: First of all → Moving on to → To conclude. Üç tabela, kaybolmayan dinleyici."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "sunumda yeni konuya resmî geçiş",
               "answer": "Let me turn to the costs.",
               "choices": [
@@ -7898,6 +8745,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "sunumu bitirirken",
               "answer": "To conclude,",
               "choices": [
@@ -7921,6 +8769,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ to the next slide, you can see the results.",
               "translation": "Bir sonraki slayta geçersek, sonuçları görebilirsiniz.",
               "answer": "Moving on",
@@ -7932,6 +8781,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "First ___ all, I'd like to thank the organisers.",
               "translation": "Her şeyden önce organizatörlere teşekkür etmek istiyorum.",
               "answer": "of",
@@ -7954,6 +8804,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şimdi maliyetlere geçmek istiyorum.",
               "lang": "tr",
               "answers": [
@@ -7979,6 +8830,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "To sum up, the project was a success.",
               "lang": "en",
               "answers": [
@@ -8000,6 +8852,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Let me now turn to the main findings.",
               "answers": [
                 "Let me now turn to the main findings"
@@ -8007,6 +8860,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "her şeyden önce",
@@ -8032,6 +8886,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "To conclude, thank you for listening.",
               "translation": "Son olarak, dinlediğiniz için teşekkürler."
             }
@@ -8042,9 +8897,22 @@
           "type": "lesson",
           "title": "Sonuçlar ve sınırlılıklar",
           "description": "nominalisation (decide → decision), limitation, conclude",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "İsimleştirme: decide → decision",
+              "body": "Akademik İngilizce fiilleri isme çevirmeyi sever: *prices rose* yerine **the rise in prices**, *they decided* yerine **their decision to**. Bu, cümleyi kişisizleştirir ve bilgiyi yoğunlaştırır. Bulguları sunarken **limitation** (sınırlılık) ve **conclude that** (… sonucuna varmak) da bu akademik sesin parçasıdır.",
+              "examples": [
+                "The rise in prices surprised many people. — Fiyatlardaki artış birçok kişiyi şaşırttı.",
+                "One limitation of this study is the small sample. — Bu çalışmanın bir sınırlılığı örneklemin küçük olması."
+              ],
+              "tip": "Akademisyen fiilleri isme çevirir: decide → decision, open → opening, rise → the rise in."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "isimleştirilmiş (akademik) ifade",
               "answer": "the rise in prices",
               "choices": [
@@ -8068,6 +8936,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "One ___ of this study is the small sample.",
               "translation": "Bu çalışmanın bir sınırlılığı örneklemin küçük olmasıdır.",
               "answer": "limitation",
@@ -8079,6 +8948,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We can ___ that the policy was effective.",
               "translation": "Politikanın etkili olduğu sonucuna varabiliriz.",
               "answer": "conclude",
@@ -8090,6 +8960,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The ___ of the new metro line reduced traffic.",
               "translation": "Yeni metro hattının açılması trafiği azalttı.",
               "answer": "opening",
@@ -8101,6 +8972,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The study ___ of three stages.",
               "translation": "Çalışma üç aşamadan oluşmaktadır.",
               "answer": "consists",
@@ -8112,6 +8984,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The government's ___ to raise taxes surprised many people.",
               "translation": "Hükümetin vergileri artırma kararı birçok kişiyi şaşırttı.",
               "answer": "decision",
@@ -8123,6 +8996,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu çalışmanın bazı sınırlılıkları var.",
               "lang": "tr",
               "answers": [
@@ -8144,6 +9018,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We concluded that further research is needed.",
               "lang": "en",
               "answers": [
@@ -8164,6 +9039,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The main limitation is the size of the sample.",
               "answers": [
                 "The main limitation is the size of the sample"
@@ -8171,6 +9047,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "In conclusion, more data is needed.",
               "translation": "Sonuç olarak daha fazla veriye ihtiyaç var."
             }

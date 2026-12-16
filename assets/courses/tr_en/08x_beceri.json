@@ -14,9 +14,22 @@
           "type": "lesson",
           "title": "Dinleme: Rakamlar ve bulgular",
           "description": "Sunumda ve toplantıda geçen rakamları ve eğilimleri yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "rise by, over a period: rakam edatları",
+              "body": "Değişimin **miktarı by** ile verilir: *Costs rose by eight per cent* (yüzde sekiz arttı). Varılan nokta ise **to** ile verilir: *rose to 500*. Süre boyunca olan şey **over** ile anlatılır: *over a period of six weeks*. Türkçede bunların hepsi ek ile çözüldüğü için İngilizcede edat seçimi en çok karıştırılan noktadır.",
+              "examples": [
+                "Costs rose by eight per cent compared with last year. — Maliyetler geçen yıla göre yüzde sekiz arttı.",
+                "The survey was carried out over a period of six weeks. — Anket altı haftalık bir süre boyunca yapıldı."
+              ],
+              "tip": "by = ne kadar değişti, to = nereye vardı, over = ne süre içinde."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The number of deliveries went up by twelve per cent in the first quarter of the year.",
               "answers": [
                 "The number of deliveries went up by twelve per cent in the first quarter of the year.",
@@ -42,6 +55,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Costs rose ___ eight per cent compared with last year.",
               "translation": "Maliyetler geçen yıla göre yüzde sekiz arttı.",
               "answer": "by",
@@ -69,6 +83,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Sales fell slightly in July, but we've seen a strong recovery over the last two months.",
               "answers": [
                 "Sales fell slightly in July, but we've seen a strong recovery over the last two months.",
@@ -77,6 +92,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The survey was carried out ___ a period of six weeks.",
               "translation": "Anket altı haftalık bir süre boyunca yapıldı.",
               "answer": "over",
@@ -88,6 +104,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "bulgular",
@@ -118,6 +135,18 @@
           "type": "lesson",
           "title": "Okuma: Moda şubesi raporu",
           "description": "Rakamlarla dolu bir raporda bulguları ve önerileri bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Raporda öneri ve oran dili",
+              "body": "Raporlarda öneri kişisel değil kurumsal bir tonla verilir: **We recommend + -ing** ya da **We recommend that …**; *You should …* raporda fazla doğrudan kalır. Bir şeyin bütçeden ne kadar pay aldığını söylemek için **take up** (yer kaplamak, tüketmek) kullanılır: *take up a third of the budget*.",
+              "examples": [
+                "We recommend opening later on weekdays. — Hafta içi daha geç açılmasını öneriyoruz.",
+                "Staff costs take up almost a third of our budget. — Personel giderleri bütçemizin neredeyse üçte birini tutuyor."
+              ],
+              "tip": "recommend TO open değil: recommend opening. Öneri fiili -ing sever."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -224,6 +253,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Raporda bir öneriyi en resmî şekilde nasıl yazarsın?",
               "answer": "We recommend opening later.",
               "choices": [
@@ -247,6 +277,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Staff costs take ___ almost a third of our budget.",
               "translation": "Personel giderleri bütçemizin neredeyse üçte birini oluşturuyor.",
               "answer": "up",
@@ -484,41 +515,60 @@
           "type": "lesson",
           "title": "Konuşma: Bulguları sunmak",
           "description": "Bir çalışmanın sonuçlarını bir dakikada sözlü olarak özetle",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Bulguları sözlü sunmak",
+              "body": "Bulgu sunumu bir sırayla ilerler: önce kapsam (**Our study looked at …**), sonra en önemli sonuç (**The most striking finding was …**), sonra sınırlılık (**However, …**) ve en son öneri (**We therefore recommend …**). Konuşmada **therefore** genelde öznenin ardına gelir. Biri rakamına itiraz ederse savunmaya geçme: **Fair point, let me check that.**",
+              "examples": [
+                "The most striking finding was a 21 per cent drop in fuel use. — En çarpıcı bulgu yakıt kullanımındaki yüzde 21'lik düşüştü.",
+                "We therefore recommend a gradual change. — Bu nedenle kademeli bir değişim öneriyoruz."
+              ],
+              "tip": "Kapsam, bulgu, ama, öneri: dört adımda bir dakikalık sunum."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "Let me start with the most important finding from our study.",
               "translation": "En önemli bulgumuzla başlayayım.",
               "rate": 0.9
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "On the whole, the results were better than we had expected.",
               "translation": "Genel olarak sonuçlar beklediğimizden iyiydi.",
               "rate": 0.95
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Our study looked at two hundred deliveries over six months.",
               "translation": "Çalışmamız altı ay boyunca iki yüz teslimatı inceledi."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "The most striking finding was a twenty-one per cent drop in fuel use.",
               "translation": "En çarpıcı bulgu, yakıt kullanımındaki yüzde yirmi birlik düşüştü."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "However, the small vans were not suitable for heavy orders.",
               "translation": "Ancak küçük kamyonetler ağır siparişlere uygun değildi."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "We therefore recommend a gradual change, starting with ten vans.",
               "translation": "Bu nedenle on kamyonetle başlayan kademeli bir değişim öneriyoruz."
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Toplantıda biri rakamlarına itiraz ediyor. En uygun cevap hangisi?",
               "answer": "Fair point, let me check that.",
               "choices": [
@@ -542,6 +592,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Yönetim kuruluna sunum yapıyorsun ve maliyetler bölümüne geçmek istiyorsun. En uygun ifade hangisi?",
               "answer": "Let me turn to the costs.",
               "choices": [
@@ -593,9 +644,22 @@
           "type": "lesson",
           "title": "Yazma: Kısa bir rapor",
           "description": "Başlıklar, bulgular ve önerilerle 200 kelimelik bir rapor yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Rapor yapısı: aim, findings, recommendations",
+              "body": "Kısa bir rapor başlıklarla bölünür: **Introduction/Aim**, **Findings**, **Recommendations**. Giriş genelde **The aim of this report is to …** ile başlar; burada **the** atlanmaz. Sonuçları beklentilerle karşılaştırırken **in line with** (… ile uyumlu) kalıbı kullanılır.",
+              "examples": [
+                "The aim of this report is to compare the two branches. — Bu raporun amacı iki şubeyi karşılaştırmaktır.",
+                "The results are in line with our expectations. — Sonuçlar beklentilerimizle uyumlu."
+              ],
+              "tip": "Rapor bir harita gibi okunur: başlık yoksa okuyucu kaybolur. Amaç, bulgular, öneriler."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yakıt kullanımı yüzde 21 düştü.",
               "lang": "tr",
               "answers": [
@@ -617,6 +681,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Çalışma yalnızca iki ilçeyi kapsadı.",
               "lang": "tr",
               "answers": [
@@ -637,6 +702,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu bulgulara dayanarak aşağıdakileri öneriyoruz.",
               "lang": "tr",
               "answers": [
@@ -658,6 +724,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sales rose in the evenings. ___, morning sales were lower than expected.",
               "translation": "Akşam satışları arttı. Ancak sabah satışları beklenenden düşüktü.",
               "answer": "However",
@@ -669,6 +736,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ aim of this report is to compare the two branches.",
               "translation": "Bu raporun amacı iki şubeyi karşılaştırmaktır.",
               "answer": "The",
@@ -680,6 +748,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The results are in line ___ our expectations.",
               "translation": "Sonuçlar beklentilerimizle uyumlu.",
               "answer": "with",
@@ -691,6 +760,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bir raporda bölümlerin en uygun sırası hangisi?",
               "answer": "Aim, findings, recommendations",
               "choices": [
@@ -714,6 +784,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "yöntem",
@@ -821,9 +892,22 @@
           "type": "lesson",
           "title": "Dinleme: Hızlı konuşma",
           "description": "Doğal hızdaki konuşmada bağlantılı sesleri ve tutum ifadelerini yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tutum ifadelerini duymak",
+              "body": "Hızlı bir tartışmada konuşmacının tutumu kalıplardan anlaşılır. **I couldn't agree more** tam katılımdır ('daha fazla katılamazdım'), **I'm not entirely convinced** ve **I'd look at it from a different angle** ise kibar itirazdır. **It depends on** 'duruma bağlı' demektir ve edatı her zaman **on**'dur.",
+              "examples": [
+                "I couldn't agree more; that's exactly what I think. — Kesinlikle katılıyorum; tam da benim düşündüğüm.",
+                "I see where you're coming from, but I'm not entirely convinced. — Ne demek istediğini anlıyorum ama tam ikna olmadım."
+              ],
+              "tip": "couldn't agree more olumsuz görünür ama en güçlü 'evet'tir."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I'm not saying you're wrong, but I'd look at it from a different angle.",
               "answers": [
                 "I'm not saying you're wrong, but I'd look at it from a different angle.",
@@ -833,12 +917,14 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "I see where you're coming from, but I'm not entirely convinced.",
               "translation": "Ne demek istediğini anlıyorum ama tam olarak ikna olmadım.",
               "rate": 0.9
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "To be fair, a lot of people do want to go back to the office.",
               "answers": [
                 "To be fair, a lot of people do want to go back to the office."
@@ -846,6 +932,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I couldn't agree ___, that's exactly what I think.",
               "translation": "Sonuna kadar katılıyorum, ben de tam olarak öyle düşünüyorum.",
               "answer": "more",
@@ -864,12 +951,14 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "Let's be honest, nobody misses sitting in traffic for two hours.",
               "translation": "Dürüst olalım, kimse iki saat trafikte oturmayı özlemiyor.",
               "rate": 0.95
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "That's exactly my point: it isn't the office that matters, it's the people.",
               "answers": [
                 "That's exactly my point: it isn't the office that matters, it's the people.",
@@ -879,6 +968,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It depends ___ what kind of job you do.",
               "translation": "Ne tür bir iş yaptığına bağlı.",
               "answer": "on",
@@ -890,6 +980,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "kesinlikle katılıyorum",
@@ -920,6 +1011,18 @@
           "type": "lesson",
           "title": "Okuma: Bölüm özeti",
           "description": "Bir podcast bölümünün yazılı özetinde iki konuğun görüşünü ayırt et",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "far from = hiç de … değil",
+              "body": "**far from + sıfat/isim** 'kesinlikle değil, … olmaktan çok uzak' anlamı verir: *far from convinced* = hiç ikna olmamış. Görüşü tarafsız aktarırken ise yorum katmadan kaynağı gösteririz: **In her view, …**, **According to Murat, …**. Tarafsız özette *wrongly* gibi değerlendirme kelimelerinden kaçınılır.",
+              "examples": [
+                "Murat was far from convinced by the examples. — Murat örneklerle hiç de ikna olmamıştı.",
+                "In her view, cars should go. — Ona göre arabalar kaldırılmalı."
+              ],
+              "tip": "far from perfect = mükemmelden çok uzak. Mesafe büyüdükçe olumsuzluk büyür."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1026,6 +1129,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bir konuğun görüşünü tarafsız biçimde aktarmak istiyorsun. En uygun ifade hangisi?",
               "answer": "In her view, cars should go.",
               "choices": [
@@ -1049,6 +1153,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Murat was far ___ convinced by the examples from Europe.",
               "translation": "Murat Avrupa'dan verilen örneklere hiç ikna olmamıştı.",
               "answer": "from",
@@ -1272,41 +1377,60 @@
           "type": "lesson",
           "title": "Konuşma: Görüşünü savunmak",
           "description": "Bir tartışmada görüşünü söyle, karşı görüşü kabul et ve cevap ver",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kabul et, sonra itiraz et",
+              "body": "İkna edici tartışmacı önce karşı tarafa hak verir, sonra kendi görüşüne döner: **Admittedly, …** (kabul etmek gerekir ki), ardından **Having said that, …** (bununla birlikte). Kendi görüşün için **As far as I'm concerned, …** (bana kalırsa), kibar itiraz için **Let me push back on that a little**. Söz almak için de **Can I just jump in?** denir.",
+              "examples": [
+                "Admittedly, some things are easier face to face. — Kabul etmek gerekir ki bazı şeyler yüz yüze daha kolay.",
+                "Having said that, nobody needs to commute every day. — Bununla birlikte kimsenin her gün işe gidip gelmesi gerekmiyor."
+              ],
+              "tip": "Admittedly + Having said that: önce bir adım geri, sonra iki adım ileri."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "That's a fair point, but it doesn't change the bigger picture.",
               "translation": "Haklı bir nokta ama genel tabloyu değiştirmiyor.",
               "rate": 0.9
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "Let me push back on that a little, if I may.",
               "translation": "İzin verirsen buna biraz itiraz edeyim.",
               "rate": 0.95
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "As far as I'm concerned, flexible working is here to stay.",
               "translation": "Bana kalırsa esnek çalışma kalıcı."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Admittedly, some things are easier to learn face to face.",
               "translation": "Kabul etmek gerekir ki bazı şeyleri yüz yüze öğrenmek daha kolay."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Having said that, nobody needs to commute five days a week.",
               "translation": "Bununla birlikte, kimsenin haftada beş gün işe gidip gelmesi gerekmiyor."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "So what I'd suggest is a mix of office days and home days.",
               "translation": "Bu yüzden önerim, ofis günleriyle ev günlerinin bir karışımı."
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Karşındaki kişi iyi bir noktaya değindi ama sen hâlâ katılmıyorsun. En uygun cevap hangisi?",
               "answer": "True, but there's more to it.",
               "choices": [
@@ -1330,6 +1454,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Podcast sunucususun ve konuğun sözünü kibarca kesmen gerekiyor. En uygun ifade hangisi?",
               "answer": "Sorry, can I just jump in?",
               "choices": [
@@ -1353,6 +1478,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bir yere kadar haklısın ama ben farklı düşünüyorum.",
               "lang": "tr",
               "answers": [
@@ -1382,9 +1508,22 @@
           "type": "lesson",
           "title": "Yazma: İki görüşü özetlemek",
           "description": "Bir tartışmadaki iki konuşmacının görüşünü 150 kelimede tarafsızca özetle",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "İki görüşü tarafsız özetlemek",
+              "body": "Tarafsız özette her konuşmacının görüşünü bir aktarma fiiliyle verirsin: **argued, stressed, pointed out, admitted**. İki görüşü tek cümlede karşılaştırmak için **whereas** kullan: *Kerem focused on traffic, whereas Mia …*. Meslek söylerken artikel şarttır: **works as a journalist**, Türkçedeki gibi *as journalist* değil.",
+              "examples": [
+                "Kerem pointed out that traffic is lighter on Fridays. — Kerem cuma günleri trafiğin daha hafif olduğuna dikkat çekti.",
+                "Kerem focused on traffic, whereas Mia was more concerned about young staff. — Kerem trafiğe odaklandı, Mia ise genç çalışanlar konusunda daha endişeliydi."
+              ],
+              "tip": "Meslekte a/an unutulmaz: She's a journalist. Türkçe 'gazeteci' tek kelime, İngilizce iki."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem uzaktan çalışmanın çoğunlukla olumlu olduğunu savundu.",
               "lang": "tr",
               "answers": [
@@ -1408,6 +1547,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia ise daha temkinliydi.",
               "lang": "tr",
               "answers": [
@@ -1430,6 +1570,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Her iki konuşmacı da geleneksel dokuzdan beşe modelinin ölmekte olduğu konusunda hemfikirdi.",
               "lang": "tr",
               "answers": [
@@ -1455,6 +1596,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem focused on traffic, ___ Mia was more concerned about young employees.",
               "translation": "Kerem trafiğe odaklandı, Mia ise genç çalışanlar konusunda daha endişeliydi.",
               "answer": "whereas",
@@ -1466,6 +1608,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia works as ___ journalist for a city magazine.",
               "translation": "Mia bir şehir dergisinde gazeteci olarak çalışıyor.",
               "answer": "a",
@@ -1477,6 +1620,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem pointed ___ that traffic is lighter on Fridays.",
               "translation": "Kerem cuma günleri trafiğin daha hafif olduğuna dikkat çekti.",
               "answer": "out",
@@ -1488,6 +1632,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Tarafsız bir özette hangi cümle en uygun?",
               "answer": "Mia stressed the risks.",
               "choices": [
@@ -1511,6 +1656,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "savunmak",
@@ -1616,6 +1762,18 @@
           "type": "lesson",
           "title": "Dinleme: Mülakat soruları",
           "description": "Mülakatta sorulan soruları ve verilen cevapları doğal hızda anla",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Mülakat dilinde edatlar",
+              "body": "Mülakatta görevler sabit kalıplarla anlatılır: **be responsible for**, **be in charge of** (… -den sorumlu olmak), **be interested in** (… ile ilgilenmek). Türkçede hepsi '-den', '-le' gibi eklerle çözüldüğü için edatlar karışır. Süreyi anlatırken **have been + V3/V-ing + for/since** kullanılır: *I've been in charge of the team for two years.*",
+              "examples": [
+                "I've been responsible for the delivery budget since 2023. — 2023'ten beri teslimat bütçesinden sorumluyum.",
+                "I'm really interested in sustainable logistics. — Sürdürülebilir lojistikle gerçekten ilgileniyorum."
+              ],
+              "tip": "responsible FOR, in charge OF, interested IN: üç sorumluluk, üç farklı edat."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -1627,6 +1785,7 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "What I enjoy most about my job is solving problems under pressure.",
               "translation": "İşimde en çok sevdiğim şey baskı altında sorun çözmek.",
               "rate": 0.9
@@ -1641,6 +1800,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've been responsible ___ the delivery budget since 2023.",
               "translation": "2023'ten beri teslimat bütçesinden sorumluyum.",
               "answer": "for",
@@ -1652,6 +1812,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I've been in charge of a team of twelve drivers for the last two years.",
               "answers": [
                 "I've been in charge of a team of twelve drivers for the last two years.",
@@ -1662,6 +1823,7 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "I'm a quick learner, and I work well as part of a team.",
               "translation": "Hızlı öğrenirim ve bir ekibin parçası olarak iyi çalışırım.",
               "rate": 0.95
@@ -1676,6 +1838,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm really interested ___ sustainable logistics.",
               "translation": "Sürdürülebilir lojistiğe gerçekten ilgi duyuyorum.",
               "answer": "in",
@@ -1687,6 +1850,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "güçlü yönler",
@@ -1717,6 +1881,18 @@
           "type": "lesson",
           "title": "Okuma: İş ilanı",
           "description": "Ayrıntılı bir iş ilanında görevleri, şartları ve şirketin beklentilerini bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "essential, required, an advantage",
+              "body": "İş ilanları şartların derecesini kelimelerle ayırır: **essential / required** şarttır, **an advantage / desirable** artı puandır, **not required** gerekmez. *An advantage but not essential* 'artı ama şart değil' demektir. Mülakatta maaş sorulursa doğrudan rakam yerine **I'm open to discussing it** gibi esnek bir cevap verilir.",
+              "examples": [
+                "Experience with electric vans is an advantage but not essential. — Elektrikli kamyonet deneyimi artı ama şart değil.",
+                "Dutch is not required for this role. — Bu pozisyon için Hollandaca gerekmiyor."
+              ],
+              "tip": "essential = olmazsa olmaz; desirable = olsa iyi olur. İlanı okurken bu iki kelimeyi ayır."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1823,6 +1999,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Mülakatta maaş beklentin soruluyor. En uygun cevap hangisi?",
               "answer": "I'm open to discussing it.",
               "choices": [
@@ -1846,6 +2023,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Experience with electric vans is an advantage ___ not essential.",
               "translation": "Elektrikli kamyonet deneyimi bir artı ama şart değil.",
               "answer": "but",
@@ -2055,9 +2233,22 @@
           "type": "lesson",
           "title": "Konuşma: Kendini tanıtmak",
           "description": "Mülakatta \"Tell me about yourself\" sorusuna bir dakikalık cevap ver",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tell me about yourself: şimdi, geçmiş, gelecek",
+              "body": "Bir dakikalık tanıtım üç parçadan oluşur: deneyim (**I've worked in … for six years**), şu anki görev (**In my current role, I'm responsible for …**) ve hedef (**Now I'm looking for a role where …**). Zayıf yön sorulursa olumluya çevrilebilecek bir şey seç: **I sometimes take on too much.** Sonda soru sormak ilgini gösterir.",
+              "examples": [
+                "I've worked in logistics for six years. — Altı yıldır lojistikte çalışıyorum.",
+                "What I'm most proud of is a project that cut our fuel costs. — En çok gurur duyduğum şey yakıt maliyetlerimizi düşüren bir proje."
+              ],
+              "tip": "Türkçe 'altı yıldır çalışıyorum' şimdiki zaman gibi; İngilizcede I've worked / I've been working."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "I'd say my greatest strength is staying calm when things go wrong.",
               "translation": "En büyük güçlü yönümün, işler ters gittiğinde sakin kalmak olduğunu söyleyebilirim.",
               "rate": 0.9
@@ -2070,26 +2261,31 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I've worked in logistics for six years, mostly in Istanbul.",
               "translation": "Altı yıldır lojistikte çalışıyorum, çoğunlukla İstanbul'da."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "In my current role, I'm responsible for a team of fourteen people.",
               "translation": "Şu anki görevimde on dört kişilik bir ekipten sorumluyum."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "What I'm most proud of is a project that cut our fuel costs.",
               "translation": "En çok gurur duyduğum şey, yakıt maliyetlerimizi düşüren bir proje."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Now I'm looking for a role where I can lead a new team.",
               "translation": "Şimdi yeni bir ekibe liderlik edebileceğim bir görev arıyorum."
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Mülakatta zayıf yönün soruluyor. En uygun cevap hangisi?",
               "answer": "I sometimes take on too much.",
               "choices": [
@@ -2113,6 +2309,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Mülakatın sonunda \"Do you have any questions for us?\" deniyor. En uygun cevap hangisi?",
               "answer": "What would a typical day be like?",
               "choices": [
@@ -2136,6 +2333,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Açıkçası bu pozisyon tam aradığım şey.",
               "lang": "tr",
               "answers": [
@@ -2169,9 +2367,22 @@
           "type": "lesson",
           "title": "Yazma: Ön yazı",
           "description": "Bir iş ilanına 200 kelimelik bir ön yazı (cover letter) yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ön yazının kalıpları",
+              "body": "Ön yazı **Dear Mr/Ms + soyadı** ile açılırsa **Yours sincerely** ile kapanır. Gövdede deneyim **I have been an operations manager for four years** gibi present perfect ile verilir; meslekte **a/an** atlanmaz. Kapanış cümlesi kalıptır: **I would welcome the opportunity to discuss my application in more detail.**",
+              "examples": [
+                "I have been an operations manager for four years. — Dört yıldır operasyon müdürüyüm.",
+                "Please find attached my CV. — Özgeçmişim ektedir."
+              ],
+              "tip": "in more detail, in more details değil: detail burada sayılamaz bir bütün."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Altı yıldır lojistikte çalışıyorum.",
               "lang": "tr",
               "answers": [
@@ -2196,6 +2407,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "En çok gurur duyduğum şey, küçük kamyonetler üzerine altı aylık bir çalışma.",
               "lang": "tr",
               "answers": [
@@ -2222,6 +2434,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Özgeçmişimi ekledim.",
               "lang": "tr",
               "answers": [
@@ -2241,6 +2454,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I enjoy my current job. ___, I am ready for a new challenge.",
               "translation": "Şu anki işimden keyif alıyorum. Yine de yeni bir meydan okumaya hazırım.",
               "answer": "Nevertheless",
@@ -2252,6 +2466,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have been ___ operations manager for four years.",
               "translation": "Dört yıldır operasyon müdürüyüm.",
               "answer": "an",
@@ -2263,6 +2478,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I would welcome the opportunity to discuss my application in more ___.",
               "translation": "Başvurumu daha ayrıntılı konuşma fırsatını memnuniyetle karşılarım.",
               "answer": "detail",
@@ -2274,6 +2490,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Ön yazıya \"Dear Mr Clarke\" diye başladın. Hangi kapanış uygun?",
               "answer": "Yours sincerely,",
               "choices": [
@@ -2297,6 +2514,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "bir pozisyona başvurmak",
