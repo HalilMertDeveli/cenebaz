@@ -386,6 +386,9 @@ void main() {
       expect(find.byKey(const Key('rule-recap')), findsOneWidget);
       expect(find.byKey(const Key('recap-missed-r1')), findsOneWidget);
       expect(find.byKey(const Key('recap-rule-r2')), findsOneWidget);
+      // The combo bonus banner can push the recap below the fold.
+      await tester.ensureVisible(find.byKey(const Key('recap-rule-r1')));
+      await tester.pumpAndSettle();
       await tester.tap(find.byKey(const Key('recap-rule-r1')));
       await tester.pumpAndSettle();
       expect(find.byKey(const Key('rule-card-r1')), findsOneWidget);
