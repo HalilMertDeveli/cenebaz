@@ -39,7 +39,8 @@
               "examples": [
                 "Graphene conducts heat extremely well; that said, producing it cheaply remains difficult. — Grafen ısıyı son derece iyi iletir; bununla birlikte onu ucuza üretmek hâlâ zordur.",
                 "The isotope was detected decades ago, yet its role in the reaction is still unclear. — İzotop onlarca yıl önce saptandı, ancak tepkimedeki rolü hâlâ belirsiz."
-              ]
+              ],
+              "tip": "Bilmediğin terime X de geç: ana fikir X'in tanımı değil, \"that said\" sonrasında yazarın X hakkındaki hükmüdür."
             },
             {
               "id": "r2",
@@ -48,7 +49,8 @@
               "examples": [
                 "Engineers are testing thinner coatings. If these efforts succeed, costs will fall. — Mühendisler daha ince kaplamaları deniyor. Bu çabalar başarılı olursa maliyetler düşecek.",
                 "Such results encouraged further tests on larger samples. — Bu tür sonuçlar daha büyük örneklerle yeni denemeleri teşvik etti."
-              ]
+              ],
+              "tip": "Eklenecek cümle son cümleye these/such ile kanca atmalı; aykırı cümlede konu değil odak kayar."
             }
           ],
           "reading": {
@@ -274,7 +276,8 @@
               "examples": [
                 "The bridge was closed, since its steel cables had begun to corrode. — Köprü kapatıldı, çünkü çelik halatları paslanmaya başlamıştı.",
                 "Superconductivity, that is, the complete loss of electrical resistance, appears only at low temperatures. — Süperiletkenlik, yani elektrik direncinin tamamen ortadan kalkması, yalnızca düşük sıcaklıklarda görülür."
-              ]
+              ],
+              "tip": "because sorusunda terimler aynı, ilişki farklı olabilir: since cümlesindeki gerekçeyi eşleyen şıkkı seç."
             },
             {
               "id": "r2",
@@ -283,7 +286,8 @@
               "examples": [
                 "Without a protective layer, the alloy corrodes within weeks. — Koruyucu bir katman olmadan alaşım haftalar içinde paslanır.",
                 "The output is modest, so the device is likely to remain a sensor rather than a power source. — Üretim düşüktür, bu yüzden cihaz büyük olasılıkla bir güç kaynağı değil, bir algılayıcı olarak kalacaktır."
-              ]
+              ],
+              "tip": "\"without X, Y olur\" diyorsa tersini çıkar: X varken Y olmaz. usually, rather than gibi frenler kuşku sesidir."
             }
           ],
           "reading": {
@@ -515,7 +519,8 @@
               "examples": [
                 "Originally designed for spacecraft, the material is now used in kitchens. — Başlangıçta uzay araçları için tasarlanan malzeme bugün mutfaklarda kullanılıyor.",
                 "Just as a cup of tea cools, a dead star slowly loses its heat. — Bir fincan çayın soğuması gibi, sönmüş bir yıldız da ısısını yavaş yavaş kaybeder."
-              ]
+              ],
+              "tip": "Ana fikir \"uzaydan mutfağa\" gibi başı ve sonu birlikte taşır; benzetme ve örnek bu yolculuğa hizmet eder."
             },
             {
               "id": "r2",
@@ -524,7 +529,8 @@
               "examples": [
                 "Because the grains are so light, the wind keeps them in the air. — Taneler çok hafif olduğu için rüzgâr onları havada tutar.",
                 "If the grains were heavier, they would fall to the ground. — Taneler daha ağır olsaydı yere düşerlerdi."
-              ]
+              ],
+              "tip": "\"If … were larger\" sorusu zinciri ters çevirmeni ister: küçüklük kalkarsa koruma da kalkar."
             }
           ],
           "reading": {
@@ -763,7 +769,8 @@
               "examples": [
                 "The lens used in the camera, which was made in Japan, is extremely light. — Kamerada kullanılan ve Japonya’da yapılmış olan mercek son derece hafiftir.",
                 "The gas flowing through the pipe was later identified as methane. — Borudan akan gaz daha sonra metan olarak tanımlandı."
-              ]
+              ],
+              "tip": "used, flowing gibi kılık değiştirmiş fiiller özneyi süsler; özneye bağlanan gerçek çekimli fiil ana fiildir."
             },
             {
               "id": "r2",
@@ -772,7 +779,8 @@
               "examples": [
                 "Most samples can lose their colour within a year. — Örneklerin çoğu bir yıl içinde rengini kaybedebilir.",
                 "Heat is released when the crystals are dissolved. — Kristaller çözündüğünde ısı açığa çıkar."
-              ]
+              ],
+              "tip": "most ≠ all, can ≠ does: çeviri şıkları genelde tek bir niceleyici ya da kipi bozar; tek tek say."
             }
           ],
           "exercises": [
@@ -1170,7 +1178,8 @@
               "examples": [
                 "The study was designed to test whether noise affects sleep in birds. — Çalışma, gürültünün kuşlarda uykuyu etkileyip etkilemediğini sınamak için tasarlandı.",
                 "As predicted, the birds exposed to noise slept less. — Öngörüldüğü gibi, gürültüye maruz kalan kuşlar daha az uyudu."
-              ]
+              ],
+              "tip": "Deney dört perdelik oyundur: hipotez → yöntem → sonuç → sınırlılık. Özet şıkkı perdeleri sırasıyla taşır."
             },
             {
               "id": "r2",
@@ -1179,7 +1188,8 @@
               "examples": [
                 "Researchers varied the water temperature and measured how fast the fish grew. — Araştırmacılar su sıcaklığını değiştirdi ve balıkların ne kadar hızlı büyüdüğünü ölçtü.",
                 "One tank was left unheated so that it served as a baseline. — Bir tank ısıtılmadan bırakıldı, böylece karşılaştırma ölçütü işlevi gördü."
-              ]
+              ],
+              "tip": "Bağımsız değişken düğmedir (araştırmacı çevirir), bağımlı değişken göstergedir (ölçülür): düğmeyi gösterge sanma."
             }
           ],
           "reading": {
@@ -1402,7 +1412,8 @@
               "examples": [
                 "The team predicted that removing the wolves would increase the deer population. — Ekip, kurtların uzaklaştırılmasının geyik nüfusunu artıracağını öngördü.",
                 "However, the study covered only one valley, so the findings may not apply elsewhere. — Ancak çalışma yalnızca bir vadiyi kapsıyordu, bu yüzden bulgular başka yerlere uymayabilir."
-              ]
+              ],
+              "tip": "predicted → supports → only one site: üç basamak; sınırlılık varsa \"always, proved\" diyen şık basamak atlar."
             },
             {
               "id": "r2",
@@ -1411,7 +1422,8 @@
               "examples": [
                 "The plots were watered equally, so that only the type of soil differed. — Parseller eşit sulandı, böylece yalnızca toprak türü farklıydı.",
                 "A nearby plot that was left untouched showed the effect of the weather alone. — Dokunulmadan bırakılan yakındaki bir parsel yalnızca havanın etkisini gösterdi."
-              ]
+              ],
+              "tip": "İyi deney tek düğmeyi çevirir, gerisini sabit tutar: \"Neyi değiştirdiler, neyi sabit tuttular?\" diye sor."
             }
           ],
           "reading": {
@@ -1632,7 +1644,8 @@
               "examples": [
                 "The control mice received an identical injection of salt water. — Kontrol farelerine aynı biçimde tuzlu su enjekte edildi.",
                 "Changes in the treated field were judged against those in the untreated one. — İşlem gören tarladaki değişimler, işlem görmeyen tarladakilerle karşılaştırılarak değerlendirildi."
-              ]
+              ],
+              "tip": "Kontrol kuşuna da aynı ağırlıkta çubuk takılır ki tek fark mıknatıs kalsın: kontrol, ikizden tek farkı ayırır."
             },
             {
               "id": "r2",
@@ -1641,7 +1654,8 @@
               "examples": [
                 "If the theory was correct, the plants should grow taller only in red light. — Kuram doğruysa, bitkiler yalnızca kırmızı ışıkta daha uzun boylu olmalıydı.",
                 "The results matched the prediction: growth changed only under red light. — Sonuçlar öngörüyle uyuştu: büyüme yalnızca kırmızı ışıkta değişti."
-              ]
+              ],
+              "tip": "Hipotez \"eğer doğruysa şu olmalı\" cümlesine çevrilir: öngörü yöntemden sonra, sonuçtan önce gelir."
             }
           ],
           "reading": {
@@ -1868,7 +1882,8 @@
               "examples": [
                 "Adding salt to the water raised its boiling point. — Suya tuz eklemek kaynama noktasını yükseltti.",
                 "Farmers whose fields had flooded received extra support. — Tarlalarını sel basmış olan çiftçiler ek destek aldı."
-              ]
+              ],
+              "tip": "\"Removing the red spot…\" ile başlayan cümlede -ing paketi öznedir: fiil değil, isim gibi oku."
             },
             {
               "id": "r2",
@@ -1877,7 +1892,8 @@
               "examples": [
                 "By the spring, the river had regained its normal level. — İlkbahara kadar nehir normal seviyesine yeniden ulaşmıştı.",
                 "The fact that the survey was short limited its value. — Anketin kısa olması değerini sınırladı."
-              ]
+              ],
+              "tip": "had regained \"-mişti\", may not be \"-meyebilir\": kipi ve zamanı Türkçeye taşırken eksiltme."
             }
           ],
           "exercises": [
@@ -2275,7 +2291,8 @@
               "examples": [
                 "Patients in the placebo group improved almost as much as those given the drug. — Plasebo grubundaki hastalar neredeyse ilacı alanlar kadar iyileşti.",
                 "Without a control group, the recovery may simply reflect the passage of time. — Bir kontrol grubu olmadan iyileşme yalnızca zamanın geçmesini yansıtıyor olabilir."
-              ]
+              ],
+              "tip": "Plasebo grubu da aynı iyileşiyorsa ilaç sahnede rol çalmıyor: fark yoksa gerçek katkı küçüktür."
             },
             {
               "id": "r2",
@@ -2284,7 +2301,8 @@
               "examples": [
                 "Roughly two thirds of the volunteers reported fewer headaches. — Gönüllülerin kabaca üçte ikisi daha az baş ağrısı bildirdi.",
                 "The new treatment is a sensible option for some patients rather than a full replacement. — Yeni tedavi, eskisinin yerini tamamen alan bir yöntem değil, bazı hastalar için makul bir seçenektir."
-              ]
+              ],
+              "tip": "Klinik özet hep oranla konuşur (most, seven in ten): \"all, completely\" diyen şık sonucu şişirir."
             }
           ],
           "reading": {
@@ -2519,7 +2537,8 @@
               "examples": [
                 "The vaccine protected older adults, but no benefit was seen in children. — Aşı yaşlı yetişkinleri korudu, ancak çocuklarda bir fayda görülmedi.",
                 "Treatment started after the first week appeared to do more harm than good. — İlk haftadan sonra başlanan tedavi yarardan çok zarar vermiş gibi görünüyordu."
-              ]
+              ],
+              "tip": "Etki sadece oksijen alanlarda görüldüyse herkese yayma: sonucun kime ve hangi saate ait olduğunu sor."
             },
             {
               "id": "r2",
@@ -2528,7 +2547,8 @@
               "examples": [
                 "Neither the volunteers nor the nurses knew who had received the real tablet. — Ne gönüllüler ne de hemşireler gerçek tableti kimin aldığını biliyordu.",
                 "Because survival is easy to measure objectively, the lack of blinding mattered little. — Hayatta kalma nesnel olarak kolayca ölçülebildiği için körleme eksikliği pek önemli değildi."
-              ]
+              ],
+              "tip": "Double-blind = iki taraf da gözü bağlı: ne hasta ne hekim bilir; beklenti sonucu boyamasın diye."
             }
           ],
           "reading": {
@@ -2756,7 +2776,8 @@
               "examples": [
                 "The programme lowered hospital admissions, although it was costly to run. — Program hastaneye yatışları azalttı, ancak yürütülmesi pahalıydı.",
                 "The findings are encouraging but may not apply to patients with severe illness. — Bulgular umut verici, ancak ağır hastalığı olan hastalara uymayabilir."
-              ]
+              ],
+              "tip": "Klinik özet iki tekerli bisiklet: sonuç + çekince. Tek tekerli şık devrilir."
             },
             {
               "id": "r2",
@@ -2765,7 +2786,8 @@
               "examples": [
                 "Relapse rates were 30 and 33 per cent, a difference that was not significant. — Nüks oranları yüzde 30 ve 33’tü; bu fark anlamlı değildi.",
                 "The ward introduced the new routine, but it was used only at night. — Servis yeni uygulamayı başlattı, ancak bu uygulama yalnızca geceleri kullanıldı."
-              ]
+              ],
+              "tip": "30 ile 33 \"not significant\" ise fark yok sayılır: \"far lower\" diyen şık farkı icat eder."
             }
           ],
           "reading": {
@@ -2991,7 +3013,8 @@
               "examples": [
                 "A survey conducted in five countries revealed similar patterns. — Beş ülkede yürütülen bir anket benzer örüntüler ortaya koydu.",
                 "Neither the doctors nor the patients were told the results. — Ne doktorlara ne de hastalara sonuçlar söylendi."
-              ]
+              ],
+              "tip": "\"A trial coordinated by…\" içindeki coordinated sıfattır (which was coordinated); ana fiil daha ileride."
             },
             {
               "id": "r2",
@@ -3000,7 +3023,8 @@
               "examples": [
                 "These data suggest that the diet may lower blood pressure. — Bu veriler, diyetin kan basıncını düşürebileceğini düşündürmektedir.",
                 "Roughly one in five participants left the study early. — Katılımcıların yaklaşık beşte biri çalışmadan erken ayrıldı."
-              ]
+              ],
+              "tip": "suggest \"kanıtlar\" değil \"düşündürür\", may offer \"sağlar\" değil \"sağlayabilir\": temkini çeviride koru."
             }
           ],
           "exercises": [
@@ -3991,7 +4015,8 @@
               "examples": [
                 "The new drug doubles the risk, from 1 to 2 cases per 10,000 users. — Yeni ilaç riski ikiye katlar: 10.000 kullanıcıda 1 vakadan 2 vakaya.",
                 "An 18 per cent rise turns a risk of 5 in 100 into roughly 6 in 100. — Yüzde 18’lik bir artış, 100’de 5’lik bir riski kabaca 100’de 6’ya çevirir."
-              ]
+              ],
+              "tip": "\"İki kat risk\" 1'den 2'ye de olabilir, 10.000'de: göreli risk büyüteçtir, mutlak risk gerçek boyuttur."
             },
             {
               "id": "r2",
@@ -4000,7 +4025,8 @@
               "examples": [
                 "The link is well established, but the absolute risk remains small. — Bağlantı iyi kanıtlanmıştır, ancak mutlak risk küçük kalmaktadır.",
                 "Being in the same category as tobacco does not mean being equally dangerous. — Tütünle aynı kategoride olmak, aynı ölçüde tehlikeli olmak anlamına gelmez."
-              ]
+              ],
+              "tip": "\"Kanser yapıcı\" sınıfı kanıtın sağlamlığını, riskin büyüklüğünü değil söyler: güçlü kanıt, küçük risk."
             }
           ],
           "reading": {
@@ -4225,7 +4251,8 @@
               "examples": [
                 "Doubling a risk of 1 in 10,000 still leaves it very low. — 10.000’de 1’lik bir riski ikiye katlamak onu yine de çok düşük bırakır.",
                 "For people who already have heart disease, the same increase may be serious. — Zaten kalp hastalığı olan kişiler için aynı artış ciddi olabilir."
-              ]
+              ],
+              "tip": "Aynı \"iki kat\", küçük başlangıçta küçük kalır: önce baseline'a bak, sonra korkup korkmamaya karar ver."
             },
             {
               "id": "r2",
@@ -4234,7 +4261,8 @@
               "examples": [
                 "If a drug cuts strokes from 8 to 6 in 100, the number needed to treat is 50. — Bir ilaç inmeleri 100’de 8’den 6’ya indirirse, tedavi edilmesi gereken kişi sayısı 50’dir.",
                 "A 25 per cent reduction is not the same as 25 percentage points. — Yüzde 25’lik bir azalma, 25 yüzde puanıyla aynı şey değildir."
-              ]
+              ],
+              "tip": "NNT = 100 ÷ yüzde puan düşüş: 8'den 6'ya iniş 2 puan → 50 kişi tedavi edilir, 1'i kazanır."
             }
           ],
           "reading": {
@@ -4458,7 +4486,8 @@
               "examples": [
                 "Smokers are ten times as likely to develop the disease, yet most patients have never smoked. — Sigara içenlerin bu hastalığa yakalanma olasılığı on kat fazladır, yine de hastaların çoğu hiç sigara içmemiştir.",
                 "A risk of 1 in 1,000 in a group of a million people means about 1,000 cases. — Bir milyon kişilik bir grupta 1.000’de 1’lik risk yaklaşık 1.000 vaka demektir."
-              ]
+              ],
+              "tip": "Yüksek risk az kişide, düşük risk çok kişide: vaka sayısı = risk × kalabalık; kalabalık grup kazanır."
             },
             {
               "id": "r2",
@@ -4467,7 +4496,8 @@
               "examples": [
                 "Of 1,000 people tested, 50 test positive, but only 5 of them are ill. — Test edilen 1.000 kişiden 50’sinin sonucu pozitif çıkar, ama bunlardan yalnızca 5’i hastadır.",
                 "In a clinic where the disease is common, a positive result is more reliable. — Hastalığın yaygın olduğu bir klinikte pozitif sonuç daha güvenilirdir."
-              ]
+              ],
+              "tip": "Nadir hastalıkta pozitif test çoğu zaman yanlış alarm: 1.000 kişi çiz, gerçek hastaları say."
             }
           ],
           "reading": {
@@ -4691,7 +4721,8 @@
               "examples": [
                 "Surveys of workers whose jobs involved night shifts have found higher rates of insomnia. — İşi gece vardiyası içeren çalışanlarla yapılan anketler daha yüksek uykusuzluk oranları bulmuştur.",
                 "Incidence, that is, the number of new cases each year, rose slightly. — İnsidans, yani her yıl görülen yeni vaka sayısı, hafifçe arttı."
-              ]
+              ],
+              "tip": "\"Studies of non-smokers whose partners smoked have found\": uzun özne bitince fiil gelir; smoked yan cümlede."
             },
             {
               "id": "r2",
@@ -4700,7 +4731,8 @@
               "examples": [
                 "Men are about three times as likely as women to be affected. — Erkeklerin etkilenme olasılığı kadınlara göre yaklaşık üç kat fazladır.",
                 "The risk roughly halves after the age of fifty. — Risk elli yaşından sonra kabaca yarıya iner."
-              ]
+              ],
+              "tip": "times \"kat\", per cent \"yüzde\": ikisinin yerini değiştiren şık matematiği bozar; roughly'yi de at(ma)."
             }
           ],
           "exercises": [
@@ -5098,7 +5130,8 @@
               "examples": [
                 "The strong claim that climate decides a nation’s character has been abandoned. — İklimin bir ulusun karakterini belirlediği yönündeki güçlü iddia terk edilmiştir.",
                 "A weaker version holds only that climate influences certain habits. — Daha zayıf bir biçim yalnızca iklimin bazı alışkanlıkları etkilediğini savunur."
-              ]
+              ],
+              "tip": "Güçlü versiyon \"dil düşünceyi belirler\", zayıf versiyon \"yönlendirir\": yazar hangi kapıyı kapattı, hangisini açtı?"
             },
             {
               "id": "r2",
@@ -5107,7 +5140,8 @@
               "examples": [
                 "Smith argued that trade creates wealth, whereas his critics saw it as a source of inequality. — Smith ticaretin zenginlik yarattığını savundu, eleştirmenleri ise onu bir eşitsizlik kaynağı olarak gördü.",
                 "On balance, neither theory can be treated as a universal law. — Her şey göz önüne alındığında, iki kuramdan hiçbiri evrensel bir yasa olarak görülemez."
-              ]
+              ],
+              "tip": "Her kuramı tek okla özetle: Malthus nüfus → kıtlık, Boserup kıtlık → yenilik; oklar karışırsa şık yanlış."
             }
           ],
           "reading": {
@@ -5345,7 +5379,8 @@
               "examples": [
                 "Piaget believed that children must be ready before they can learn a concept. — Piaget, çocukların bir kavramı öğrenebilmeleri için önce hazır olmaları gerektiğine inanıyordu.",
                 "Vygotsky, by contrast, stressed the support given by more skilled people. — Vygotsky ise daha becerikli kişilerin verdiği desteği vurguladı."
-              ]
+              ],
+              "tip": "Her paragraf bir kuramcının evidir: Piaget'nin paragrafına Vygotsky'nin fikri misafir olamaz."
             },
             {
               "id": "r2",
@@ -5354,7 +5389,8 @@
               "examples": [
                 "The model is not simply wrong; it describes some cases well. — Model düpedüz yanlış değildir; bazı durumları iyi anlatır.",
                 "The danger lies in treating it as a rule for every situation. — Tehlike, onu her durum için geçerli bir kural saymaktadır."
-              ]
+              ],
+              "tip": "\"not simply wrong\" = reddetmiyor ama genellemeye itiraz ediyor: tutum balanced but critical."
             }
           ],
           "reading": {
@@ -5585,7 +5621,8 @@
               "examples": [
                 "Critics rejected the theory because hunger and thirst produce similar sensations. — Eleştirmenler kuramı reddetti, çünkü açlık ve susuzluk benzer duyumlar üretir.",
                 "The rules were revised so often that no test could disprove them. — Kurallar o kadar sık değiştirildi ki hiçbir test onları çürütemedi."
-              ]
+              ],
+              "tip": "Eleştiri okla yazılır: beden → duygu mu, beyin → ikisi birden mi? Okları karıştıran şık kuramları birbirine katar."
             },
             {
               "id": "r2",
@@ -5594,7 +5631,8 @@
               "examples": [
                 "The second account seems better supported, although it would be premature to reject the first. — İkinci açıklama daha sağlam temellere dayanıyor gibi görünse de birincisini reddetmek erken olur.",
                 "Both camps, it now appears, were partly right. — Görünen o ki iki taraf da kısmen haklıydı."
-              ]
+              ],
+              "tip": "\"premature to reject\" = henüz eleme: yazar bir kurama yaslanır ama ötekini kapı dışarı etmez."
             }
           ],
           "reading": {
@@ -5836,7 +5874,8 @@
               "examples": [
                 "The options were either higher taxes or deep cuts in spending. — Seçenekler ya daha yüksek vergiler ya da harcamalarda büyük kesintilerdi.",
                 "Mistakes are seen not as failures but as steps in learning. — Hatalar başarısızlık olarak değil, öğrenmenin adımları olarak görülür."
-              ]
+              ],
+              "tip": "either … or ana fiilin tamamlayıcısını ikiye böler; fiil (were) bu çatalın dışında durur."
             },
             {
               "id": "r2",
@@ -5845,7 +5884,8 @@
               "examples": [
                 "She did not deny that the method has weaknesses. — Yöntemin zayıflıkları olduğunu inkâr etmedi.",
                 "The plan was dropped partly because it was judged too costly. — Plan kısmen fazla pahalı bulunduğu için bırakıldı."
-              ]
+              ],
+              "tip": "did not deny = \"inkâr etmedi\", yani kabul ediyor: çift olumsuzu tek olumsuza çeviren şık anlamı ters yüz eder."
             }
           ],
           "exercises": [
@@ -6836,7 +6876,8 @@
               "examples": [
                 "The railway opened in 1830, and within a decade passenger numbers had tripled. — Demiryolu 1830’da açıldı ve on yıl içinde yolcu sayısı üç katına çıkmıştı.",
                 "Before the reform, tolls were paid at every bridge along the road. — Reformdan önce yol boyunca her köprüde geçiş ücreti ödeniyordu."
-              ]
+              ],
+              "tip": "Kenara mini zaman çizelgesi çiz: 1837 → 1840 → artış. \"Hangisi önce?\" sorusu çizelgede çözülür."
             },
             {
               "id": "r2",
@@ -6845,7 +6886,8 @@
               "examples": [
                 "The city’s decline resulted from a combination of new trade routes and stronger rivals. — Kentin gerilemesi, yeni ticaret yollarıyla güçlenen rakiplerin birleşik etkisinden kaynaklandı.",
                 "Lacking an army, the guild relied on boycotts to put pressure on rulers. — Bir ordusu olmayan lonca, yöneticilere baskı yapmak için boykotlara dayandı."
-              ]
+              ],
+              "tip": "İmparatorluklar tek darbeyle değil birçok çatlakla çöker: \"a single defeat\" diyen şık tarih bilmez."
             }
           ],
           "reading": {
@@ -7076,7 +7118,8 @@
               "examples": [
                 "Sales grew partly because new railways brought shoppers from the suburbs. — Satışlar kısmen yeni demiryolları banliyölerden alışverişçi getirdiği için arttı.",
                 "Larger ships led to the closure of many small harbours. — Daha büyük gemiler birçok küçük limanın kapanmasına yol açtı."
-              ]
+              ],
+              "tip": "partly = \"sebeplerden biri\": metinde adı geçen bir etkeni seç; akla yatkın ama metinde olmayanı ele."
             },
             {
               "id": "r2",
@@ -7085,7 +7128,8 @@
               "examples": [
                 "Before the standard was agreed, each firm had used its own sizes. — Standart kabul edilmeden önce her firma kendi boyutlarını kullanmıştı.",
                 "Unlike the small shops, the new store marked every item with a fixed price. — Küçük dükkânların aksine yeni mağaza her ürüne sabit bir fiyat koydu."
-              ]
+              ],
+              "tip": "had + V3 sırayı söyler: önce olan had'li olandır; NOT sorusunda başka döneme ait uygulamayı bul."
             }
           ],
           "reading": {
@@ -7306,7 +7350,8 @@
               "examples": [
                 "It was not until 1928 that women gained equal voting rights in Britain. — Britanya’da kadınlar eşit oy hakkını ancak 1928’de kazandı.",
                 "The law was passed in 1791, but it was not enforced until decades later. — Yasa 1791’de çıkarıldı, ancak onlarca yıl sonrasına kadar uygulanmadı."
-              ]
+              ],
+              "tip": "It was not until 1840 = \"ancak 1840'ta\": daha erken tarihi veren şık treni erken kaldırır."
             },
             {
               "id": "r2",
@@ -7315,7 +7360,8 @@
               "examples": [
                 "Defence was a real but secondary reason for building the wall. — Savunma, duvarın yapılmasının gerçek ama ikincil bir nedeniydi.",
                 "One reason farmers resisted the new calendar was that it ignored local festivals. — Çiftçilerin yeni takvime direnmesinin bir nedeni, takvimin yerel bayramları göz ardı etmesiydi."
-              ]
+              ],
+              "tip": "\"real but secondary\" = gerçek ama yan sebep: main diyen şık rütbeyi yükseltir."
             }
           ],
           "reading": {
@@ -7547,7 +7593,8 @@
               "examples": [
                 "The company expanded rapidly, opening ten new branches in a year. — Şirket hızla büyüdü ve bir yılda on yeni şube açtı.",
                 "Television advertising attracted younger customers. — Televizyon reklamcılığı daha genç müşterileri çekti."
-              ]
+              ],
+              "tip": "Cümle sonundaki \", opening ten branches\" ana fiili süsler; continued to use'da to use da ana fiile bağlıdır."
             },
             {
               "id": "r2",
@@ -7556,7 +7603,8 @@
               "examples": [
                 "The empire is estimated to have had about fifty million inhabitants. — İmparatorluğun yaklaşık elli milyon nüfusa sahip olduğu tahmin edilmektedir.",
                 "It was not until 1900 that the bridge was completed. — Köprü ancak 1900’de tamamlandı."
-              ]
+              ],
+              "tip": "is estimated to have = \"tahmin ediliyor\", \"biliniyor\" değil: tahmini kesinliğe çeviren şık düşer."
             }
           ],
           "exercises": [
@@ -7954,7 +8002,8 @@
               "examples": [
                 "The road winds along the valley because the slopes on either side are unstable. — Yol vadi boyunca kıvrılarak ilerler, çünkü iki yandaki yamaçlar sağlam değildir.",
                 "Since output depends on the square of wind speed, a slightly windier site produces far more power. — Güç çıkışı rüzgâr hızının karesine bağlı olduğu için biraz daha rüzgârlı bir alan çok daha fazla güç üretir."
-              ]
+              ],
+              "tip": "Uzun cümleyi çekirdeğe indir: ana yapı + because ile gelen neden; doğru şık bunu kısaltıp yeniden söyler."
             },
             {
               "id": "r2",
@@ -7963,7 +8012,8 @@
               "examples": [
                 "The project ran over budget; even so, it has become indispensable. — Proje bütçeyi aştı; yine de vazgeçilmez hâle geldi.",
                 "Silt has built up behind the dam, but some studies suggest the river has reached a new balance. — Barajın arkasında çamur birikti, ancak bazı çalışmalar nehrin yeni bir dengeye ulaştığını ileri sürüyor."
-              ]
+              ],
+              "tip": "Sorunlar sayıldıktan sonra \"Even so\" geliyorsa yazar terazinin ortasındadır: balanced."
             }
           ],
           "reading": {
@@ -8187,7 +8237,8 @@
               "examples": [
                 "The vaccine has saved millions of lives, but it must be kept cold. — Aşı milyonlarca hayat kurtardı, ancak soğukta saklanması gerekir.",
                 "Rather than banning the additive, regulators set a maximum level. — Düzenleyiciler katkı maddesini yasaklamak yerine bir üst sınır belirledi."
-              ]
+              ],
+              "tip": "Fayda → sınırlılık → yeni çözüm: amaç şıkkı bu üç parçanın en az ikisini taşımalı."
             },
             {
               "id": "r2",
@@ -8196,7 +8247,8 @@
               "examples": [
                 "The tablets need no refrigeration, and most outbreaks occur far from cities. — Tabletlerin soğutulması gerekmez ve salgınların çoğu kentlerden uzakta görülür.",
                 "The tablets could therefore be especially useful in remote villages. — Bu yüzden tabletler özellikle uzak köylerde yararlı olabilir."
-              ]
+              ],
+              "tip": "Çıkarım iki puzzle parçasını birleştirir: \"ağızdan alınır\" + \"köylerde olur\" → uzak yerlerde kullanışlı."
             }
           ],
           "reading": {
@@ -8429,7 +8481,8 @@
               "examples": [
                 "The law removed most trade barriers while keeping a few on farm goods. — Yasa ticaret engellerinin çoğunu kaldırırken tarım ürünlerindeki birkaçını korudu.",
                 "The scans are impressive, although every site must still be checked on foot. — Taramalar etkileyici, ancak her alanın yine de yürüyerek kontrol edilmesi gerekiyor."
-              ]
+              ],
+              "tip": "while ve although cümleyi ikiye böler: iki yarıyı da taşımayan, most'u all yapan şık düşer."
             },
             {
               "id": "r2",
@@ -8438,7 +8491,8 @@
               "examples": [
                 "From medieval guilds to modern unions, the debate over workers’ rights continues. — Orta Çağ loncalarından modern sendikalara kadar işçi hakları tartışması sürüyor.",
                 "Thus, the balance between privacy and security is still being negotiated. — Böylece mahremiyet ile güvenlik arasındaki denge hâlâ müzakere ediliyor."
-              ]
+              ],
+              "tip": "Kökenden bugüne gelen ve tartışmayla biten metne iki parçalı başlık: \"Origins and a Continuing Debate\"."
             }
           ],
           "reading": {
@@ -8672,7 +8726,8 @@
               "examples": [
                 "The report which was published last year changed public opinion. — Geçen yıl yayımlanan rapor kamuoyunu değiştirdi.",
                 "A map that shows only colour cannot reveal height. — Yalnızca rengi gösteren bir harita yüksekliği ortaya koyamaz."
-              ]
+              ],
+              "tip": "Türkçe niteleyici önde, İngilizce arkada: \"the report which was published\" → \"yayımlanan rapor\"."
             },
             {
               "id": "r2",
@@ -8681,7 +8736,8 @@
               "examples": [
                 "The plan was approved, even though several members had objected. — Birkaç üye itiraz etmiş olsa da plan onaylandı.",
                 "The cave contains paintings, some of which are 30,000 years old. — Mağarada, bir kısmı 30.000 yaşında olan resimler bulunuyor."
-              ]
+              ],
+              "tip": "some of which = \"bunların bir kısmı\": hemen önceki çoğul isme döner, yeni cümle başlatmaz."
             }
           ],
           "exercises": [
@@ -9687,7 +9743,8 @@
               "examples": [
                 "Chemosynthesis, the production of food from chemical energy, needs no light. — Kemosentez, yani kimyasal enerjiden besin üretimi, ışığa ihtiyaç duymaz.",
                 "On cloudy days, the panel still charges because some light passes through. — Bulutlu günlerde panel yine de şarj olur, çünkü ışığın bir kısmı içeri geçer."
-              ]
+              ],
+              "tip": "Önce soru köklerini oku, paragraflara tek kelimelik rol yaz (keşif, işleyiş, sınır): harita elindeyse kaybolmazsın."
             },
             {
               "id": "r2",
@@ -9696,7 +9753,8 @@
               "examples": [
                 "The method works best in dry air and steady wind. — Yöntem en iyi kuru havada ve düzenli rüzgârda işler.",
                 "For this reason, it performs poorly in humid, still conditions. — Bu nedenle nemli ve durgun havada kötü sonuç verir."
-              ]
+              ],
+              "tip": "Koşul listesi çıkar: rüzgâr + kuru hava. İkisi birden eksikse en kötü sonuç oradadır."
             }
           ],
           "reading": {
@@ -9930,7 +9988,8 @@
               "examples": [
                 "Since the new rules, accidents have become rare, but the risk has not disappeared. — Yeni kurallardan bu yana kazalar nadirleşti, ancak risk ortadan kalkmadı.",
                 "The score may be a less reliable guide than its popularity suggests. — Bu puan, popülerliğinin ima ettiğinden daha az güvenilir bir rehber olabilir."
-              ]
+              ],
+              "tip": "reduced ≠ eliminated: \"nadir\" hâlâ \"var\" demektir; \"completely\" diyen şık metni abartır."
             },
             {
               "id": "r2",
@@ -9939,7 +9998,8 @@
               "examples": [
                 "Critics noted that the ranking ignored class size, so a new measure was introduced. — Eleştirmenler sıralamanın sınıf mevcudunu göz ardı ettiğini belirtti; bu yüzden yeni bir ölçü getirildi.",
                 "When the bottle is opened quickly, dissolved gas forms bubbles. — Şişe hızla açıldığında çözünmüş gaz kabarcık oluşturur."
-              ]
+              ],
+              "tip": "Yeni ölçü eskinin eksiğinden doğar: \"X neden getirildi?\" sorusunun cevabı eskiye yapılan eleştiridir."
             }
           ],
           "reading": {
@@ -10168,7 +10228,8 @@
               "examples": [
                 "Whether the marks recorded speech is still uncertain. — İşaretlerin konuşmayı kaydedip kaydetmediği hâlâ belirsizdir.",
                 "If the pattern is confirmed, the script would be among the oldest known. — Örüntü doğrulanırsa, bu yazı bilinen en eskiler arasında yer alacaktır."
-              ]
+              ],
+              "tip": "Metin \"still uncertain\" diye bitiyorsa cevap da belirsiz kalır: kesin hüküm veren şık sonu yeniden yazar."
             },
             {
               "id": "r2",
@@ -10177,7 +10238,8 @@
               "examples": [
                 "Tenants may decorate the flat but must return it in its original state. — Kiracılar daireyi dekore edebilir, ancak onu ilk hâliyle geri vermek zorundadır.",
                 "The rule suited countries with large fleets. — Kural büyük filolara sahip ülkelerin işine geldi."
-              ]
+              ],
+              "tip": "Hukuk metninde her hakkın bir yükümlülüğü var: yalnızca hakkı büyüten şık (may stop any ship) yanlış."
             }
           ],
           "reading": {
@@ -10408,7 +10470,8 @@
               "examples": [
                 "It had long been assumed that the river was too cold for fish. — Nehrin balıklar için fazla soğuk olduğu uzun zamandır varsayılmıştı.",
                 "A survey carried out in 2010 found similar results. — 2010’da yapılan bir anket benzer sonuçlar buldu."
-              ]
+              ],
+              "tip": "\"2015'te yayımlanan bir çalışma\" → a study published in 2015: Türkçe ortaç önde, İngilizce V3 arkada."
             },
             {
               "id": "r2",
@@ -10417,7 +10480,8 @@
               "examples": [
                 "The old barns now house rare breeds of sheep. — Eski ahırlar artık nadir koyun ırklarını barındırıyor.",
                 "Engineers who design bridges study wind carefully. — Köprü tasarlayan mühendisler rüzgârı dikkatle inceler."
-              ]
+              ],
+              "tip": "house hem ev hem \"barındırmak\": özneden sonra gelip nesne alıyorsa fiildir (worms house bacteria)."
             }
           ],
           "exercises": [

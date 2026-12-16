@@ -199,7 +199,8 @@
        "examples": [
         "The road was dangerous after the snow. — Kardan sonra yol tehlikeliydi.",
         "The workers finished the job quickly. — İşçiler işi hızla bitirdi."
-       ]
+       ],
+       "tip": "\"Nasıl?\" sorusuna zarf cevap verir (drives carefully), \"Nasıl biri?\" sorusuna sıfat (a careful driver, he is careful)."
       },
       {
        "id": "r2",
@@ -208,7 +209,8 @@
        "examples": [
         "The decision of the court surprised everyone. — Mahkemenin kararı herkesi şaşırttı.",
         "My uncle builds small boats. — Amcam küçük tekneler yapar."
-       ]
+       ],
+       "tip": "\"the ---- of\" gördüysen kapı açık, içeri sadece isim girer: the decision of, the payment of."
       }
      ],
      "exercises": [
@@ -365,7 +367,8 @@
        "examples": [
         "My brother washed the car yesterday. — Kardeşim dün arabayı yıkadı.",
         "The children eat fruit at school every day. — Çocuklar her gün okulda meyve yer."
-       ]
+       ],
+       "tip": "Türkçe \"Ali elmayı yedi\" der, İngilizce \"Ali ate the apple\": fiil sona kaçarsa şık Türkçe kokuyor demektir."
       },
       {
        "id": "r2",
@@ -374,7 +377,8 @@
        "examples": [
         "Does your father drive to work? — Baban işe arabayla mı gider?",
         "The students are not allowed to use phones in class. — Öğrencilerin sınıfta telefon kullanmasına izin verilmiyor."
-       ]
+       ],
+       "tip": "did yüklendi mi, fiil yükü bırakır: Did you went? değil, Did you go? Geçmişi tek kişi taşır."
       }
      ],
      "exercises": [
@@ -531,7 +535,8 @@
        "examples": [
         "The keys on the kitchen table belong to my brother. — Mutfak masasındaki anahtarlar kardeşime ait.",
         "Reading books in English improves your vocabulary. — İngilizce kitap okumak kelime bilgini geliştirir."
-       ]
+       ],
+       "tip": "Fiil komşusunu değil patronunu dinler: The box of apples IS heavy; apples sadece yoldan geçen."
       },
       {
        "id": "r2",
@@ -540,7 +545,8 @@
        "examples": [
         "The man who lives upstairs works at the airport. — Üst katta oturan adam havalimanında çalışıyor.",
         "In our town, most shops close at eight. — Kasabamızda çoğu dükkân sekizde kapanır."
-       ]
+       ],
+       "tip": "-ing ve to başlıkta ama koltukta değil: zamanı olan çekimli fiili bulamadıysan cümle eksiktir."
       }
      ],
      "exercises": [
@@ -1124,7 +1130,8 @@
        "examples": [
         "My aunt is an architect in Bursa. — Teyzem Bursa'da mimar.",
         "We found a cat in the garden, and the cat was hungry. — Bahçede bir kedi bulduk ve kedi açtı."
-       ]
+       ],
+       "tip": "an hour, a university: yazıya değil kulağa bak; \"ı\" diye başlayan hour'a an, \"yu\" diye başlayan university'ye a."
       },
       {
        "id": "r2",
@@ -1133,7 +1140,8 @@
        "examples": [
         "There isn't much sugar left in the jar. — Kavanozda fazla şeker kalmadı.",
         "She invited a few friends to dinner. — Akşam yemeğine birkaç arkadaşını davet etti."
-       ]
+       ],
+       "tip": "Bilgi, tavsiye, mobilya Türkçede çoğullanır ama İngilizcede asla: informations, advices, furnitures yok."
       }
      ],
      "exercises": [
@@ -1290,7 +1298,8 @@
        "examples": [
         "Two men carried the boxes upstairs. — İki adam kutuları yukarı taşıdı.",
         "We bought three bottles of water. — Üç şişe su aldık."
-       ]
+       ],
+       "tip": "Bir koyun, iki koyun: sheep hep sheep kalır; \"sheeps\" şıkta görürsen kurt gibi ele."
       },
       {
        "id": "r2",
@@ -1299,7 +1308,8 @@
        "examples": [
         "My friend's brother is a pilot. — Arkadaşımın ağabeyi pilot.",
         "The students' bags are in the hall. — Öğrencilerin çantaları koridorda."
-       ]
+       ],
+       "tip": "Kesme işareti s'den önce mi sonra mı? Sahip tekilse boy's, -s ile biten çoğulsa boys': kesme hep sahibin bittiği yerde."
       },
       {
        "id": "r3",
@@ -1308,7 +1318,8 @@
        "examples": [
         "Let's meet at the bus stop. — Otobüs durağında buluşalım.",
         "My father works in a car factory. — Babam bir araba fabrikasında çalışıyor."
-       ]
+       ],
+       "tip": "Ayakkabı dükkânı shoe shop: Türkçe gibi sıralı ama ek yok, ilk isim de hep tekil."
       }
      ],
      "exercises": [
@@ -1465,7 +1476,8 @@
        "examples": [
         "I bought a new lamp, but it doesn't work. — Yeni bir lamba aldım ama çalışmıyor.",
         "The bus was late again. This made everyone angry. — Otobüs yine gecikti. Bu herkesi kızdırdı."
-       ]
+       ],
+       "tip": "Zamir en yakın isme değil anlamca uyana gider: önce sayı (tekil/çoğul), sonra mantık kontrolü."
       },
       {
        "id": "r2",
@@ -1474,7 +1486,8 @@
        "examples": [
         "The woman who teaches us music plays the violin. — Bize müzik öğreten kadın keman çalıyor.",
         "I have a friend whose sister is a doctor. — Kız kardeşi doktor olan bir arkadaşım var."
-       ]
+       ],
+       "tip": "whose'un arkası hep isimdir: whose car, whose son. Boşluktan sonra isim yoksa whose'u unut."
       }
      ],
      "exercises": [
@@ -2060,7 +2073,8 @@
        "examples": [
         "My grandfather reads the newspaper every morning. — Dedem her sabah gazete okur.",
         "Does the shop open on Sundays? — Dükkân pazar günleri açık mı?"
-       ]
+       ],
+       "tip": "He/she/it'in yanında fiil -s ister, ama does gelince -s ona geçer: Does he work? (works değil)."
       },
       {
        "id": "r2",
@@ -2069,7 +2083,8 @@
        "examples": [
         "Be quiet! The baby is sleeping. — Sessiz ol! Bebek uyuyor.",
         "These days, prices are rising very fast. — Bu günlerde fiyatlar çok hızlı artıyor."
-       ]
+       ],
+       "tip": "\"Look!\" ya da \"now\" gördün mü, sahne canlı yayında: am/is/are + -ing."
       }
      ],
      "exercises": [
@@ -2226,7 +2241,8 @@
        "examples": [
         "We watched a documentary last night. — Dün gece bir belgesel izledik.",
         "Did they call you yesterday? — Dün seni aradılar mı?"
-       ]
+       ],
+       "tip": "did not went = geçmişi iki kez söylemek; did geçmişi aldıysa fiil yalın döner: did not go."
       },
       {
        "id": "r2",
@@ -2235,7 +2251,8 @@
        "examples": [
         "Wait, I will carry that bag for you. — Bekle, o çantayı senin için ben taşırım.",
         "She is going to start a new job next month; she has signed the contract. — Gelecek ay yeni bir işe başlayacak; sözleşmeyi imzaladı."
-       ]
+       ],
+       "tip": "Bulutu görüyorsan going to, birden aklına geldiyse will: kanıt varsa plan, kanıt yoksa anlık karar."
       },
       {
        "id": "r3",
@@ -2244,7 +2261,8 @@
        "examples": [
         "There was a lot of snow on the road this morning. — Bu sabah yolda çok kar vardı.",
         "Were there any problems at the meeting? — Toplantıda herhangi bir sorun var mıydı?"
-       ]
+       ],
+       "tip": "there'den sonra fiil arkasındaki isme bakar: There WAS a man, There WERE two men."
       }
      ],
      "exercises": [
@@ -2401,7 +2419,8 @@
        "examples": [
         "My father usually drinks tea, but today he is drinking coffee. — Babam genellikle çay içer ama bugün kahve içiyor.",
         "When we reached the station, the train left. — İstasyona vardığımızda tren kalktı."
-       ]
+       ],
+       "tip": "Çift boşluk = iki ayrı küçük soru; her boşluğun kendi saat ipucu var, birini çözünce ötekine geç."
       },
       {
        "id": "r2",
@@ -2410,7 +2429,8 @@
        "examples": [
         "What time does the film start? — Film saat kaçta başlıyor?",
         "'Did you lock the door?' 'Yes, I did.' — 'Kapıyı kilitledin mi?' 'Evet, kilitledim.'"
-       ]
+       ],
+       "tip": "Soru formülü SYÖF: Soru kelimesi + Yardımcı + Özne + Fiil (yalın): Where did you go?"
       }
      ],
      "exercises": [
@@ -2846,7 +2866,8 @@
        "examples": [
         "His kindness made us very happy. — Onun nezaketi bizi çok mutlu etti.",
         "The team hopes to improve its results. — Takım sonuçlarını iyileştirmeyi umuyor."
-       ]
+       ],
+       "tip": "to, can, will'den sonra kapı fiile açılır; the, a, his'ten sonra isme. Kapıdaki kelimeye bak."
       },
       {
        "id": "r2",
@@ -2855,7 +2876,8 @@
        "examples": [
         "The new teacher seems very patient. — Yeni öğretmen çok sabırlı görünüyor.",
         "The children played happily in the garden. — Çocuklar bahçede mutlu bir şekilde oynadı."
-       ]
+       ],
+       "tip": "seem, become, be birer eşittir işaretidir: \"She seems ___\" boşluğa sıfat gelir, patiently değil patient."
       }
      ],
      "vocab": true,
@@ -3024,7 +3046,8 @@
        "examples": [
         "The development of the town took many years. — Kasabanın gelişimi uzun yıllar sürdü.",
         "The driver stopped the bus near the school. — Şoför otobüsü okulun yakınında durdurdu."
-       ]
+       ],
+       "tip": "-er/-or kişi, -tion/-ment iş: driver araba süren, drive iş; \"kim\" mi \"ne\" mi diye sor."
       },
       {
        "id": "r2",
@@ -3033,7 +3056,8 @@
        "examples": [
         "This old chair is not comfortable, but it is still usable. — Bu eski sandalye rahat değil ama hâlâ kullanılabilir.",
         "Without a map, we felt completely helpless. — Harita olmadan kendimizi tamamen çaresiz hissettik."
-       ]
+       ],
+       "tip": "-ful dolu, -less boş: careful dikkat dolu, careless dikkatsiz; Türkçe -li / -siz ikilisi gibi."
       }
      ],
      "exercises": [
@@ -3190,7 +3214,8 @@
        "examples": [
         "Please drive slowly near the school. — Lütfen okulun yakınında yavaş sür.",
         "They want to shorten the meeting. — Toplantıyı kısaltmak istiyorlar."
-       ]
+       ],
+       "tip": "\"Sessiz konuş\" Türkçede sıfat gibi durur ama İngilizce speak quietly ister: fiile -ly eşlik eder."
       },
       {
        "id": "r2",
@@ -3199,7 +3224,8 @@
        "examples": [
         "I misread the address and went to the wrong house. — Adresi yanlış okudum ve yanlış eve gittim.",
         "Many people underestimate the cost of a wedding. — Birçok kişi düğünün maliyetini olduğundan az tahmin eder."
-       ]
+       ],
+       "tip": "Önek kılık değiştirmez, anlam değiştirir: misread yine fiil, sadece \"yanlış okumak\" olur."
       }
      ],
      "exercises": [
@@ -3369,7 +3395,8 @@
        "examples": [
         "The road is impassable after heavy rain. — Şiddetli yağmurdan sonra yol geçilemez hâle gelir.",
         "The teacher asked us to rearrange the chairs. — Öğretmen sandalyeleri yeniden düzenlememizi istedi."
-       ]
+       ],
+       "tip": "countless \"değersiz\" değil \"sayısız\": -less bazen \"sayılamayacak kadar\" demektir; priceless da \"paha biçilmez\"."
       },
       {
        "id": "r2",
@@ -3378,7 +3405,8 @@
        "examples": [
         "The accident was caused by a careless driver. — Kaza dikkatsiz bir sürücü yüzünden oldu.",
         "Prices rose sharply after the storm. — Fırtınadan sonra fiyatlar keskin biçimde yükseldi."
-       ]
+       ],
+       "tip": "Önce kalıp, sonra yön: türü tutan iki şıktan birini cümlenin olumlu/olumsuz havası seçer."
       }
      ],
      "exercises": [
@@ -3800,7 +3828,8 @@
        "examples": [
         "I was hungry, so I made a sandwich. — Acıkmıştım, bu yüzden bir sandviç yaptım.",
         "Some animals sleep in winter. For example, bears sleep for months. — Bazı hayvanlar kışın uyur. Örneğin ayılar aylarca uyur."
-       ]
+       ],
+       "tip": "so sonuca, because sebebe kapı açar; \"o yüzden\" diyebiliyorsan so, \"çünkü\" diyebiliyorsan because."
       },
       {
        "id": "r2",
@@ -3809,7 +3838,8 @@
        "examples": [
         "The meeting starts at ten on Friday. — Toplantı cuma günü saat onda başlıyor.",
         "My cousins live in Germany. — Kuzenlerim Almanya'da yaşıyor."
-       ]
+       ],
+       "tip": "Saat AT, gün ON, ay-yıl IN: küçükten büyüğe at → on → in, nokta → yüzey → kutu."
       }
      ],
      "vocab": true,
@@ -3978,7 +4008,8 @@
        "examples": [
         "The shop was closed, so we went home. — Dükkân kapalıydı, bu yüzden eve gittik.",
         "She took a taxi because she was late. — Geç kaldığı için taksiye bindi."
-       ]
+       ],
+       "tip": "Okun yönüne bak: sebep → so → sonuç; sonuç → because → sebep. Ters ok tuzaktır."
       },
       {
        "id": "r2",
@@ -3987,7 +4018,8 @@
        "examples": [
         "The test was short, but it was very difficult. — Sınav kısaydı ama çok zordu.",
         "Although he was ill, he went to school. — Hasta olmasına rağmen okula gitti."
-       ]
+       ],
+       "tip": "although ve but aynı cümlede olmaz: Türkçede \"-e rağmen ... ama\" demediğimiz gibi."
       },
       {
        "id": "r3",
@@ -3996,7 +4028,8 @@
        "examples": [
         "We can walk or take a taxi. — Yürüyebiliriz ya da taksiye binebiliriz.",
         "Both my mother and my father are teachers. — Hem annem hem babam öğretmen."
-       ]
+       ],
+       "tip": "either–or, neither–nor, both–and: her biri kendi eşiyle dans eder, eşleri karıştırma."
       }
      ],
      "exercises": [
@@ -4153,7 +4186,8 @@
        "examples": [
         "I listened to music while I was cooking. — Yemek pişirirken müzik dinledim.",
         "Stay inside until the storm ends. — Fırtına bitene kadar içeride kal."
-       ]
+       ],
+       "tip": "while \"-iken\" süreç, until \"-e kadar\" bitiş çizgisi: ikisini Türkçeye çevirerek sına."
       },
       {
        "id": "r2",
@@ -4162,7 +4196,8 @@
        "examples": [
         "We will start dinner when Dad comes home. — Babam eve gelince akşam yemeğine başlayacağız.",
         "After I finished school, I moved to Ankara. — Okulu bitirdikten sonra Ankara'ya taşındım."
-       ]
+       ],
+       "tip": "when'den sonra will yasak: \"Gelince ararım\" = I'll call when I arrive (will arrive değil)."
       },
       {
        "id": "r3",
@@ -4171,7 +4206,8 @@
        "examples": [
         "The shop closes at six in the evening. — Dükkân akşam saat altıda kapanır.",
         "We moved to this house in 2015. — Bu eve 2015'te taşındık."
-       ]
+       ],
+       "tip": "\"Pazartesi sabahı\" gün kazanır: on Monday morning; sabah tek başınaysa in the morning."
       }
      ],
      "exercises": [
@@ -4341,7 +4377,8 @@
        "examples": [
         "The road was icy. Therefore, the school buses did not run. — Yol buzluydu. Bu nedenle okul servisleri çalışmadı.",
         "The flat is small. However, it has a beautiful view. — Daire küçük. Ancak çok güzel bir manzarası var."
-       ]
+       ],
+       "tip": "However = \"ancak\" (U dönüşü), Therefore = \"bu yüzden\" (düz yol): önceki cümleyle yönü karşılaştır."
       },
       {
        "id": "r2",
@@ -4350,7 +4387,8 @@
        "examples": [
         "Some vegetables are rich in iron. For example, spinach contains a lot of it. — Bazı sebzeler demir bakımından zengindir. Örneğin ıspanak çok demir içerir.",
         "The hotel is near the beach. It also has a large pool. — Otel plaja yakın. Ayrıca büyük bir havuzu da var."
-       ]
+       ],
+       "tip": "For example genelden örneğe iner, also aynı rafa yeni bir şey koyar: örnek mi, ek mi?"
       }
      ],
      "exercises": [
@@ -4772,7 +4810,8 @@
        "examples": [
         "The title of the article is very short. — Makalenin başlığı çok kısa.",
         "Can you summarize the main idea of this paragraph? — Bu paragrafın ana fikrini özetleyebilir misin?"
-       ]
+       ],
+       "tip": "main idea = ana fikir, detail = ayrıntı: soruda \"mainly\" görürsen bütünü, \"according to\" görürsen tek cümleyi ara."
       },
       {
        "id": "r2",
@@ -4781,7 +4820,8 @@
        "examples": [
         "The baker gets up at four to make fresh bread. — Fırıncı taze ekmek yapmak için saat dörtte kalkar.",
         "The doctor examined the patient carefully. — Doktor hastayı dikkatle muayene etti."
-       ]
+       ],
+       "tip": "Şıkları cümleye tek tek koyup sesli oku: türü doğru ama anlamı garip olan şık tuzaktır."
       }
      ],
      "vocab": true,
@@ -4950,7 +4990,8 @@
        "examples": [
         "The bag which I lost yesterday was found at the station. — Dün kaybettiğim çanta istasyonda bulundu.",
         "I remember the summer when we met. — Tanıştığımız yazı hatırlıyorum."
-       ]
+       ],
+       "tip": "İnsan who, eşya which, yer where, zaman when: önceki ismi bul, zamir kendiliğinden gelir."
       },
       {
        "id": "r2",
@@ -4959,7 +5000,8 @@
        "examples": [
         "The car that my uncle sold still runs well. — Amcamın sattığı araba hâlâ iyi çalışıyor.",
         "Our teacher, who comes from Rize, speaks three languages. — Rizeli olan öğretmenimiz üç dil konuşuyor."
-       ]
+       ],
+       "tip": "who/which bölümünü parantez içine al: geriye kalan \"özne + fiil\" cümlenin gerçek iskeletidir."
       }
      ],
      "exercises": [
@@ -5116,7 +5158,8 @@
        "examples": [
         "Walking every day has many benefits. For example, it keeps your heart healthy. — Her gün yürümenin birçok faydası vardır. Örneğin kalbinizi sağlıklı tutar.",
         "Many people think cats are lazy. However, they are very good hunters. — Birçok kişi kedilerin tembel olduğunu düşünür. Ancak kediler çok iyi avcılardır."
-       ]
+       ],
+       "tip": "However gördün mü, yazar asıl lafını şimdi söyleyecek: ana fikir genelde \"ama\"dan sonra."
       },
       {
        "id": "r2",
@@ -5125,7 +5168,8 @@
        "examples": [
         "At first the job was hard, but now she enjoys it. — İlk başta iş zordu ama şimdi ondan keyif alıyor.",
         "The concert was cancelled because the singer was ill. — Şarkıcı hasta olduğu için konser iptal edildi."
-       ]
+       ],
+       "tip": "\"According to the passage\" = cevap metinde yazılı; kafandan yorum ekleyen şık elenir."
       }
      ],
      "exercises": [
@@ -5304,7 +5348,8 @@
        "examples": [
         "The woman who sold us the tickets was very kind. — Bize biletleri satan kadın çok nazikti.",
         "The hotel where we stayed had a big garden. — Kaldığımız otelin büyük bir bahçesi vardı."
-       ]
+       ],
+       "tip": "the shop that sells bread → \"ekmek SATAN dükkân\": İngilizce sonradan açıklar, Türkçe önden niteler."
       },
       {
        "id": "r2",
@@ -5313,7 +5358,8 @@
        "examples": [
         "She rarely eats meat, although she likes it. — Sevmesine rağmen nadiren et yer.",
         "You should wait at least ten minutes. — En az on dakika beklemelisin."
-       ]
+       ],
+       "tip": "Çeviri terazisi: rarely, at least, although gibi küçük kelimeler eksik ya da fazlaysa şık hafif kalır."
       }
      ],
      "exercises": [
@@ -5913,7 +5959,8 @@
        "examples": [
         "She usually walks to school. — Genellikle okula yürüyerek gider.",
         "She is taking the bus today because it is raining. — Bugün yağmur yağdığı için otobüse biniyor."
-       ]
+       ],
+       "tip": "Saat ipucu yoksa \"her zaman mı, şu an mı?\" diye sor: every day geniş zaman, now -ing."
       },
       {
        "id": "r2",
@@ -5922,7 +5969,8 @@
        "examples": [
         "I know the answer now. — Cevabı şimdi biliyorum.",
         "This bag belongs to my sister. — Bu çanta kız kardeşime ait."
-       ]
+       ],
+       "tip": "Bilmek, sevmek, istemek durum bildirir, film gibi oynamaz: I know, I want; \"-ing\" eklenmez."
       }
      ],
      "exercises": [
@@ -6068,7 +6116,8 @@
        "examples": [
         "I called my mother yesterday. — Dün annemi aradım.",
         "At 9 p.m. we were watching the news. — Akşam 9'da haberleri izliyorduk."
-       ]
+       ],
+       "tip": "Türkçede \"-yordu\" duyuyorsan was/were + -ing; \"-dı\" ile bittiyse V2."
       },
       {
        "id": "r2",
@@ -6077,7 +6126,8 @@
        "examples": [
         "I was cooking when the doorbell rang. — Kapı zili çaldığında yemek pişiriyordum.",
         "While she was driving, her phone ran out of battery. — O araba sürerken telefonunun şarjı bitti."
-       ]
+       ],
+       "tip": "Uzun film was -ing, kesen zil V2: \"Yemek pişiriyordum, zil çaldı\" → while uzuna, when kısaya."
       }
      ],
      "exercises": [
@@ -6223,7 +6273,8 @@
        "examples": [
         "We met in 2019. — 2019'da tanıştık.",
         "He left the office an hour ago. — Bir saat önce ofisten çıktı."
-       ]
+       ],
+       "tip": "yesterday, ago, in 2010 = kapanmış kutu; have + V3 o kutuya giremez: I saw him yesterday."
       },
       {
        "id": "r2",
@@ -6232,7 +6283,8 @@
        "examples": [
         "I have already read this book. — Bu kitabı zaten okudum.",
         "They have lived here since 2015. — 2015'ten beri burada yaşıyorlar."
-       ]
+       ],
+       "tip": "since takvimdeki başlangıç günü, for kronometredeki süre: since Monday, for three days; ikisi de have + V3 ister."
       }
      ],
      "exercises": [
@@ -6378,7 +6430,8 @@
        "examples": [
         "I have been working here for six years. — Altı yıldır burada çalışıyorum.",
         "It has been snowing since Monday. — Pazartesiden beri kar yağıyor."
-       ]
+       ],
+       "tip": "\"Altı yıldır çalışıyorum\" Türkçede şimdiki zaman ama İngilizce have been working ister: -dır = perfect."
       },
       {
        "id": "r2",
@@ -6387,7 +6440,8 @@
        "examples": [
         "She had been waiting for an hour when the bus came. — Otobüs geldiğinde bir saattir bekliyordu.",
         "His eyes were red because he had been crying. — Ağladığı için gözleri kırmızıydı."
-       ]
+       ],
+       "tip": "\"Bir saattir bekliyordu\" = had been waiting: Türkçedeki -dır...-yordu bir adım daha geçmişe kayar."
       }
      ],
      "exercises": [
@@ -6533,7 +6587,8 @@
        "examples": [
         "When we arrived, the concert had already started. — Vardığımızda konser çoktan başlamıştı.",
         "He had never seen the sea before he moved to Izmir. — İzmir'e taşınmadan önce denizi hiç görmemişti."
-       ]
+       ],
+       "tip": "İki geçmiş olay sırada beklerse önce gelen had + V3 olur: \"-mıştı\" eki \"daha önce\" demektir."
       },
       {
        "id": "r2",
@@ -6542,7 +6597,8 @@
        "examples": [
         "By the time I woke up, everyone had left. — Ben uyandığımda herkes gitmişti.",
         "By the time you wake up, we will have left. — Sen uyandığında biz gitmiş olacağız."
-       ]
+       ],
+       "tip": "by the time + V2 → had V3; by the time + V1 → will have V3: bağlacın zamanı ana cümleyi belirler."
       }
      ],
      "exercises": [
@@ -6688,7 +6744,8 @@
        "examples": [
         "I'm thirsty. I'll get some water. — Susadım. Biraz su alacağım.",
         "We are flying to Ankara on Friday. — Cuma günü Ankara'ya uçuyoruz."
-       ]
+       ],
+       "tip": "Bardağa uzanırken I'll, ajandada yazılıysa going to ya da -ing: karar anında mı, önceden mi?"
       },
       {
        "id": "r2",
@@ -6697,7 +6754,8 @@
        "examples": [
         "By June, I will have finished the course. — Haziran'a kadar kursu bitirmiş olacağım.",
         "I will call you as soon as I land. — İner inmez seni arayacağım."
-       ]
+       ],
+       "tip": "by + gelecek tarih = will have + V3: \"Hazirana kadar bitirmiş olacağım\"; \"-mış olacak\" duyunca bunu seç."
       }
      ],
      "exercises": [
@@ -7755,7 +7813,8 @@
        "examples": [
         "Despite the storm, the pilot was able to land the plane safely. — Fırtınaya rağmen pilot uçağı güvenle indirmeyi başardı.",
         "May I borrow your calculator for a minute? — Hesap makinenizi bir dakikalığına ödünç alabilir miyim?"
-       ]
+       ],
+       "tip": "could genel yetenek, was able to tek seferlik başarı: \"fırtınaya rağmen indi\" → was able to / managed to."
       },
       {
        "id": "r2",
@@ -7764,7 +7823,8 @@
        "examples": [
         "You mustn't use your phone during the exam. — Sınav sırasında telefonunu kullanmamalısın.",
         "You needn't print the tickets; we will send them by email. — Biletleri yazdırmana gerek yok; onları e-postayla göndereceğiz."
-       ]
+       ],
+       "tip": "mustn't kırmızı ışık (yasak), needn't serbest yol (gerek yok): ikisini karıştırmak sınavın klasik tuzağı."
       },
       {
        "id": "r3",
@@ -7773,7 +7833,8 @@
        "examples": [
         "His coat is still here, so he must be in the building. — Paltosu hâlâ burada, demek ki binada olmalı.",
         "She can't be at home; I just saw her at the station. — Evde olamaz; onu az önce istasyonda gördüm."
-       ]
+       ],
+       "tip": "Kanıt pozitifse must, kanıt çelişiyorsa can't, emin değilsen may: tahminin tersi mustn't değil, can't."
       }
      ],
      "exercises": [
@@ -7944,7 +8005,8 @@
        "examples": [
         "The windows are broken; someone must have thrown a stone. — Camlar kırık; biri taş atmış olmalı.",
         "He can't have seen the film; he was abroad all month. — Filmi görmüş olamaz; bütün ay yurt dışındaydı."
-       ]
+       ],
+       "tip": "Geçmişe dedektif gözü: must have done \"yapmış olmalı\", can't have done \"yapmış olamaz\". Kanıt hangi yöne?"
       },
       {
        "id": "r2",
@@ -7953,7 +8015,8 @@
        "examples": [
         "You should have told me about the meeting earlier. — Bana toplantıdan daha önce bahsetmeliydin.",
         "We needn't have hurried; the train was half an hour late. — Acele etmemize gerek yokmuş; tren yarım saat rötar yaptı."
-       ]
+       ],
+       "tip": "should have = \"keşke yapsaydın\" sitemi, needn't have = \"boşuna yaptın\". Yapıldı mı yapılmadı mı, ona bak."
       }
      ],
      "exercises": [
@@ -8149,7 +8212,8 @@
        "examples": [
         "Students don't have to buy the book; they can borrow it from the library. — Öğrencilerin kitabı satın almasına gerek yok; kütüphaneden ödünç alabilirler.",
         "The company may open a new branch next year, but now it has to cut costs. — Şirket gelecek yıl yeni bir şube açabilir ama şu an masrafları kısmak zorunda."
-       ]
+       ],
+       "tip": "Çift modalda önce emin olduğun boşluğu kilitle; but ve instead iki yarının zıt yöne gittiğini söyler."
       },
       {
        "id": "r2",
@@ -8158,7 +8222,8 @@
        "examples": [
         "The road is blocked with snow; the bus must have stopped somewhere. — Yol karla kapalı; otobüs bir yerde durmuş olmalı.",
         "The letter may not have been delivered yet. — Mektup henüz teslim edilmemiş olabilir."
-       ]
+       ],
+       "tip": "must have had to = \"zorunda kalmış olmalı\": iki modalın sandviçi, kanıt varsa ve zorunluluk varsa."
       },
       {
        "id": "r3",
@@ -8167,7 +8232,8 @@
        "examples": [
         "The concert was supposed to start at eight, but it was delayed. — Konserin sekizde başlaması gerekiyordu ama ertelendi.",
         "If we had left earlier, we could have caught the bus. — Daha erken çıksaydık otobüse yetişebilirdik."
-       ]
+       ],
+       "tip": "was supposed to = \"planlanmıştı ama olmadı\": arkasından but it was delayed gibi bir hayal kırıklığı gelir."
       }
      ],
      "exercises": [
@@ -8779,7 +8845,8 @@
        "examples": [
         "The road is being repaired, so we have to take another route. — Yol onarılıyor, bu yüzden başka bir yoldan gitmek zorundayız.",
         "The letters were being sorted when the alarm went off. — Alarm çaldığında mektuplar ayıklanıyordu."
-       ]
+       ],
+       "tip": "Köprü kendini yapamaz: işi yapamayan özne gördün mü be + V3; zaman bilgisini be taşır."
       },
       {
        "id": "r2",
@@ -8788,7 +8855,8 @@
        "examples": [
         "Three new schools have been opened in the district since 2020. — 2020'den beri ilçede üç yeni okul açıldı.",
         "All the forms must be signed before Friday. — Bütün formların cumadan önce imzalanması gerekir."
-       ]
+       ],
+       "tip": "Edilgen formülü: zamanı be'ye giydir, sonuna V3 ekle → has been built, will be built, must be built."
       }
      ],
      "exercises": [
@@ -8959,7 +9027,8 @@
        "examples": [
         "It is believed that the castle has a secret tunnel. — Kalenin gizli bir tüneli olduğuna inanılıyor.",
         "The painting is thought to have been stolen in 1950. — Tablonun 1950'de çalındığı düşünülüyor."
-       ]
+       ],
+       "tip": "Başta It varsa that + cümle; başta isim varsa is said to + fiil. Kapıdaki kelime kalıbı seçer."
       },
       {
        "id": "r2",
@@ -8968,7 +9037,8 @@
        "examples": [
         "I got my phone repaired at a small shop. — Telefonumu küçük bir dükkânda tamir ettirdim.",
         "The manager had his secretary book the tickets. — Müdür biletleri sekreterine ayırttı."
-       ]
+       ],
+       "tip": "Saçımı kestirdim = I had my hair cut: eşya + V3; kişi varsa had him cut (yalın fiil)."
       }
      ],
      "exercises": [
@@ -9164,7 +9234,8 @@
        "examples": [
         "The museum, which was opened in 1960, will be renovated next spring. — 1960'ta açılan müze gelecek bahar yenilenecek.",
         "Before the film was released, it had been shown at several festivals. — Film vizyona girmeden önce birkaç festivalde gösterilmişti."
-       ]
+       ],
+       "tip": "Her boşluk kendi saati: in 1890 → was V3, so far → has been V3, next year → will be V3."
       },
       {
        "id": "r2",
@@ -9173,7 +9244,8 @@
        "examples": [
         "It is estimated that the project will cost two million dollars. — Projenin iki milyon dolara mal olacağı tahmin ediliyor.",
         "An accident happened on the highway, so the city had the road closed. — Otoyolda bir kaza oldu, bu yüzden belediye yolu kapattırdı."
-       ]
+       ],
+       "tip": "happen, occur, die, break out nesne almaz, edilgen olmaz: \"was happened\" şıkkı hep tuzaktır."
       }
      ],
      "exercises": [
@@ -9785,7 +9857,8 @@
        "examples": [
         "If you mix blue and yellow, you get green. — Maviyi sarıyla karıştırırsan yeşil elde edersin.",
         "If I lived near the sea, I would swim every morning. — Denize yakın yaşasaydım her sabah yüzerdim."
-       ]
+       ],
+       "tip": "If'te will yok, would yok: koşulun geçmişe kayması \"aslında öyle değil\" demektir (type 2)."
       },
       {
        "id": "r2",
@@ -9794,7 +9867,8 @@
        "examples": [
         "If she had studied medicine, she would be a doctor now. — Tıp okusaydı şimdi doktor olurdu.",
         "If we had taken the map, we wouldn't have got lost. — Haritayı alsaydık kaybolmazdık."
-       ]
+       ],
+       "tip": "\"ago\" koşulda, \"now\" sonuçta ise karışık tip: if + had V3, would + V1."
       }
      ],
      "exercises": [
@@ -9965,7 +10039,8 @@
        "examples": [
         "You won't pass the course unless you attend the lessons. — Derslere katılmazsan dersi geçemezsin.",
         "Take some cash in case the card machine doesn't work. — Kart makinesi çalışmaz ihtimaline karşı yanına biraz nakit al."
-       ]
+       ],
+       "tip": "unless = if not: \"çalışmazsan geçemezsin\" → unless you study; içine ikinci bir not koyma."
       },
       {
        "id": "r2",
@@ -9974,7 +10049,8 @@
        "examples": [
         "Had I known about the traffic, I would have left earlier. — Trafikten haberim olsaydı daha erken çıkardım.",
         "Should you have any questions, please call the reception. — Herhangi bir sorunuz olursa lütfen resepsiyonu arayın."
-       ]
+       ],
+       "tip": "Had I known = If I had known: if'i at, had'i başa al; Should ve Were de aynı numarayı yapar."
       }
      ],
      "exercises": [
@@ -10145,7 +10221,8 @@
        "examples": [
         "I wish I had bought the tickets earlier. — Keşke biletleri daha erken alsaydım.",
         "She acts as if she had never met me before. — Daha önce benimle hiç tanışmamış gibi davranıyor."
-       ]
+       ],
+       "tip": "wish bir adım geriye kayar: şimdi için past, geçmiş için had + V3. \"Keşke\"yi geçmişe çek."
       },
       {
        "id": "r2",
@@ -10154,7 +10231,8 @@
        "examples": [
         "I'd rather you didn't tell anyone about this. — Bunu kimseye söylemesen daha iyi olur.",
         "It's high time we fixed the leaking roof. — Akan çatıyı tamir etmemizin vakti geldi de geçiyor."
-       ]
+       ],
+       "tip": "It's high time we left: geçmiş görünür ama \"tam şimdi vakit\" demektir; şimdiki biçim tuzaktır."
       },
       {
        "id": "r3",
@@ -10163,7 +10241,8 @@
        "examples": [
         "Had the bus left on time, we wouldn't have missed the start. — Otobüs zamanında kalksaydı başlangıcı kaçırmazdık.",
         "Unless more trees are planted, the soil will keep washing away. — Daha fazla ağaç dikilmezse toprak aşınmaya devam edecek."
-       ]
+       ],
+       "tip": "Cloze'da koşulun bir yarısı verilir: would have + V3 gördüysen öteki yarı mutlaka had + V3."
       }
      ],
      "exercises": [
@@ -10775,7 +10854,8 @@
        "examples": [
         "The woman whose bag was stolen called the police. — Çantası çalınan kadın polisi aradı.",
         "The laptop, which I bought last year, has already broken. — Geçen yıl aldığım dizüstü bilgisayar şimdiden bozuldu."
-       ]
+       ],
+       "tip": "whose = \"-in ...-si\": arkasında hep isim vardır (whose bag); isim yoksa who ya da which."
       },
       {
        "id": "r2",
@@ -10784,7 +10864,8 @@
        "examples": [
         "This is the café where we first met. — Burası ilk tanıştığımız kafe.",
         "I can't forget the year when we moved to Ankara. — Ankara'ya taşındığımız yılı unutamıyorum."
-       ]
+       ],
+       "tip": "where'den sonra cümle tamdır; nesne eksikse which gelir: the city which I visited / where I live."
       }
      ],
      "exercises": [
@@ -10955,7 +11036,8 @@
        "examples": [
         "The friend with whom I travelled to Italy lives in Izmir. — İtalya'ya birlikte seyahat ettiğim arkadaşım İzmir'de yaşıyor.",
         "She wrote four novels, none of which became popular. — Dört roman yazdı, hiçbiri popüler olmadı."
-       ]
+       ],
+       "tip": "Edattan sonra who ve that oturamaz: with whom, in which; \"most of them\" ise iki cümleyi bağlamaz."
       },
       {
        "id": "r2",
@@ -10964,7 +11046,8 @@
        "examples": [
         "My grandfather, who is ninety, still walks every day. — Doksan yaşındaki dedem hâlâ her gün yürüyor.",
         "The Galata Tower, which was built in the 14th century, is very popular. — 14. yüzyılda inşa edilen Galata Kulesi çok popülerdir."
-       ]
+       ],
+       "tip": "Virgül gördüğün an that'ı ele: virgülün arkasında that asla durmaz."
       },
       {
        "id": "r3",
@@ -10973,7 +11056,8 @@
        "examples": [
         "The man sitting next to me was reading a newspaper. — Yanımda oturan adam gazete okuyordu.",
         "She was the only student to answer every question. — Her soruyu yanıtlayan tek öğrenci oydu."
-       ]
+       ],
+       "tip": "Yapan isim -ing, yapılan isim V3: the man sitting, the house built; the first / the only'den sonra to V1."
       }
      ],
      "exercises": [
@@ -11144,7 +11228,8 @@
        "examples": [
         "The city has three bridges, one of which is over 500 years old. — Şehrin üç köprüsü var, bunlardan biri 500 yıldan eski.",
         "Customers whose orders are late will get a discount. — Siparişi geciken müşteriler indirim alacak."
-       ]
+       ],
+       "tip": "one of which, many of whom: miktar + of + which/whom; them görürsen cümle bağlanamaz, ele."
       },
       {
        "id": "r2",
@@ -11153,7 +11238,8 @@
        "examples": [
         "People living near the airport often complain about the noise. — Havalimanının yakınında yaşayan insanlar sık sık gürültüden şikâyet ediyor.",
         "The cakes made by my aunt were sold in an hour. — Teyzemin yaptığı kekler bir saatte satıldı."
-       ]
+       ],
+       "tip": "Kısaltmada sor: isim işi yapıyor mu? Evet → -ing (people living), hayır → V3 (the house sold)."
       }
      ],
      "exercises": [
@@ -11592,7 +11678,8 @@
        "examples": [
         "The patients signed a consent form before the surgery. — Hastalar ameliyattan önce bir onam formu imzaladı.",
         "The company hired an external auditor to check its accounts. — Şirket hesaplarını kontrol etmesi için dışarıdan bir denetçi tuttu."
-       ]
+       ],
+       "tip": "Akademik kelimeler çift gezer: consent form, invasive species; boşluğun komşusuna \"kankan kim?\" diye sor."
       },
       {
        "id": "r2",
@@ -11601,7 +11688,8 @@
        "examples": [
         "The two witnesses gave contradictory accounts of the accident. — İki tanık kaza hakkında çelişkili ifadeler verdi.",
         "Experts managed to decipher the old handwriting in the letter. — Uzmanlar mektuptaki eski el yazısını çözmeyi başardı."
-       ]
+       ],
+       "tip": "Cevap cümlenin içinde fısıldanır: \"biri arttı, biri düştü\" diyorsa contradictory; açıklamayı bulup eşle."
       }
      ],
      "vocab": true,
@@ -11770,7 +11858,8 @@
        "examples": [
         "That the shop closed so suddenly shocked everyone. — Dükkânın bu kadar aniden kapanması herkesi şaşırttı.",
         "We were worried about the fact that the bridge was old. — Köprünün eski olması konusunda endişeliydik."
-       ]
+       ],
+       "tip": "that'tan sonra tam cümle, what'tan sonra bir delik: what kendi içinde eksik özne/nesneyi doldurur."
       },
       {
        "id": "r2",
@@ -11779,7 +11868,8 @@
        "examples": [
         "Whether the match will be played is still unclear. — Maçın oynanıp oynanmayacağı hâlâ belli değil.",
         "Nobody told me where the meeting would take place. — Toplantının nerede yapılacağını kimse bana söylemedi."
-       ]
+       ],
+       "tip": "Cümle başında, edattan sonra ve or not'un hemen önünde if değil whether: if oraya sığmaz."
       }
      ],
      "exercises": [
@@ -11964,7 +12054,8 @@
        "examples": [
         "The teacher insisted that every student read the article. — Öğretmen her öğrencinin makaleyi okumasında ısrar etti.",
         "It is vital that the medicine be kept in a cool place. — İlacın serin bir yerde saklanması çok önemlidir."
-       ]
+       ],
+       "tip": "insist / suggest that he BE: -s yok, zaman yok, yalın fiil; \"-meli\" anlamlı emir gibi düşün."
       },
       {
        "id": "r2",
@@ -11973,7 +12064,8 @@
        "examples": [
         "He said that he would call me after the meeting. — Toplantıdan sonra beni arayacağını söyledi.",
         "The officer asked us where we had parked the car. — Memur bize arabayı nereye park ettiğimizi sordu."
-       ]
+       ],
+       "tip": "said me yok: tell kişiyi ister (told me), say söylenen sözü ister (said that). Kişi varsa tell."
       }
      ],
      "exercises": [
@@ -12130,7 +12222,8 @@
        "examples": [
         "The fact that the bus was late made us miss the film. — Otobüsün geç kalması filmi kaçırmamıza neden oldu.",
         "Nobody knew how long the repairs would take. — Onarımın ne kadar süreceğini kimse bilmiyordu."
-       ]
+       ],
+       "tip": "Boşluktan sonraki cümle tam mı? Tam → that / whether, eksik → what. Önce yapıyı say, sonra anlamı."
       },
       {
        "id": "r2",
@@ -12139,7 +12232,8 @@
        "examples": [
         "The doctor recommended that she rest for a week. — Doktor onun bir hafta dinlenmesini önerdi.",
         "It is essential that the windows be closed during the storm. — Fırtına sırasında pencerelerin kapalı tutulması şarttır."
-       ]
+       ],
+       "tip": "recommend that she rest: rests değil, rested değil; \"öneri\" fiili gördün mü fiil çıplak kalır."
       }
      ],
      "exercises": [
@@ -12579,7 +12673,8 @@
        "examples": [
         "The new app enables users to pay without cash. — Yeni uygulama kullanıcıların nakitsiz ödeme yapmasını sağlıyor.",
         "She avoided giving a direct answer to the question. — Soruya doğrudan bir cevap vermekten kaçındı."
-       ]
+       ],
+       "tip": "Fiilin peşindeki kuyruk: avoid -ing, enable + kişi + to, withdraw from. Kuyruğu tutmayan şık yanlıştır."
       },
       {
        "id": "r2",
@@ -12588,7 +12683,8 @@
        "examples": [
         "Many parents are reluctant to buy expensive toys. — Birçok ebeveyn pahalı oyuncak almaya isteksiz.",
         "The report highlights the need for more public parks. — Rapor daha fazla halk parkına duyulan ihtiyacı vurguluyor."
-       ]
+       ],
+       "tip": "Gerekçe kelimeyi seçer: \"fiyat yüksek\" → reluctant (gönülsüz), \"karar verilmedi\" → considering; gerekçeyle kavga eden şık düşer."
       }
      ],
      "vocab": true,
@@ -12757,7 +12853,8 @@
        "examples": [
         "They are considering moving to a smaller flat. — Daha küçük bir daireye taşınmayı düşünüyorlar.",
         "He refused to sign the contract. — Sözleşmeyi imzalamayı reddetti."
-       ]
+       ],
+       "tip": "\"ADFEC -ing'ler\": avoid, deny, finish, enjoy, consider; \"karar-umut to'ları\": decide, hope, manage, refuse, afford."
       },
       {
        "id": "r2",
@@ -12766,7 +12863,8 @@
        "examples": [
         "I remember turning off the oven before we left. — Çıkmadan önce fırını kapattığımı hatırlıyorum.",
         "On the way home, we stopped to buy some bread. — Eve dönerken ekmek almak için durduk."
-       ]
+       ],
+       "tip": "-ing geriye bakar (yapılmış iş), to ileriye bakar (yapılacak iş): remember doing anı, remember to do görev."
       }
      ],
      "exercises": [
@@ -12923,7 +13021,8 @@
        "examples": [
         "She is used to working late at night. — Gece geç saatlere kadar çalışmaya alışkın.",
         "I used to live in a small village. — Eskiden küçük bir köyde yaşardım."
-       ]
+       ],
+       "tip": "to'nun arkasına \"it\" koyabiliyorsan o to bir edattır, -ing ister: I'm used to it → I'm used to working."
       },
       {
        "id": "r2",
@@ -12932,7 +13031,8 @@
        "examples": [
         "The school doesn't allow students to use phones in class. — Okul öğrencilerin derste telefon kullanmasına izin vermiyor.",
         "It is hard for elderly people to climb these stairs. — Bu merdivenleri çıkmak yaşlı insanlar için zordur."
-       ]
+       ],
+       "tip": "allow + kişi + to: \"kime izin? → neye izin?\"; arada kişi gördüysen -ing değil to."
       },
       {
        "id": "r3",
@@ -12941,7 +13041,8 @@
        "examples": [
         "Nobody likes being criticised in public. — Kimse herkesin önünde eleştirilmekten hoşlanmaz.",
         "The house seems to have been painted recently. — Ev yakın zamanda boyanmış gibi görünüyor."
-       ]
+       ],
+       "tip": "İki soru, iki kat: yapılan mı? → being/to be V3; önce mi oldu? → having/to have V3; ikisi birden → to have been V3."
       }
      ],
      "exercises": [
@@ -13112,7 +13213,8 @@
        "examples": [
         "We expected the prices to go down after the holiday. — Fiyatların tatilden sonra düşmesini bekliyorduk.",
         "It is no use complaining about the weather. — Hava hakkında şikâyet etmenin faydası yok."
-       ]
+       ],
+       "tip": "would rather to yok: rather zaten to'yu yutmuş gibi düşün, arkası yalın fiil (would rather stay)."
       },
       {
        "id": "r2",
@@ -13121,7 +13223,8 @@
        "examples": [
         "The documents need to be checked again. — Belgelerin yeniden kontrol edilmesi gerekiyor.",
         "Having been invited to the wedding, she bought a new dress. — Düğüne davet edildiği için yeni bir elbise aldı."
-       ]
+       ],
+       "tip": "Having been + V3 ile başlayan cümlede virgülden sonraki özne o işi yaşayan kişi olmalı; yoksa cümle saçmalar."
       }
      ],
      "exercises": [
@@ -13725,7 +13828,8 @@
        "examples": [
         "Although it was raining, the match continued. — Yağmur yağmasına rağmen maç devam etti.",
         "Even though he studied hard, he failed the test. — Çok çalışmasına rağmen sınavda başarısız oldu."
-       ]
+       ],
+       "tip": "although'nun arkasında koca bir cümle (özne + fiil) taşınır; tek isim görürsen despite'a geç."
       },
       {
        "id": "r2",
@@ -13734,7 +13838,8 @@
        "examples": [
         "Despite the rain, the match continued. — Yağmura rağmen maç devam etti.",
         "In spite of feeling tired, she finished the report. — Yorgun hissetmesine rağmen raporu bitirdi."
-       ]
+       ],
+       "tip": "despite of diye bir şey yok: of sadece \"in spite of\" ailesinde yaşar."
       }
      ],
      "exercises": [
@@ -13880,7 +13985,8 @@
        "examples": [
         "My brother loves coffee, whereas I prefer tea. — Erkek kardeşim kahveyi sever, oysa ben çayı tercih ederim.",
         "While the north is rainy, the south is dry. — Kuzey yağışlıyken güney kuraktır."
-       ]
+       ],
+       "tip": "whereas iki tabağı yan yana koyar: \"ben çay, o kahve\"; farklı iki özne gördüysen while/whereas."
       },
       {
        "id": "r2",
@@ -13889,7 +13995,8 @@
        "examples": [
         "The plan was simple; however, it did not work. — Plan basitti; ancak işe yaramadı.",
         "Even if it rains, we will go out. — Yağmur yağsa bile dışarı çıkacağız."
-       ]
+       ],
+       "tip": "However cümleye kendi başına girer: noktadan sonra, virgülle; \"; however,\" dizilişi bir kalıptır."
       }
      ],
      "exercises": [
@@ -14035,7 +14142,8 @@
        "examples": [
         "The flight was cancelled because the weather was bad. — Hava kötü olduğu için uçuş iptal edildi.",
         "The flight was cancelled due to bad weather. — Kötü hava nedeniyle uçuş iptal edildi."
-       ]
+       ],
+       "tip": "Boşluktan sonra fiil var mı? Var → because; yok, sadece isim → because of / due to."
       },
       {
        "id": "r2",
@@ -14044,7 +14152,8 @@
        "examples": [
         "It was late, so we took a taxi. — Geç olmuştu, bu yüzden taksiye bindik.",
         "Prices rose sharply; as a result, sales fell. — Fiyatlar keskin biçimde yükseldi; bunun sonucunda satışlar düştü."
-       ]
+       ],
+       "tip": "Therefore, thus, as a result cümle başında virgülle gelir; so ise ortada virgülden sonra iki cümleyi dikiş gibi bağlar."
       }
      ],
      "exercises": [
@@ -14190,7 +14299,8 @@
        "examples": [
         "She saved money in order to buy a car. — Araba almak için para biriktirdi.",
         "He spoke slowly so that everyone could understand. — Herkes anlayabilsin diye yavaş konuştu."
-       ]
+       ],
+       "tip": "in order to / so as to + yalın fiil; so that + tam cümle (genelde can/could): kısa kuyruk ya da uzun kuyruk."
       },
       {
        "id": "r2",
@@ -14199,7 +14309,8 @@
        "examples": [
         "You will miss the train unless you hurry. — Acele etmezsen treni kaçıracaksın.",
         "Take an umbrella in case it rains. — Yağmur yağar diye şemsiye al."
-       ]
+       ],
+       "tip": "in case = \"şemsiyeyi yağmur ihtimaline karşı al\": önlem; unless = \"-mezse\": koşul. İkisini Türkçeyle ayır."
       }
      ],
      "exercises": [
@@ -14345,7 +14456,8 @@
        "examples": [
         "She speaks both French and German. — Hem Fransızca hem Almanca konuşur.",
         "Neither the teacher nor the students knew the answer. — Ne öğretmen ne de öğrenciler cevabı biliyordu."
-       ]
+       ],
+       "tip": "Eşli bağlaçlar kol kola gezer: neither ↔ nor, either ↔ or, both ↔ and; neither … or görürsen ele."
       },
       {
        "id": "r2",
@@ -14354,7 +14466,8 @@
        "examples": [
         "The box was so heavy that I couldn't lift it. — Kutu o kadar ağırdı ki kaldıramadım.",
         "It was such a good film that we watched it twice. — O kadar iyi bir filmdi ki iki kez izledik."
-       ]
+       ],
+       "tip": "such isimli paket ister (such a nice day), so sadece sıfatla gider (so nice): a/an gördüysen such."
       }
      ],
      "exercises": [
@@ -14500,7 +14613,8 @@
        "examples": [
         "By the time we arrived, the film had started. — Biz vardığımızda film çoktan başlamıştı.",
         "Now that you have finished school, you can travel. — Artık okulu bitirdiğine göre seyahat edebilirsin."
-       ]
+       ],
+       "tip": "by the time = \"o vakte kadar ÇOKTAN\": arkasından had V3 ya da will have V3 gelir."
       },
       {
        "id": "r2",
@@ -14509,7 +14623,8 @@
        "examples": [
         "The hotel was cheap; moreover, it was close to the beach. — Otel ucuzdu; üstelik plaja yakındı.",
         "The task was hard. Nevertheless, we finished on time. — İş zordu. Buna rağmen zamanında bitirdik."
-       ]
+       ],
+       "tip": "Moreover üstüne koyar, Nevertheless rağmen yürür, In contrast karşı kıyıya geçer: ilişkiyi Türkçe tek kelimeyle söyle."
       }
      ],
      "exercises": [
@@ -15535,7 +15650,8 @@
        "examples": [
         "The museum opened in 1934. — Müze 1934'te açıldı.",
         "She has worked here since 2015. — 2015'ten beri burada çalışıyor."
-       ]
+       ],
+       "tip": "since tarihe, for süreye, during olaya: since 1990, for ten years, during the war."
       },
       {
        "id": "r2",
@@ -15544,7 +15660,8 @@
        "examples": [
         "Please send the report by Friday. — Lütfen raporu en geç cumaya kadar gönder.",
         "The shop stays open until midnight. — Dükkân gece yarısına kadar açık kalır."
-       ]
+       ],
+       "tip": "by = son teslim tarihi (o güne kadar bitir), until = bekleme süresi (o ana kadar sür): \"by Friday\" ödev, \"until six\" bekleyiş."
       }
      ],
      "exercises": [
@@ -15690,7 +15807,8 @@
        "examples": [
         "The keys are on the table. — Anahtarlar masanın üzerinde.",
         "The cat jumped onto the roof. — Kedi çatının üzerine atladı."
-       ]
+       ],
+       "tip": "in/on durum fotoğrafı, into/onto hareket videosu: yürüyüp girdiysen into, sadece içindeysen in."
       },
       {
        "id": "r2",
@@ -15699,7 +15817,8 @@
        "examples": [
         "Many villages lie along the river. — Pek çok köy nehir boyunca uzanır.",
         "The disease is common among young children. — Hastalık küçük çocuklar arasında yaygındır."
-       ]
+       ],
+       "tip": "between iki kişi arası, among kalabalığın içi: \"iki kardeş between, sınıf among\"."
       }
      ],
      "exercises": [
@@ -15845,7 +15964,8 @@
        "examples": [
         "The team consists of five scientists. — Ekip beş bilim insanından oluşur.",
         "Many farmers depend on rain for their crops. — Birçok çiftçi ürünleri için yağmura bağlıdır."
-       ]
+       ],
+       "tip": "Edat Türkçe ekle tahmin edilmez: \"-e güvenmek\" rely ON, \"-den oluşmak\" consist OF; kalıbı paket hâlinde ezberle."
       },
       {
        "id": "r2",
@@ -15854,7 +15974,8 @@
        "examples": [
         "Heavy rain resulted in floods. — Şiddetli yağmur sele yol açtı.",
         "Students benefit from small classes. — Öğrenciler küçük sınıflardan yararlanır."
-       ]
+       ],
+       "tip": "result IN = içine doğru sonuç çıkar, result FROM = sebepten gelir: in ileri, from geri bakar."
       }
      ],
      "exercises": [
@@ -16000,7 +16121,8 @@
        "examples": [
         "Children are often not aware of the risks. — Çocuklar çoğu zaman risklerin farkında değildir.",
         "Older people are more prone to infections. — Yaşlılar enfeksiyonlara daha yatkındır."
-       ]
+       ],
+       "tip": "Sıfatın sabit eşleri: aware OF, responsible FOR, similar TO, different FROM; edattan sonra -ing (capable of solving)."
       },
       {
        "id": "r2",
@@ -16009,7 +16131,8 @@
        "examples": [
         "There has been a sharp increase in prices. — Fiyatlarda keskin bir artış oldu.",
         "Millions of people still lack access to clean water. — Milyonlarca insan hâlâ temiz suya erişemiyor."
-       ]
+       ],
+       "tip": "Artış IN, etki ON, talep FOR, çözüm TO: \"increase in prices\" (fiyatlarda artış); Türkçe \"-de\" ile in örtüşür."
       }
      ],
      "exercises": [
@@ -16155,7 +16278,8 @@
        "examples": [
         "Despite the rain, the match continued. — Yağmura rağmen maç devam etti.",
         "The flight was cancelled due to fog. — Uçuş sis nedeniyle iptal edildi."
-       ]
+       ],
+       "tip": "despite, due to, instead of kılık değiştirmiş edatlardır: arkalarında fiilli cümle değil isim ya da -ing taşınır."
       },
       {
        "id": "r2",
@@ -16164,7 +16288,8 @@
        "examples": [
         "According to the report, unemployment fell. — Rapora göre işsizlik düştü.",
         "Everyone came except for Ali. — Ali dışında herkes geldi."
-       ]
+       ],
+       "tip": "regardless of \"-e bakmaksızın\", in terms of \"açısından\": hepsinin sonundaki edat (of, to) arkasına isim ister."
       }
      ],
      "exercises": [
@@ -16310,7 +16435,8 @@
        "examples": [
         "Success depends on effort as well as luck. — Başarı şansın yanı sıra çabaya da bağlıdır.",
         "The rise in prices had an impact on sales. — Fiyatlardaki artış satışları etkiledi."
-       ]
+       ],
+       "tip": "İki boşluktan kolayını önce kilitle: rely on gibi sabit kalıp o edatı taşımayan şıkları tek hamlede siler."
       },
       {
        "id": "r2",
@@ -16319,7 +16445,8 @@
        "examples": [
         "The bridge was closed for two days due to the storm. — Köprü fırtına nedeniyle iki gün kapalı kaldı.",
         "Despite the cold, people walked along the beach. — Soğuğa rağmen insanlar sahil boyunca yürüdü."
-       ]
+       ],
+       "tip": "Yarısı doğru şık sıfır puandır: iki boşluğu da cümleye koyup tek tek oku."
       }
      ],
      "exercises": [
@@ -17195,7 +17322,8 @@
        "examples": [
         "Sales rose dramatically after the advert, almost doubling in a month. — Satışlar reklamdan sonra çarpıcı biçimde arttı, bir ayda neredeyse iki katına çıktı.",
         "The new model is only marginally cheaper than the old one. — Yeni model eskisinden sadece çok az daha ucuz."
-       ]
+       ],
+       "tip": "Rakam ipucu kelimeyi seçer: \"iki katına çıktı\" dramatically, \"yüzde bir\" slightly; büyüklüğü sayıdan ölç."
       },
       {
        "id": "r2",
@@ -17204,7 +17332,8 @@
        "examples": [
         "Only a handful of students came to the extra lesson. — Ek derse yalnızca bir avuç öğrenci geldi.",
         "The bulk of the work was done by volunteers. — İşin büyük kısmını gönüllüler yaptı."
-       ]
+       ],
+       "tip": "a handful = bir avuç: avuca beş-altı kişi sığar; majority yarıdan fazlası, surplus fazla, shortage eksik."
       }
      ],
      "vocab": true,
@@ -17372,7 +17501,8 @@
        "examples": [
         "There is little hope of finding the lost cat now. — Kayıp kediyi bulma umudu artık pek az.",
         "A few friends came to help us move. — Taşınmamıza yardım etmek için birkaç arkadaş geldi."
-       ]
+       ],
+       "tip": "a ile bardağın dolu tarafı: a few / a little \"biraz var\"; a'sız few / little \"neredeyse yok\" (yarı boş)."
       },
       {
        "id": "r2",
@@ -17381,7 +17511,8 @@
        "examples": [
         "Neither of my brothers can drive. — Kardeşlerimden hiçbiri araba kullanamıyor.",
         "Each room has its own bathroom. — Her odanın kendi banyosu var."
-       ]
+       ],
+       "tip": "İki şey varsa both / either / neither, üçten çoksa all / none: rakamı say, sözcüğü seç."
       }
      ],
      "exercises": [
@@ -17552,7 +17683,8 @@
        "examples": [
         "This suitcase is heavier than mine. — Bu bavul benimkinden daha ağır.",
         "It was the most exciting match of the season. — Sezonun en heyecanlı maçıydı."
-       ]
+       ],
+       "tip": "more stronger çift fren yapmak gibidir: ya -er ya more, ikisi birden asla."
       },
       {
        "id": "r2",
@@ -17561,7 +17693,8 @@
        "examples": [
         "The new stadium is twice as big as the old one. — Yeni stadyum eskisinin iki katı büyüklüğünde.",
         "The harder you train, the stronger you become. — Ne kadar çok antrenman yaparsan o kadar güçlenirsin."
-       ]
+       ],
+       "tip": "Karşılaştırmayı much / far güçlendirir, very değil: much bigger doğru, very bigger yanlış."
       }
      ],
      "exercises": [
@@ -17745,7 +17878,8 @@
        "examples": [
         "The film was so boring that we left early. — Film o kadar sıkıcıydı ki erken çıktık.",
         "It was such a hot day that the streets were empty. — O kadar sıcak bir gündü ki sokaklar boştu."
-       ]
+       ],
+       "tip": "a/an + isim gördün mü such, çıplak sıfat gördün mü so: such a cold day / so cold."
       },
       {
        "id": "r2",
@@ -17754,7 +17888,8 @@
        "examples": [
         "The box was too heavy for me to carry. — Kutu taşıyamayacağım kadar ağırdı.",
         "He isn't old enough to drive a car. — Araba kullanacak yaşta değil."
-       ]
+       ],
+       "tip": "too sıfatın önünde kapı kapatır (too heavy to lift), enough arkasında kapı açar (old enough to drive)."
       }
      ],
      "exercises": [
