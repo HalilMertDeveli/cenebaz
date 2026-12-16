@@ -14,6 +14,28 @@
           "type": "lesson",
           "title": "Dinleme: Doktor ve eczacı",
           "description": "Belirti, saat ve doz bilgisini dinleyerek yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ne zamandır hastasın: I've had … for/since",
+              "body": "Hâlâ süren bir şikâyeti anlatırken Türkçedeki \"-dır/-den beri\" için **present perfect** kullanılır: *I've had a cough for three days.* **for** süreyi (üç gün), **since** başlangıç anını (pazartesi) verir. *I have a cough since Monday* demek yanlıştır.",
+              "examples": [
+                "I've had a headache since Monday. — Pazartesiden beri başım ağrıyor.",
+                "I've had this cough for three days. — Üç gündür bu öksürük var."
+              ],
+              "tip": "Hâlâ ağrıyorsa have had: for + kaç gün, since + hangi gün."
+            },
+            {
+              "id": "r2",
+              "title": "Ateşim var = I have a temperature",
+              "body": "Türkçede \"ateşim var, boğazım ağrıyor\" deriz; İngilizcede ikisi de **have a …** kalıbıyla kurulur: *I have a temperature, I have a sore throat.* Şikâyetin önündeki **a** atlanmaz.",
+              "examples": [
+                "I have a temperature. — Ateşim var.",
+                "I have a sore throat. — Boğazım ağrıyor."
+              ],
+              "tip": "Doktorda her şikâyet have a ile başlar: a temperature, a sore throat, a cough."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -32,6 +54,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've had this cough ___ three days.",
               "translation": "Üç gündür bu öksürük var.",
               "answer": "for",
@@ -85,12 +108,14 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "I've had a headache since Monday.",
               "translation": "Pazartesiden beri başım ağrıyor.",
               "rate": 0.85
             },
             {
               "type": "match",
+              "rule": "r2",
               "pairs": [
                 [
                   "Ateşim var",
@@ -121,6 +146,18 @@
           "type": "lesson",
           "title": "Okuma: İlaç prospektüsü",
           "description": "Basit bir ilaç prospektüsünden doz ve uyarıları bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Prospektüs dili: mustn't ve should",
+              "body": "**mustn't** kesin yasaktır: *You mustn't take more than eight tablets.* **should** ise tavsiyedir: *You should see a doctor.* Prospektüste \"Do not …\" gördüğünde bu da bir yasaktır, mustn't ile aynı güçtedir.",
+              "examples": [
+                "You mustn't take more than eight tablets in a day. — Günde sekiz tabletten fazla almamalısın (yasak).",
+                "You should see a doctor. — Doktora görünmelisin (tavsiye)."
+              ],
+              "tip": "mustn't = kırmızı ışık, should = dostça tavsiye. Doz sorusunda kırmızı ışığı ara."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -214,6 +251,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ take more than eight tablets in a day.",
               "translation": "Bir günde sekizden fazla tablet almamalısın.",
               "answer": "mustn't",
@@ -225,6 +263,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Doktora görünmelisin.\" Hangisi doğru?",
               "answer": "You should see a doctor.",
               "choices": [
@@ -248,6 +287,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Prospektüste \"Take with food\" yazıyor. Ne yapmalısın?",
               "answer": "İlacı yemekle birlikte al",
               "choices": [
@@ -469,6 +509,28 @@
           "type": "lesson",
           "title": "Konuşma: Randevu ve belirtiler",
           "description": "Randevu al, belirtilerini anlat, doktora soru sor",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Başım ağrıyor: I have a headache",
+              "body": "Ağrılar çoğunlukla **have a + …ache** ile söylenir: *headache, stomach ache, toothache.* \"Midem bulanıyor\" için **I feel sick** kullanılır; *I am sick* çoğu zaman \"hastayım\" anlamına gelir.",
+              "examples": [
+                "I have a stomach ache and I feel sick. — Midem ağrıyor ve midem bulanıyor.",
+                "I have a headache. — Başım ağrıyor."
+              ],
+              "tip": "ache kelimenin sonuna yapışır: head+ache, stomach ache. Önüne a koymayı unutma."
+            },
+            {
+              "id": "r2",
+              "title": "How long have you had …? — For two days.",
+              "body": "Doktor **How long have you had the pain?** diye sorarsa kısa cevap **For + süre** ya da **Since + zaman** olur: *For two days. / Since yesterday.* Tam cümlede de present perfect kullanılır: *I've had a cough for two days.*",
+              "examples": [
+                "How long have you had the pain? — For two days. — Ne zamandır ağrınız var? — İki gündür.",
+                "I've had a cough for two days. — İki gündür öksürüyorum."
+              ],
+              "tip": "How long ile gelen soruya ago ile cevap verme: two days ago değil, for two days."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -498,6 +560,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Doktor: \"How long have you had the pain?\" En uygun cevap hangisi?",
               "answer": "For two days.",
               "choices": [
@@ -544,6 +607,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Başım ağrıyor.",
               "lang": "tr",
               "answers": [
@@ -563,6 +627,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "İki gündür öksürüyorum.",
               "lang": "tr",
               "answers": [
@@ -585,6 +650,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "mide ağrısı",
@@ -615,9 +681,32 @@
           "type": "lesson",
           "title": "Yazma: İşe mazeret mesajı",
           "description": "Patronuna gelemeyeceğini bildiren kısa bir mesaj yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Mazeret mesajının iskeleti",
+              "body": "Kısa bir iş mesajı dört parçadan oluşur: selam (**Hi Selin,**), haber (**unfortunately I can't come to work today**), sebep (*I've been ill since Sunday*) ve kapanış (**Thanks, Elif**). Patrona yazarken *Dear Sir or Madam* fazla resmî, *Bye bye* fazla samimidir.",
+              "examples": [
+                "Hi Selin, unfortunately I can't come to work today. — Merhaba Selin, maalesef bugün işe gelemiyorum.",
+                "Mia can send you the meeting notes. Thanks, Elif — Mia sana toplantı notlarını gönderebilir. Teşekkürler, Elif"
+              ],
+              "tip": "Selam, maalesef, çünkü, teşekkürler: dört cümleyle mesaj biter."
+            },
+            {
+              "id": "r2",
+              "title": "so ve but: sonuç mu, zıtlık mı?",
+              "body": "**so** \"bu yüzden\" demektir ve sonucu verir: *I'm ill, so I can't come in.* **but** \"ama\" demektir ve beklenmeyeni ekler: *I'm sorry, but I can't come.* İkisinin önüne de genellikle virgül konur.",
+              "examples": [
+                "I've been ill since Sunday, so I can't come in. — Pazardan beri hastayım, bu yüzden gelemiyorum.",
+                "I'm sorry, but I can't come to the meeting today. — Üzgünüm ama bugün toplantıya gelemiyorum."
+              ],
+              "tip": "so = o yüzden (ok ileri), but = ama (ok ters)."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Merhaba Selin, maalesef bugün işe gelemiyorum.",
               "lang": "tr",
               "answers": [
@@ -688,6 +777,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia sana toplantı notlarını gönderebilir. Teşekkürler, Elif",
               "lang": "tr",
               "answers": [
@@ -734,6 +824,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm sorry, ___ I can't come to the meeting today.",
               "translation": "Üzgünüm ama bugün toplantıya gelemiyorum.",
               "answer": "but",
@@ -745,6 +836,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Patronuna mazeret mesajı yazıyorsun. Hangi kapanış uygun?",
               "answer": "Thanks, Elif",
               "choices": [
@@ -864,6 +956,27 @@
           "type": "lesson",
           "title": "Dinleme: Müşteri hizmetleri",
           "description": "Telefondaki sorun, numara ve çözümü anla",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Zaten denedim: I've already tried",
+              "body": "\"Zaten yaptım\" derken **already** kullanılır ve **have ile V3'ün arasına** girer: *I've already tried that.* Türkçe sırayla *I already have tried* demek yanlıştır.",
+              "examples": [
+                "I've already tried that twice. — Onu zaten iki kez denedim.",
+                "I've already restarted it. — Onu zaten yeniden başlattım."
+              ],
+              "tip": "already sandviçin içidir: have + already + V3."
+            },
+            {
+              "id": "r2",
+              "title": "Kibar istek: I'd like to + fiil",
+              "body": "**I'd like to** (= I would like to) \"…mak istiyorum\"un kibar hâlidir ve arkasından **to + yalın fiil** gelir: *I'd like to speak to a manager.* Telefonda *I want* yerine bunu kullanmak daha naziktir.",
+              "examples": [
+                "I'd like to speak to someone about my order. — Siparişim hakkında biriyle konuşmak istiyorum."
+              ],
+              "tip": "I'd like to = kibar I want to. to'yu yutma."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -876,6 +989,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I've already tried that twice.",
               "answers": [
                 "I've already tried that twice.",
@@ -884,6 +998,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've already ___ it twice, but it still doesn't work.",
               "translation": "Zaten iki kez denedim ama hâlâ çalışmıyor.",
               "answer": "tried",
@@ -912,6 +1027,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'd like ___ speak to someone about my order.",
               "translation": "Siparişim hakkında biriyle konuşmak istiyorum.",
               "answer": "to",
@@ -942,6 +1058,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "çalışmıyor",
@@ -972,6 +1089,28 @@
           "type": "lesson",
           "title": "Okuma: İade politikası",
           "description": "Bir online mağazanın iade kurallarını oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "return, refund, replace, repair",
+              "body": "Bu dört kelime iade metinlerinin omurgasıdır: **return** ürünü geri göndermek, **refund** paranı geri almak, **replace** yenisiyle değiştirmek, **repair** tamir etmek. Sorular çoğunlukla bu farkı yoklar.",
+              "examples": [
+                "You can return most items within 30 days. — Çoğu ürünü 30 gün içinde iade edebilirsin.",
+                "If a product doesn't work, we will replace it for free. — Bir ürün çalışmıyorsa ücretsiz değiştiririz."
+              ],
+              "tip": "Ürün gider: return. Para gelir: refund. Yenisi gelir: replace. Usta gelir: repair."
+            },
+            {
+              "id": "r2",
+              "title": "Bozuk = It doesn't work",
+              "body": "Bir cihaz için \"bozuk\" derken en doğal ifade **it doesn't work** (çalışmıyor) olur. **broken** daha çok fiziksel kırık için kullanılır: kırık bir sandalye bacağı ya da ekran.",
+              "examples": [
+                "My headphones don't work. — Kulaklığım bozuk.",
+                "The screen is broken. — Ekran kırık."
+              ],
+              "tip": "Ses yoksa doesn't work, çatlak varsa broken."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1040,6 +1179,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "iade etmek",
@@ -1065,6 +1205,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If a product doesn't work, we ___ replace it for free.",
               "translation": "Bir ürün çalışmazsa onu ücretsiz değiştiririz.",
               "answer": "will",
@@ -1076,6 +1217,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Kulaklığın bozuk. Hangisi doğru?",
               "answer": "My headphones don't work.",
               "choices": [
@@ -1290,6 +1432,28 @@
           "type": "lesson",
           "title": "Konuşma: Şikâyet turu",
           "description": "İnternet şirketini ara, sorunu anlat, kibarca çözüm iste",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Could you …, please? ile çözüm iste",
+              "body": "Şikâyet ederken emir yerine **Could you + yalın fiil …, please?** kullan: *Could you send a technician, please?* *Send me a new one!* kaba duyulur. Aynı kalıpla *Could you send me a new one?* da kurulur.",
+              "examples": [
+                "Could you send a technician, please? — Bir teknisyen gönderebilir misiniz lütfen?",
+                "Could you send me a new one? — Bana yenisini gönderebilir misiniz?"
+              ],
+              "tip": "Şikâyette de kibar kal: Could you + fiil + please."
+            },
+            {
+              "id": "r2",
+              "title": "Have you tried …-ing? — I've already tried that.",
+              "body": "\"…yapmayı denedin mi?\" sorusu **try + -ing** ile kurulur: *Have you tried restarting it?* Cevap çoğunlukla **already** ile gelir: *Yes, I've already tried that.* Hâlâ süren bir arıza için *It hasn't worked since Monday* denir.",
+              "examples": [
+                "Have you tried restarting it? — Yeniden başlatmayı denediniz mi?",
+                "It hasn't worked since Monday morning. — Pazartesi sabahından beri çalışmıyor."
+              ],
+              "tip": "Teknik destek sorar: tried + -ing? Sen cevaplarsın: already tried."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -1319,6 +1483,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Görevli: \"Have you tried restarting it?\" En uygun cevap hangisi?",
               "answer": "Yes, I've already tried that.",
               "choices": [
@@ -1342,6 +1507,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bir teknisyen istiyorsun. Hangisi en kibar?",
               "answer": "Could you send someone, please?",
               "choices": [
@@ -1384,6 +1550,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bana yenisini gönderebilir misiniz?",
               "lang": "tr",
               "answers": [
@@ -1436,9 +1603,32 @@
           "type": "lesson",
           "title": "Yazma: Kısa şikâyet e-postası",
           "description": "Kırık gelen bir ürün için kibar bir e-posta yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Resmî şikâyet e-postası kalıbı",
+              "body": "Adını bilmediğin bir şirkete **Dear Sir or Madam,** diye başlarsın. Amacını ilk cümlede verirsin: **I am writing to complain about …** E-postayı **Best regards,** ve adınla bitirirsin.",
+              "examples": [
+                "Dear Sir or Madam, I ordered an office chair two weeks ago. — Sayın Yetkili, iki hafta önce bir ofis sandalyesi sipariş ettim.",
+                "I am writing to complain about my order. — Siparişimle ilgili şikâyette bulunmak için yazıyorum."
+              ],
+              "tip": "Dear Sir or Madam ile aç, I am writing to ile amacı söyle, Best regards ile kapat."
+            },
+            {
+              "id": "r2",
+              "title": "already ve haven't … yet",
+              "body": "Yaptığın adımları **already** ile, olmayanları **haven't + V3** ile anlatırsın: *I've already asked for a refund, but I haven't received it.* Zaman belirtmediğin için present perfect kullanılır; tarih verirsen past simple gelir: *I ordered it two weeks ago.*",
+              "examples": [
+                "I've already called customer service twice, but nobody answered. — Müşteri hizmetlerini zaten iki kez aradım ama kimse cevap vermedi.",
+                "I've already asked for a refund, but I haven't received it. — Para iadesini zaten istedim ama henüz almadım."
+              ],
+              "tip": "Tarih varsa ordered, tarih yoksa have already ordered."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sayın Yetkili, iki hafta önce bir ofis sandalyesi sipariş ettim.",
               "lang": "tr",
               "answers": [
@@ -1488,6 +1678,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Müşteri hizmetlerini zaten iki kez aradım ama kimse cevap vermedi.",
               "lang": "tr",
               "answers": [
@@ -1512,6 +1703,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Lütfen bana yeni bir sandalye gönderebilir misiniz? Saygılarımla, Elif",
               "lang": "tr",
               "answers": [
@@ -1539,6 +1731,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I am writing ___ complain about my order.",
               "translation": "Siparişim hakkında şikâyet etmek için yazıyorum.",
               "answer": "to",
@@ -1550,6 +1743,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I've ___ asked for a refund, but I haven't received it.",
               "translation": "Zaten para iadesi istedim ama henüz almadım.",
               "answer": "already",
@@ -1572,6 +1766,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Adını bilmediğin bir şirkete şikâyet e-postası yazıyorsun. Nasıl başlarsın?",
               "answer": "Dear Sir or Madam,",
               "choices": [
@@ -1690,6 +1885,28 @@
           "type": "lesson",
           "title": "Dinleme: İş tanıtım konuşması",
           "description": "Birinin işini anlattığı konuşmadan süre, saat ve görevleri yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "interested in + -ing",
+              "body": "**in, for, at, about** gibi edatlardan sonra fiil gelirse **-ing** alır: *I'm interested in working in a hotel.* Türkçedeki \"çalışmakla ilgileniyorum\" yapısı *interested in to work* diye çevrilmez.",
+              "examples": [
+                "I'm interested in working in a hotel. — Bir otelde çalışmakla ilgileniyorum.",
+                "I'm responsible for a team of ten people. — On kişilik bir ekipten sorumluyum."
+              ],
+              "tip": "Edattan sonra fiil -ing giyer: in working, for testing, at talking."
+            },
+            {
+              "id": "r2",
+              "title": "want to ama enjoy -ing",
+              "body": "**want** arkasından **to + fiil** ister: *I want to become a teacher.* **enjoy** ise **-ing** ister: *I enjoy working with children.* *I enjoy to work* sınavda da konuşmada da klasik hatadır.",
+              "examples": [
+                "I want to become a teacher one day. — Bir gün öğretmen olmak istiyorum.",
+                "I enjoy working with children, but it's tiring. — Çocuklarla çalışmayı seviyorum ama yorucu."
+              ],
+              "tip": "Want ileriye bakar (to), enjoy şu anki keyfe (-ing)."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -1709,6 +1926,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm interested ___ working in a hotel.",
               "translation": "Bir otelde çalışmakla ilgileniyorum.",
               "answer": "in",
@@ -1735,6 +1953,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I want ___ become a teacher one day.",
               "translation": "Bir gün öğretmen olmak istiyorum.",
               "answer": "to",
@@ -1798,6 +2017,27 @@
           "type": "lesson",
           "title": "Okuma: İş ilanı",
           "description": "Martı Apps'in iş ilanından görevleri ve koşulları bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tasarımcı olarak: work as a designer",
+              "body": "\"…olarak çalışmak\" **work as** ile söylenir ve meslekten önce **a/an** gelir: *I work as a designer.* Türkçede artikel olmadığı için *I work as designer* hatası çok yapılır.",
+              "examples": [
+                "I work as a designer. — Tasarımcı olarak çalışıyorum.",
+                "She works as an engineer. — Mühendis olarak çalışıyor."
+              ],
+              "tip": "as'ten sonra meslek yalnız kalmaz: as a designer, as an engineer."
+            },
+            {
+              "id": "r2",
+              "title": "be responsible for",
+              "body": "İlanlarda görevler **You will be responsible for + isim/-ing** ile verilir: *responsible for testing our apps.* Edat her zaman **for**'dur; *responsible of* yanlıştır.",
+              "examples": [
+                "You will be responsible for testing our apps. — Uygulamalarımızı test etmekten sorumlu olacaksın."
+              ],
+              "tip": "Sorumluluk for ile gelir: responsible for."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1891,6 +2131,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "You will be responsible ___ testing our apps.",
               "translation": "Uygulamalarımızı test etmekten sorumlu olacaksın.",
               "answer": "for",
@@ -1902,6 +2143,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Tasarımcı olarak çalışıyorum.\" Hangisi doğru?",
               "answer": "I work as a designer.",
               "choices": [
@@ -2116,6 +2358,28 @@
           "type": "lesson",
           "title": "Konuşma: Bir dakikalık tanıtım",
           "description": "Görüşmecinin sorularına cevap vererek işini anlat",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "What do you do? = Ne iş yapıyorsun?",
+              "body": "**What do you do?** \"Şu an ne yapıyorsun?\" değil, **mesleğini** sorar. Cevap meslekle verilir: *I'm a sales assistant.* ya da *I work as a receptionist.*",
+              "examples": [
+                "What do you do? — I'm a sales assistant. — Ne iş yapıyorsun? — Satış danışmanıyım.",
+                "I work as a waiter in a café. — Bir kafede garson olarak çalışıyorum."
+              ],
+              "tip": "What do you do = işin ne? What are you doing = şu an ne yapıyorsun?"
+            },
+            {
+              "id": "r2",
+              "title": "enjoy + -ing ile işini anlat",
+              "body": "İşinin sevdiğin yanını **I enjoy + -ing** ile anlatırsın: *I enjoy helping people.* Sevmediğin kısmı da aynı yapıyla söylersin: *I don't like working at night.*",
+              "examples": [
+                "I enjoy talking to customers. — Müşterilerle konuşmaktan hoşlanıyorum.",
+                "I really enjoy meeting people from different countries. — Farklı ülkelerden insanlarla tanışmaktan gerçekten keyif alıyorum."
+              ],
+              "tip": "Mülakatta enjoy'dan sonra hep -ing: enjoy helping, enjoy meeting."
+            }
+          ],
           "exercises": [
             {
               "type": "speak",
@@ -2145,6 +2409,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Görüşmeci: \"What do you do?\" En uygun cevap hangisi?",
               "answer": "I'm a sales assistant.",
               "choices": [
@@ -2168,6 +2433,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Görüşmeci: \"What do you enjoy about your job?\" En uygun cevap hangisi?",
               "answer": "I enjoy helping people.",
               "choices": [
@@ -2191,6 +2457,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bir kafede garson olarak çalışıyorum.",
               "lang": "tr",
               "answers": [
@@ -2215,6 +2482,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Müşterilerle konuşmaktan hoşlanıyorum.",
               "lang": "tr",
               "answers": [
@@ -2265,9 +2533,32 @@
           "type": "lesson",
           "title": "Yazma: Kısa profil",
           "description": "Şirket sitesi için kendini anlatan kısa bir profil yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "a mı an mı? Sese bak",
+              "body": "Meslekten önce **a/an** şarttır, seçimi ise **ilk ses** belirler: sesli harfle başlıyorsa **an** gelir (*an engineer, an architect*), değilse **a** (*a designer, a nurse*).",
+              "examples": [
+                "My friend works as an engineer in Ankara. — Arkadaşım Ankara'da mühendis olarak çalışıyor.",
+                "I work as a designer at Martı Apps. — Martı Apps'te tasarımcı olarak çalışıyorum."
+              ],
+              "tip": "Yazıya değil sese bak: an engineer, a university student."
+            },
+            {
+              "id": "r2",
+              "title": "good at / responsible for + -ing",
+              "body": "Profil yazarken güçlü yanlarını **good at + -ing**, görevini **responsible for + -ing** ile anlatırsın: *I'm good at talking to people.* Edattan sonra fiil hep **-ing** olur.",
+              "examples": [
+                "I'm good at talking to people. — İnsanlarla konuşmakta iyiyim.",
+                "I'm responsible for designing our apps. — Uygulamalarımızı tasarlamaktan sorumluyum."
+              ],
+              "tip": "Edat + fiil = -ing. good at talk değil, good at talking."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Merhaba! Ben Elif, İzmir'de Martı Apps'te tasarımcı olarak çalışıyorum.",
               "lang": "tr",
               "answers": [
@@ -2317,6 +2608,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Uygulamalarımızı tasarlamaktan sorumluyum.",
               "lang": "tr",
               "answers": [
@@ -2390,6 +2682,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My friend works as ___ engineer in Ankara.",
               "translation": "Arkadaşım Ankara'da mühendis olarak çalışıyor.",
               "answer": "an",
@@ -2401,6 +2694,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm good at ___ to people, so I like my job.",
               "translation": "İnsanlarla konuşmakta iyiyim, bu yüzden işimi seviyorum.",
               "answer": "talking",

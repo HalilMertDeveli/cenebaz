@@ -29,9 +29,32 @@
           "type": "lesson",
           "title": "İki yıldır, geçen yıldan beri",
           "description": "for + süre, since + başlangıç noktası",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "for + süre, since + başlangıç",
+              "body": "**for** ne kadar sürdüğünü söyler: *for two years, for six months.* **since** ne zaman başladığını söyler: *since last November, since 2022.* Türkçede ikisi de \"-dır/-den beri\" ile karşılandığı için karıştırılır.",
+              "examples": [
+                "Mia has lived in Turkey for six months. — Mia altı aydır Türkiye'de yaşıyor.",
+                "I have lived in İzmir since last November. — Geçen kasımdan beri İzmir'de yaşıyorum."
+              ],
+              "tip": "Saatin kaç saat çalıştığı: for. Saatin ne zaman çalışmaya başladığı: since."
+            },
+            {
+              "id": "r2",
+              "title": "\"-dır\" = present perfect, present simple değil",
+              "body": "Türkçede \"iki yıldır çalışıyorum\" şimdiki zamanla söylenir, İngilizcede ise **have + V3** gerekir: *I have worked here for two years.* *I work here for two years* sınavın en sevdiği tuzaktır.",
+              "examples": [
+                "I have worked at this company for two years. — İki yıldır bu şirkette çalışıyorum.",
+                "Deniz has cycled to work since he joined the company. — Deniz şirkete katıldığından beri işe bisikletle gidiyor."
+              ],
+              "tip": "-dır duyunca have'i çağır: I have worked for, I work for değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"İki yıldır\" İngilizcede nasıl söylenir?",
               "answer": "for two years",
               "choices": [
@@ -51,6 +74,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have lived in İzmir ___ last November.",
               "translation": "Geçen kasımdan beri İzmir'de yaşıyorum.",
               "answer": "since",
@@ -62,6 +86,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "İki yıldır bu şirkette çalışıyorum.",
               "lang": "tr",
               "answers": [
@@ -91,6 +116,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi \"since\" ile kullanılır?",
               "answer": "last summer",
               "choices": [
@@ -143,6 +169,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia has lived in Turkey ___ six months.",
               "translation": "Mia altı aydır Türkiye'de yaşıyor.",
               "answer": "for",
@@ -154,6 +181,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Deniz has cycled to work since he joined the company.",
               "lang": "en",
               "answers": [
@@ -184,9 +212,31 @@
           "type": "lesson",
           "title": "How long…?",
           "description": "Ne zamandır? soruları ve cevapları",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "How long have you …? = Ne zamandır?",
+              "body": "Ne zamandır sorusu **How long + have/has + özne + V3** ile kurulur: *How long have you known Sam?* Özne üçüncü tekil şahıssa **has** gelir: *How long has Selin owned the company?* Cevap genellikle **For …** ya da **Since …** olur.",
+              "examples": [
+                "How long have you known Mia? — Mia'yı ne zamandır tanıyorsun?",
+                "How long have you had this bike? — Bu bisiklet ne zamandır sende?"
+              ],
+              "tip": "How long + have + V3. How long do you know değil."
+            },
+            {
+              "id": "r2",
+              "title": "Görmeyeli uzun zaman oldu: haven't … for ages",
+              "body": "Olumsuz present perfect + **for** \"…meyeli şu kadar zaman oldu\" demektir: *I haven't seen Kerem for ages.* **for ages** günlük dilde \"çok uzun zamandır\" anlamına gelir.",
+              "examples": [
+                "I haven't seen Kerem for ages. — Kerem'i görmeyeli çok oldu."
+              ],
+              "tip": "Görmeyeli yıllar oldu = haven't seen for ages. Olumsuz + for = özlem cümlesi."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ long have you known Sam?",
               "translation": "Sam'i ne zamandır tanıyorsun?",
               "answer": "How",
@@ -198,6 +248,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia'yı ne zamandır tanıyorsun?",
               "lang": "tr",
               "answers": [
@@ -218,6 +269,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"How long have you been a member?\" sorusuna uygun cevap",
               "answer": "For about three years.",
               "choices": [
@@ -269,6 +321,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "How long ___ Selin owned the company?",
               "translation": "Selin ne zamandır şirketin sahibi?",
               "answer": "has",
@@ -280,6 +333,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "How long have you had this bike?",
               "lang": "en",
               "answers": [
@@ -300,6 +354,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I haven't seen Kerem ___ ages.",
               "translation": "Kerem'i uzun zamandır görmedim.",
               "answer": "for",
@@ -483,6 +538,27 @@
           "type": "lesson",
           "title": "Memleketim ve ben",
           "description": "known, own, member, hometown",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "know, have, own: -ing almayan fiiller",
+              "body": "**know, have (sahip olmak), own, be** gibi durum fiilleri süre anlatırken de **present perfect simple** ile kalır: *I've known her for ten years.* *I've been knowing* ya da *I have this phone since 2022* yanlıştır.",
+              "examples": [
+                "I have known my best friend for ten years. — En iyi arkadaşımı on yıldır tanıyorum.",
+                "I've had this phone since 2022. — Bu telefon 2022'den beri bende."
+              ],
+              "tip": "Durum fiili hareket etmez: known, had, owned. -ing takılmaz."
+            },
+            {
+              "id": "r2",
+              "title": "so far = şimdiye kadar",
+              "body": "**so far** \"şimdiye kadar\" demektir ve süren bir dönemin ara sonucunu verir, bu yüzden **present perfect** ile gelir: *We've had three new customers so far this month.*",
+              "examples": [
+                "We've had three new customers so far this month. — Bu ay şimdiye kadar üç yeni müşterimiz oldu."
+              ],
+              "tip": "so far = şu ana kadarki skor. Skor sürüyorsa have + V3."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -509,6 +585,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My grandparents have owned that house ___ more than a decade.",
               "translation": "Babaannemle dedem on yıldan uzun süredir o evin sahibi.",
               "answer": "for",
@@ -520,6 +597,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "En iyi arkadaşımı on yıldır tanıyorum.",
               "lang": "tr",
               "answers": [
@@ -601,6 +679,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I've had this phone since 2022.",
               "choices": [
@@ -620,6 +699,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We've had three new customers ___ far this month.",
               "translation": "Bu ay şimdiye kadar üç yeni müşterimiz oldu.",
               "answer": "so",
@@ -641,9 +721,32 @@
           "type": "lesson",
           "title": "Son zamanlarda",
           "description": "recently, so far, ago ile for farkı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "a year ago mu, for a year mı?",
+              "body": "**ago** bitmiş bir anı gösterir ve **past simple** ister: *I moved to İzmir a year ago.* **for** hâlâ süren bir süreyi gösterir ve **present perfect** ister: *I've lived here for a year.* \"Bir yıl önce\" ile \"bir yıldır\" aynı şey değildir.",
+              "examples": [
+                "I moved to İzmir a year ago. — Bir yıl önce İzmir'e taşındım.",
+                "I've lived here for a year. — Bir yıldır burada yaşıyorum."
+              ],
+              "tip": "ago = geçmişte bir nokta (moved), for = bugüne uzanan çizgi (have lived)."
+            },
+            {
+              "id": "r2",
+              "title": "since + cümle: since she arrived",
+              "body": "**since**'ten sonra tam bir cümle de gelebilir; bu cümle başlangıç anını anlattığı için **past simple** olur: *since she arrived.* Ana cümle ise present perfect kalır: *Mia has made a lot of friends since she arrived.*",
+              "examples": [
+                "Mia has made a lot of friends since she arrived in İzmir. — Mia İzmir'e geldiğinden beri çok arkadaş edindi.",
+                "We moved here in 2020 and we have lived here ever since. — 2020'de buraya taşındık ve o zamandan beri burada yaşıyoruz."
+              ],
+              "tip": "since'ten sonra başlangıç: geldi (arrived). Öncesinde sonuç: has made."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to İzmir a year ago.",
               "translation": "Bir yıl önce İzmir'e taşındım.",
               "answer": "moved",
@@ -700,6 +803,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "We moved here in 2020 and we have lived here ever since.",
               "lang": "en",
               "answers": [
@@ -729,6 +833,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "bir yıl önce",
@@ -754,6 +859,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Mia has made a lot of friends ___ she arrived in İzmir.",
               "translation": "Mia İzmir'e geldiğinden beri çok arkadaş edindi.",
               "answer": "since",
@@ -765,6 +871,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Uzun zamandır\" İngilizcede nasıl söylenir?",
               "answer": "for ages",
               "choices": [
@@ -845,6 +952,18 @@
           "type": "lesson",
           "title": "Sabahtan beri boyuyorum",
           "description": "have/has been + -ing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have been + -ing: sabahtan beri yapıyorum",
+              "body": "Geçmişte başlayıp hâlâ süren bir **eylemi** anlatırken **have/has been + -ing** kullanılır: *I have been painting the living room all morning.* Türkçe \"iki saattir seni bekliyorum\" cümlesi *I am waiting for two hours* olmaz.",
+              "examples": [
+                "I have been waiting for you for two hours! — İki saattir seni bekliyorum!",
+                "It has been raining since this morning. — Sabahtan beri yağmur yağıyor."
+              ],
+              "tip": "have + been + -ing: üç parçalı tren. Hiçbir vagonu atlama."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -871,6 +990,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have ___ painting the living room all morning.",
               "translation": "Sabahtan beri oturma odasını boyuyorum.",
               "answer": "been",
@@ -882,6 +1002,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İki saattir seni bekliyorum!",
               "lang": "tr",
               "answers": [
@@ -905,6 +1026,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She ___ been working here since March.",
               "translation": "Marttan beri burada çalışıyor.",
               "answer": "has",
@@ -949,6 +1071,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem has been studying for his exams all week.",
               "lang": "en",
               "answers": [
@@ -969,6 +1092,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "It has been raining since this morning.",
               "choices": [
@@ -998,6 +1122,18 @@
           "type": "lesson",
           "title": "Neden bu kadar yorgunsun?",
           "description": "izler: out of breath, sweat, exhausted",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ortadaki iz: Have you been running?",
+              "body": "Gözle görülen bir izin (ter, kırmızı göz, ıslak yer) sebebini sorarken ya da açıklarken **have been + -ing** kullanılır: *Why are you out of breath? Have you been running?* Eylem bitmiş olabilir ama izi şimdi görünür.",
+              "examples": [
+                "Your eyes are red. Have you been crying? — Gözlerin kırmızı. Ağlıyor muydun?",
+                "I'm sweating because I've been carrying boxes. — Terliyorum çünkü kutu taşıyordum."
+              ],
+              "tip": "Kanıt şimdi, eylem az önce: have been + -ing. Dedektif gibi düşün."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1020,6 +1156,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Neden nefes nefesesin? Koşuyor muydun?",
               "lang": "tr",
               "answers": [
@@ -1043,6 +1180,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You look exhausted. What have you been ___?",
               "translation": "Çok yorgun görünüyorsun. Ne yapıyordun?",
               "answer": "doing",
@@ -1054,6 +1192,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Your eyes are red. ___ you been crying?",
               "translation": "Gözlerin kırmızı. Ağlıyor muydun?",
               "answer": "Have",
@@ -1100,6 +1239,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The floor is wet because Elif has been cleaning the kitchen.",
               "lang": "en",
               "answers": [
@@ -1123,6 +1263,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Ellerin neden boyalı?\" sorusuna en uygun cevap",
               "answer": "I've been painting the door.",
               "choices": [
@@ -1321,9 +1462,22 @@
           "type": "lesson",
           "title": "Kaç tane mi, ne zamandır mı?",
           "description": "simple (sonuç, sayı) ve continuous (süre, süreç)",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kaç tane? simple. Ne zamandır? continuous.",
+              "body": "Sonucu ya da sayıyı söylüyorsan **present perfect simple** kullanırsın: *I've written three emails.* Süreyi ya da süren süreci vurguluyorsan **present perfect continuous** kullanırsın: *I've been reading this book for a week.* Bitmemiş bir iş için continuous daha doğaldır.",
+              "examples": [
+                "I've written three emails this morning. — Bu sabah üç e-posta yazdım.",
+                "I've been writing this report all day and it still isn't finished. — Bütün gün bu raporu yazıyorum ve hâlâ bitmedi."
+              ],
+              "tip": "Sayı varsa simple (three emails), süre varsa continuous (all day)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I've written three emails this morning.",
               "choices": [
@@ -1343,6 +1497,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've ___ this book for a week, but I haven't finished it yet.",
               "translation": "Bir haftadır bu kitabı okuyorum ama henüz bitirmedim.",
               "answer": "been reading",
@@ -1354,6 +1509,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bugün kaç fincan kahve içtin?",
               "lang": "tr",
               "answers": [
@@ -1379,6 +1535,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bütün gün bu raporu yazıyorum ve hâlâ bitmedi.",
               "lang": "tr",
               "answers": [
@@ -1445,6 +1602,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "How long have you been ___ for the bus?",
               "translation": "Ne zamandır otobüs bekliyorsun?",
               "answer": "waiting",
@@ -1456,6 +1614,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She has painted two rooms, but she hasn't started the kitchen yet.",
               "lang": "en",
               "answers": [
@@ -1489,6 +1648,27 @@
           "type": "lesson",
           "title": "Kuyruk, prova, tadilat",
           "description": "practise, renovate, queue",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kirli çünkü oynuyorlardı: sebebi açıklamak",
+              "body": "Şu anki bir durumu açıklarken **because + have been + -ing** kalıbı çok işe yarar: *The kids are dirty because they've been playing in the garden.* Hava için özne her zaman **it** olur: *It has been raining.*",
+              "examples": [
+                "The kids are dirty because they've been playing in the garden. — Çocuklar kirli çünkü bahçede oynuyorlardı.",
+                "My neighbours have been renovating their kitchen for two months. — Komşularım iki aydır mutfaklarını yeniliyor."
+              ],
+              "tip": "Durum + because + have been -ing: sonuç önde, süreç arkada."
+            },
+            {
+              "id": "r2",
+              "title": "I've known her: know -ing almaz",
+              "body": "Süreyi vurgulasan bile **know, like, believe** gibi fiiller continuous olmaz. *I've been knowing her for years* yanlış, *I've known her for years* doğrudur.",
+              "examples": [
+                "I've known her for years. — Onu yıllardır tanıyorum."
+              ],
+              "tip": "Tanımak bir eylem değil, bir durumdur: known, knowing değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1511,6 +1691,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It ___ been raining since we arrived in Ayvalık.",
               "translation": "Ayvalık'a geldiğimizden beri yağmur yağıyor.",
               "answer": "has",
@@ -1522,6 +1703,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Komşularım iki aydır mutfaklarını yeniliyor.",
               "lang": "tr",
               "answers": [
@@ -1601,6 +1783,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The kids are dirty because they've been ___ in the garden.",
               "translation": "Çocuklar kirli çünkü bahçede oynuyorlardı.",
               "answer": "playing",
@@ -1612,6 +1795,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I've known her for years.",
               "choices": [
@@ -1691,9 +1875,22 @@
           "type": "lesson",
           "title": "Eskiden…",
           "description": "used to + fiil: geçmişteki alışkanlıklar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "used to + yalın fiil = eskiden …ardı",
+              "body": "Artık yapılmayan geçmiş alışkanlıklar ve durumlar **used to + yalın fiil** ile anlatılır: *We used to live in a village.* Türkçedeki \"-ardı/-erdi\"nin tam karşılığıdır. **used to**'dan sonra fiil hiç değişmez: *used to go*, *used to went* değil.",
+              "examples": [
+                "We used to live in a village. — Eskiden bir köyde yaşardık.",
+                "My grandmother used to make bread every Sunday morning. — Babaannem eskiden her pazar sabahı ekmek yapardı."
+              ],
+              "tip": "Eskiden + -ardı = used to + yalın fiil. used to'dan sonra fiil çıplak kalır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Eskiden\" (geçmiş alışkanlık) İngilizcede",
               "answer": "used to",
               "choices": [
@@ -1713,6 +1910,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to play in the street with my friends every evening.",
               "translation": "Eskiden her akşam arkadaşlarımla sokakta oynardım.",
               "answer": "used",
@@ -1724,6 +1922,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Eskiden bir köyde yaşardık.",
               "lang": "tr",
               "answers": [
@@ -1745,6 +1944,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My grandfather used to ___ to work by boat.",
               "translation": "Dedem eskiden işe tekneyle giderdi.",
               "answer": "go",
@@ -1788,6 +1988,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem used to be afraid of dogs, but now he has one.",
               "lang": "en",
               "answers": [
@@ -1810,6 +2011,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "She used to work in a bank.",
               "choices": [
@@ -1839,9 +2041,31 @@
           "type": "lesson",
           "title": "Eskiden yapmazdım",
           "description": "didn't use to, Did you use to…?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "didn't use to: d düşer",
+              "body": "Olumsuz ve soruda **did** geçmişi zaten taşıdığı için **use to** yazılır, d düşer: *I didn't use to like olives. Did you use to walk to school?* Kısa cevap da did ile verilir: *Yes, I did.*",
+              "examples": [
+                "We didn't use to have mobile phones. — Eskiden cep telefonlarımız yoktu.",
+                "Did you use to walk to school? — Eskiden okula yürür müydün?"
+              ],
+              "tip": "did geldiyse d'yi o aldı: didn't use to, Did you use to."
+            },
+            {
+              "id": "r2",
+              "title": "there used to be = eskiden … vardı",
+              "body": "Artık olmayan bir yer ya da şey için **there used to be** kullanılır: *There used to be a cinema here.* Türkçedeki \"eskiden burada bir sinema vardı\" cümlesinin birebir karşılığıdır.",
+              "examples": [
+                "There used to be a cinema here, but now it's a supermarket. — Eskiden burada bir sinema vardı ama şimdi süpermarket."
+              ],
+              "tip": "Eskiden vardı, şimdi yok: there used to be."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I didn't ___ to like olives, but now I love them.",
               "translation": "Eskiden zeytin sevmezdim ama şimdi bayılıyorum.",
               "answer": "use",
@@ -1853,6 +2077,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ you use to walk to school?",
               "translation": "Eskiden okula yürüyerek mi giderdin?",
               "answer": "Did",
@@ -1864,6 +2089,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Eskiden cep telefonlarımız yoktu.",
               "lang": "tr",
               "answers": [
@@ -1893,6 +2119,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Did you use to play outside?\" sorusuna uygun cevap",
               "answer": "Yes, I did.",
               "choices": [
@@ -1944,6 +2171,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Nowadays people send messages, but they used to write letters.",
               "lang": "en",
               "answers": [
@@ -1968,6 +2196,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "There ___ to be a cinema here, but now it's a supermarket.",
               "translation": "Eskiden burada bir sinema vardı ama şimdi bir süpermarket.",
               "answer": "used",
@@ -2141,6 +2370,27 @@
           "type": "lesson",
           "title": "Mahallemiz değişti",
           "description": "used to ve past simple; there used to be",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kaç kez? past simple. Alışkanlık? used to.",
+              "body": "Belirli bir sayı ya da tarih varsa **past simple** kullanılır: *I went to Ayvalık three times last year.* Uzun süre tekrar eden ve artık bitmiş bir alışkanlık için **used to** kullanılır: *My father used to read the newspaper every morning.*",
+              "examples": [
+                "I went to Ayvalık three times last year. — Geçen yıl Ayvalık'a üç kez gittim.",
+                "There used to be a lot of trees in this neighbourhood. — Bu mahallede eskiden çok ağaç vardı."
+              ],
+              "tip": "Sayılabiliyorsa past simple, alışkanlıksa used to: three times last year ile used to gelmez."
+            },
+            {
+              "id": "r2",
+              "title": "I'm used to = alışkınım",
+              "body": "**be used to + -ing/isim** \"…e alışkın olmak\" demektir ve şimdiye aittir: *I'm used to living here.* Başında **am/is/are** olduğu için **used to** (eskiden) ile karıştırma.",
+              "examples": [
+                "I'm used to living here. — Burada yaşamaya alışkınım."
+              ],
+              "tip": "Önünde be varsa alışkınlık (am used to living), yoksa eskiden (used to live)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2167,6 +2417,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to Ayvalık three times last year.",
               "translation": "Geçen yıl Ayvalık'a üç kez gittim.",
               "answer": "went",
@@ -2178,6 +2429,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu mahallede eskiden çok ağaç vardı.",
               "lang": "tr",
               "answers": [
@@ -2236,6 +2488,7 @@
             },
             {
               "type": "match",
+              "rule": "r2",
               "pairs": [
                 [
                   "eskiden",
@@ -2261,6 +2514,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "\"Burada yaşamaya alışkınım.\" İngilizcede",
               "answer": "I'm used to living here.",
               "choices": [
@@ -2280,6 +2534,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My father ___ to read the newspaper every morning, but now he reads the news online.",
               "translation": "Babam eskiden her sabah gazete okurdu ama şimdi haberleri internetten okuyor.",
               "answer": "used",
@@ -2301,6 +2556,18 @@
           "type": "lesson",
           "title": "Köyde büyümek",
           "description": "olive grove, village; used to ve be used to farkı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "used to do mu, be used to doing mi?",
+              "body": "**used to + yalın fiil** eskiden olup artık olmayanı anlatır: *I used to go fishing.* **be used to + -ing** bir şeye alışkın olmaktır: *Elif isn't used to getting up so early.* İkincisinde **to** bir edattır, bu yüzden arkasından **-ing** gelir.",
+              "examples": [
+                "My grandfather used to work in the olive groves. — Dedem eskiden zeytinliklerde çalışırdı.",
+                "I'm not used to crowded cities. — Kalabalık şehirlere alışkın değilim."
+              ],
+              "tip": "I used to hate mornings, now I'm used to them: eskiden nefret, şimdi alışkanlık."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2327,6 +2594,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif isn't used to ___ up so early.",
               "translation": "Elif bu kadar erken kalkmaya alışkın değil.",
               "answer": "getting",
@@ -2338,6 +2606,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Dedem eskiden zeytinliklerde çalışırdı.",
               "lang": "tr",
               "answers": [
@@ -2364,6 +2633,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kalabalık şehirlere alışkın değilim.",
               "lang": "tr",
               "answers": [
@@ -2416,6 +2686,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Eskiden balık tutmaya giderdim.\" İngilizcede",
               "answer": "I used to go fishing.",
               "choices": [
@@ -2435,6 +2706,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My grandparents ___ to the village square every evening to meet their friends.",
               "translation": "Babaannemle dedem arkadaşlarıyla buluşmak için eskiden her akşam köy meydanına yürürdü.",
               "answer": "used to walk",
@@ -2506,6 +2778,18 @@
           "type": "lesson",
           "title": "Zeytinyağı nasıl yapılır?",
           "description": "present passive: is/are + V3",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Edilgen: is/are + V3 = …ılır/…ilir",
+              "body": "Kimin yaptığı önemli değilse **is/are + V3** kullanılır: *Olives are picked by hand.* Türkçedeki \"-ılır, -ilir\" ekinin karşılığıdır. Fiil öznenin sayısına uyar: tekilse **is**, çoğulsa **are**.",
+              "examples": [
+                "Olives are picked by hand. — Zeytinler elle toplanır.",
+                "Tea is grown in Rize. — Rize'de çay yetiştirilir."
+              ],
+              "tip": "-ılır duyunca iki parça kur: is/are + V3. Tek başına V3 cümle olmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2532,6 +2816,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The olives ___ picked in October and November.",
               "translation": "Zeytinler ekim ve kasım aylarında toplanır.",
               "answer": "are",
@@ -2543,6 +2828,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Zeytinler elle toplanır.",
               "lang": "tr",
               "answers": [
@@ -2564,6 +2850,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This oil ___ produced in Ayvalık.",
               "translation": "Bu yağ Ayvalık'ta üretiliyor.",
               "answer": "is",
@@ -2607,6 +2894,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Coffee beans are roasted before they are sold.",
               "lang": "en",
               "answers": [
@@ -2626,6 +2914,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "Tea is grown in Rize.",
               "choices": [
@@ -2655,9 +2944,32 @@
           "type": "lesson",
           "title": "Neyden yapılmış?",
           "description": "made of, made from, made in; by",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "made of, made from, made in",
+              "body": "**made of** malzeme hâlâ görünüyorsa kullanılır: *made of gold.* **made from** malzeme dönüşmüşse kullanılır: *Cheese is made from milk.* **made in** yeri verir: *made in Italy.*",
+              "examples": [
+                "This ring is made of gold. — Bu yüzük altından yapılmış.",
+                "Cheese is made from milk. — Peynir sütten yapılır."
+              ],
+              "tip": "Altını görürsün: of. Sütü göremezsin: from. Haritada bulursun: in."
+            },
+            {
+              "id": "r2",
+              "title": "by = tarafından",
+              "body": "Edilgen cümlede işi yapanı söylemek istersen **by** eklersin: *The app is designed by Elif.* Türkçedeki \"tarafından\"ın karşılığıdır. Fiil yine **is/are + V3** olur.",
+              "examples": [
+                "Our apps are used by thousands of people every day. — Uygulamalarımız her gün binlerce kişi tarafından kullanılıyor.",
+                "The windows are cleaned every week. — Pencereler her hafta temizlenir."
+              ],
+              "tip": "tarafından = by. Kim yaptı önemliyse by'ı ekle, değilse at."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Bu yüzük altından yapılmış.\" İngilizcede",
               "answer": "This ring is made of gold.",
               "choices": [
@@ -2677,6 +2989,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Cheese is made ___ milk.",
               "translation": "Peynir sütten yapılır.",
               "answer": "from",
@@ -2688,6 +3001,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu ayakkabılar İtalya'da yapılıyor.",
               "lang": "tr",
               "answers": [
@@ -2708,6 +3022,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "The app is designed by Elif and tested by Mia.",
               "lang": "en",
               "answers": [
@@ -2763,6 +3078,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Paper ___ made from trees.",
               "translation": "Kâğıt ağaçlardan yapılır.",
               "answer": "is",
@@ -2774,6 +3090,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Hangisi edilgen (passive) bir cümle?",
               "answer": "The windows are cleaned every week.",
               "choices": [
@@ -2965,6 +3282,18 @@
           "type": "lesson",
           "title": "Fabrikada",
           "description": "first, then, after that, finally + passive",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Süreç anlatmak: First, … are + V3",
+              "body": "Bir üretim sürecini adım adım anlatırken her adım edilgendir ve **first, then, after that, finally** ile sıralanır: *First, the beans are picked. After that, they are roasted.* Cümle başındaki sıralayıcıdan sonra virgül koyulur.",
+              "examples": [
+                "First, the coffee beans are picked from the plants. — Önce kahve çekirdekleri bitkilerden toplanır.",
+                "Finally, the oil is put into bottles. — En sonunda yağ şişelere konur."
+              ],
+              "tip": "Fabrika turu dört adımlıdır: First, Then, After that, Finally. Her adım is/are + V3."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2987,6 +3316,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "First, the coffee beans ___ from the plants.",
               "translation": "Önce kahve çekirdekleri bitkilerden toplanır.",
               "answer": "are picked",
@@ -2998,6 +3328,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "After that, they ___ in a big oven.",
               "translation": "Ondan sonra büyük bir fırında kavrulurlar.",
               "answer": "are roasted",
@@ -3009,6 +3340,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu fabrikada her gün binlerce şişe üretiliyor.",
               "lang": "tr",
               "answers": [
@@ -3037,6 +3369,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The milk is processed, and then it is sent to the shops.",
               "lang": "en",
               "answers": [
@@ -3091,6 +3424,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Zeytinler yıkanır.\" İngilizcede",
               "answer": "The olives are washed.",
               "choices": [
@@ -3120,9 +3454,32 @@
           "type": "lesson",
           "title": "Nerede yetiştiriliyor?",
           "description": "grow, produce, roast; passive sorular",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Edilgen soru: Where are they grown?",
+              "body": "Edilgen soruda **is/are** başa geçer, V3 sonda kalır: *Where are these oranges grown?* *What is this made of?* Edat sonda kalır, cevap da aynı kalıpla verilir: *It's made of glass.*",
+              "examples": [
+                "Where are these oranges grown? — Bu portakallar nerede yetiştiriliyor?",
+                "How is tea processed after it is picked? — Çay toplandıktan sonra nasıl işlenir?"
+              ],
+              "tip": "Soru kelimesi + is/are + özne + V3: Where are they grown?"
+            },
+            {
+              "id": "r2",
+              "title": "Çoğul özne, are + V3",
+              "body": "Özne çoğulsa edilgende **are** gelir: *A lot of hazelnuts are grown in Turkey.* *Turkish figs are exported all over the world.* Türkçede \"yetiştirilir\" tekil kalsa da İngilizcede fiil özneye uyar.",
+              "examples": [
+                "A lot of hazelnuts are grown in Turkey. — Türkiye'de çok fındık yetiştirilir.",
+                "Turkish figs are exported all over the world. — Türk incirleri bütün dünyaya ihraç edilir."
+              ],
+              "tip": "Fındıklar çoğulsa fiil de çoğul: hazelnuts are, is değil."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Where ___ these oranges grown?",
               "translation": "Bu portakallar nerede yetiştiriliyor?",
               "answer": "are",
@@ -3157,6 +3514,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Türkiye'de çok fındık yetiştirilir.",
               "lang": "tr",
               "answers": [
@@ -3184,6 +3542,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "How is tea processed after it is picked?",
               "lang": "en",
               "answers": [
@@ -3234,6 +3593,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Turkish figs ___ all over the world.",
               "translation": "Türk incirleri dünyanın her yerine ihraç edilir.",
               "answer": "are exported",
@@ -3245,6 +3605,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"What is this made of?\" sorusuna uygun cevap",
               "answer": "It's made of glass.",
               "choices": [
@@ -3325,6 +3686,18 @@
           "type": "lesson",
           "title": "Kim icat etti?",
           "description": "past passive: was/were + V3, by",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Geçmiş edilgen: was/were + V3",
+              "body": "Geçmişte yapılmış bir işi yapanı ön plana çıkarmadan anlatırken **was/were + V3** kullanılır: *Penicillin was discovered in 1928.* Tekil özne **was**, çoğul özne **were** alır. Yapanı söylemek için **by** eklenir: *invented by Bell.*",
+              "examples": [
+                "The telephone was invented by Alexander Graham Bell. — Telefon Alexander Graham Bell tarafından icat edildi.",
+                "These houses were built in the nineteenth century. — Bu evler on dokuzuncu yüzyılda inşa edildi."
+              ],
+              "tip": "-ıldı = was/were + V3. Evler çoğul: were built."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3351,6 +3724,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The telephone ___ invented by Alexander Graham Bell.",
               "translation": "Telefon Alexander Graham Bell tarafından icat edildi.",
               "answer": "was",
@@ -3362,6 +3736,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Penisilin 1928'de keşfedildi.",
               "lang": "tr",
               "answers": [
@@ -3380,6 +3755,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "These houses ___ built in the nineteenth century.",
               "translation": "Bu evler on dokuzuncu yüzyılda inşa edildi.",
               "answer": "were",
@@ -3424,6 +3800,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The Süleymaniye Mosque was designed by Mimar Sinan.",
               "lang": "en",
               "answers": [
@@ -3445,6 +3822,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "The bridge was built in 1973.",
               "choices": [
@@ -3474,6 +3852,18 @@
           "type": "lesson",
           "title": "Ne oldu?",
           "description": "haberlerde past passive: steal, damage, catch",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Haber dili: My bike was stolen",
+              "body": "Haberlerde çoğu zaman işi kimin yaptığı bilinmez ya da önemsizdir, bu yüzden **was/were + V3** kullanılır: *My bike was stolen last night.* \"Kimse yaralanmadı\" da edilgendir: **Nobody was hurt.**",
+              "examples": [
+                "My bike was stolen last night. — Bisikletim dün gece çalındı.",
+                "Many trees were damaged in the storm. — Fırtınada birçok ağaç hasar gördü."
+              ],
+              "tip": "Hırsız belli değilse cümlenin öznesi eşyadır: My bike was stolen."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3500,6 +3890,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My bike ___ stolen last night.",
               "translation": "Bisikletim dün gece çalındı.",
               "answer": "was",
@@ -3511,6 +3902,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Fırtınada birçok ağaç hasar gördü.",
               "lang": "tr",
               "answers": [
@@ -3533,6 +3925,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Nobody ___ hurt in the accident.",
               "translation": "Kazada kimse yaralanmadı.",
               "answer": "was",
@@ -3576,6 +3969,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The thief was caught by the police two days later.",
               "lang": "en",
               "answers": [
@@ -3598,6 +3992,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"When was it built?\" sorusuna uygun cevap",
               "answer": "It was built in the 1950s.",
               "choices": [
@@ -3789,6 +4184,18 @@
           "type": "lesson",
           "title": "Antik şehirde",
           "description": "ancient, century, architect; When/Who/Where was…?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "When was it built? Who was it designed by?",
+              "body": "Geçmiş edilgen soruda **was/were** başa gelir: *When was this temple built?* \"Kim tarafından?\" sorusunda **by** cümlenin sonunda kalır: *Who was this bridge designed by?*",
+              "examples": [
+                "When was this temple built? — Bu tapınak ne zaman inşa edildi?",
+                "Who was this bridge designed by? — Bu köprü kim tarafından tasarlandı?"
+              ],
+              "tip": "Who … by? sorusunda by en sona gider, kaybolmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3815,6 +4222,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "When ___ this temple built?",
               "translation": "Bu tapınak ne zaman inşa edildi?",
               "answer": "was",
@@ -3826,6 +4234,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu köprü kim tarafından tasarlandı?",
               "lang": "tr",
               "answers": [
@@ -3903,6 +4312,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "These coins ___ found near the old harbour last summer.",
               "translation": "Bu paralar geçen yaz eski limanın yakınında bulundu.",
               "answer": "were",
@@ -3914,6 +4324,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru soru hangisi?",
               "answer": "Where was the statue found?",
               "choices": [
@@ -3943,9 +4354,31 @@
           "type": "lesson",
           "title": "Kim yaptığı önemli değil",
           "description": "etken ve edilgen, by olmadan passive",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Doğdum = I was born",
+              "body": "Türkçede \"doğdum\" etken görünür ama İngilizcede **be born** edilgendir: *I was born in 2001.* *I born* ya da *I am born* yanlıştır.",
+              "examples": [
+                "I was born in 2001. — 2001'de doğdum."
+              ],
+              "tip": "Doğmak kendi işin değil: I was born. Was'ı unutma."
+            },
+            {
+              "id": "r2",
+              "title": "Etkenden edilgene: by'ı atmak",
+              "body": "*Someone stole my wallet* cümlesinde \"someone\" bilgi taşımaz. Bu yüzden edilgene çevirirken **by** düşer: *My wallet was stolen.* Nesne özne olur, fiil **was/were + V3** olur.",
+              "examples": [
+                "My wallet was stolen. — Cüzdanım çalındı.",
+                "These songs were written in the eighties. — Bu şarkılar seksenlerde yazıldı."
+              ],
+              "tip": "by someone, by people gereksizdir. Kim olduğu belliyse yaz, değilse at."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "\"Someone stole my wallet.\" cümlesinin edilgen hâli",
               "answer": "My wallet was stolen.",
               "choices": [
@@ -3965,6 +4398,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ born in 2001.",
               "translation": "2001'de doğdum.",
               "answer": "was",
@@ -3976,6 +4410,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu şarkılar seksenlerde yazıldı.",
               "lang": "tr",
               "answers": [
@@ -4051,6 +4486,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The film was ___ by a young Turkish director.",
               "translation": "Film genç bir Türk yönetmen tarafından çekildi.",
               "answer": "made",
@@ -4062,6 +4498,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "\"Kerem'in telefonu tamir edildi.\" İngilizcede",
               "answer": "Kerem's phone was repaired.",
               "choices": [
@@ -4142,6 +4579,18 @@
           "type": "lesson",
           "title": "Piyango çıksa…",
           "description": "second conditional: If + past simple, would + fiil",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "If + past, would + fiil = …sa …ardı",
+              "body": "Hayalî ya da pek olası olmayan durumlar için **If + past simple, would + yalın fiil** kullanılır: *If I won the lottery, I would buy a house.* Geçmiş zaman biçimi burada geçmişi değil **hayali** gösterir. **would** if'li tarafa girmez: *If I would win* yanlıştır.",
+              "examples": [
+                "If I had money, I would buy a new computer. — Param olsa yeni bir bilgisayar alırdım.",
+                "If I could afford it, I would travel around the world. — Param yetse dünyayı gezerdim."
+              ],
+              "tip": "-sa tarafı geçmiş (won), -ardı tarafı would. would if'e giremez."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4168,6 +4617,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I ___ the lottery, I would buy a house by the sea.",
               "translation": "Piyango bana çıksa deniz kenarında bir ev alırdım.",
               "answer": "won",
@@ -4179,6 +4629,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Param olsa yeni bir bilgisayar alırdım.",
               "lang": "tr",
               "answers": [
@@ -4209,6 +4660,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If she had more time, she ___ learn Spanish.",
               "translation": "Daha çok zamanı olsa İspanyolca öğrenirdi.",
               "answer": "would",
@@ -4253,6 +4705,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If I could afford it, I would travel around the world.",
               "lang": "en",
               "answers": [
@@ -4274,6 +4727,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "If I lived on an island, I would have a boat.",
               "choices": [
@@ -4303,9 +4757,22 @@
           "type": "lesson",
           "title": "Senin yerinde olsam",
           "description": "If I were you, I'd…: tavsiye vermek",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "If I were you = Senin yerinde olsam",
+              "body": "Tavsiye vermenin en doğal yolu **If I were you, I'd (I would) + fiil** kalıbıdır. Bu kalıpta **I'dan sonra was değil were** kullanılır. Olumsuz tavsiye için **I wouldn't** denir.",
+              "examples": [
+                "If I were you, I wouldn't accept that job. — Senin yerinde olsam o işi kabul etmezdim.",
+                "If I were you, I'd go to bed early. — Senin yerinde olsam erken yatardım."
+              ],
+              "tip": "Senin yerinde olsam = If I were you. Bu kalıpta was çalışmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I ___ you, I would talk to Selin.",
               "translation": "Senin yerinde olsam Selin'le konuşurdum.",
               "answer": "were",
@@ -4317,6 +4784,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Senin yerinde olsam\" İngilizcede",
               "answer": "If I were you",
               "choices": [
@@ -4336,6 +4804,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Senin yerinde olsam o işi kabul etmezdim.",
               "lang": "tr",
               "answers": [
@@ -4365,6 +4834,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If I were you, I'd see a doctor about that cough.",
               "lang": "en",
               "answers": [
@@ -4421,6 +4891,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I were you, I wouldn't ___ so late.",
               "translation": "Senin yerinde olsam bu kadar geç yatmazdım.",
               "answer": "stay up",
@@ -4432,6 +4903,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Çok yorgunum.\" diyen arkadaşına en uygun tavsiye",
               "answer": "If I were you, I'd go to bed early.",
               "choices": [
@@ -4623,9 +5095,32 @@
           "type": "lesson",
           "title": "Ne yapardın?",
           "description": "What would you do if…? soruları ve kısa cevaplar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "What would you do if …?",
+              "body": "Hayalî soru **What would you do if + past simple?** ile kurulur: *What would you do if you found a wallet?* Kısa cevap **would** ile verilir: *Yes, I would. / No, I wouldn't.*",
+              "examples": [
+                "What would you do if you were invisible? — Görünmez olsan ne yapardın?",
+                "Would you live abroad? — Yes, I would. — Yurt dışında yaşar mıydın? — Evet, yaşardım."
+              ],
+              "tip": "Soruda would başa, if tarafı geçmiş zamanda kalır."
+            },
+            {
+              "id": "r2",
+              "title": "If I could … = …abilsem",
+              "body": "\"Uçabilsem, yaşayabilsen\" gibi hayallerde **can**'in geçmiş hâli **could** kullanılır: *If I could fly, I would visit my grandparents.* \"Sahip olsam\" için **had** gelir: *If he had more money, he'd buy a car.*",
+              "examples": [
+                "If I could fly, I would visit my grandparents every weekend. — Uçabilsem her hafta sonu dedemleri ziyaret ederdim.",
+                "If you could live anywhere, where would you live? — İstediğin yerde yaşayabilsen nerede yaşardın?"
+              ],
+              "tip": "-abilsem = could, olsa = had/were. Hayal hep bir adım geride."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What ___ you do if you found a wallet in the street?",
               "translation": "Sokakta bir cüzdan bulsan ne yapardın?",
               "answer": "would",
@@ -4637,6 +5132,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Görünmez olsan ne yapardın?",
               "lang": "tr",
               "answers": [
@@ -4659,6 +5155,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Would you live abroad?\" sorusuna uygun kısa cevap",
               "answer": "Yes, I would.",
               "choices": [
@@ -4678,6 +5175,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If he ___ more money, he'd buy a car.",
               "translation": "Daha çok parası olsa bir araba alırdı.",
               "answer": "had",
@@ -4721,6 +5219,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "If you could live anywhere, where would you live?",
               "lang": "en",
               "answers": [
@@ -4740,6 +5239,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If I ___ fly, I would visit my grandparents every weekend.",
               "translation": "Uçabilsem her hafta sonu babaannemle dedemi ziyaret ederdim.",
               "answer": "could",
@@ -4761,6 +5261,28 @@
           "type": "lesson",
           "title": "Hayalimdeki iş",
           "description": "dream job, volunteer, charity; gerçek ve hayalî koşul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Gerçek olasılık mı, hayal mi?",
+              "body": "Gerçekten olabilecek bir durum için **If + present, will** kullanılır: *If it rains tomorrow, we will stay at home.* Hayalî bir durum için **If + past, would** kullanılır: *If I won, I would quit.* Önce kendine sor: bu gerçekten olabilir mi?",
+              "examples": [
+                "If it rains tomorrow, we will stay at home. — Yarın yağmur yağarsa evde kalacağız.",
+                "If I finish early, I'll call you. — Erken bitirirsem seni ararım."
+              ],
+              "tip": "Yarın yağmur olabilir: rains + will. Milyoner olmak hayal: were + would."
+            },
+            {
+              "id": "r2",
+              "title": "If I were a millionaire",
+              "body": "Hayalî koşulda **be** fiili bütün öznelerle **were** olur: *If I were a millionaire, I would build a school.* Gündelik dilde *If I was* de duyulur ama sınavda ve yazıda **were** güvenli seçimdir.",
+              "examples": [
+                "If I were a millionaire, I would build a school in my grandparents' village. — Milyoner olsam dedemlerin köyüne bir okul yaptırırdım.",
+                "If I had more free time, I would volunteer at an animal shelter. — Daha fazla boş zamanım olsa bir hayvan barınağında gönüllü çalışırdım."
+              ],
+              "tip": "Hayal dünyasında herkes were: I were, she were, it were."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4787,6 +5309,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If it ___ tomorrow, we will stay at home.",
               "translation": "Yarın yağmur yağarsa evde kalacağız.",
               "answer": "rains",
@@ -4798,6 +5321,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If I ___ a millionaire, I would build a school in my grandparents' village.",
               "translation": "Milyoner olsam babaannemle dedemin köyüne bir okul yaptırırdım.",
               "answer": "were",
@@ -4809,6 +5333,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Daha fazla boş zamanım olsa bir hayvan barınağında gönüllü çalışırdım.",
               "lang": "tr",
               "answers": [
@@ -4895,6 +5420,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi gerçek bir olasılıktan bahsediyor?",
               "answer": "If I finish early, I'll call you.",
               "choices": [
@@ -4975,9 +5501,22 @@
           "type": "lesson",
           "title": "Bana söyledi ki",
           "description": "say vs tell: He said (that)…, She told me (that)…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "say mi tell mi? Kişi varsa tell",
+              "body": "**tell** kendinden sonra **kişi** ister: *She told me that she was tired.* **say** kişisiz kullanılır: *Mia said that she was learning Turkish.* *She said me* yanlıştır. **tell** ayrıca kalıplaşmış ifadelerde kullanılır: *tell the truth, tell a story.*",
+              "examples": [
+                "She told me that she was tired. — Bana yorgun olduğunu söyledi.",
+                "He said he was busy, so I didn't call him. — Meşgul olduğunu söyledi, bu yüzden onu aramadım."
+              ],
+              "tip": "tell + kişi (told me), say + söz (said that). said me asla."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "She told me that she was tired.",
               "choices": [
@@ -4997,6 +5536,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Deniz ___ me that the meeting was cancelled.",
               "translation": "Deniz bana toplantının iptal edildiğini söyledi.",
               "answer": "told",
@@ -5008,6 +5548,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia ___ that she was learning Turkish.",
               "translation": "Mia Türkçe öğrendiğini söyledi.",
               "answer": "said",
@@ -5019,6 +5560,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Selin bize yeni bir müşterimiz olduğunu söyledi.",
               "lang": "tr",
               "answers": [
@@ -5049,6 +5591,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "He said he was busy, so I didn't call him.",
               "lang": "en",
               "answers": [
@@ -5103,6 +5646,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ona doğruyu söyledim.",
               "lang": "tr",
               "answers": [
@@ -5122,6 +5666,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi \"tell\" ile kullanılır?",
               "answer": "a story",
               "choices": [
@@ -5151,9 +5696,22 @@
           "type": "lesson",
           "title": "Zaman kayıyor",
           "description": "am → was, will → would, can → could",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Aktarınca zaman bir adım geri",
+              "body": "**said/told** geçmişte olduğu için aktarılan cümlenin zamanı da bir adım geri kayar: **am/is → was, will → would, can → could.** *\"I will help you.\"* → *He said he would help me.* Türkçede \"yardım edeceğini söyledi\" dediğimiz için *will* kalmaya çalışır, ama İngilizcede **would** olur.",
+              "examples": [
+                "Kerem said that the train was late. — Kerem trenin geç kaldığını söyledi.",
+                "Elif told me that she would help me. — Elif bana yardım edeceğini söyledi."
+              ],
+              "tip": "said geçmişse cümle de geriye kayar: will → would, can → could, is → was."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Yesterday Elif said she ___ too tired to cook.",
               "translation": "Dün Elif yemek yapamayacak kadar yorgun olduğunu söyledi.",
               "answer": "was",
@@ -5165,6 +5723,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Last week Deniz promised he ___ fix the bug the next day.",
               "translation": "Geçen hafta Deniz hatayı ertesi gün düzelteceğine söz verdi.",
               "answer": "would",
@@ -5176,6 +5735,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "When Mia arrived, she said she ___ only speak a few words of Turkish.",
               "translation": "Mia geldiğinde yalnızca birkaç kelime Türkçe konuşabildiğini söyledi.",
               "answer": "could",
@@ -5187,6 +5747,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"I will help you.\" cümlesinin aktarımı hangisi?",
               "answer": "He said he would help me.",
               "choices": [
@@ -5206,6 +5767,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem trenin geç kaldığını söyledi.",
               "lang": "tr",
               "answers": [
@@ -5229,6 +5791,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Elif bana yardım edeceğini söyledi.",
               "lang": "tr",
               "answers": [
@@ -5287,6 +5850,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Deniz said he would bring a cake on Friday.",
               "lang": "en",
               "answers": [
@@ -5473,9 +6037,22 @@
           "type": "lesson",
           "title": "Ne sordu?",
           "description": "Dolaylı sorular: asked if/whether, asked where…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dolaylı soru düz cümle gibidir",
+              "body": "Aktarılan soruda soru düzeni bozulur: özne önce, fiil sonra gelir: *She asked me where I lived.* *where did I live* yanlıştır. Evet/hayır soruları **if** ya da **whether** ile aktarılır: *He asked if I was ready.*",
+              "examples": [
+                "He asked me if I liked my job. — İşimi sevip sevmediğimi sordu.",
+                "Kerem asked me when I would come. — Kerem bana ne zaman geleceğimi sordu."
+              ],
+              "tip": "asked'den sonra soru işareti ve did yok: asked where I lived."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "She asked me where I lived.",
               "choices": [
@@ -5495,6 +6072,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He asked me ___ I liked my job.",
               "translation": "Bana işimi sevip sevmediğimi sordu.",
               "answer": "if",
@@ -5506,6 +6084,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia asked where the station ___.",
               "translation": "Mia istasyonun nerede olduğunu sordu.",
               "answer": "was",
@@ -5517,6 +6096,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem bana ne zaman geleceğimi sordu.",
               "lang": "tr",
               "answers": [
@@ -5539,6 +6119,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ev sahibi kirayı ödeyip ödemediğimi sordu.",
               "lang": "tr",
               "answers": [
@@ -5599,6 +6180,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sam asked me whether İzmir was hot in summer.",
               "lang": "en",
               "answers": [
@@ -5620,6 +6202,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Are you ready?\" sorusunun aktarımı hangisi?",
               "answer": "He asked if I was ready.",
               "choices": [
@@ -5649,6 +6232,18 @@
           "type": "lesson",
           "title": "Söylenti ve duyuru",
           "description": "rumour, announce, whisper, admit, complain, explain, promise",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "admit, complain, explain: say'den renkli fiiller",
+              "body": "Aktarırken **say** yerine anlamı netleştiren fiiller kullanılır: **admit** (itiraf etmek), **complain about** (…den şikâyet etmek), **announce** (duyurmak), **explain** (açıklamak). **explain**'den sonra kişi gelecekse **to** gerekir: *explain to me*, *explain me* değil.",
+              "examples": [
+                "Deniz admitted that he had broken the coffee machine. — Deniz kahve makinesini kırdığını itiraf etti.",
+                "Mia complained about the noise from the street. — Mia sokaktaki gürültüden şikâyet etti."
+              ],
+              "tip": "complain about, whisper to, explain to: kişi ya da konu edatla bağlanır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5698,6 +6293,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Deniz ___ that he had broken the coffee machine.",
               "translation": "Deniz kahve makinesini bozduğunu itiraf etti.",
               "answer": "admitted",
@@ -5709,6 +6305,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia ___ about the noise from the street.",
               "translation": "Mia sokaktaki gürültüden şikâyet etti.",
               "answer": "complained",
@@ -5720,6 +6317,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Selin yeni bir proje duyurdu.",
               "lang": "tr",
               "answers": [
@@ -5738,6 +6336,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bana bir şey fısıldadı.",
               "lang": "tr",
               "answers": [
@@ -5790,6 +6389,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Deniz explained why the app had crashed.",
               "lang": "en",
               "answers": [
@@ -5869,6 +6469,18 @@
           "type": "lesson",
           "title": "Güne başlamak",
           "description": "get up, put on, turn on/off, take off",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "put on / take off, turn on / turn off",
+              "body": "Giysi için **put on** (giymek) ve **take off** (çıkarmak), cihaz için **turn on** (açmak) ve **turn off** (kapatmak) kullanılır. **get up** yataktan kalkmaktır, **wake up** ise uyanmaktır. Uyanıp yatakta kalabilirsin.",
+              "examples": [
+                "It's cold outside, so put on your coat. — Dışarısı soğuk, montunu giy.",
+                "Please turn off the lights when you leave. — Lütfen çıkarken ışıkları kapat."
+              ],
+              "tip": "on = üstüne/çalışır, off = üstünden/kapalı. Montun ve lamba aynı mantıkla."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5895,6 +6507,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I usually ___ up at seven, but today I overslept.",
               "translation": "Genelde yedide kalkarım ama bugün uyuya kaldım.",
               "answer": "get",
@@ -5906,6 +6519,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It's cold outside, so ___ on your coat.",
               "translation": "Dışarısı soğuk, o yüzden montunu giy.",
               "answer": "put",
@@ -5917,6 +6531,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Lütfen çıkarken ışıkları kapat.",
               "lang": "tr",
               "answers": [
@@ -5991,6 +6606,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi \"giysiyi çıkarmak\" anlamına gelir?",
               "answer": "take off",
               "choices": [
@@ -6010,6 +6626,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem bugün çok erken kalktı.",
               "lang": "tr",
               "answers": [
@@ -6040,9 +6657,32 @@
           "type": "lesson",
           "title": "Aramak, bakmak, öğrenmek",
           "description": "look for, look after, find out, give up",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "look for, look after, look up",
+              "body": "Edat anlamı tamamen değiştirir: **look for** aramak (kayıp bir şeyi), **look after** bakmak (çocuğa, bitkiye), **look up** sözlükte bakmak. *I'm looking my keys* yanlıştır: **for** gerekir.",
+              "examples": [
+                "I'm looking for my keys. — Anahtarlarımı arıyorum.",
+                "Could you look after my plants while I'm in London? — Ben Londra'dayken bitkilerime bakabilir misin?"
+              ],
+              "tip": "for = arıyorum, after = ilgileniyorum, up = sözlükte. Edatı değiştir, fiil değişsin."
+            },
+            {
+              "id": "r2",
+              "title": "give up + -ing, find out",
+              "body": "**give up** vazgeçmek ya da bırakmaktır; arkasından fiil gelirse **-ing** olur: *give up learning Spanish.* **find out** araştırarak bir bilgiyi öğrenmektir: *I found out why the meeting was cancelled.*",
+              "examples": [
+                "Deniz didn't give up learning Spanish. — Deniz İspanyolca öğrenmekten vazgeçmedi.",
+                "I found out why the meeting was cancelled. — Toplantının neden iptal edildiğini öğrendim."
+              ],
+              "tip": "Vazgeçtiğin şey -ing olur: give up smoking, give up learning."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Anahtarlarımı arıyorum.\"",
               "answer": "I'm looking for my keys.",
               "choices": [
@@ -6062,6 +6702,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Babaanne ___ after the chickens every morning.",
               "translation": "Babaanne her sabah tavuklara bakar.",
               "answer": "looks",
@@ -6073,6 +6714,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Mia has finally ___ up sugar in her coffee.",
               "translation": "Mia sonunda kahvesine şeker koymayı bıraktı.",
               "answer": "given",
@@ -6084,6 +6726,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Toplantının neden iptal edildiğini öğrendim.",
               "lang": "tr",
               "answers": [
@@ -6107,6 +6750,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Could you look after my plants while I'm in London?",
               "lang": "en",
               "answers": [
@@ -6160,6 +6804,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "\"I'll never give up!\" ne demek?",
               "answer": "Asla vazgeçmeyeceğim!",
               "choices": [
@@ -6176,6 +6821,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Deniz İspanyolca öğrenmekten vazgeçmedi.",
               "lang": "tr",
               "answers": [
@@ -6362,6 +7008,18 @@
           "type": "lesson",
           "title": "Yolda",
           "description": "set off, run out of, pick up, take off, get on/off",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Yolculuk phrasal verb'leri",
+              "body": "**set off** yola çıkmak, **run out of** bir şeyin tükenmesi, **pick up** birini arabayla almak, **take off** uçağın havalanmasıdır. Toplu taşımada **get on** binmek, **get off** inmektir. **run out of**'ta of'u unutma: *We ran out of milk.*",
+              "examples": [
+                "We set off at seven. — Saat yedide yola çıktık.",
+                "We ran out of petrol on the way to Ayvalık. — Ayvalık yolunda benzinimiz bitti."
+              ],
+              "tip": "Türkçe 'benzin bitti' der, İngilizce 'biz benzinsiz kaldık': we ran out of petrol."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6388,6 +7046,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ out of milk, so I went to the shop.",
               "translation": "Sütümüz bitti, o yüzden markete gittim.",
               "answer": "ran",
@@ -6399,6 +7058,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The plane ___ off two hours late because of the fog.",
               "translation": "Uçak sis yüzünden iki saat geç kalktı.",
               "answer": "took",
@@ -6410,6 +7070,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Saat yedide yola çıktık.",
               "lang": "tr",
               "answers": [
@@ -6432,6 +7093,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Seni istasyondan alabilirim.",
               "lang": "tr",
               "answers": [
@@ -6487,6 +7149,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We ran out of petrol on the way to Ayvalık.",
               "lang": "en",
               "answers": [
@@ -6505,6 +7168,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"get off the bus\" ne demek?",
               "answer": "otobüsten inmek",
               "choices": [
@@ -6534,9 +7198,31 @@
           "type": "lesson",
           "title": "Onu kapat!",
           "description": "Nesne nereye gider? turn it off, pick her up",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Zamir ortaya: turn it off",
+              "body": "Ayrılabilen phrasal verb'lerde nesne **zamirse** fiil ile edatın **arasına** girer: *Turn it off. I'll pick her up.* İsim nesne iki yerde de durabilir: *Take your jacket off* ya da *Take off your jacket.* *Look up it* yanlıştır.",
+              "examples": [
+                "Turn it off, please. — Onu kapat lütfen.",
+                "I'll pick her up at the airport. — Onu havalimanından alacağım."
+              ],
+              "tip": "it, her, them sandviçin içine: pick her up, look it up."
+            },
+            {
+              "id": "r2",
+              "title": "look for ayrılmaz",
+              "body": "Her phrasal verb ayrılmaz. **look for** gibi fiil + edat yapılarında nesne hep sonra gelir: *She is looking for a new flat. I'm looking for it.* *looking it for* yanlıştır.",
+              "examples": [
+                "Mia is looking for a new flat by the sea. — Mia deniz kenarında yeni bir daire arıyor."
+              ],
+              "tip": "look for yapışıktır: looking for it, looking it for değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "Turn it off, please.",
               "choices": [
@@ -6553,6 +7239,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'll pick ___ up at the airport.",
               "translation": "Onu havalimanında alacağım.",
               "answer": "her",
@@ -6564,6 +7251,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Mia is looking ___ a new flat by the sea.",
               "translation": "Mia deniz kenarında yeni bir daire arıyor.",
               "answer": "for",
@@ -6575,6 +7263,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ceketini çıkar, burası çok sıcak.",
               "lang": "tr",
               "answers": [
@@ -6661,6 +7350,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi yanlış?",
               "answer": "Look up it in the dictionary.",
               "choices": [
@@ -6761,9 +7451,22 @@
           "type": "lesson",
           "title": "Belki öyledir",
           "description": "might / may / could: olasılık",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "might / may / could = …abilir, belki",
+              "body": "Emin olmadığın bir olasılık için **might, may, could + yalın fiil** kullanılır: *She might be in a meeting.* Üçü de \"belki\" anlamına gelir; arkalarından **to** gelmez, **-s** almazlar. Olumsuzu **might not** olur: *Mia might not come.*",
+              "examples": [
+                "Kerem might be in traffic. — Kerem trafikte olabilir.",
+                "The keys could be in your other jacket. — Anahtarlar diğer ceketinde olabilir."
+              ],
+              "tip": "Maybe she is = She might be. Belki tek kelimede: might."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Belki yağmur yağar.\"",
               "answer": "It might rain.",
               "choices": [
@@ -6783,6 +7486,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif isn't answering. She ___ be in a meeting.",
               "translation": "Elif cevap vermiyor. Toplantıda olabilir.",
               "answer": "might",
@@ -6794,6 +7498,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Take an umbrella. It ___ rain later.",
               "translation": "Şemsiye al. Sonra yağmur yağabilir.",
               "answer": "may",
@@ -6805,6 +7510,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem trafikte olabilir.",
               "lang": "tr",
               "answers": [
@@ -6827,6 +7533,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The keys could be in your other jacket.",
               "lang": "en",
               "answers": [
@@ -6876,6 +7583,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Maybe she's at home.\" cümlesinin eş anlamlısı hangisi?",
               "answer": "She might be at home.",
               "choices": [
@@ -6895,6 +7603,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu akşam sinemaya gidebiliriz ama henüz emin değilim.",
               "lang": "tr",
               "answers": [
@@ -6934,9 +7643,22 @@
           "type": "lesson",
           "title": "Olmalı, olamaz",
           "description": "must (eminim) ve can't (imkânsız)",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "must be = olmalı, can't be = olamaz",
+              "body": "Kanıta dayanarak emin olduğun tahmin için **must be**, imkânsız gördüğün şey için **can't be** kullanılır: *He cycled 40 km. He must be exhausted.* \"Olamaz\" için **mustn't** kullanılmaz; mustn't yasak bildirir.",
+              "examples": [
+                "You must be very tired. — Çok yorgun olmalısın.",
+                "That can't be Selin's car. She sold it last month. — O Selin'in arabası olamaz. Geçen ay sattı."
+              ],
+              "tip": "Tahminin zıttı can't: must be ↔ can't be. mustn't tahmin yapmaz, yasaklar."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Çok yorgun olmalısın.\" (tahmin)",
               "answer": "You must be very tired.",
               "choices": [
@@ -6956,6 +7678,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Deniz cycled forty kilometres today. He ___ be exhausted.",
               "translation": "Deniz bugün kırk kilometre bisiklet sürdü. Bitkin olmalı.",
               "answer": "must",
@@ -6967,6 +7690,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "That ___ be Selin's car. She sold it last month.",
               "translation": "O, Selin'in arabası olamaz. Geçen ay sattı.",
               "answer": "can't",
@@ -6978,6 +7702,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu Mia'nın çantası olmalı çünkü içinde Türkçe bir kitap var.",
               "lang": "tr",
               "answers": [
@@ -7004,6 +7729,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "You can't be hungry. You've just had lunch.",
               "lang": "en",
               "answers": [
@@ -7057,6 +7783,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Siparişini bekliyorsun ve kapı çalıyor. Hangisi mantıklı?",
               "answer": "That must be the courier.",
               "choices": [
@@ -7073,6 +7800,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "O kadın Deniz'in annesi olamaz, çok genç.",
               "lang": "tr",
               "answers": [
@@ -7262,6 +7990,28 @@
           "type": "lesson",
           "title": "İpuçları ve kanıtlar",
           "description": "clue, evidence, missing, suspect, wallet, guess",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "evidence sayılamaz",
+              "body": "**evidence** (kanıt) sayılamayan bir isimdir: *evidences* ya da *an evidence* denmez. *much evidence* ya da *a piece of evidence* denir. **clue** (ipucu) ise sayılabilir: *an important clue, two clues.*",
+              "examples": [
+                "The police haven't found much evidence yet. — Polis henüz pek kanıt bulamadı.",
+                "We found an important clue under the desk. — Masanın altında önemli bir ipucu bulduk."
+              ],
+              "tip": "Bir ipucu, iki ipucu: clues. Kanıt ise yığın: much evidence."
+            },
+            {
+              "id": "r2",
+              "title": "missing = kayıp, ortada yok",
+              "body": "Bir şey ortadan kaybolduysa ve yeri bilinmiyorsa **missing** kullanılır: *My phone has been missing since yesterday.* **lost** daha çok \"kaybettim\" fiilinin sıfatıdır: *I lost my wallet.*",
+              "examples": [
+                "My phone has been missing since yesterday. — Telefonum dünden beri kayıp.",
+                "The wallet is missing, but we have a clue. — Cüzdan kayıp ama bir ipucumuz var."
+              ],
+              "tip": "Kayıp ilanı: MISSING. Eşya ya da kişi yerinde yoksa missing."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7288,6 +8038,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ipucu",
               "answer": "clue",
               "choices": [
@@ -7307,6 +8058,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The police haven't found much ___ yet.",
               "translation": "Polis henüz çok fazla kanıt bulmadı.",
               "answer": "evidence",
@@ -7318,6 +8070,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "My phone has been ___ since yesterday.",
               "translation": "Telefonum dünden beri kayıp.",
               "answer": "missing",
@@ -7431,9 +8184,32 @@
           "type": "lesson",
           "title": "Muhtemelen, kesinlikle",
           "description": "probably, definitely; must: zorunluluk mu, tahmin mi?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "must: zorunluluk mu, tahmin mi?",
+              "body": "**must + be** genellikle tahmindir: *You must be Kerem!* (Kerem olmalısın, eminim). **must + eylem** genellikle zorunluluktur: *You must wear a helmet.* Tahminin olumsuzu **can't** olur: *The shop can't be open yet.*",
+              "examples": [
+                "You must be Kerem! Elif has told me so much about you. — Sen Kerem olmalısın! Elif bana senden çok bahsetti.",
+                "It's only ten o'clock, so the shop can't be open yet. — Saat daha on, dükkân henüz açık olamaz."
+              ],
+              "tip": "You must be joking = şaka yapıyor olmalısın (tahmin). Emir değil."
+            },
+            {
+              "id": "r2",
+              "title": "probably'nin yeri",
+              "body": "**probably** ve **definitely** **will**'den sonra gelir: *He will probably come.* Tek fiilli cümlede ana fiilden önce gelir: *He probably drinks tea with milk.* **be** ile ise be'den sonra gelir: *It's definitely in this email.*",
+              "examples": [
+                "Kerem will probably come tomorrow. — Kerem muhtemelen yarın gelecek.",
+                "Sam is British, so he probably drinks his tea with milk. — Sam İngiliz, bu yüzden muhtemelen çayını sütlü içiyor."
+              ],
+              "tip": "will probably, is definitely, probably drinks: yardımcı fiilin arkası, ana fiilin önü."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"He must be Selin's brother.\" ne anlama gelir?",
               "answer": "Selin'in kardeşi olmalı (eminim).",
               "choices": [
@@ -7450,6 +8226,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It's only ten o'clock, so the shop ___ be open yet. It opens at eleven.",
               "translation": "Saat daha on, o yüzden dükkân henüz açık olamaz. On birde açılıyor.",
               "answer": "can't",
@@ -7461,6 +8238,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ be Kerem! Elif has told me so much about you.",
               "translation": "Sen Kerem olmalısın! Elif bana senden çok bahsetti.",
               "answer": "must",
@@ -7472,6 +8250,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Kerem muhtemelen yarın gelecek.",
               "lang": "tr",
               "answers": [
@@ -7492,6 +8271,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "The answer is definitely in this email.",
               "lang": "en",
               "answers": [
@@ -7542,6 +8322,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Deniz bugün Ankara'da.\" Hangisi mantıklı?",
               "answer": "It can't be Deniz at the door.",
               "choices": [
@@ -7558,6 +8339,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Sam İngiliz, bu yüzden muhtemelen çayını sütlü içiyor.",
               "lang": "tr",
               "answers": [
@@ -7646,6 +8428,28 @@
           "type": "lesson",
           "title": "Sırt çantasıyla",
           "description": "backpack, hostel, explore: present perfect vs past simple",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ne zaman? past simple. Hiç? present perfect.",
+              "body": "Zamanı belli bir yolculuk için **past simple** kullanılır: *I went to Georgia last summer.* Zaman belirtmeden deneyim anlatıyorsan **present perfect** kullanılır: *Have you ever stayed in a hostel?* **When** ile soru sorulduysa cevap her zaman past simple olur.",
+              "examples": [
+                "I went to Georgia last summer. — Geçen yaz Gürcistan'a gittim.",
+                "We left the hotel this morning. — Bu sabah otelden ayrıldık."
+              ],
+              "tip": "Takvim sayfası varsa (last summer, in 2023) past simple. Sadece hayat deneyimiyse have + V3."
+            },
+            {
+              "id": "r2",
+              "title": "been to = gidip gelmek",
+              "body": "Deneyim anlatırken \"gittim\" **have been to** ile söylenir: *I have been to Cappadocia twice.* **have gone to** ise oraya gidip hâlâ orada olmaktır.",
+              "examples": [
+                "I have been to Cappadocia twice. — Kapadokya'ya iki kez gittim.",
+                "Have you ever been to Georgia? — Hiç Gürcistan'a gittin mi?"
+              ],
+              "tip": "been to = gittin, döndün. gone to = gittin, hâlâ oradasın."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7672,6 +8476,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to Georgia last summer.",
               "translation": "Geçen yaz Gürcistan'a gittim.",
               "answer": "went",
@@ -7683,6 +8488,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Have you ever ___ in a hostel?",
               "translation": "Hiç hostelde kaldın mı?",
               "answer": "stayed",
@@ -7694,6 +8500,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Kapadokya'ya iki kez gittim.",
               "lang": "tr",
               "answers": [
@@ -7715,6 +8522,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu sabah otelden ayrıldık.",
               "lang": "tr",
               "answers": [
@@ -7789,6 +8597,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"When did you go to Rome?\" sorusuna doğru cevap hangisi?",
               "answer": "I went there in 2023.",
               "choices": [
@@ -7815,6 +8624,27 @@
           "type": "lesson",
           "title": "Gecikme ve jet lag",
           "description": "delay, jet lag, flight; for/since tekrarı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "for/since tekrarı: havalimanında",
+              "body": "Hâlâ süren bekleyiş için **have been + -ing + for süre** kullanılır: *We have been waiting for three hours.* Başlangıç noktası için **since** gelir: *I've had jet lag since I got back.* Soru **How long have you been …?** olur.",
+              "examples": [
+                "We have been waiting at the airport for three hours. — Üç saattir havalimanında bekliyoruz.",
+                "Mia has been on holiday for two weeks. — Mia iki haftadır tatilde."
+              ],
+              "tip": "Rötar panosu: for three hours (süre), since 9 a.m. (başlangıç)."
+            },
+            {
+              "id": "r2",
+              "title": "Uçak rötar yaptı = The plane was delayed",
+              "body": "Türkçede \"uçak rötar yaptı\" etken söylenir ama İngilizcede **be delayed** edilgen kullanılır: *Our plane was delayed.* *The plane delayed* yanlıştır.",
+              "examples": [
+                "Our plane was delayed, so we missed our connecting flight. — Uçağımız rötar yaptı, bu yüzden aktarma uçuşumuzu kaçırdık."
+              ],
+              "tip": "Uçak kendini geciktirmez: was delayed."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7841,6 +8671,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We have been waiting at the airport ___ three hours.",
               "translation": "Üç saattir havalimanında bekliyoruz.",
               "answer": "for",
@@ -7852,6 +8683,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've had jet lag ___ I got back from New York.",
               "translation": "New York'tan döndüğümden beri jet lag yaşıyorum.",
               "answer": "since",
@@ -7863,6 +8695,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Uçağımız rötar yaptı, bu yüzden aktarma uçuşumuzu kaçırdık.",
               "lang": "tr",
               "answers": [
@@ -7944,6 +8777,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Ne zamandır buradasın?\"",
               "answer": "How long have you been here?",
               "choices": [
@@ -7963,6 +8797,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia iki haftadır tatilde.",
               "lang": "tr",
               "answers": [
@@ -8151,9 +8986,31 @@
           "type": "lesson",
           "title": "Eskiden nasıl gezerdik?",
           "description": "used to: kâğıt harita, kartpostal, eski yolculuklar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Eskiden nasıl gezerdik: used to",
+              "body": "Eskiden olan ama artık olmayan seyahat alışkanlıkları **used to + yalın fiil** ile anlatılır: *People used to use paper maps.* Soru ve olumsuzda **use to** olur: *Did you use to go camping?* Kısa cevap **Yes, I did** olur.",
+              "examples": [
+                "My grandfather used to travel a lot. — Dedem eskiden çok seyahat ederdi.",
+                "My parents didn't use to take photos on holiday. — Ailem tatilde fotoğraf çekmezdi."
+              ],
+              "tip": "Kâğıt harita, kartpostal, kaset: eski dünyanın fiili used to."
+            },
+            {
+              "id": "r2",
+              "title": "always used to: zarf öne",
+              "body": "**always, never, often** gibi sıklık zarfları **used to**'nun önüne gelir: *We always used to go to Ayvalık.* *used to always go* da duyulur ama en yaygın ve güvenli sıra budur.",
+              "examples": [
+                "We always used to go to Ayvalık on holiday. — Eskiden tatillerde hep Ayvalık'a giderdik."
+              ],
+              "tip": "Hep giderdik = always used to go. Zarf, used to'nun kapısında bekler."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Dedem eskiden çok seyahat ederdi.\"",
               "answer": "My grandfather used to travel a lot.",
               "choices": [
@@ -8173,6 +9030,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "People ___ to use paper maps before smartphones.",
               "translation": "Akıllı telefonlardan önce insanlar kâğıt harita kullanırdı.",
               "answer": "used",
@@ -8184,6 +9042,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Did you ___ to go camping as a child?",
               "translation": "Çocukken kampa gider miydin?",
               "answer": "use",
@@ -8195,6 +9054,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Eskiden tatillerde hep Ayvalık'a giderdik.",
               "lang": "tr",
               "answers": [
@@ -8220,6 +9080,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "My parents didn't use to take photos on holiday.",
               "lang": "en",
               "answers": [
@@ -8270,6 +9131,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Did you use to send postcards?\" sorusuna doğru kısa cevap",
               "answer": "Yes, I did.",
               "choices": [
@@ -8286,6 +9148,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Eskiden yalnız seyahat etmezdim ama artık çok seviyorum.",
               "lang": "tr",
               "answers": [
@@ -8322,9 +9185,32 @@
           "type": "lesson",
           "title": "Bir yolculuk hikâyesi",
           "description": "Anlatmak: first, then, while, when, in the end",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "while uzun eylem, when kısa olay",
+              "body": "Hikâyede arka plandaki uzun eylem **while + past continuous** ile, onu bölen kısa olay **when + past simple** ile anlatılır: *I was waiting for the bus when I saw an old friend.* Türkçedeki \"-ken\" çoğu zaman **while** olur.",
+              "examples": [
+                "While we were walking along the beach, it started to rain. — Sahilde yürürken yağmur başladı.",
+                "I took a lot of photos while I was watching the sunrise. — Gün doğumunu izlerken çok fotoğraf çektim."
+              ],
+              "tip": "-ken = while + was/were -ing. Araya giren olay: when + V2."
+            },
+            {
+              "id": "r2",
+              "title": "First, then, in the end",
+              "body": "Hikâye sırası **first → then / after that → in the end** ile kurulur. **in the end** \"sonunda\" demektir: *In the end, we found a hostel.* **at the end of** ise bir şeyin bittiği yeri gösterir: *at the end of the trip.*",
+              "examples": [
+                "In the end, we found a hostel. — Sonunda bir hostel bulduk.",
+                "First we went to the hotel, then we explored the city. — Önce otele gittik, sonra şehri gezdik."
+              ],
+              "tip": "Sonunda = in the end. at the end of = bir şeyin bitişinde."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "\"Sonunda bir hostel bulduk.\"",
               "answer": "In the end, we found a hostel.",
               "choices": [
@@ -8341,6 +9227,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I was waiting for the bus ___ I saw an old friend.",
               "translation": "Otobüs beklerken eski bir arkadaşımı gördüm.",
               "answer": "when",
@@ -8352,6 +9239,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ we were walking along the beach, it started to rain.",
               "translation": "Sahilde yürürken yağmur başladı.",
               "answer": "While",
@@ -8363,6 +9251,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Önce otele gittik, sonra şehri gezdik.",
               "lang": "tr",
               "answers": [
@@ -8389,6 +9278,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "While we were having breakfast, the hostel owner told us a funny story.",
               "lang": "en",
               "answers": [
@@ -8460,6 +9350,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Gün doğumunu izlerken çok fotoğraf çektim.",
               "lang": "tr",
               "answers": [
@@ -8549,6 +9440,27 @@
           "type": "lesson",
           "title": "Özgeçmişim",
           "description": "experience, skills, graduate, intern: I've been working…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Özgeçmiş dili: I've been working … since",
+              "body": "Hâlâ devam eden işini ya da eğitimini **have been + -ing** ile anlatırsın: *I have been working as an intern since June.* Mezuniyet gibi bitmiş anlar **past simple** ile verilir: *She graduated in 2023.*",
+              "examples": [
+                "I have been learning English for two years. — İki yıldır İngilizce öğreniyorum.",
+                "How long has Kerem been working at this company? — Kerem ne zamandır bu şirkette çalışıyor?"
+              ],
+              "tip": "Mezun oldun (graduated), o zamandan beri çalışıyorsun (have been working)."
+            },
+            {
+              "id": "r2",
+              "title": "experience sayılamaz",
+              "body": "İş deneyimi anlamında **experience** sayılamaz: *a lot of experience*, *experiences* değil. *an experience* ise \"yaşanmış tek bir olay\" demektir.",
+              "examples": [
+                "I have a lot of experience in design. — Tasarım konusunda çok deneyimim var."
+              ],
+              "tip": "CV'de experience tekil kalır: a lot of experience, much experience."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -8575,6 +9487,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ working as an intern since June.",
               "translation": "Hazirandan beri stajyer olarak çalışıyorum.",
               "answer": "have been",
@@ -8586,6 +9499,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem has been ___ for jobs for a month.",
               "translation": "Kerem bir aydır iş başvuruları yapıyor.",
               "answer": "applying",
@@ -8597,6 +9511,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İki yıldır İngilizce öğreniyorum.",
               "lang": "tr",
               "answers": [
@@ -8621,6 +9536,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She graduated in 2023 and has worked here since then.",
               "lang": "en",
               "answers": [
@@ -8676,6 +9592,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I have a lot of experience in design.",
               "choices": [
@@ -8692,6 +9609,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem ne zamandır bu şirkette çalışıyor?",
               "lang": "tr",
               "answers": [
@@ -8727,9 +9645,32 @@
           "type": "lesson",
           "title": "Görevlerim",
           "description": "responsible for, was promoted, was asked to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Terfi ettim = I was promoted",
+              "body": "Türkçede \"terfi etti\" etken görünür ama İngilizcede **be promoted** edilgendir, çünkü terfiyi şirket verir: *Deniz was promoted last month.* Aynı mantıkla \"bana öğretildi, benden istendi\" de **was taught, was asked to** olur.",
+              "examples": [
+                "Deniz was promoted last month. — Deniz geçen ay terfi etti.",
+                "Last year I was asked to lead a small team. — Geçen yıl küçük bir ekibi yönetmem istendi."
+              ],
+              "tip": "Terfiyi sen vermiyorsun, alıyorsun: was promoted."
+            },
+            {
+              "id": "r2",
+              "title": "responsible for",
+              "body": "Görevini anlatırken **be responsible for + isim/-ing** kullanırsın: *I'm responsible for the company's social media.* Soru da aynı kalıpla kurulur: *Who is responsible for this project?*",
+              "examples": [
+                "I am responsible for the company's social media. — Şirketin sosyal medyasından sorumluyum.",
+                "Who is responsible for this project? — Bu projeden kim sorumlu?"
+              ],
+              "tip": "Sorumluluk hep for ile gelir: responsible for, of değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "terfi etti",
               "answer": "was promoted",
               "choices": [
@@ -8749,6 +9690,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I am responsible ___ the company's social media.",
               "translation": "Şirketin sosyal medyasından sorumluyum.",
               "answer": "for",
@@ -8760,6 +9702,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Last year I ___ asked to lead a small team.",
               "translation": "Geçen yıl küçük bir ekibi yönetmem istendi.",
               "answer": "was",
@@ -8771,6 +9714,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Deniz geçen ay terfi etti.",
               "lang": "tr",
               "answers": [
@@ -8790,6 +9734,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The game was designed by Elif and tested by Mia.",
               "lang": "en",
               "answers": [
@@ -8844,6 +9789,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "\"Bu projeden kim sorumlu?\"",
               "answer": "Who is responsible for this project?",
               "choices": [
@@ -8863,6 +9809,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Stajım sırasında bana çok şey öğretildi.",
               "lang": "tr",
               "answers": [
@@ -9051,6 +9998,28 @@
           "type": "lesson",
           "title": "Neden sizi işe alalım?",
           "description": "strength, weakness, hire, apply for",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "good at, apply for: mülakat edatları",
+              "body": "Mülakatta en çok kullanılan kalıplar sabit edatlarla gelir: **good at** (bir işte iyi olmak), **apply for** (bir işe başvurmak), **work for** (bir şirkette çalışmak). Arkalarından fiil gelirse **-ing** olur: *I'm good at solving problems.*",
+              "examples": [
+                "I'm good at solving problems. — Problem çözmekte iyiyim.",
+                "I'm applying for a job at a software company. — Bir yazılım şirketinde bir işe başvuruyorum."
+              ],
+              "tip": "Başvuru for ile: apply for a job. Yetenek at ile: good at."
+            },
+            {
+              "id": "r2",
+              "title": "Tell me about yourself",
+              "body": "Bu soru hayat hikâyeni değil, **kısa bir profesyonel özet** ister. Kim olduğunla başla (*I'm a recent graduate in …*), sonra deneyimini ve güçlü yanını ekle. Doğum yerinden ya da ailenden başlamak bu soruda tipik bir hatadır.",
+              "examples": [
+                "I'm a recent graduate in computer engineering. — Bilgisayar mühendisliğinden yeni mezunum.",
+                "I'm a fast learner, and I work well in a team. — Hızlı öğrenirim ve ekip içinde iyi çalışırım."
+              ],
+              "tip": "Kendini anlat = 30 saniyelik vitrin: kimsin, ne yaptın, neden buradasın."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -9077,6 +10046,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm good ___ solving problems.",
               "translation": "Problem çözmede iyiyim.",
               "answer": "at",
@@ -9088,6 +10058,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm applying ___ a job at a software company.",
               "translation": "Bir yazılım şirketindeki bir işe başvuruyorum.",
               "answer": "for",
@@ -9173,6 +10144,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "\"Tell me about yourself.\" sorusuna en uygun başlangıç hangisi?",
               "answer": "I'm a recent graduate in computer engineering.",
               "choices": [
@@ -9221,9 +10193,32 @@
           "type": "lesson",
           "title": "Eskiden ve şimdi",
           "description": "used to, present perfect ve passive bir arada",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kariyer zaman çizgisi",
+              "body": "Geçmişini anlatırken her döneme kendi zamanını ver: artık yapmadığın iş **used to** ile (*I used to work in a café*), belli bir an **past simple** ile (*I graduated last year*), bugün süren iş **have been + -ing** ile (*I've been working as a designer since 2024*) anlatılır.",
+              "examples": [
+                "I used to work in a café, but I've been working as a designer since 2024. — Eskiden bir kafede çalışırdım ama 2024'ten beri tasarımcı olarak çalışıyorum.",
+                "I graduated from university last year. — Geçen yıl üniversiteden mezun oldum."
+              ],
+              "tip": "Dün used to, o gün V2, bugüne kadar have been -ing."
+            },
+            {
+              "id": "r2",
+              "title": "Kuruldu = was founded",
+              "body": "Şirket, ofis ya da okul için \"kuruldu, açıldı\" **was founded / was opened** ile söylenir: *This company was founded ten years ago.* Türkçedeki \"-ıldı\" eki İngilizcede **was + V3** olur.",
+              "examples": [
+                "This company was founded ten years ago. — Bu şirket on yıl önce kuruldu.",
+                "Our office was opened in 2019. — Ofisimiz 2019'da açıldı."
+              ],
+              "tip": "Şirket kendini kurmaz: was founded."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Eskiden garsonluk yapardım.\"",
               "answer": "I used to work as a waiter.",
               "choices": [
@@ -9243,6 +10238,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to be shy, but now I enjoy giving presentations.",
               "translation": "Eskiden utangaçtım ama artık sunum yapmaktan keyif alıyorum.",
               "answer": "used",
@@ -9254,6 +10250,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Our office ___ opened in 2019.",
               "translation": "Ofisimiz 2019'da açıldı.",
               "answer": "was",
@@ -9265,6 +10262,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu şirket on yıl önce kuruldu.",
               "lang": "tr",
               "answers": [
@@ -9287,6 +10285,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I used to work in a café, but I've been working as a designer since 2024.",
               "lang": "en",
               "answers": [
@@ -9342,6 +10341,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Geçen yıl üniversiteden mezun oldum.\"",
               "answer": "I graduated from university last year.",
               "choices": [
@@ -9358,6 +10358,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Eskiden yazılımla ilgilenmezdim ama artık her gün kod yazıyorum.",
               "lang": "tr",
               "answers": [
@@ -9448,6 +10449,26 @@
           "type": "lesson",
           "title": "Unutulmaz bir gün",
           "description": "memorable, surprise, celebrate, ceremony",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "proud of = …ile gurur duymak",
+              "body": "Türkçede \"seninle gurur duyuyorum\" deriz ama İngilizcede edat **of** olur: *I'm so proud of you!* *proud with you* ya da *proud for you* yanlıştır.",
+              "examples": [
+                "I'm so proud of you! — Seninle çok gurur duyuyorum!"
+              ],
+              "tip": "Gurur of ile gelir: proud of you, proud of myself."
+            },
+            {
+              "id": "r2",
+              "title": "the most memorable day of my life",
+              "body": "Uzun sıfatların en üstünlüğü **the most + sıfat** ile yapılır: *the most memorable day.* \"Hayatımın\" kısmı **in** ile değil **of my life** ile söylenir.",
+              "examples": [
+                "It was the most memorable day of my life. — Hayatımın en unutulmaz günüydü."
+              ],
+              "tip": "the most + uzun sıfat + of my life: hayatının en güzel cümlesi."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -9474,6 +10495,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm so proud ___ you!",
               "translation": "Seninle çok gurur duyuyorum!",
               "answer": "of",
@@ -9485,6 +10507,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "It was the most ___ day of my life.",
               "translation": "Hayatımın en unutulmaz günüydü.",
               "answer": "memorable",
@@ -9620,6 +10643,28 @@
           "type": "lesson",
           "title": "Gergin ve gururlu",
           "description": "nervous, proud, tears; reported speech ve second conditional tekrarı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tekrar: aktarınca bir adım geri",
+              "body": "**told/said**'den sonra zaman geriye kayar: **is → was, will → would.** *\"I'm nervous.\"* → *He told me he was nervous.* Türkçedeki \"ağlayacağını söyledi\" cümlesi **would** ile kurulur.",
+              "examples": [
+                "Kerem told me he was nervous before his speech. — Kerem konuşmasından önce gergin olduğunu söyledi.",
+                "My mum said she would cry at the graduation. — Annem mezuniyette ağlayacağını söyledi."
+              ],
+              "tip": "said ile geçmişe döndün, cümle de döner: will → would."
+            },
+            {
+              "id": "r2",
+              "title": "Tekrar: If I were you / If I had",
+              "body": "Hayalî durum **If + past, would + fiil** ile kurulur: *If I had money, I would buy presents.* Tavsiye için **If I were you, I'd …** kullanılır. İki kalıpta da if'li tarafa would girmez.",
+              "examples": [
+                "If I were you, I would wear the blue suit. — Senin yerinde olsam mavi takımı giyerdim.",
+                "If I had money, I would buy everyone a present. — Param olsaydı herkese bir hediye alırdım."
+              ],
+              "tip": "if tarafı geçmiş, öbür taraf would. İkisi yer değiştirmez."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -9646,6 +10691,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If I ___ you, I would wear the blue suit.",
               "translation": "Senin yerinde olsam mavi takımı giyerdim.",
               "answer": "were",
@@ -9657,6 +10703,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem told me he ___ nervous before his speech.",
               "translation": "Kerem konuşmasından önce gergin olduğunu söyledi.",
               "answer": "was",
@@ -9668,6 +10715,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Annem mezuniyette ağlayacağını söyledi.",
               "lang": "tr",
               "answers": [
@@ -9693,6 +10741,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Param olsaydı herkese bir hediye alırdım.",
               "lang": "tr",
               "answers": [
@@ -9769,6 +10818,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "If I were you, I wouldn't worry so much about the speech.",
               "lang": "en",
               "answers": [
@@ -9963,6 +11013,27 @@
           "type": "lesson",
           "title": "Tören ve konuşma",
           "description": "ceremony, speech: passive, phrasal verbs ve must/can't tekrarı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tören yapıldı = was held",
+              "body": "Tören, toplantı, festival gibi etkinlikler \"yapılır\" derken **make** ya da **do** değil **hold** kullanılır. Bu yüzden *The ceremony was held in the garden* denir, *was made* denmez.",
+              "examples": [
+                "The ceremony was held in the university garden. — Tören üniversite bahçesinde yapıldı."
+              ],
+              "tip": "Etkinlik yapılır = is held. Pasta yapılır = is made."
+            },
+            {
+              "id": "r2",
+              "title": "They were given their diplomas",
+              "body": "**give** iki nesne alır, bu yüzden edilgende iki kuruluş mümkündür: *The diplomas were given by the rector.* ya da *The students were given their diplomas.* İkincisinde kişi öznedir ve İngilizcede çok doğaldır.",
+              "examples": [
+                "The diplomas were given by the rector. — Diplomalar rektör tarafından verildi.",
+                "The students were given their diplomas. — Öğrencilere diplomaları verildi."
+              ],
+              "tip": "Bana verildi = I was given. Kişiyle başlayan edilgen İngilizcede çok yaygındır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -9989,6 +11060,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The ceremony ___ held in the university garden.",
               "translation": "Tören üniversitenin bahçesinde yapıldı.",
               "answer": "was",
@@ -10011,6 +11083,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Diplomalar rektör tarafından verildi.",
               "lang": "tr",
               "answers": [
@@ -10089,6 +11162,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Doğru cümle hangisi?",
               "answer": "The students were given their diplomas.",
               "choices": [
@@ -10140,9 +11214,22 @@
           "type": "lesson",
           "title": "Bir yılın özeti",
           "description": "Bölüm tekrarı: tüm yapılar bir arada",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Doğru yapıyı ipucundan bul",
+              "body": "Bölüm tekrarında önce cümledeki ipucu kelimeye bak. **for/since** varsa **have + V3**, **if + geçmiş** varsa **would**, **said/told** varsa bir adım geri zaman gelir. Öznenin işi yapmadığı cümlede ise **be + V3** (edilgen) kullanılır.",
+              "examples": [
+                "I've lived in İzmir for a year. — Bir yıldır İzmir'de yaşıyorum.",
+                "Mia said that İzmir was her home now. — Mia İzmir'in artık evi olduğunu söyledi."
+              ],
+              "tip": "Önce ipucu kelimeyi avla: for, if, said, by. Zamanı o seçer."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I've lived in İzmir for a year.",
               "choices": [
@@ -10162,6 +11249,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif ___ been promoted to lead designer.",
               "translation": "Elif baş tasarımcılığa terfi etti.",
               "answer": "has",
@@ -10173,6 +11261,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I ___ more time, I would learn Spanish too.",
               "translation": "Daha çok zamanım olsaydı İspanyolca da öğrenirdim.",
               "answer": "had",
@@ -10184,6 +11273,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia, İzmir'in artık evi olduğunu söyledi.",
               "lang": "tr",
               "answers": [
@@ -10210,6 +11300,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The olives are picked by hand, and the oil is produced in Ayvalık.",
               "lang": "en",
               "answers": [
@@ -10279,6 +11370,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Saatlerdir bu konuşma üzerinde çalışıyorum ve neredeyse bitirdim.",
               "lang": "tr",
               "answers": [
