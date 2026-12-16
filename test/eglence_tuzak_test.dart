@@ -17,7 +17,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 import 'widget_test.dart' show FakeNotifications, FakeSpeech, pumpApp;
 
-final _raw = File(tuzakAsset).readAsStringSync();
+// Checkouts may turn LF into CRLF.
+final _raw = File(tuzakAsset).readAsStringSync().replaceAll('\r\n', '\n');
 final _items = parseTuzak(_raw);
 
 const _sample = [
