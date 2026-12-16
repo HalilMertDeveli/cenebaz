@@ -16,6 +16,28 @@
           "type": "lesson",
           "title": "Merhaba, ben...",
           "description": "my name is, I work as, tell me about yourself",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Meslekten önce a/an",
+              "body": "Türkçede \"Mühendisim\" deriz ama İngilizcede meslekten önce **a/an** şarttır: *I'm an engineer.* \"… olarak çalışıyorum\" demek için **work as a/an** kullanılır. *I am work* yanlıştır: ya *I am a…* ya *I work as a…* de.",
+              "examples": [
+                "I'm an accountant at a small company. — Küçük bir şirkette muhasebeciyim.",
+                "I work as a nurse at a city hospital. — Bir şehir hastanesinde hemşire olarak çalışıyorum."
+              ],
+              "tip": "Meslek yalnız gezmez, yanında a/an olur. \"I am work\" yok: ya I am a…, ya I work as a…"
+            },
+            {
+              "id": "r2",
+              "title": "Thank you for + -ing",
+              "body": "*for* bir edattır; ardından fiil gelirse **-ing** alır: *Thank you for inviting me.* *Thank you for invite me* yanlıştır. İsimle de kullanılır: *Thank you for your time.*",
+              "examples": [
+                "Thank you for inviting me. — Beni davet ettiğiniz için teşekkür ederim.",
+                "Thank you for meeting me today. — Bugün benimle görüştüğünüz için teşekkürler."
+              ],
+              "tip": "for'dan sonra fiil -ing giyer: for inviting, for meeting, for calling."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -65,6 +87,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Thank you for ___ me.",
               "translation": "Beni davet ettiğiniz için teşekkür ederim.",
               "answer": "inviting",
@@ -151,6 +174,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ as a sales assistant.",
               "translation": "Satış asistanı olarak çalışıyorum.",
               "answer": "work",
@@ -162,6 +186,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şu anda bir bankada çalışıyorum.",
               "lang": "tr",
               "answers": [
@@ -187,6 +212,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Thank you for inviting me.",
               "translation": "Beni davet ettiğiniz için teşekkür ederim."
             }
@@ -197,6 +223,28 @@
           "type": "lesson",
           "title": "Eğitim",
           "description": "graduated from, studied, degree, internship",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I graduated from, \"I am graduated\" değil",
+              "body": "Türkçedeki \"mezunum\" yüzünden *I am graduated* denir; doğrusu **I graduated from** + okul. Okulun adından önce **from** unutulmaz. \"… okudum\" ise **studied** + bölüm: *I studied economics.*",
+              "examples": [
+                "I graduated from Ankara University in 2019. — 2019'da Ankara Üniversitesinden mezun oldum.",
+                "I studied economics. — Ekonomi okudum."
+              ],
+              "tip": "Mezun olmak bir eylemdir, durum değil: I graduated FROM… \"-den\" Türkçede, \"from\" İngilizcede."
+            },
+            {
+              "id": "r2",
+              "title": "Staj \"do\" edilir, diploma \"in\" ile gelir",
+              "body": "*Staj yapmak* = **do an internship**; *make an internship* denmez. Üniversite diploması için **a degree in** + alan kullanılır: *a degree in computer science.*",
+              "examples": [
+                "I did an internship at a bank. — Bir bankada staj yaptım.",
+                "I have a degree in chemistry. — Kimya diplomam var."
+              ],
+              "tip": "\"Yapmak\" görünce hemen make deme: staj, ödev, iş \"do\" ister."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -223,6 +271,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İstanbul Üniversitesinden mezun oldum.",
               "lang": "tr",
               "answers": [
@@ -241,6 +290,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ economics at university.",
               "translation": "Üniversitede ekonomi okudum.",
               "answer": "studied",
@@ -252,6 +302,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I graduated from Ege University in 2020.",
               "answers": [
                 "I graduated from Ege University in 2020."
@@ -284,6 +335,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I did an internship at a hotel.",
               "lang": "en",
               "answers": [
@@ -323,6 +375,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I have a ___ in computer science.",
               "translation": "Bilgisayar bilimleri diplomam var.",
               "answer": "degree",
@@ -334,6 +387,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İşletme okudum.",
               "lang": "tr",
               "answers": [
@@ -353,6 +407,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I graduated from Istanbul University.",
               "translation": "İstanbul Üniversitesinden mezun oldum."
             }
@@ -472,6 +527,28 @@
           "type": "lesson",
           "title": "Deneyim yılları",
           "description": "years of experience, for, since, full-time",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "for mu, since mi?",
+              "body": "Süre (beş yıl, altı ay) **for** ile, başlangıç anı (2021, pazartesi) **since** ile gelir. Türkçede ikisi de \"-dır / -den beri\" olduğu için karışır. Hâlâ süren iş için **present perfect** kullan: *I have worked here since 2021.*",
+              "examples": [
+                "I have been a nurse for six years. — Altı yıldır hemşireyim.",
+                "I have lived in İzmir since 2018. — 2018'den beri İzmir'de yaşıyorum."
+              ],
+              "tip": "For = kum saati (ne kadar), since = takvimdeki gün (ne zamandan beri)."
+            },
+            {
+              "id": "r2",
+              "title": "Three years OF experience",
+              "body": "\"Üç yıllık deneyimim var\" = **I have three years of experience**. *experience* burada sayılamaz; *three experiences* denmez. Alanı **in** ile ekle: *in sales*.",
+              "examples": [
+                "I have five years of experience in marketing. — Pazarlamada beş yıllık deneyimim var.",
+                "I work full-time in the tourism industry. — Turizm sektöründe tam zamanlı çalışıyorum."
+              ],
+              "tip": "Yıl sayılır, deneyim sayılmaz: three years OF experience IN sales."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -498,6 +575,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Üç yıllık deneyimim var.",
               "lang": "tr",
               "answers": [
@@ -521,6 +599,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have been a teacher ___ five years.",
               "translation": "Beş yıldır öğretmenim.",
               "answer": "for",
@@ -532,6 +611,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I have three years of experience in sales.",
               "answers": [
                 "I have three years of experience in sales."
@@ -603,6 +683,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have worked here ___ 2021.",
               "translation": "2021'den beri burada çalışıyorum.",
               "answer": "since",
@@ -636,6 +717,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "I have three years of experience.",
               "translation": "Üç yıllık deneyimim var."
             }
@@ -669,6 +751,28 @@
           "type": "lesson",
           "title": "Sorumluluklar",
           "description": "responsible for, managed, prepared, customers",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Responsible FOR",
+              "body": "\"-den sorumluydum\" = **I was responsible for** + isim ya da *-ing*. Türkçedeki \"-den\" yüzünden *responsible from* denir; doğru edat **for**. Geçmiş işler için **was**, şimdiki için **am** kullan.",
+              "examples": [
+                "I was responsible for customer service. — Müşteri hizmetlerinden sorumluydum.",
+                "I'm responsible for training new staff. — Yeni personeli eğitmekten sorumluyum."
+              ],
+              "tip": "Türkçe \"-den\" der, İngilizce \"for\" der: responsible FOR, asla \"from\" değil."
+            },
+            {
+              "id": "r2",
+              "title": "\"did\" yerine net bir fiil",
+              "body": "Mülakatta *I did reports* demek silik kalır; işi anlatan fiili seç: **prepared reports, managed a team, worked with customers**. Eski görevler **past simple** (*-ed*) ile anlatılır.",
+              "examples": [
+                "I prepared weekly sales reports. — Haftalık satış raporları hazırladım.",
+                "I managed a small team of four. — Dört kişilik küçük bir ekibi yönettim."
+              ],
+              "tip": "\"Yaptım\" deme, ne yaptıysan onu söyle: prepared, managed, handled."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -695,6 +799,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Haftalık raporlar hazırladım.",
               "lang": "tr",
               "answers": [
@@ -712,6 +817,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I was ___ for a team of five people.",
               "translation": "Beş kişilik bir ekipten sorumluydum.",
               "answer": "responsible",
@@ -723,6 +829,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I managed a small team.",
               "answers": [
                 "I managed a small team."
@@ -755,6 +862,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I was responsible for customer service.",
               "lang": "en",
               "answers": [
@@ -793,6 +901,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ with customers every day.",
               "translation": "Her gün müşterilerle çalıştım.",
               "answer": "worked",
@@ -804,6 +913,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Küçük bir ekibi yönettim.",
               "lang": "tr",
               "answers": [
@@ -823,6 +933,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I was responsible for customer service.",
               "translation": "Müşteri hizmetlerinden sorumluydum."
             }
@@ -833,6 +944,28 @@
           "type": "lesson",
           "title": "Beceriler",
           "description": "skills, good at, speak, teamwork",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Good AT + -ing",
+              "body": "\"-de iyiyim\" = **I'm good at** + isim ya da **-ing**: *good at solving problems*. *good in* veya *good at solve* yanlıştır. Araçlar ve insanlar için *good with* da olur: *good with Excel*.",
+              "examples": [
+                "I'm good at solving problems. — Problem çözmekte iyiyim.",
+                "She is good with numbers. — Sayılarla arası iyidir."
+              ],
+              "tip": "at'ten sonra fiil yalın kalmaz, -ing'lenir: good at solving, good at selling."
+            },
+            {
+              "id": "r2",
+              "title": "Dil SPEAK edilir",
+              "body": "Bir dili bilmek için **speak** kullanılır: *I speak German.* *talk* biriyle sohbeti (*talk to someone*), *tell* ise birine bir şey anlatmayı söyler. *I can talk English* doğal değildir.",
+              "examples": [
+                "I speak English and a little French. — İngilizce ve biraz Fransızca konuşurum.",
+                "I can talk to customers on the phone. — Müşterilerle telefonda konuşabilirim."
+              ],
+              "tip": "Dil speak edilir, insanla talk edilir, hikâye tell edilir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -859,6 +992,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Excel'i çok iyi kullanırım.",
               "lang": "tr",
               "answers": [
@@ -882,6 +1016,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I can ___ English and German.",
               "translation": "İngilizce ve Almanca konuşabilirim.",
               "answer": "speak",
@@ -893,6 +1028,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I am good at solving problems.",
               "answers": [
                 "I am good at solving problems.",
@@ -926,6 +1062,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I am good at communication.",
               "lang": "en",
               "answers": [
@@ -999,6 +1136,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I am good at solving problems.",
               "translation": "Problem çözmekte iyiyim."
             }
@@ -1111,6 +1249,28 @@
           "type": "lesson",
           "title": "Başarılar",
           "description": "increased, won, finished on time, goal",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Başarı: past simple + rakam",
+              "body": "Başarıyı **past simple** ile anlat ve mümkünse rakam ver: *I increased sales by 20 percent.* Artış miktarı **by** ile söylenir. Düzensiz fiillere dikkat: *win → won*.",
+              "examples": [
+                "I increased sales by twenty percent. — Satışları yüzde yirmi artırdım.",
+                "Last year our team won an award. — Geçen yıl ekibimiz bir ödül kazandı."
+              ],
+              "tip": "\"Çok artırdım\" değil, \"by 20 percent\": rakam konuşur. Win'in geçmişi won, \"winned\" yok."
+            },
+            {
+              "id": "r2",
+              "title": "On time ve hedefe ulaşmak",
+              "body": "\"Zamanında\" = **on time** (planlanan saatte); *in time* \"son anda yetişti\" demektir. Hedefe ulaşmak: **reach / achieve / meet a goal**; *arrive a goal* denmez.",
+              "examples": [
+                "We finished the project on time. — Projeyi zamanında bitirdik.",
+                "We reached our goal in May. — Mayısta hedefimize ulaştık."
+              ],
+              "tip": "On time = tam saatinde; in time = son dakika kurtarışı."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1137,6 +1297,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Satışları yüzde yirmi artırdım.",
               "lang": "tr",
               "answers": [
@@ -1160,6 +1321,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Last year I ___ an award.",
               "translation": "Geçen yıl bir ödül kazandım.",
               "answer": "won",
@@ -1171,6 +1333,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "We finished the project on time.",
               "answers": [
                 "We finished the project on time."
@@ -1203,6 +1366,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "We finished the project on time.",
               "lang": "en",
               "answers": [
@@ -1242,6 +1406,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ a new system for the team.",
               "translation": "Ekip için yeni bir sistem oluşturdum.",
               "answer": "created",
@@ -1253,6 +1418,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Hedefimize ulaştık.",
               "lang": "tr",
               "answers": [
@@ -1273,6 +1439,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I increased sales by twenty percent.",
               "translation": "Satışları yüzde yirmi artırdım."
             }
@@ -1306,6 +1473,28 @@
           "type": "lesson",
           "title": "Güçlü ve zayıf yönler",
           "description": "strength, weakness, organized, improving",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Zayıf yönü çabayla bitir",
+              "body": "Zayıf yönü söyle ama hemen ne yaptığını ekle: **I'm working on it / I'm improving my…** Süren çabayı **present continuous** anlatır. *I have no weaknesses* demek mülakatta kötü izlenim bırakır.",
+              "examples": [
+                "My weakness is public speaking, but I'm working on it. — Zayıf yönüm topluluk önünde konuşmak ama üzerinde çalışıyorum.",
+                "I'm improving my time management. — Zaman yönetimimi geliştiriyorum."
+              ],
+              "tip": "Kusuru değil yolculuğu anlat: zayıf yön + but + I'm working on it."
+            },
+            {
+              "id": "r2",
+              "title": "work hard, \"hardly\" değil",
+              "body": "\"Çok çalışmak\" = **work hard**; *hard* burada zarftır ve *-ly* almaz. **hardly** \"neredeyse hiç\" demektir: *I hardly work* tam ters anlam verir. Güçlü yönü sıfatla söyle: *organized, reliable, patient*.",
+              "examples": [
+                "I work hard and I'm very organized. — Çok çalışırım ve çok düzenliyim.",
+                "My greatest strength is my patience. — En güçlü yönüm sabrım."
+              ],
+              "tip": "\"I hardly work\" diyen \"neredeyse hiç çalışmam\" demiş olur. Çalışkansan sadece hard."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1332,6 +1521,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "En güçlü yönüm sabrım.",
               "lang": "tr",
               "answers": [
@@ -1353,6 +1543,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Sometimes I work too ___.",
               "translation": "Bazen gereğinden fazla çalışırım.",
               "answer": "hard",
@@ -1364,6 +1555,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "My weakness is public speaking.",
               "answers": [
                 "My weakness is public speaking."
@@ -1396,6 +1588,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I am working on it.",
               "lang": "en",
               "answers": [
@@ -1435,6 +1628,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I am very ___ and I never miss deadlines.",
               "translation": "Çok düzenliyim ve teslim tarihlerini asla kaçırmam.",
               "answer": "organized",
@@ -1446,6 +1640,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Topluluk önünde konuşma becerimi geliştiriyorum.",
               "lang": "tr",
               "answers": [
@@ -1469,6 +1664,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "My greatest strength is my patience.",
               "translation": "En güçlü yönüm sabrım."
             }
@@ -1479,6 +1675,28 @@
           "type": "lesson",
           "title": "Neden bu şirket?",
           "description": "why us, opportunity, international, values",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Neden biz? Somut sebep",
+              "body": "*Why do you want to work for us?* sorusuna *because it is a big company* yerine somut bir şey söyle: değerler, ürünler, fırsat. **want** sonrası **to + yalın fiil** gelir: *want to work*.",
+              "examples": [
+                "I want to work for a company with strong values. — Güçlü değerleri olan bir şirkette çalışmak istiyorum.",
+                "This is a great opportunity for me. — Bu benim için harika bir fırsat."
+              ],
+              "tip": "\"Büyük şirketsiniz\" herkesin cevabı; bir ürününü ya da değerini adıyla an."
+            },
+            {
+              "id": "r2",
+              "title": "well mi, good mu?",
+              "body": "Fiili niteleyen kelime **well** (zarf): *I know your products very well.* **good** sıfattır, isimle ya da *be* ile gelir: *Your products are good.* \"Çok iyi biliyorum\" yüzünden *very good* hatası sık yapılır.",
+              "examples": [
+                "I know your market very well. — Pazarınızı çok iyi tanıyorum.",
+                "Your new app is really good. — Yeni uygulamanız gerçekten iyi."
+              ],
+              "tip": "Fiilden sonra well, isimden önce good: speak well, a good speaker."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1505,6 +1723,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şirketinizin değerlerini beğeniyorum.",
               "lang": "tr",
               "answers": [
@@ -1524,6 +1743,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Why do you want to ___ for us?",
               "translation": "Neden bizim için çalışmak istiyorsunuz?",
               "answer": "work",
@@ -1567,6 +1787,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "This is a great opportunity for me.",
               "lang": "en",
               "answers": [
@@ -1610,6 +1831,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I know your products very ___.",
               "translation": "Ürünlerinizi çok iyi tanıyorum.",
               "answer": "well",
@@ -1621,6 +1843,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Uluslararası bir ekipte çalışmak istiyorum.",
               "lang": "tr",
               "answers": [
@@ -1644,6 +1867,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "This is a great opportunity for me.",
               "translation": "Bu benim için harika bir fırsat."
             }
@@ -1763,6 +1987,28 @@
           "type": "lesson",
           "title": "Maaş ve gelecek",
           "description": "salary expectations, promotion, in five years",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Maaşı kibarca konuş",
+              "body": "Maaş sorusuna hemen rakam atmak ya da *How much will you pay me?* demek sert durur. **salary expectations** sorusunu tanı; esneklik için **The salary is negotiable / I'm flexible about the salary** de.",
+              "examples": [
+                "I'm flexible about the salary. — Maaş konusunda esneğim.",
+                "The salary is negotiable. — Maaş pazarlığa açık."
+              ],
+              "tip": "\"Ne kadar vereceksiniz?\" kapıyı kapatır; \"I'm flexible\" kapıyı aralık bırakır."
+            },
+            {
+              "id": "r2",
+              "title": "in five years, would like TO",
+              "body": "\"Beş yıl içinde / sonra\" = **in five years**; *after five years* geçmişteki bir olaydan sonrasını anlatır. Kibar istek **I'd like to + yalın fiil**: *I would like to learn*, *I would like learn* değil.",
+              "examples": [
+                "In five years, I want to be a team leader. — Beş yıl içinde takım lideri olmak istiyorum.",
+                "I would like to learn new skills. — Yeni beceriler öğrenmek isterim."
+              ],
+              "tip": "Gelecek \"in\" ile gelir, \"after\" geriye bakar. would like TO: to'yu yutma."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1789,6 +2035,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Beş yıl içinde yönetici olmak istiyorum.",
               "lang": "tr",
               "answers": [
@@ -1815,6 +2062,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What are your salary ___?",
               "translation": "Maaş beklentileriniz nedir?",
               "answer": "expectations",
@@ -1826,6 +2074,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Where do you see yourself in five years?",
               "answers": [
                 "Where do you see yourself in five years?"
@@ -1858,6 +2107,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The salary is negotiable.",
               "lang": "en",
               "answers": [
@@ -1898,6 +2148,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I would like to ___ new skills.",
               "translation": "Yeni beceriler öğrenmek isterim.",
               "answer": "learn",
@@ -1909,6 +2160,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Maaş konusunda esneğim.",
               "lang": "tr",
               "answers": [
@@ -1934,6 +2186,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Where do you see yourself in five years?",
               "translation": "Kendinizi beş yıl sonra nerede görüyorsunuz?"
             }
@@ -1967,6 +2220,28 @@
           "type": "lesson",
           "title": "Soru sormak",
           "description": "next steps, start date, tell me more",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sıra sende: soru sor",
+              "body": "*Do you have any questions for us?* sorusuna *No* demek ilgisizlik gibi görünür. Hazır kalıplar: **What are the next steps? / When is the start date? / Could you tell me more about…?** *Could* daha kibar duyulur.",
+              "examples": [
+                "Could you tell me more about the team? — Ekip hakkında biraz daha bilgi verebilir misiniz?",
+                "When is the start date? — Başlangıç tarihi ne zaman?"
+              ],
+              "tip": "Sona \"No questions\" ile girme; cebinde en az bir soru dursun."
+            },
+            {
+              "id": "r2",
+              "title": "What … like? (How … like değil)",
+              "body": "\"Nasıl geçiyor / nasıl görünüyor\" diye sorarken **What does it look like?** denir. *How does it look like?* yanlıştır, çünkü *like* zaten \"nasıl\"ı karşılar. Ya **What … like** ya da yalnız **How** kullan.",
+              "examples": [
+                "What does a typical day look like? — Tipik bir gün nasıl geçiyor?",
+                "How is the team organized? — Ekip nasıl yapılanmış?"
+              ],
+              "tip": "What ile like el ele, How yalnız yürür. \"How … look like\" çift \"nasıl\" olur."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1993,6 +2268,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bir sorum var.",
               "lang": "tr",
               "answers": [
@@ -2011,6 +2287,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Do you have any ___ for us?",
               "translation": "Bize sormak istediğiniz bir şey var mı?",
               "answer": "questions",
@@ -2022,6 +2299,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "What does a typical day look like?",
               "answers": [
                 "What does a typical day look like?"
@@ -2054,6 +2332,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "What are the next steps?",
               "lang": "en",
               "answers": [
@@ -2095,6 +2374,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "When is the start ___?",
               "translation": "Başlangıç tarihi ne zaman?",
               "answer": "date",
@@ -2106,6 +2386,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ekip hakkında biraz daha bilgi verebilir misiniz?",
               "lang": "tr",
               "answers": [
@@ -2132,6 +2413,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "What are the next steps?",
               "translation": "Sonraki adımlar neler?"
             }
@@ -2142,6 +2424,28 @@
           "type": "lesson",
           "title": "Teşekkür ve vedalaşma",
           "description": "thank you for your time, look forward to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Look forward TO + -ing",
+              "body": "**I look forward to hearing from you** kalıbında *to* bir edattır, bu yüzden fiil **-ing** alır: *to hearing*, *to hear* değil. *I'm looking forward to* biraz daha samimi, *I look forward to* daha resmîdir.",
+              "examples": [
+                "I look forward to hearing from you. — Sizden haber almayı dört gözle bekliyorum.",
+                "We look forward to working with you. — Sizinle çalışmayı dört gözle bekliyoruz."
+              ],
+              "tip": "Buradaki \"to\" bir tuzak: look forward to HEARING. Arkasından -ing gelen nadir \"to\"."
+            },
+            {
+              "id": "r2",
+              "title": "Güvenli kapanış",
+              "body": "Görüşme bitince **Thank you for your time** ve **It was a pleasure to meet you** en güvenli cümlelerdir. *Bye bye* ya da *See you* fazla samimi kaçar. *We will contact you* denirse kısa bir teşekkür yeter.",
+              "examples": [
+                "Thank you for your time. — Zaman ayırdığınız için teşekkür ederim.",
+                "It was a pleasure to meet you. — Sizinle tanışmak bir zevkti."
+              ],
+              "tip": "Mülakattan \"Bye bye\" ile çıkılmaz: Thank you for your time + sağlam bir el sıkışma."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2168,6 +2472,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Zaman ayırdığınız için teşekkür ederim.",
               "lang": "tr",
               "answers": [
@@ -2187,6 +2492,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I look ___ to hearing from you.",
               "translation": "Sizden haber almayı dört gözle bekliyorum.",
               "answer": "forward",
@@ -2198,6 +2504,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "It was a pleasure to meet you.",
               "answers": [
                 "It was a pleasure to meet you."
@@ -2230,6 +2537,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "We will contact you next week.",
               "lang": "en",
               "answers": [
@@ -2274,6 +2582,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "It was a ___ to meet you.",
               "translation": "Sizinle tanışmak bir zevkti.",
               "answer": "pleasure",
@@ -2285,6 +2594,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sizden haber almayı bekliyorum.",
               "lang": "tr",
               "answers": [
@@ -2306,6 +2616,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Thank you for your time.",
               "translation": "Zaman ayırdığınız için teşekkür ederim."
             }
@@ -2418,6 +2729,28 @@
           "type": "lesson",
           "title": "E-posta ve sohbet",
           "description": "dear, best regards, attached, small talk",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Resmî e-posta: Dear … / Best regards",
+              "body": "Resmî e-posta **Dear Mr./Ms. + soyadı** ile açılır; *Dear Ahmet Bey* gibi Türkçe kalıp taşınmaz. Ek dosya için **Please find my CV attached** yazılır. Kapanış **Best regards** ve adındır.",
+              "examples": [
+                "Dear Ms. Clark, thank you for the interview. — Sayın Bayan Clark, görüşme için teşekkür ederim.",
+                "Please find my CV attached. — CV'mi ekte bulabilirsiniz."
+              ],
+              "tip": "Dear + soyad ile aç, Best regards + ad ile kapat; ortası kısa ve net."
+            },
+            {
+              "id": "r2",
+              "title": "Small talk: güvenli konular",
+              "body": "Görüşme öncesi küçük sohbet (*small talk*) hava, trafik ve hafta sonu gibi güvenli konulardır: *How was your weekend?* Kısa ve olumlu cevap ver; dertlerini uzun uzun anlatma.",
+              "examples": [
+                "How was your weekend? — Hafta sonunuz nasıldı?",
+                "The traffic was terrible this morning, but I made it. — Bu sabah trafik berbattı ama yetiştim."
+              ],
+              "tip": "Small talk'ta hava, trafik, hafta sonu konuşulur; maaş, siyaset ve dertler kapıda kalır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2444,6 +2777,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Görüşme için tekrar teşekkürler.",
               "lang": "tr",
               "answers": [
@@ -2463,6 +2797,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Dear Mr. Clark, ___ you for the interview.",
               "translation": "Sayın Bay Clark, görüşme için teşekkür ederim.",
               "answer": "thank",
@@ -2474,6 +2809,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Please find my CV attached.",
               "answers": [
                 "Please find my CV attached."
@@ -2506,6 +2842,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "How was your weekend?",
               "lang": "en",
               "answers": [
@@ -2547,6 +2884,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The traffic was ___ this morning.",
               "translation": "Bu sabah trafik berbattı.",
               "answer": "terrible",
@@ -2558,6 +2896,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "CV'mi ekte bulabilirsiniz.",
               "lang": "tr",
               "answers": [
@@ -2579,6 +2918,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Thank you again for the interview.",
               "translation": "Görüşme için tekrar teşekkürler."
             }
@@ -2613,6 +2953,28 @@
           "type": "lesson",
           "title": "CV'nin bölümleri",
           "description": "work experience, education, skills, contact details",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "CV'nin beş başlığı",
+              "body": "İngilizce CV'de standart başlıklar: **Contact details, Summary, Work experience, Education, Skills**. Genelde bir sayfa, kısa ve net cümleler beklenir. Doğum yeri, medeni hal gibi bilgiler çoğu yabancı ilanda istenmez.",
+              "examples": [
+                "My contact details are at the top. — İletişim bilgilerim en üstte.",
+                "I put my degree in the education section. — Diplomamı eğitim bölümüne yazdım."
+              ],
+              "tip": "Bir sayfa, beş başlık: iletişim, özet, deneyim, eğitim, beceriler."
+            },
+            {
+              "id": "r2",
+              "title": "CV mi, résumé mi?",
+              "body": "İngiliz İngilizcesinde **CV**, Amerikan İngilizcesinde çoğunlukla **résumé** (resume) denir; ikisi de özgeçmiştir. Güncellemek **update**, göndermek **send** ile söylenir.",
+              "examples": [
+                "I updated my résumé last week. — Geçen hafta özgeçmişimi güncelledim.",
+                "Please send us your CV. — Lütfen bize CV'nizi gönderin."
+              ],
+              "tip": "Londra'da CV, New York'ta résumé: aynı kâğıt, iki ad."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2639,6 +3001,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "CV'mde üç bölüm var.",
               "lang": "tr",
               "answers": [
@@ -2660,6 +3023,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I put my degree in the ___ section.",
               "translation": "Diplomamı eğitim bölümüne yazdım.",
               "answer": "education",
@@ -2671,6 +3035,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "My résumé is only one page long.",
               "answers": [
                 "My résumé is only one page long.",
@@ -2704,6 +3069,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Please send us your CV.",
               "lang": "en",
               "answers": [
@@ -2723,6 +3089,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "özgeçmiş",
               "answer": "résumé",
               "choices": [
@@ -2746,6 +3113,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Keep your CV short and ___.",
               "translation": "CV'nizi kısa ve net tutun.",
               "answer": "clear",
@@ -2757,6 +3125,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İletişim bilgilerim en üstte.",
               "lang": "tr",
               "answers": [
@@ -2778,6 +3147,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "I updated my résumé last week.",
               "translation": "Geçen hafta özgeçmişimi güncelledim."
             }
@@ -2788,6 +3158,28 @@
           "type": "lesson",
           "title": "Eylem fiilleri",
           "description": "managed, built, led, improved, organized, reduced",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Düzensiz eylem fiilleri",
+              "body": "CV'de geçmiş işler **past simple** ile yazılır ve düzensiz fiiller ezber ister: *lead → led, build → built*. *leaded, builded* yanlıştır. Düzenliler *-ed* alır: *organized, improved, reduced*.",
+              "examples": [
+                "I led a team of six designers. — Altı tasarımcıdan oluşan bir ekibe liderlik ettim.",
+                "I built a new website for the shop. — Mağaza için yeni bir web sitesi kurdum."
+              ],
+              "tip": "Lead-led, build-built: kısa ve sert. Aklına \"-ed\" geliyorsa iki kez düşün."
+            },
+            {
+              "id": "r2",
+              "title": "Fiil + ne + ne kadar",
+              "body": "CV maddesi güçlü bir fiille başlar, sonuca rakam ekler: *Reduced costs by 10%.* Miktar **by** ile verilir. Bu kalıp hem kısa hem de ikna edicidir.",
+              "examples": [
+                "I reduced costs by ten percent. — Maliyetleri yüzde on azalttım.",
+                "I managed a budget of fifty thousand dollars. — Elli bin dolarlık bir bütçeyi yönettim."
+              ],
+              "tip": "Üç parça, tek satır: Reduced + costs + by 10%."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2814,6 +3206,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yeni bir web sitesi kurdum.",
               "lang": "tr",
               "answers": [
@@ -2835,6 +3228,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ a team of six designers.",
               "translation": "Altı tasarımcıdan oluşan bir ekibe liderlik ettim.",
               "answer": "led",
@@ -2846,6 +3240,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I improved our customer service.",
               "answers": [
                 "I improved our customer service."
@@ -2878,6 +3273,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I reduced costs by ten percent.",
               "lang": "en",
               "answers": [
@@ -2920,6 +3316,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Last year I ___ a big conference.",
               "translation": "Geçen yıl büyük bir konferans düzenledim.",
               "answer": "organized",
@@ -2931,6 +3328,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Satış sürecini iyileştirdim.",
               "lang": "tr",
               "answers": [
@@ -2950,6 +3348,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "I managed a budget of fifty thousand dollars.",
               "translation": "Elli bin dolarlık bir bütçeyi yönettim."
             }
@@ -3083,6 +3482,28 @@
           "type": "lesson",
           "title": "Beceriler ve dil seviyeleri",
           "description": "I'm good at, fluent, native, intermediate, basic",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dil seviyeni doğru söyle",
+              "body": "Seviyeler: **native** (ana dil), **fluent** (akıcı), **advanced**, **intermediate**, **basic**. \"İngilizcem akıcı\" = **I'm fluent in English** ya da **My English is fluent**; *I'm fluent English* değil. Seviyeni abartma, görüşmede hemen anlaşılır.",
+              "examples": [
+                "I'm fluent in English. — İngilizcem akıcı.",
+                "Turkish is my native language. — Türkçe ana dilim."
+              ],
+              "tip": "fluent IN English: \"in\" düşerse cümle tökezler."
+            },
+            {
+              "id": "r2",
+              "title": "Beceri + kanıt",
+              "body": "Becerini **I'm good at + isim / -ing** ile söyle: *good at data analysis*. *good in* ya da *good on* denmez. Ardından kısa bir örnek eklersen iddia inandırıcı olur.",
+              "examples": [
+                "I'm good at data analysis. — Veri analizinde iyiyim.",
+                "I'm good at working under pressure. — Baskı altında çalışmakta iyiyim."
+              ],
+              "tip": "Beceriyi söyledin mi peşine bir örnek koy: good at X, last year I…"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3109,6 +3530,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İngilizcem akıcı.",
               "lang": "tr",
               "answers": [
@@ -3129,6 +3551,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Turkish is my ___ language.",
               "translation": "Türkçe ana dilim.",
               "answer": "native",
@@ -3140,6 +3563,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I'm good at working under pressure.",
               "answers": [
                 "I'm good at working under pressure.",
@@ -3173,6 +3597,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I have intermediate German.",
               "lang": "en",
               "answers": [
@@ -3215,6 +3640,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm good ___ data analysis.",
               "translation": "Veri analizinde iyiyim.",
               "answer": "at",
@@ -3226,6 +3652,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Ekip çalışmasında iyiyim.",
               "lang": "tr",
               "answers": [
@@ -3248,6 +3675,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "My English is advanced, and I'm learning Spanish.",
               "translation": "İngilizcem ileri seviyede ve İspanyolca öğreniyorum."
             }
@@ -3362,6 +3790,28 @@
           "type": "lesson",
           "title": "Ses ve görüntü",
           "description": "Can you hear me?, You're on mute, Sorry, you froze",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "You're on mute",
+              "body": "Ses sorunu olunca hazır kalıpları kullan: **Can you hear me? / You're on mute / Sorry, you froze**. *mute* \"sessiz\"dir; *You're on mute* = mikrofonun kapalı. Kibarlık için *Sorry* ile başla.",
+              "examples": [
+                "Sorry, I think you're on mute. — Pardon, sanırım mikrofonunuz kapalı.",
+                "Can you hear me okay? — Beni iyi duyabiliyor musunuz?"
+              ],
+              "tip": "\"Your microphone is closed\" denmez; tek kalıp: You're on mute."
+            },
+            {
+              "id": "r2",
+              "title": "Turn on; see ve hear",
+              "body": "Cihaz açmak **turn on / switch on**, kapatmak **turn off**; *open the camera* doğal değildir. Görüntü için **see**, ses için **hear**: *I can see you, but I can't hear you.*",
+              "examples": [
+                "Could you turn on your camera? — Kameranızı açabilir misiniz?",
+                "I can see you, but I can't hear you. — Sizi görüyorum ama duyamıyorum."
+              ],
+              "tip": "Kapı open edilir, cihaz turn on edilir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3388,6 +3838,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Beni duyabiliyor musunuz?",
               "lang": "tr",
               "answers": [
@@ -3407,6 +3858,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sorry, you're on ___.",
               "translation": "Pardon, mikrofonunuz kapalı.",
               "answer": "mute",
@@ -3418,6 +3870,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I can see you, but I can't hear you.",
               "answers": [
                 "I can see you, but I can't hear you."
@@ -3450,6 +3903,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sorry, you froze for a moment.",
               "lang": "en",
               "answers": [
@@ -3504,6 +3958,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Kameranızı açabilir misiniz?",
               "lang": "tr",
               "answers": [
@@ -3527,6 +3982,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I think you're on mute.",
               "translation": "Sanırım mikrofonunuz kapalı."
             }
@@ -3537,6 +3993,28 @@
           "type": "lesson",
           "title": "Tekrar isteme",
           "description": "Could you repeat that?, You're breaking up, I didn't catch that",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kibarca tekrar iste",
+              "body": "Anlamadığında *What?* demek kaba kaçar. **Could you repeat that? / Sorry, I didn't catch that / Could you speak a little more slowly?** kullan. *catch* burada \"duyup anlamak\" demektir.",
+              "examples": [
+                "Sorry, I didn't catch that. — Pardon, onu tam anlayamadım.",
+                "Could you say that again, please? — Tekrar söyleyebilir misiniz lütfen?"
+              ],
+              "tip": "\"What?\" yerine en azından \"Sorry?\" de; en şık hâli: I didn't catch that."
+            },
+            {
+              "id": "r2",
+              "title": "Ses kesilirse",
+              "body": "Ses kesik kesik geliyorsa **You're breaking up** denir. Bağlantı tamamen giderse **Let me call you back** de ya da linki **in the chat** paylaş.",
+              "examples": [
+                "Sorry, you're breaking up. — Pardon, sesiniz kesik kesik geliyor.",
+                "Let me call you back. — Sizi geri arayayım."
+              ],
+              "tip": "Breaking up: sevgililer de ayrılır, ses de parçalanır. Bağlam karar verir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3563,6 +4041,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bunu tekrar edebilir misiniz?",
               "lang": "tr",
               "answers": [
@@ -3582,6 +4061,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Sorry, you're breaking ___.",
               "translation": "Pardon, sesiniz kesik kesik geliyor.",
               "answer": "up",
@@ -3593,6 +4073,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Could you speak a little more slowly, please?",
               "answers": [
                 "Could you speak a little more slowly, please?"
@@ -3625,6 +4106,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Let me call you back.",
               "lang": "en",
               "answers": [
@@ -3667,6 +4149,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'll type the link in the ___.",
               "translation": "Linki sohbet kutusuna yazacağım.",
               "answer": "chat",
@@ -3696,6 +4179,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Sorry, I didn't catch that.",
               "translation": "Pardon, onu tam anlayamadım."
             }
@@ -3822,6 +4306,28 @@
           "type": "lesson",
           "title": "Ekran paylaşma",
           "description": "share my screen, Can everyone see, one moment, stop sharing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ekran paylaşımı üç adım",
+              "body": "Önce haber ver: **I'll share my screen**, sonra kontrol et: **Can everyone see my screen?** Bitince **Let me stop sharing** de. *stop* sonrası fiil **-ing** alır.",
+              "examples": [
+                "I'll share my screen now. — Şimdi ekranımı paylaşacağım.",
+                "Can everyone see my screen? — Herkes ekranımı görebiliyor mu?"
+              ],
+              "tip": "Haber ver, kontrol et, stop sharing ile bitir."
+            },
+            {
+              "id": "r2",
+              "title": "Bekletirken sessiz kalma",
+              "body": "Dosya açılırken sessiz kalma; **One moment, please** ya da **Just a second** de. Gecikme için kısa bir özür yeter: *Sorry, my internet is slow today.*",
+              "examples": [
+                "Just a moment, please. — Bir saniye lütfen.",
+                "I'll send the link in the chat. — Linki sohbet kutusuna göndereceğim."
+              ],
+              "tip": "Ekranda sessizlik iki kat uzun görünür; \"Just a second\" boşluğu doldurur."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3848,6 +4354,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ekranımı paylaşacağım.",
               "lang": "tr",
               "answers": [
@@ -3867,6 +4374,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Can you ___ my screen now?",
               "translation": "Şimdi ekranımı görebiliyor musunuz?",
               "answer": "see",
@@ -3878,6 +4386,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I'll send the link in the chat.",
               "answers": [
                 "I'll send the link in the chat."
@@ -3910,6 +4419,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Can everyone see my screen?",
               "lang": "en",
               "answers": [
@@ -3950,6 +4460,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Let me stop ___ my screen.",
               "translation": "Ekran paylaşımını durdurayım.",
               "answer": "sharing",
@@ -3961,6 +4472,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bir saniye, lütfen.",
               "lang": "tr",
               "answers": [
@@ -3981,6 +4493,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "I'm sorry, my internet is slow today.",
               "translation": "Kusura bakmayın, bugün internetim yavaş."
             }
@@ -4095,6 +4608,28 @@
           "type": "lesson",
           "title": "Şimdi: bugünkü işin",
           "description": "Currently, In my current role, I specialize in, with a focus on",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Bugünle başla",
+              "body": "*Tell me about yourself* cevabına bugünden başla: **Currently, I'm a… at… / In my current role, I'm responsible for…** Süren iş için **present simple** doğaldır: *I lead a team.* Şirketten önce **at** kullanılır.",
+              "examples": [
+                "Currently, I'm a project manager at a logistics company. — Şu anda bir lojistik şirketinde proje yöneticisiyim.",
+                "At the moment, I lead a team of eight engineers. — Şu anda sekiz mühendislik bir ekibi yönetiyorum."
+              ],
+              "tip": "Hikâye şimdiden başlar: önce bugün, sonra geçmiş, en son gelecek."
+            },
+            {
+              "id": "r2",
+              "title": "Specialize IN, with a focus ON",
+              "body": "Uzmanlığını **I specialize in + alan** ile söyle; *specialize on* yanlıştır. Kısa bir odak eklemek için **with a focus on** kullan: *a developer with a focus on mobile apps.*",
+              "examples": [
+                "I specialize in digital marketing. — Dijital pazarlamada uzmanım.",
+                "I'm a designer with a focus on user experience. — Kullanıcı deneyimine odaklanan bir tasarımcıyım."
+              ],
+              "tip": "Edatı kelimeye yapışık ezberle: specialize-in, focus-on."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4121,6 +4656,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şu anda bir lojistik şirketinde proje yöneticisiyim.",
               "lang": "tr",
               "answers": [
@@ -4147,6 +4683,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "In my current role, I'm ___ for the company's online store.",
               "translation": "Şu anki görevimde şirketin online mağazasından sorumluyum.",
               "answer": "responsible",
@@ -4158,6 +4695,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "At the moment, I lead a team of eight engineers.",
               "answers": [
                 "At the moment, I lead a team of eight engineers."
@@ -4190,6 +4728,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I specialize in digital marketing.",
               "lang": "en",
               "answers": [
@@ -4232,6 +4771,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm a software developer ___ a focus on mobile apps.",
               "translation": "Mobil uygulamalara odaklanan bir yazılım geliştiriciyim.",
               "answer": "with",
@@ -4269,6 +4809,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Right now, I'm a data analyst at a healthcare startup.",
               "translation": "Şu anda bir sağlık girişiminde veri analistiyim."
             }
@@ -4279,6 +4820,28 @@
           "type": "lesson",
           "title": "Geçmiş: oraya nasıl geldin?",
           "description": "I've worked, I started my career, before that, I joined",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tarih mi var, süre mi?",
+              "body": "Tarihi belli olay **past simple** ister: *I started my career in 2017.* Hâlâ süren deneyim **present perfect** ister: *I've worked in sales for six years.* *I have started in 2017* yanlıştır, çünkü tarih past simple ister.",
+              "examples": [
+                "I joined this company in 2019. — 2019'da bu şirkete katıldım.",
+                "I've worked in this industry for five years. — Beş yıldır bu sektörde çalışıyorum."
+              ],
+              "tip": "Cümlede yıl varsa V2; \"hâlâ\" hissi varsa have + V3."
+            },
+            {
+              "id": "r2",
+              "title": "Got promoted, joined",
+              "body": "\"Terfi etmek\" = **get promoted (to)**; *I promoted* \"ben birini terfi ettirdim\" olur. Şirkete girmek **join a company**, *enter a company* değil.",
+              "examples": [
+                "Two years later, I got promoted to team leader. — İki yıl sonra takım liderliğine terfi ettim.",
+                "Before that, I spent two years at an agency. — Ondan önce bir ajansta iki yıl geçirdim."
+              ],
+              "tip": "I promoted = ben terfi ettirdim; I got promoted = beni terfi ettirdiler."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4305,6 +4868,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Beş yıldır bu sektörde çalışıyorum.",
               "lang": "tr",
               "answers": [
@@ -4332,6 +4896,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ my career as an intern in 2017.",
               "translation": "Kariyerime 2017'de stajyer olarak başladım.",
               "answer": "started",
@@ -4343,6 +4908,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Before that, I spent two years at a design agency.",
               "answers": [
                 "Before that, I spent two years at a design agency."
@@ -4375,6 +4941,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I've been with my current company since 2020.",
               "lang": "en",
               "answers": [
@@ -4420,6 +4987,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Two years later, I got ___ to team leader.",
               "translation": "İki yıl sonra takım liderliğine terfi ettim.",
               "answer": "promoted",
@@ -4431,6 +4999,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "2019'da bu şirkete katıldım.",
               "lang": "tr",
               "answers": [
@@ -4450,6 +5019,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I've worked in sales for six years.",
               "translation": "Altı yıldır satışta çalışıyorum."
             }
@@ -4576,6 +5146,28 @@
           "type": "lesson",
           "title": "Gelecek: neden buradasın?",
           "description": "What brings me here is, I'm looking for, I'd love to, the next step",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Look FOR: ne arıyorsun?",
+              "body": "Neden burada olduğunu **I'm looking for a role with… / What brings me here is…** ile anlat. \"Aramak\" için *look* yanına **for** şarttır. Cevap, senin hedefini şirketin ihtiyacına bağlamalı.",
+              "examples": [
+                "I'm looking for a role with more responsibility. — Daha fazla sorumluluk içeren bir rol arıyorum.",
+                "What brings me here is your company's mission. — Beni buraya getiren şey şirketinizin misyonu."
+              ],
+              "tip": "Look = bakmak, look for = aramak. For'u unutan işe bakar, iş aramaz."
+            },
+            {
+              "id": "r2",
+              "title": "I'd like to / I'd love to",
+              "body": "İsteği kibarca **I'd like to / I'd love to + yalın fiil** ile söyle: *I'd like to manage a bigger team.* *I'd like managing* yanlıştır. *I want* daha doğrudandır; mülakatta *I'd like* daha yumuşak duyulur.",
+              "examples": [
+                "In the future, I'd like to manage a bigger team. — Gelecekte daha büyük bir ekip yönetmek isterim.",
+                "I'd love to grow into a leadership role. — Liderlik rolüne doğru büyümeyi çok isterim."
+              ],
+              "tip": "I want kapıyı çalar, I'd like kapıyı nazikçe tıklatır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4602,6 +5194,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Beni buraya getiren şey şirketinizin misyonu.",
               "lang": "tr",
               "answers": [
@@ -4624,6 +5217,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm looking ___ a role with more responsibility.",
               "translation": "Daha fazla sorumluluk içeren bir rol arıyorum.",
               "answer": "for",
@@ -4635,6 +5229,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I'd love to grow into a leadership role.",
               "answers": [
                 "I'd love to grow into a leadership role."
@@ -4667,6 +5262,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I'm ready for the next step in my career.",
               "lang": "en",
               "answers": [
@@ -4710,6 +5306,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "In the future, I'd like ___ a bigger team.",
               "translation": "Gelecekte daha büyük bir ekip yönetmek isterim.",
               "answer": "to manage",
@@ -4721,6 +5318,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Daha büyük projelerde çalışmak istiyorum.",
               "lang": "tr",
               "answers": [
@@ -4745,6 +5343,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "That's why I applied for this position.",
               "translation": "Bu yüzden bu pozisyona başvurdum."
             }
@@ -4882,6 +5481,28 @@
           "type": "lesson",
           "title": "Güçlü yönünü kanıtla",
           "description": "One of my strengths is, For example, which helped, count on me",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Önce iddia, sonra örnek",
+              "body": "Güçlü yönü sadece söyleme, kanıtla: **One of my strengths is… For example, …** *One of my* sonrası isim **çoğul** olur: *one of my strengths*. Örnek bir sonuçla bitsin.",
+              "examples": [
+                "One of my strengths is adaptability. — Güçlü yönlerimden biri uyum sağlayabilmem.",
+                "I'm very creative. For example, I designed our new logo. — Çok yaratıcıyım. Örneğin yeni logomuzu ben tasarladım."
+              ],
+              "tip": "One of my + çoğul: strengths'in s'sini yutma. Arkasından For example ile kanıt gelsin."
+            },
+            {
+              "id": "r2",
+              "title": "Virgül + which = \"bu da\"",
+              "body": "Önceki cümlenin tamamına dönmek için virgül + **which** kullan: *I stay calm, which helped me a lot.* *what* burada olmaz, *who* ise insanlar içindir.",
+              "examples": [
+                "I'm good at staying calm, which helped me during the launch. — Sakin kalmakta iyiyim; bu da lansmanda bana yardımcı oldu.",
+                "This skill helped us win a big client. — Bu beceri büyük bir müşteri kazanmamıza yardımcı oldu."
+              ],
+              "tip": "Türkçedeki \"…; bu da…\" köprüsü İngilizcede \", which…\" olur."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4908,6 +5529,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Güçlü yönlerimden biri uyum sağlayabilmem.",
               "lang": "tr",
               "answers": [
@@ -4930,6 +5552,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm very creative. ___ example, I designed our new logo.",
               "translation": "Çok yaratıcıyım. Örneğin yeni logomuzu ben tasarladım.",
               "answer": "For",
@@ -4941,6 +5564,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "My manager often says I'm very calm under pressure.",
               "answers": [
                 "My manager often says I'm very calm under pressure."
@@ -4973,6 +5597,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "This skill helped us win a big client.",
               "lang": "en",
               "answers": [
@@ -5019,6 +5644,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm good at staying calm, ___ helped me a lot during the product launch.",
               "translation": "Sakin kalmakta iyiyim; bu da ürün lansmanında bana çok yardımcı oldu.",
               "answer": "which",
@@ -5055,6 +5681,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "One of my biggest strengths is my attention to detail.",
               "translation": "En büyük güçlü yönlerimden biri detaylara gösterdiğim özen."
             }
@@ -5065,6 +5692,28 @@
           "type": "lesson",
           "title": "Dürüst ama yapıcı zayıf yön",
           "description": "I tend to, I find it hard to, To fix this, As a result",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I tend to / I find it hard to",
+              "body": "Zayıf yönü yumuşak ama dürüst anlat: **I tend to + fiil** (… eğilimindeyim), **I find it hard to + fiil** (…te zorlanıyorum). *I find hard to* denmez; araya **it** girer.",
+              "examples": [
+                "I tend to take on too many tasks. — Fazla iş üstlenme eğilimindeyim.",
+                "I find it hard to delegate. — İş devretmekte zorlanıyorum."
+              ],
+              "tip": "find IT hard: \"it\" küçük ama şart, düşerse cümle topallar."
+            },
+            {
+              "id": "r2",
+              "title": "Sorun, çözüm, sonuç",
+              "body": "Zayıf yönden sonra çözümü ekle: **To fix this, I started making…** Sonra sonucu söyle: **As a result, …** Bu üçlü, cevabı olumlu bir notla bitirir.",
+              "examples": [
+                "To fix this, I started making a to-do list. — Bunu düzeltmek için yapılacaklar listesi hazırlamaya başladım.",
+                "As a result, I meet my deadlines more easily. — Sonuç olarak teslim tarihlerime daha kolay yetişiyorum."
+              ],
+              "tip": "Zayıf yönü yalnız bırakma: To fix this… As a result… diye toparla."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5091,6 +5740,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Başkalarına iş devretmekte zorlanıyorum.",
               "lang": "tr",
               "answers": [
@@ -5116,6 +5766,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to take on too many tasks at once.",
               "translation": "Aynı anda çok fazla iş üstlenmeye meyilliyim.",
               "answer": "tend",
@@ -5127,6 +5778,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I've been working on this for about six months.",
               "answers": [
                 "I've been working on this for about six months."
@@ -5159,6 +5811,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "As a result, I meet my deadlines more easily.",
               "lang": "en",
               "answers": [
@@ -5204,6 +5857,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "To fix this, I started ___ a to-do list every morning.",
               "translation": "Bunu düzeltmek için her sabah bir yapılacaklar listesi hazırlamaya başladım.",
               "answer": "making",
@@ -5215,6 +5869,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bazen fazla mükemmeliyetçi olabiliyorum.",
               "lang": "tr",
               "answers": [
@@ -5240,6 +5895,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "I've learned to ask for help earlier.",
               "translation": "Daha erken yardım istemeyi öğrendim."
             }
@@ -5366,6 +6022,28 @@
           "type": "lesson",
           "title": "Gelişimini anlat",
           "description": "I used to, I've noticed that, I'm getting better at, I've started",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Used to = \"-erdim\"",
+              "body": "Artık yapmadığın eski alışkanlığı **used to + yalın fiil** anlatır: *I used to say yes to everything.* Türkçedeki \"eskiden … -erdim\" karşılığıdır. *I was used to say* ya da *I use to* yanlıştır.",
+              "examples": [
+                "I used to say yes to everything. — Eskiden her şeye evet derdim.",
+                "I used to work late every night. — Eskiden her gece geç saate kadar çalışırdım."
+              ],
+              "tip": "\"Eskiden çay içerdim\" = I used to drink tea. \"-erdim\" duyunca used to."
+            },
+            {
+              "id": "r2",
+              "title": "Gelişimi anlatmak",
+              "body": "Süren gelişim **I'm getting better at + -ing** ile anlatılır. Yeni başlayıp süren alışkanlık için **I've started + -ing** kullan. Kendi gözlemin için **I've noticed that…** de.",
+              "examples": [
+                "I'm getting better at saying no politely. — Kibarca hayır demekte giderek daha iyi oluyorum.",
+                "I've started using a calendar app. — Bir takvim uygulaması kullanmaya başladım."
+              ],
+              "tip": "Gelişim üç basamak: used to (eskiden) → I've started (artık) → getting better (giderek)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5392,6 +6070,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Eskiden her şeye evet derdim.",
               "lang": "tr",
               "answers": [
@@ -5412,6 +6091,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm getting better ___ saying no politely.",
               "translation": "Kibarca hayır demekte giderek daha iyi oluyorum.",
               "answer": "at",
@@ -5423,6 +6103,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I've noticed that I talk too fast when I'm nervous.",
               "answers": [
                 "I've noticed that I talk too fast when I'm nervous."
@@ -5500,6 +6181,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I've ___ using a calendar app to plan my week.",
               "translation": "Haftamı planlamak için bir takvim uygulaması kullanmaya başladım.",
               "answer": "started",
@@ -5511,6 +6193,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu konuda hâlâ öğreniyorum.",
               "lang": "tr",
               "answers": [
@@ -5669,6 +6352,28 @@
           "type": "lesson",
           "title": "Situation ve Task",
           "description": "Tell me about a time when, At the time, We were facing, My task was to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "STAR: önce S ve T",
+              "body": "*Tell me about a time when…* sorusu **STAR** ister: Situation, Task, Action, Result. Önce kısa durum (**At the time, I was working as…**), sonra görevin (**My task was to…**). Arka planı 2-3 cümlede bitir.",
+              "examples": [
+                "At the time, I was working as a junior analyst. — O sırada kıdemsiz analist olarak çalışıyordum.",
+                "My task was to win the client back. — Görevim müşteriyi geri kazanmaktı."
+              ],
+              "tip": "S ve T kısa tutulur; asıl ışık Action ve Result'a düşer."
+            },
+            {
+              "id": "r2",
+              "title": "Sahne -ing, olay V2",
+              "body": "Hikâyede süren arka plan **past continuous** ile kurulur (*We were facing a tight deadline*), araya giren olay **past simple** ile söylenir (*our designer left*). *leave*'in geçmişi **left**; *leaved* yoktur.",
+              "examples": [
+                "We were facing a tight deadline. — Sıkı bir teslim tarihiyle karşı karşıyaydık.",
+                "Two weeks before the launch, our designer left the company. — Lansmandan iki hafta önce tasarımcımız şirketten ayrıldı."
+              ],
+              "tip": "Sahne -ing ile kurulur, olay V2 ile patlar: we were working… then he left."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5695,6 +6400,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bana zor bir müşteriyle uğraştığınız bir zamanı anlatın.",
               "lang": "tr",
               "answers": [
@@ -5726,6 +6432,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "At the time, I was working ___ a junior analyst at a logistics firm.",
               "translation": "O sırada bir lojistik firmasında kıdemsiz analist olarak çalışıyordum.",
               "answer": "as",
@@ -5737,6 +6444,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "We were facing a tight deadline and a shrinking budget.",
               "answers": [
                 "We were facing a tight deadline and a shrinking budget."
@@ -5769,6 +6477,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "My task was to win the client back within a month.",
               "lang": "en",
               "answers": [
@@ -5814,6 +6523,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Two weeks before the launch, our lead designer ___ the company.",
               "translation": "Lansmandan iki hafta önce baş tasarımcımız şirketten ayrıldı.",
               "answer": "left",
@@ -5825,6 +6535,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "O sırada ekipte sadece üç kişi vardı.",
               "lang": "tr",
               "answers": [
@@ -5853,6 +6564,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Let me give you some background first.",
               "translation": "Önce size biraz arka plan bilgisi vereyim."
             }
@@ -5863,6 +6575,28 @@
           "type": "lesson",
           "title": "Action: sen ne yaptın?",
           "description": "I decided to, I reached out to, Instead of, I persuaded",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Action'da \"we\" değil \"I\"",
+              "body": "Action kısmında ekibin değil **senin** ne yaptığını anlat: **I decided to… / I reached out to… / I personally took over…** Hep *we* dersen katkın görünmez. Adımları **past simple** ile sırala.",
+              "examples": [
+                "I reached out to the head of sales. — Satış müdürüyle iletişime geçtim.",
+                "I decided to set up a new system. — Yeni bir sistem kurmaya karar verdim."
+              ],
+              "tip": "Görüşmeci ekibi değil seni işe alacak: Action'da özne I."
+            },
+            {
+              "id": "r2",
+              "title": "Instead of + -ing, persuade + kişi + to",
+              "body": "\"-mek yerine\" = **instead of + -ing**: *instead of waiting*. Birini ikna etmek: **persuade someone to + fiil**. *said him to* yanlıştır; *suggest* de bu kalıba girmez.",
+              "examples": [
+                "Instead of waiting for approval, I called the supplier. — Onay beklemek yerine tedarikçiyi aradım.",
+                "I persuaded the manager to give us more time. — Müdürü bize daha fazla zaman vermeye ikna ettim."
+              ],
+              "tip": "İki kalıp, iki edat: instead OF + -ing, persuade someone TO."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5889,6 +6623,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Her gün müşteriyle kısa bir görüşme ayarladım.",
               "lang": "tr",
               "answers": [
@@ -5917,6 +6652,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Instead ___ waiting for approval, I contacted the supplier directly.",
               "translation": "Onay beklemek yerine doğrudan tedarikçiyle iletişime geçtim.",
               "answer": "of",
@@ -5928,6 +6664,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I reached out to the head of sales and asked for her support.",
               "answers": [
                 "I reached out to the head of sales and asked for her support."
@@ -5960,6 +6697,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I personally took over the most urgent tasks.",
               "lang": "en",
               "answers": [
@@ -6006,6 +6744,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ the manager to give us two more weeks.",
               "translation": "Müdürü bize iki hafta daha vermeye ikna ettim.",
               "answer": "persuaded",
@@ -6017,6 +6756,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sorunu çözmek için yeni bir sistem kurmaya karar verdim.",
               "lang": "tr",
               "answers": [
@@ -6045,6 +6785,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "First, I listened carefully to the client's concerns.",
               "translation": "Önce müşterinin endişelerini dikkatle dinledim."
             }
@@ -6178,6 +6919,28 @@
           "type": "lesson",
           "title": "Result ve çıkarılan ders",
           "description": "As a result, We managed to, Looking back, If I did it again",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Managed TO, by + miktar",
+              "body": "Sonucu rakamla ver: **We managed to cut delivery times by a third.** *manage to* \"başarmak\"tır ve **to** ile gelir; *succeed* ise **in + -ing** ister. Değişim miktarı **by** ile söylenir.",
+              "examples": [
+                "We managed to cut costs by a third. — Maliyetleri üçte bir oranında azaltmayı başardık.",
+                "Customer complaints dropped by forty percent. — Müşteri şikâyetleri yüzde kırk azaldı."
+              ],
+              "tip": "Başarı fiillerinin edatı farklı: managed TO do, succeeded IN doing."
+            },
+            {
+              "id": "r2",
+              "title": "Looking back: dersi söyle",
+              "body": "Cevabı bir dersle bitir: **Looking back, I should have…** (keşke … yapsaydım). Hayalî tekrar için **If I did it again, I would…** kullan. Bu, hatadan öğrenebildiğini gösterir.",
+              "examples": [
+                "Looking back, I should have asked for help sooner. — Geriye dönüp bakınca daha erken yardım istemeliydim.",
+                "If I did it again, I would involve the client earlier. — Tekrar yapsaydım müşteriyi daha erken dahil ederdim."
+              ],
+              "tip": "Should have + V3 = \"keşke …seydim\". Pişmanlık gibi değil, ders gibi söyle."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6204,6 +6967,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sonuç olarak müşteri sözleşmeyi yeniledi.",
               "lang": "tr",
               "answers": [
@@ -6227,6 +6991,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ to cut delivery times by a third.",
               "translation": "Teslimat sürelerini üçte bir oranında kısaltmayı başardık.",
               "answer": "managed",
@@ -6238,6 +7003,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Looking back, I should have asked for help sooner.",
               "answers": [
                 "Looking back, I should have asked for help sooner."
@@ -6270,6 +7036,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "If I did it again, I would involve the client earlier.",
               "lang": "en",
               "answers": [
@@ -6317,6 +7084,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Customer complaints dropped ___ forty percent.",
               "translation": "Müşteri şikâyetleri yüzde kırk azaldı.",
               "answer": "by",
@@ -6328,6 +7096,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu deneyim bana her zaman bir B planım olması gerektiğini öğretti.",
               "lang": "tr",
               "answers": [
@@ -6354,6 +7123,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "The biggest lesson for me was to communicate early and often.",
               "translation": "Benim için en büyük ders erken ve sık iletişim kurmaktı."
             }
@@ -6511,6 +7281,28 @@
           "type": "lesson",
           "title": "Maaş beklentisi",
           "description": "in the range of, annual base salary, based on my research, gross",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Aralık ver, birimi netleştir",
+              "body": "Tek rakam yerine **in the range of X to Y** ile aralık ver ve dayanağını söyle: **Based on my research…** Rakamın **annual** mı **monthly** mi, **gross** mu net mi olduğunu belirt.",
+              "examples": [
+                "I'm looking for something in the range of seventy to eighty thousand. — Yetmiş ile seksen bin arası bir rakam bekliyorum.",
+                "That's the annual gross figure. — Bu yıllık brüt rakam."
+              ],
+              "tip": "Türkiye'de maaş aylık net konuşulur, yurt dışında çoğu zaman yıllık brüt: birimi söylemeden rakam verme."
+            },
+            {
+              "id": "r2",
+              "title": "Önce aralığı sor",
+              "body": "Rakam vermeden önce aralığı sormak meşrudur: **Could you tell me the salary range for this position?** ya da **I'd like to understand the role better first.** **base salary** temel maaştır; ikramiyeler ayrıdır.",
+              "examples": [
+                "Could you tell me the salary range for this position? — Bu pozisyonun maaş aralığını söyleyebilir misiniz?",
+                "That's my base salary, not including bonuses. — Bu temel maaşım, ikramiye hariç."
+              ],
+              "tip": "İlk rakamı söyleyen çapayı atar; önce range'i sormak akıllı bir hamledir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6537,6 +7329,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yetmiş ile seksen bin dolar arası bir rakam bekliyorum.",
               "lang": "tr",
               "answers": [
@@ -6567,6 +7360,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "That's my base salary, not including ___.",
               "translation": "Bu temel maaşım, ikramiye hariç.",
               "answer": "bonuses",
@@ -6578,6 +7372,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Based on my research, the market rate for this role is around ninety thousand.",
               "answers": [
                 "Based on my research, the market rate for this role is around ninety thousand."
@@ -6610,6 +7405,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "That's the annual gross figure, not the monthly one.",
               "lang": "en",
               "answers": [
@@ -6654,6 +7450,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Could you tell me the salary ___ for this position?",
               "translation": "Bu pozisyonun maaş aralığını söyleyebilir misiniz?",
               "answer": "range",
@@ -6665,6 +7462,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Önce rolü daha iyi anlamak isterim.",
               "lang": "tr",
               "answers": [
@@ -6690,6 +7488,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I'm flexible, depending on the full package.",
               "translation": "Tüm pakete bağlı olarak esneğim."
             }
@@ -6700,6 +7499,28 @@
           "type": "lesson",
           "title": "Pazarlık ve teklif",
           "description": "Is there any flexibility, I was hoping for, I'd like some time to consider, in writing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Pazarlığı yumuşat",
+              "body": "Pazarlıkta talebi yumuşat: **Is there any flexibility on…? / I was hoping for a slightly higher number.** *I want more money* çok sert durur. Önce teşekkür et, sonra iste: *I really appreciate the offer, but…*",
+              "examples": [
+                "Is there any flexibility on the base salary? — Temel maaşta biraz esneklik var mı?",
+                "I was hoping for a slightly higher number. — Biraz daha yüksek bir rakam umuyordum."
+              ],
+              "tip": "\"I want more\" değil \"I was hoping for\": geçmiş zaman talebi yumuşatır."
+            },
+            {
+              "id": "r2",
+              "title": "Zaman iste, yazılı al",
+              "body": "Hemen evet demek zorunda değilsin: **Could I have a few days to consider the offer?** Teklifi **in writing** iste ve dönüş sözü ver: **I'll get back to you by Friday.** Buradaki *by* \"en geç\" demektir.",
+              "examples": [
+                "Could you send me the offer in writing? — Teklifi bana yazılı olarak gönderebilir misiniz?",
+                "I'll get back to you by Friday. — Cuma gününe kadar size dönüş yapacağım."
+              ],
+              "tip": "By Friday = en geç cuma; until Friday = cumaya kadar boyunca. Söz verirken by."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6726,6 +7547,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Temel maaşta biraz esneklik var mı?",
               "lang": "tr",
               "answers": [
@@ -6750,6 +7572,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Could I have a few days to ___ the offer?",
               "translation": "Teklifi değerlendirmek için birkaç gün alabilir miyim?",
               "answer": "consider",
@@ -6761,6 +7584,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I'm very excited about the role, but I was hoping for a slightly higher number.",
               "answers": [
                 "I'm very excited about the role, but I was hoping for a slightly higher number."
@@ -6793,6 +7617,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Could you send me the offer in writing?",
               "lang": "en",
               "answers": [
@@ -6837,6 +7662,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If the salary is fixed, would you be open ___ an extra week of vacation?",
               "translation": "Maaş sabitse fazladan bir hafta izne sıcak bakar mısınız?",
               "answer": "to",
@@ -6848,6 +7674,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Cuma gününe kadar size dönüş yapacağım.",
               "lang": "tr",
               "answers": [
@@ -6871,6 +7698,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Thank you, I really appreciate the offer.",
               "translation": "Teşekkür ederim, teklifiniz için gerçekten minnettarım."
             }
@@ -6997,6 +7825,28 @@
           "type": "lesson",
           "title": "Teşekkür e-postası",
           "description": "Thank you for taking the time, I enjoyed learning about, I remain very interested",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Teşekkür e-postası: üç cümle",
+              "body": "Teşekkür e-postası üç parçadır: teşekkür (**Thank you for taking the time to…**), görüşmeden bir ayrıntı (**I enjoyed learning about…**) ve ilgi (**I remain very interested…**). *enjoy* sonrası fiil **-ing** alır.",
+              "examples": [
+                "Thank you for taking the time to meet with me. — Benimle görüşmek için zaman ayırdığınız için teşekkür ederim.",
+                "I enjoyed learning about your plans. — Planlarınızı öğrenmekten keyif aldım."
+              ],
+              "tip": "Teşekkür + bir ayrıntı + ilgi; 24 saat geçmeden gönder."
+            },
+            {
+              "id": "r2",
+              "title": "Kibar kapanış, doğru sıfat",
+              "body": "Resmî kapanış: **Please let me know if you need any further information.** *let me know* kalıbında *to* yoktur. *be* fiilinden sonra sıfat gelir: *The talk was helpful*, *helpfully* değil.",
+              "examples": [
+                "Please let me know if you need any further information. — Başka bir bilgiye ihtiyacınız olursa lütfen bana bildirin.",
+                "Our conversation was especially helpful. — Konuşmamız özellikle faydalıydı."
+              ],
+              "tip": "Let me know: let'ten sonra \"to\" yok. Was'tan sonra sıfat: helpful."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7023,6 +7873,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Benimle görüşmek için zaman ayırdığınız için teşekkür ederim.",
               "lang": "tr",
               "answers": [
@@ -7050,6 +7901,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ learning about your plans for the new app.",
               "translation": "Yeni uygulamayla ilgili planlarınızı öğrenmekten keyif aldım.",
               "answer": "enjoyed",
@@ -7061,6 +7913,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I remain very interested in the position and look forward to the next steps.",
               "answers": [
                 "I remain very interested in the position and look forward to the next steps."
@@ -7093,6 +7946,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Please let me know if you need any further information.",
               "lang": "en",
               "answers": [
@@ -7140,6 +7994,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Our conversation about the team's goals was especially ___.",
               "translation": "Ekibin hedefleri hakkındaki konuşmamız özellikle faydalıydı.",
               "answer": "helpful",
@@ -7151,6 +8006,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Görüşmeden sonraki yirmi dört saat içinde bir teşekkür e-postası gönderin.",
               "lang": "tr",
               "answers": [
@@ -7178,6 +8034,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Thank you again for a great conversation yesterday.",
               "translation": "Dünkü güzel sohbet için tekrar teşekkür ederim."
             }

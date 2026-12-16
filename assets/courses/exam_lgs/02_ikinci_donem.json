@@ -28,9 +28,32 @@
      "type": "lesson",
      "title": "Macera kelimeleri",
      "description": "Macera sporlarının adları, ekipmanlar ve onları anlatan sıfatlar",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Macera sporları: go + -ing",
+       "body": "Çoğu macera sporu **go + -ing** ile söylenir: *go skiing, go rafting, go hiking, go scuba diving*. Türkçedeki \"kayak yapmak\" seni *do skiing* demeye iter ama doğrusu *go skiing*dir. Soruda yer ve araç verilir: *fast river, rubber boat* → **rafting**, *snow, mountain* → **skiing**.",
+       "examples": [
+        "I'm going to go skiing on Mount Erciyes. — Erciyes Dağı'nda kayak yapmaya gideceğim.",
+        "In rafting, people go down a river in a rubber boat. — Raftingde insanlar lastik bir botla nehirden aşağı iner."
+       ],
+       "tip": "Kayak \"yapılmaz\", kayağa \"gidilir\": go skiing. Spor -ing ile bitiyorsa önüne go koy."
+      },
+      {
+       "id": "r2",
+       "title": "Maceranın sıfatları ve ekipmanı",
+       "body": "Korku ve heyecanı anlatan sıfatlar: **dangerous** tehlikeli, **safe** güvenli, **unforgettable** unutulmaz, **brave** cesur. Ekipman ihtiyaca göre seçilir: yüzme bilmiyorsan **life jacket**, kafan için **helmet**, tırmanmak için **rope**. Eğitmen **instructor**dır.",
+       "examples": [
+        "I will remember that day all my life. It was unforgettable. — O günü hayatım boyunca hatırlayacağım. Unutulmazdı.",
+        "Put on a life jacket before you get into the boat. — Bota binmeden önce can yeleğini giy."
+       ],
+       "tip": "un-forget-table: \"unutulamaz\" kelimenin içinde yazıyor. \"all my life\" gördüysen cevap bu."
+      }
+     ],
      "exercises": [
       {
        "type": "select",
+       "rule": "r1",
        "prompt": "tüplü dalış",
        "answer": "scuba diving",
        "choices": [
@@ -54,6 +77,7 @@
       },
       {
        "type": "match",
+       "rule": "r1",
        "pairs": [
         [
          "yamaç paraşütü",
@@ -79,6 +103,7 @@
       },
       {
        "type": "select",
+       "rule": "r2",
        "prompt": "kask",
        "answer": "helmet",
        "choices": [
@@ -102,6 +127,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "In ----, people go down a fast river in a rubber boat.",
        "options": [
         "rafting",
@@ -114,6 +140,7 @@
       },
       {
        "type": "select",
+       "rule": "r2",
        "prompt": "cesur",
        "answer": "brave",
        "choices": [
@@ -137,6 +164,7 @@
       },
       {
        "type": "match",
+       "rule": "r2",
        "pairs": [
         [
          "tehlikeli",
@@ -162,6 +190,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Arda: I'm going to go ---- on Mount Erciyes this winter. I love snow!",
        "options": [
         "surfing",
@@ -174,6 +203,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "You can't swim? Then put on a ___ before you get into the boat.",
        "translation": "Yüzme bilmiyor musun? O zaman bota binmeden önce can yeleği giy.",
        "choices": [
@@ -185,6 +215,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Selin: Bungee jumping is too ---- for me. I'm afraid of heights.",
        "options": [
         "boring",
@@ -197,6 +228,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Our ---- showed us how to use the rope. He has taught rock climbing for twenty years.",
        "options": [
         "challenge",
@@ -209,6 +241,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Mert: My first rafting trip was ----. I will remember that day all my life!",
        "options": [
         "boring",
@@ -226,9 +259,32 @@
      "type": "lesson",
      "title": "Karşılaştırma ve tercih kalıpları",
      "description": "-er / more than, the most, as … as, I prefer … to ve I'd rather",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Karşılaştırma: -er than, more … than, the most",
+       "body": "Kısa sıfatlar **-er than** alır (*safer, higher*), uzun sıfatlar **more … than** (*more dangerous*). İkiden fazla şey arasında en üstün olan **the -est / the most** ile söylenir. *more safer* ya da *dangerouser* gibi çift ya da yanlış biçimler sınavın tuzak şıklarıdır.",
+       "examples": [
+        "Camping is safer than bungee jumping. — Kamp yapmak bungee jumping'den daha güvenlidir.",
+        "Skydiving was the most exciting experience of my life. — Serbest paraşüt hayatımın en heyecan verici deneyimiydi."
+       ],
+       "tip": "than varsa iki kişi yarışıyor, the varsa bir şampiyon var. \"of my life\", \"in Türkiye\" görürsen the most."
+      },
+      {
+       "id": "r2",
+       "title": "as … as, too ve tercih",
+       "body": "**as tiring as** iki şeyin **eşit** olduğunu, **not as fun as** birinin **daha az** olduğunu söyler. **too dangerous** \"fazla tehlikeli, o yüzden yapmam\" demektir; *very*den farklı olarak olumsuz bir sonuç taşır. Tercih için **prefer A to B** ve **I'd rather + yalın fiil** kullanılır.",
+       "examples": [
+        "Hiking is as tiring as rock climbing. — Doğa yürüyüşü kaya tırmanışı kadar yorucudur.",
+        "It's too dangerous for me. I'm scared of heights. — Benim için fazla tehlikeli. Yükseklikten korkarım."
+       ],
+       "tip": "\"Both of them\" gördüysen as…as; \"I'm scared\" gördüysen too. too = o kadar ki yapamam."
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "Rafting is ___ than hiking.",
        "translation": "Rafting doğa yürüyüşünden daha tehlikelidir.",
        "choices": [
@@ -240,6 +296,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Camping is ---- than bungee jumping. You stay on the ground!",
        "options": [
         "safer",
@@ -252,6 +309,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Skydiving was ---- experience of my life. I will never forget it.",
        "options": [
         "more exciting than",
@@ -264,6 +322,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "I'd rather ___ camping than go skydiving.",
        "translation": "Serbest paraşüte gitmektense kampa gitmeyi tercih ederim.",
        "choices": [
@@ -275,6 +334,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Hiking is ---- rock climbing. Both of them are very tiring.",
        "options": [
         "more tiring",
@@ -287,6 +347,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Mert: Surfing is fun, but it isn't ---- skiing. Skiing is my favourite!",
        "options": [
         "more fun",
@@ -299,6 +360,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Zeynep: Shall we go paragliding tomorrow?\nArda: No, thanks. It's ---- for me. I'm scared of heights.",
        "options": [
         "safe enough",
@@ -311,6 +373,7 @@
       },
       {
        "type": "translate",
+       "rule": "r2",
        "text": "Kamp yapmayı tüplü dalışa tercih ederim.",
        "lang": "tr",
        "answers": [
@@ -331,6 +394,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Ece: Which do you prefer, surfing or canoeing?\nCan: ----. I love big waves.",
        "options": [
         "I prefer surfing to canoeing",
@@ -343,6 +407,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Lisa: Why do you prefer hiking to rafting?\nTom: ----",
        "options": [
         "Twice a month",
@@ -355,6 +420,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Kaan: Which mountain is ---- in Türkiye?\nEce: Mount Ağrı. It is 5,137 metres high.",
        "options": [
         "higher",
@@ -372,9 +438,32 @@
      "type": "lesson",
      "title": "Diyaloglar ve durumlar",
      "description": "Macera önerme, kabul ve ret, tercih ve sebep bildirme, anket yorumu",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Öneriye kabul ya da kibar ret",
+       "body": "Bir öneriyi reddetmenin yumuşak yolu **I'm not sure about that.** ya da **No, thanks. I'd rather…** demektir; ardından bir gerekçe ve çoğu zaman yeni bir öneri gelir: *Why don't we go hiking instead?* Kabul ise **I'd love to!** ile yapılır. Boşluktan sonraki *I can't swim* bir ret ipucudur.",
+       "examples": [
+        "I'm not sure about that. I can't swim. — Bundan emin değilim. Yüzme bilmiyorum.",
+        "I'd love to! I've always wanted to fly. — Çok isterim! Hep uçmak istemişimdir."
+       ],
+       "tip": "Arkadan \"instead\" geliyorsa önceki öneri reddedilmiştir. \"I've always wanted\" geliyorsa kabul."
+      },
+      {
+       "id": "r2",
+       "title": "Tercih ve sebep: Why? → Because",
+       "body": "*Which do you prefer?* sorusuna **I prefer A** diye cevap verilir; sonra *Why?* gelirse cevap **Because…** ile başlar ve tercih edilen şeyle ilgili olmalıdır. Sebep cümlesi (*I love sea animals*) hangi tercihi desteklediğini ele verir: deniz hayvanları → **scuba diving**.",
+       "examples": [
+        "I prefer scuba diving because I love sea animals. — Tüplü dalışı tercih ederim çünkü deniz hayvanlarını severim.",
+        "I'd rather go hiking than go skydiving. — Serbest paraşüt yerine doğa yürüyüşüne gitmeyi tercih ederim."
+       ],
+       "tip": "Sebep tercihin aynasıdır: \"sea animals\" denize, \"heights\" yere, \"big waves\" sörfe götürür."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mert: Let's go rafting on Saturday!\nEce: ----. I can't swim, and the river is very fast. Why don't we go hiking instead?",
        "options": [
         "What a great idea",
@@ -387,6 +476,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Can: Would you like to try paragliding in Ölüdeniz with me?\nLisa: ----! I've always wanted to fly like a bird.",
        "options": [
         "Sorry, I'm busy",
@@ -399,6 +489,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Ali: I went bungee jumping last weekend.\nSelin: ----\nAli: It was scary at first, but then it was amazing!",
        "options": [
         "Where did you go?",
@@ -411,6 +502,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Your friend is nervous before her first rock climbing lesson. What can you say to her?",
        "options": [
         "Don't worry. The instructor will help you.",
@@ -423,6 +515,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Zeynep: Which do you prefer, scuba diving or bungee jumping?\nArda: ----\nZeynep: Why?\nArda: Because I love sea animals.",
        "options": [
         "I prefer bungee jumping.",
@@ -435,6 +528,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Ece: Hiking is more relaxing than rock climbing.\nCan: ----. Climbing is really tiring, but hiking is calm and peaceful.",
        "options": [
         "I don't agree",
@@ -447,6 +541,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Tom thinks skydiving is too risky. He likes activities on the ground. Which of the following can Tom say?",
        "options": [
         "Skydiving is the safest sport for me.",
@@ -459,6 +554,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Kerem wants to go bungee jumping, but his father is worried about his safety. What can Kerem say to his father?",
        "options": [
         "It's the riskiest sport in the world.",
@@ -471,6 +567,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Put the dialogue in the correct order.\n(I) Because I'm scared of heights.\n(II) Do you want to go skydiving with us next month?\n(III) No, thanks. I'd rather go camping.\n(IV) Really? Why?",
        "options": [
         "II - III - IV - I",
@@ -483,6 +580,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Survey: Which adventure sport do you want to try? (80 students)\n| Sport | Students |\n|---|---|\n| surfing | 25 |\n| skiing | 20 |\n| canoeing | 20 |\n| paragliding | 15 |",
        "question": "Which sentence is TRUE according to the survey?",
        "options": [
@@ -501,9 +599,31 @@
      "type": "lesson",
      "title": "Okuma: Macera dolu günler",
      "description": "Macera blogu ve macera parkı tablosu okuma",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Tablo: fiyat, yaş ve koşul sütunları",
+       "body": "Macera parkı gibi tablolarda **en pahalı** sorusu fiyat sütununu, **yaş** sorusu yaş sınırı sütununu sorar. *Elif is 11. Which can she NOT do?* sorusunda alt yaş sınırı 11'den büyük olan etkinliği bul. *cheaper than* diyen şıkta iki fiyatı yan yana koyup karşılaştır.",
+       "examples": [
+        "Horse riding is cheaper than rock climbing. — Ata binmek kaya tırmanışından daha ucuzdur.",
+        "You must be 12 or older for rafting. — Rafting için 12 yaşında ya da daha büyük olmalısın."
+       ],
+       "tip": "Yaş sorusunda \"NOT\" varsa sınırı aşamayanı ara. Sayıları yuvarlama, tablodakini aynen kullan."
+      },
+      {
+       "id": "r2",
+       "title": "Metinde \"en\" ve \"neden\" soruları",
+       "body": "*Which activity was the most exciting?* sorusunda metinde **the most, the best, my favourite** kelimelerini ara. *Why didn't Deniz…?* sorusunda **because, riskier, scared** gibi sebep sözcükleri cevabı taşır. Metinde geçen ama \"en\" ile işaretlenmemiş etkinlikler tuzaktır.",
+       "examples": [
+        "Paragliding was the most exciting of all. — Hepsinin içinde en heyecan verici olanı yamaç paraşütüydü."
+       ],
+       "tip": "Metinde her etkinlik geçer ama \"the most\" yalnızca birinin yanında durur. O kelimeyi bul, gerisi gürültü."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "My Adventure Summer\nHi, I'm Deniz and I'm 14. This summer, my family and I spent a week in Fethiye. On the first day, we went paragliding over Ölüdeniz with an experienced instructor. It was the most exciting experience of my life! I was a little nervous at first, but the view of the sea was amazing. Then, we went scuba diving. I saw colourful fish and a big turtle. Diving was more relaxing than paragliding. On the last day, my brother wanted to try bungee jumping, but I said no. I think it is riskier than the other sports, and I'd rather do safer activities. Next summer, I want to go rafting with my cousins. I'm sure it will be fun!",
        "question": "According to the text, which activity was the most exciting for Deniz?",
        "options": [
@@ -517,6 +637,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "My Adventure Summer\nHi, I'm Deniz and I'm 14. This summer, my family and I spent a week in Fethiye. On the first day, we went paragliding over Ölüdeniz with an experienced instructor. It was the most exciting experience of my life! I was a little nervous at first, but the view of the sea was amazing. Then, we went scuba diving. I saw colourful fish and a big turtle. Diving was more relaxing than paragliding. On the last day, my brother wanted to try bungee jumping, but I said no. I think it is riskier than the other sports, and I'd rather do safer activities. Next summer, I want to go rafting with my cousins. I'm sure it will be fun!",
        "question": "Why didn't Deniz go bungee jumping?",
        "options": [
@@ -556,6 +677,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "My Adventure Summer\nHi, I'm Deniz and I'm 14. This summer, my family and I spent a week in Fethiye. On the first day, we went paragliding over Ölüdeniz with an experienced instructor. It was the most exciting experience of my life! I was a little nervous at first, but the view of the sea was amazing. Then, we went scuba diving. I saw colourful fish and a big turtle. Diving was more relaxing than paragliding. On the last day, my brother wanted to try bungee jumping, but I said no. I think it is riskier than the other sports, and I'd rather do safer activities. Next summer, I want to go rafting with my cousins. I'm sure it will be fun!",
        "question": "How did Deniz feel at the start of the paragliding flight?",
        "options": [
@@ -569,6 +691,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Green Valley Adventure Park (open every day, 9 a.m. – 6 p.m.)\n| Activity | Age | Time | Price |\n|---|---|---|---|\n| Rock climbing | 10+ | 2 hours | 350 TL |\n| Rafting | 12+ | 3 hours | 450 TL |\n| Canoeing | 8+ | 1 hour | 250 TL |\n| Horse riding | 8+ | 1 hour | 300 TL |\n| Bungee jumping | 18+ | 15 minutes | 900 TL |\nHelmets and life jackets are free. For rafting, you must know how to swim.",
        "question": "According to the table, which activity is the most expensive?",
        "options": [
@@ -582,6 +705,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Green Valley Adventure Park (open every day, 9 a.m. – 6 p.m.)\n| Activity | Age | Time | Price |\n|---|---|---|---|\n| Rock climbing | 10+ | 2 hours | 350 TL |\n| Rafting | 12+ | 3 hours | 450 TL |\n| Canoeing | 8+ | 1 hour | 250 TL |\n| Horse riding | 8+ | 1 hour | 300 TL |\n| Bungee jumping | 18+ | 15 minutes | 900 TL |\nHelmets and life jackets are free. For rafting, you must know how to swim.",
        "question": "Elif is 11 years old. Which of these activities can she NOT do?",
        "options": [
@@ -595,6 +719,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Green Valley Adventure Park (open every day, 9 a.m. – 6 p.m.)\n| Activity | Age | Time | Price |\n|---|---|---|---|\n| Rock climbing | 10+ | 2 hours | 350 TL |\n| Rafting | 12+ | 3 hours | 450 TL |\n| Canoeing | 8+ | 1 hour | 250 TL |\n| Horse riding | 8+ | 1 hour | 300 TL |\n| Bungee jumping | 18+ | 15 minutes | 900 TL |\nHelmets and life jackets are free. For rafting, you must know how to swim.",
        "question": "Which of the following is TRUE according to the table?",
        "options": [
@@ -608,6 +733,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Green Valley Adventure Park (open every day, 9 a.m. – 6 p.m.)\n| Activity | Age | Time | Price |\n|---|---|---|---|\n| Rock climbing | 10+ | 2 hours | 350 TL |\n| Rafting | 12+ | 3 hours | 450 TL |\n| Canoeing | 8+ | 1 hour | 250 TL |\n| Horse riding | 8+ | 1 hour | 300 TL |\n| Bungee jumping | 18+ | 15 minutes | 900 TL |\nHelmets and life jackets are free. For rafting, you must know how to swim.",
        "question": "What is necessary for rafting?",
        "options": [
@@ -776,9 +902,32 @@
      "type": "lesson",
      "title": "Turizm kelimeleri",
      "description": "Turistik yerler, konaklama, yolculuk ve yerleri anlatan sıfatlar",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Turizm kelimeleri: yerler ve yolculuk",
+       "body": "Gezi kelimelerini işleviyle hatırla: **souvenir** yolculuktan getirilen hediyelik eşya, **guided tour** rehberli tur, **accommodation** kalınacak yer, **ruins** eski yapıların kalıntıları. **passport** yurt dışına çıkmak için şarttır. Soru tanım verir (*a local guide showed us*); tanımdan kelimeye git.",
+       "examples": [
+        "My aunt brought me a carpet from Cappadocia as a souvenir. — Teyzem bana Kapadokya'dan hatıra olarak bir halı getirdi.",
+        "Tourists walk among the ruins of old temples. — Turistler eski tapınakların kalıntıları arasında yürür."
+       ],
+       "tip": "souvenir Fransızcada \"hatırlamak\" demek: hatırlatan hediye. \"bring … from\" gördüysen cevap bu."
+      },
+      {
+       "id": "r2",
+       "title": "Yerleri anlatan sıfatlar",
+       "body": "**crowded** kalabalık, **breathtaking** nefes kesici, **peaceful** sakin demektir. Cümle sıfatın sonucunu anlatır: *hundreds of people, couldn't find a place* → **crowded**; *everyone takes photos* → **breathtaking**. Sonucu oku, ona yol açan sıfatı seç.",
+       "examples": [
+        "The beach was very crowded. We couldn't find a place to sit. — Plaj çok kalabalıktı. Oturacak yer bulamadık.",
+        "The view is breathtaking. — Manzara nefes kesici."
+       ],
+       "tip": "breath-taking: nefesini alıp götüren manzara. Fotoğraf çektiren yer breathtaking, yer bulduramayan crowded."
+      }
+     ],
      "exercises": [
       {
        "type": "select",
+       "rule": "r1",
        "prompt": "hediyelik eşya",
        "answer": "souvenir",
        "choices": [
@@ -825,6 +974,7 @@
       },
       {
        "type": "match",
+       "rule": "r1",
        "pairs": [
         [
          "saray",
@@ -850,6 +1000,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "My aunt brought me a small carpet from Cappadocia as a ----.",
        "options": [
         "landmark",
@@ -862,6 +1013,7 @@
       },
       {
        "type": "select",
+       "rule": "r1",
        "prompt": "uçuş",
        "answer": "flight",
        "choices": [
@@ -885,6 +1037,7 @@
       },
       {
        "type": "match",
+       "rule": "r1",
        "pairs": [
         [
          "konaklama",
@@ -910,6 +1063,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The beach was very ----. There were hundreds of people, and we couldn't find a place to sit.",
        "options": [
         "peaceful",
@@ -922,6 +1076,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "Don't forget your ___. You can't travel abroad without it.",
        "translation": "Pasaportunu unutma. Onsuz yurt dışına seyahat edemezsin.",
        "choices": [
@@ -933,6 +1088,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Pamukkale has white terraces and pools of warm water. The view is ----, so everyone takes a lot of photos there.",
        "options": [
         "breathtaking",
@@ -945,6 +1101,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "We didn't want to get lost in the old city, so we joined a ----. A local guide showed us all the important places.",
        "options": [
         "hostel",
@@ -957,6 +1114,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Ephesus is an ancient city near İzmir. Today, tourists walk among the ---- of old temples, a theatre and a library.",
        "options": [
         "passports",
@@ -974,9 +1132,32 @@
      "type": "lesson",
      "title": "Gezi kalıpları",
      "description": "Geçmiş zamanla tatil anlatma, Have you ever been to …?, You should / Don't miss, It is famous for …",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Tatil anlatırken geçmiş zaman",
+       "body": "Tamamlanmış bir tatil **geçmiş zaman** ile anlatılır: *stayed, visited, tried, swam*. Cümlede **last summer, two years ago, yesterday** gibi bir zaman varsa fiil mutlaka geçmiş zamandadır. Düzensiz fiillere dikkat: *go → went, swim → swam, eat → ate*.",
+       "examples": [
+        "Last summer we stayed in a small hotel in Kaş. — Geçen yaz Kaş'ta küçük bir otelde kaldık.",
+        "I swam every day and visited Bodrum Castle. — Her gün yüzdüm ve Bodrum Kalesi'ni gezdim."
+       ],
+       "tip": "\"ago\" ve \"last\" geçmişin kapı zilidir: çaldıysa fiil -ed ya da düzensiz geçmiş biçimle girer."
+      },
+      {
+       "id": "r2",
+       "title": "Have you ever been to…? ve tanıtma kalıpları",
+       "body": "**Have you ever been to…?** hayatın boyunca bir yere hiç gidip gitmediğini sorar; cevap **Yes, I have. / No, I haven't.** olur. Ayrıntı verirken geçmiş zamana geçilir: *I went there last spring.* Bir yeri tanıtmak için **It is famous for…**, **It is located in…**, **Don't miss…** kullanılır.",
+       "examples": [
+        "Have you ever been to Ephesus? Yes, I have. — Hiç Efes'e gittin mi? Evet, gittim.",
+        "Safranbolu is famous for its old houses. — Safranbolu eski evleriyle ünlüdür."
+       ],
+       "tip": "\"Have you\" sorusuna \"Yes, I did\" olmaz: soru have ise cevap da have. famous FOR, located IN."
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "Last summer we ___ in a small hotel in Kaş.",
        "translation": "Geçen yaz Kaş'ta küçük bir otelde kaldık.",
        "choices": [
@@ -988,6 +1169,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mert ---- Pamukkale with his family two years ago.",
        "options": [
         "visits",
@@ -1000,6 +1182,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Which sentence is grammatically correct?",
        "options": [
         "We goed to the museum yesterday.",
@@ -1012,6 +1195,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "Safranbolu is famous ___ its old Ottoman houses.",
        "translation": "Safranbolu eski Osmanlı evleriyle ünlüdür.",
        "choices": [
@@ -1023,6 +1207,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Lisa: Where is Sumela Monastery?\nKerem: ----",
        "options": [
         "It is located in Trabzon.",
@@ -1035,6 +1220,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Kerem: Why do so many tourists visit Gaziantep?\nAyşe: ----",
        "options": [
         "I didn't go there last year.",
@@ -1047,6 +1233,7 @@
       },
       {
        "type": "translate",
+       "rule": "r2",
        "text": "Hiç Kapadokya'ya gittin mi?",
        "lang": "tr",
        "answers": [
@@ -1067,6 +1254,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Zeynep: ----?\nLisa: Yes, I have. I went there last spring with my school.",
        "options": [
         "Did you like the hotel",
@@ -1079,6 +1267,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Selin: Have you ever been to Erzurum?\nBurak: ----",
        "options": [
         "Yes, I did. It was great.",
@@ -1091,6 +1280,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Elif: I went to Bodrum last summer.\nDeniz: ----?\nElif: I swam every day and visited Bodrum Castle.",
        "options": [
         "What did you do there",
@@ -1103,6 +1293,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Can: I'm going to Istanbul next week. What do you recommend?\nEce: ----",
        "options": [
         "I stayed at home last weekend.",
@@ -1120,6 +1311,28 @@
      "type": "lesson",
      "title": "Diyaloglar ve durumlar",
      "description": "Otelde, havalimanında, dükkânda ve gezide diyaloglar; tur programı",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Otel, havalimanı, dükkân: yerin dili",
+       "body": "Her mekânın kalıbı vardır: otelde **I have a booking for two nights.**, havalimanında **My suitcase didn't arrive.**, dükkânda **I'm looking for a souvenir.**, yol tarifinde **Go straight and turn left.** Durum sorusunda önce mekânı ve kişinin sorununu bul, sonra o mekânın kalıbını seç.",
+       "examples": [
+        "Good evening. I have a booking for two nights. — İyi akşamlar. İki gecelik rezervasyonum var.",
+        "Excuse me, my suitcase didn't arrive. Can you help me? — Affedersiniz, bavulum gelmedi. Yardım eder misiniz?"
+       ],
+       "tip": "Mekânı bul, sorunu bul, kalıbı seç. Otelde \"booking\", yolda \"turn left\", bavulda \"didn't arrive\"."
+      },
+      {
+       "id": "r2",
+       "title": "Tavsiye: You should… because…",
+       "body": "Bir yere gidecek arkadaşa tavsiye **You should + yalın fiil** ile verilir ve çoğu zaman bir sebep eklenir: *…because you'll walk a lot.* Soru *She asks you where to stay* diyorsa cevap **konaklama** ile ilgili olmalıdır; doğru ama başka bir konudaki tavsiye elenir.",
+       "examples": [
+        "You should wear comfortable shoes because you'll walk a lot. — Rahat ayakkabı giymelisin çünkü çok yürüyeceksin.",
+        "You should stay in a cave hotel. — Bir mağara otelde kalmalısın."
+       ],
+       "tip": "Ne sorulduysa onun tavsiyesi: \"where to stay\" → otel. Yemek ya da ulaşım tavsiyesi o soruda tuzaktır."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
@@ -1135,6 +1348,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Receptionist: Good evening. Welcome to Hotel Lale.\nMr Brown: ----\nReceptionist: Thank you. Can I see your passport, please?",
        "options": [
         "The museum closes at five.",
@@ -1147,6 +1361,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Ali visited Ephesus last week. Now his friend Ece is planning a trip there, and she asks for advice. What can Ali say?",
        "options": [
         "I have never been to Ephesus.",
@@ -1172,6 +1387,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Tourist: Excuse me, how can I get to the Archaeology Museum?\nCan: ----\nTourist: Thank you very much!",
        "options": [
         "It opened many years ago.",
@@ -1196,6 +1412,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Shop assistant: Can I help you?\nTom: Yes, I'm looking for a souvenir for my sister.\nShop assistant: ----\nTom: Great! She loves blue. I'll take it.",
        "options": [
         "How about this blue evil eye bead? It's handmade.",
@@ -1208,6 +1425,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Your cousin is going to Cappadocia for the first time. She asks you where to stay. Which of the following can you say?",
        "options": [
         "I stayed at home last summer.",
@@ -1232,6 +1450,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Lisa's plane lands in Antalya. She waits for a long time, but her suitcase doesn't come. What does she say to the airport staff?",
        "options": [
         "Have a nice holiday!",
@@ -1249,9 +1468,31 @@
      "type": "lesson",
      "title": "Okuma: Gezi notları",
      "description": "Kapadokya gezi yazısı ve Kaş tur ilanı",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "İlan sorusu: koşul ve tarih",
+       "body": "Tur ilanlarında **indirim, yaş, tarih** koşulları vardır: *children under seven don't pay*, *10% off before 1 June*. Durum sorusunda kişinin tarihini ya da yaşını koşulla karşılaştır: 10 Haziran, 1 Haziran'dan **sonra** olduğu için indirim yoktur. *under seven* \"yediden küçük\" demektir, yedi dahil değildir.",
+       "examples": [
+        "Children under seven don't pay. — Yedi yaşından küçük çocuklar ücret ödemez.",
+        "Book before 1 June and get 10% off. — 1 Haziran'dan önce rezervasyon yap, %10 indirim kazan."
+       ],
+       "tip": "before = o tarihten önce, under = o yaştan küçük. Sınırı tam tutturan kişi genellikle dışarıda kalır."
+      },
+      {
+       "id": "r2",
+       "title": "Gezi yazısı: ana fikir ve ayrıntı",
+       "body": "*What is the text mainly about?* metnin **tamamını** kapsayan şıkkı ister: *a family trip to Cappadocia*. Tek bir ayrıntı (balonlar, yeraltı şehri) ana fikir olamaz. *Which question is NOT answered?* sorusunda ise ulaşım, fiyat gibi metinde hiç geçmeyen bilgiyi ara.",
+       "examples": [
+        "The text is about a family trip to Cappadocia. — Metin Kapadokya'ya bir aile gezisini anlatıyor."
+       ],
+       "tip": "Ana fikir şemsiyedir: bütün paragraflar altına sığmalı. Tek paragrafı anlatan şık şemsiye değil, damladır."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Last April, I went to Cappadocia with my family. We stayed in a cave hotel for three nights. It was cool inside, even in the afternoon. On the first morning, we woke up at five o'clock and watched hundreds of hot air balloons over the valleys. It was breathtaking! Then we visited an underground city. It was very old and a bit dark, but our tour guide told us interesting stories about the people who lived there. We also tried testi kebabı, a local dish cooked in a clay pot. I didn't buy many souvenirs, but I got a small pottery bowl for my grandmother. If you go there, you should take a warm jacket because the mornings are cold.\nDeniz",
        "question": "According to the text, Deniz ----.",
        "options": [
@@ -1265,6 +1506,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Last April, I went to Cappadocia with my family. We stayed in a cave hotel for three nights. It was cool inside, even in the afternoon. On the first morning, we woke up at five o'clock and watched hundreds of hot air balloons over the valleys. It was breathtaking! Then we visited an underground city. It was very old and a bit dark, but our tour guide told us interesting stories about the people who lived there. We also tried testi kebabı, a local dish cooked in a clay pot. I didn't buy many souvenirs, but I got a small pottery bowl for my grandmother. If you go there, you should take a warm jacket because the mornings are cold.\nDeniz",
        "question": "Which question is NOT answered in the text?",
        "options": [
@@ -1291,6 +1533,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Last April, I went to Cappadocia with my family. We stayed in a cave hotel for three nights. It was cool inside, even in the afternoon. On the first morning, we woke up at five o'clock and watched hundreds of hot air balloons over the valleys. It was breathtaking! Then we visited an underground city. It was very old and a bit dark, but our tour guide told us interesting stories about the people who lived there. We also tried testi kebabı, a local dish cooked in a clay pot. I didn't buy many souvenirs, but I got a small pottery bowl for my grandmother. If you go there, you should take a warm jacket because the mornings are cold.\nDeniz",
        "question": "Which of the following is TRUE about the underground city?",
        "options": [
@@ -1304,6 +1547,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Last April, I went to Cappadocia with my family. We stayed in a cave hotel for three nights. It was cool inside, even in the afternoon. On the first morning, we woke up at five o'clock and watched hundreds of hot air balloons over the valleys. It was breathtaking! Then we visited an underground city. It was very old and a bit dark, but our tour guide told us interesting stories about the people who lived there. We also tried testi kebabı, a local dish cooked in a clay pot. I didn't buy many souvenirs, but I got a small pottery bowl for my grandmother. If you go there, you should take a warm jacket because the mornings are cold.\nDeniz",
        "question": "What is the text mainly about?",
        "options": [
@@ -1317,6 +1561,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "SEASIDE DAYS IN KAŞ\nJoin our three-day guided tour this summer!\nDay 1: Check in to a small family hotel and enjoy fresh fish by the sea.\nDay 2: Take a boat trip to Kekova and see the ruins of an ancient city under the water.\nDay 3: Visit the ancient theatre in the morning and buy souvenirs before you leave.\nPrice: 4,500 TL per person (only breakfast is included)\nChildren under 7 travel for free.\nBook before 1 June and get a 10% discount!",
        "question": "According to the advert, ----.",
        "options": [
@@ -1330,6 +1575,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "SEASIDE DAYS IN KAŞ\nJoin our three-day guided tour this summer!\nDay 1: Check in to a small family hotel and enjoy fresh fish by the sea.\nDay 2: Take a boat trip to Kekova and see the ruins of an ancient city under the water.\nDay 3: Visit the ancient theatre in the morning and buy souvenirs before you leave.\nPrice: 4,500 TL per person (only breakfast is included)\nChildren under 7 travel for free.\nBook before 1 June and get a 10% discount!",
        "question": "Which question is NOT answered in the advert?",
        "options": [
@@ -1343,6 +1589,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "SEASIDE DAYS IN KAŞ\nJoin our three-day guided tour this summer!\nDay 1: Check in to a small family hotel and enjoy fresh fish by the sea.\nDay 2: Take a boat trip to Kekova and see the ruins of an ancient city under the water.\nDay 3: Visit the ancient theatre in the morning and buy souvenirs before you leave.\nPrice: 4,500 TL per person (only breakfast is included)\nChildren under 7 travel for free.\nBook before 1 June and get a 10% discount!",
        "question": "What can the tourists do on the second day?",
        "options": [
@@ -1356,6 +1603,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "SEASIDE DAYS IN KAŞ\nJoin our three-day guided tour this summer!\nDay 1: Check in to a small family hotel and enjoy fresh fish by the sea.\nDay 2: Take a boat trip to Kekova and see the ruins of an ancient city under the water.\nDay 3: Visit the ancient theatre in the morning and buy souvenirs before you leave.\nPrice: 4,500 TL per person (only breakfast is included)\nChildren under 7 travel for free.\nBook before 1 June and get a 10% discount!",
        "question": "Ece's family books the tour on 10 June. What does this mean?",
        "options": [
@@ -1524,9 +1772,32 @@
      "type": "lesson",
      "title": "Ev işi kelimeleri",
      "description": "Bulaşık, çamaşır, toz alma ve diğer ev işleri",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Ev işleri: do mu, make mi?",
+       "body": "Ev işlerinde fiil kalıpla birlikte ezberlenir: **do** the dishes / the laundry / the ironing, **make** the bed, **set** the table (sofrayı kurmak), **clear** the table (toplamak), **take out** the rubbish. Türkçedeki \"yapmak\" hepsine uyar ama İngilizcede *make the dishes* yanlıştır.",
+       "examples": [
+        "I do the dishes, and my brother makes the bed. — Ben bulaşıkları yıkarım, kardeşim yatağı toplar.",
+        "Let's set the table with plates and forks. — Sofrayı tabak ve çatallarla kuralım."
+       ],
+       "tip": "Yatak \"yapılır\" (make the bed), bulaşık \"halledilir\" (do the dishes). Sofra kurulur: set, toplanır: clear."
+      },
+      {
+       "id": "r2",
+       "title": "Sıra, adalet ve dağınıklık",
+       "body": "**It's your turn** \"sıra sende\" demektir; görev çizelgesi **rota**dır. Biri sürekli iş yaparken diğeri yapmıyorsa durum **not fair** (adil değil) olur. Oda **messy** (dağınık) ise toplanır, gömlek **wrinkled** (buruşuk) ise **ironed** (ütülenir).",
+       "examples": [
+        "It's your turn to walk the dog. I walked him yesterday. — Köpeği gezdirme sırası sende. Dün ben gezdirdim.",
+        "My shirt is wrinkled. I need to iron it. — Gömleğim buruşuk. Ütülemem gerek."
+       ],
+       "tip": "\"I did it yesterday\" = bugün sıra sende: turn. Buruşuk gömleğin tek çaresi iron."
+      }
+     ],
      "exercises": [
       {
        "type": "select",
+       "rule": "r1",
        "prompt": "bulaşık yıkamak",
        "answer": "do the dishes",
        "choices": [
@@ -1550,6 +1821,7 @@
       },
       {
        "type": "match",
+       "rule": "r1",
        "pairs": [
         [
          "çamaşır yıkamak",
@@ -1575,6 +1847,7 @@
       },
       {
        "type": "select",
+       "rule": "r1",
        "prompt": "çöpü çıkarmak",
        "answer": "take out the rubbish",
        "choices": [
@@ -1598,6 +1871,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "My shirt is clean, but it is very wrinkled. I need to ---- it before school.",
        "options": [
         "iron",
@@ -1610,6 +1884,7 @@
       },
       {
        "type": "match",
+       "rule": "r1",
        "pairs": [
         [
          "sofrayı kurmak",
@@ -1658,6 +1933,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "It's your ___ to walk the dog today. I walked him yesterday.",
        "translation": "Bugün köpeği gezdirme sırası sende. Dün ben gezdirdim.",
        "choices": [
@@ -1669,6 +1945,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Our guests are coming in ten minutes. Let's ---- with plates, forks and glasses.",
        "options": [
         "clear the table",
@@ -1681,6 +1958,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Your room is so ----! There are clothes and books all over the floor.",
        "options": [
         "tidy",
@@ -1693,6 +1971,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "We have a ----, so we don't wash the plates by hand.",
        "options": [
         "washing machine",
@@ -1705,6 +1984,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Emre: I do the dishes every day, but my sister never helps. It isn't ----!",
        "options": [
         "fair",
@@ -1722,9 +2002,32 @@
      "type": "lesson",
      "title": "Zorunluluk, rica ve teklif kalıpları",
      "description": "have to, must, don't have to; Could you…?, Shall I…?, I don't mind…",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "have to / has to / mustn't / don't have to",
+       "body": "**have to** zorunluluk bildirir; üçüncü tekil şahısta **has to** olur: *My brother has to…* **mustn't** yasaktır (yapma!), **don't have to** ise **gerek yok** demektir (yapmasan da olur). *It isn't necessary* gördüğünde cevap *don't have to*dur.",
+       "examples": [
+        "Zeynep has to feed her dog twice a day. — Zeynep köpeğini günde iki kez beslemek zorunda.",
+        "Tomorrow is Saturday, so I don't have to get up early. — Yarın cumartesi, erken kalkmam gerekmiyor."
+       ],
+       "tip": "mustn't = kırmızı ışık, don't have to = serbest şerit. \"I can sleep until ten\" gibi rahatlık varsa ikincisi."
+      },
+      {
+       "id": "r2",
+       "title": "Rica ve teklif: Could you…? / Shall I…?",
+       "body": "Kibar bir rica **Could you + yalın fiil, please?** ile yapılır; kabul **Sure, no problem.** Yardım teklif ederken **Shall I…?** ya da **I'll do it for you.** denir. Bir işi sorun etmediğini söylemek için **I don't mind it.** kullanılır.",
+       "examples": [
+        "Could you hang out the washing, please? — Çamaşırları asar mısın lütfen?",
+        "Shall I mop the floor? — Yeri sileyim mi?"
+       ],
+       "tip": "Could you = sen yapar mısın, Shall I = ben yapayım mı. Teklif eden kendini öne koyar: I."
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "My brother ___ to take out the rubbish every evening.",
        "translation": "Erkek kardeşim her akşam çöpü çıkarmak zorunda.",
        "choices": [
@@ -1736,6 +2039,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "You don't ___ to cook dinner tonight. We're eating at Grandma's house.",
        "translation": "Bu akşam yemek pişirmek zorunda değilsin. Büyükannemin evinde yiyoruz.",
        "choices": [
@@ -1747,6 +2051,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Zeynep ---- feed her dog twice a day. It's her responsibility.",
        "options": [
         "have to",
@@ -1759,6 +2064,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "You ---- touch the iron when it's hot. You can burn your hand.",
        "options": [
         "must",
@@ -1771,6 +2077,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Tomorrow is Saturday, so I ---- get up early. I can sleep until ten!",
        "options": [
         "don't have to",
@@ -1783,6 +2090,7 @@
       },
       {
        "type": "translate",
+       "rule": "r2",
        "text": "Bulaşıklarda bana yardım edebilir misin?",
        "lang": "tr",
        "answers": [
@@ -1805,6 +2113,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Mum: The kitchen floor is so dirty!\nCan: ----\nMum: Thank you, dear. The bucket is under the sink.",
        "options": [
         "Who made it dirty?",
@@ -1817,6 +2126,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Dad: Could you hang out the washing, Elif?\nElif: ----. I'll do it right now.",
        "options": [
         "Yes, I could",
@@ -1829,6 +2139,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Lisa: I hate ironing. It's so boring!\nTom: ----. I actually like it.",
        "options": [
         "Me too",
@@ -1841,6 +2152,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Ece: ----?\nMert: No, you don't. I watered them this morning.",
        "options": [
         "Do I have to water the plants",
@@ -1853,6 +2165,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Which sentence has the same meaning as 'It isn't necessary for you to clear the table.'?",
        "options": [
         "You mustn't clear the table.",
@@ -1870,9 +2183,32 @@
      "type": "lesson",
      "title": "Diyaloglar ve durumlar",
      "description": "Yardım isteme, teklif etme, sıra ve görev çizelgesi",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Teklif mi, rica mı? İşi kim yapacak?",
+       "body": "Durum sorusunda işi **kimin yapacağını** belirle. Kişi yardım **istiyorsa** *Could you help me…?*, yardım **öneriyorsa** *Shall I… for you?* ya da *I'll do it for you.* der. Ricayı kabul ederken bir gecikme varsa **Sure, in five minutes.** gibi bir cevap gelir.",
+       "examples": [
+        "Could you help me fold the clothes, please? — Kıyafetleri katlamama yardım eder misin lütfen?",
+        "Shall I carry the bags for you, Grandma? — Çantaları senin için taşıyayım mı, babaanne?"
+       ],
+       "tip": "Yardım isteyen \"Could you\", yardım eden \"Shall I\". Soruda teklif varsa öznesi I olan şıkkı ara."
+      },
+      {
+       "id": "r2",
+       "title": "Görev çizelgesi ve sıra değiştirme",
+       "body": "Görev çizelgesinde (rota) gün ve kişiyi **kesişim noktasında** oku: Arda satırı ile cuma sütunu. Sıra değiştirmek için **Can we swap?** denir ve karşılığında bir teklif sunulur: *I'll cook tomorrow if you cook tonight.* *mustn't* bir yasaktır: *Leaving socks on the floor is not allowed.*",
+       "examples": [
+        "Can we swap? I'll cook tomorrow if you cook tonight. — Değişelim mi? Bu akşam sen yaparsan yarın ben yaparım.",
+        "Arda feeds the cat on Friday. — Arda cuma günü kediyi besler."
+       ],
+       "tip": "Çizelgede bir parmağın satırda, diğeri sütunda gezsin: buluştukları kutu cevaptır."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mum: I'm so tired. I still have to do the laundry.\nZeynep: ----\nMum: Oh, thank you, sweetheart.",
        "options": [
         "You must do it now.",
@@ -1885,6 +2221,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Tuna wants his sister to help him fold the clothes. He wants to be polite. What does he say?",
        "options": [
         "Fold the clothes now!",
@@ -1897,6 +2234,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Dad: Could you set the table, Can?\nCan: ----. I'm just finishing my homework.",
        "options": [
         "No, I never set it",
@@ -1909,6 +2247,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Can: Do you like doing the dishes?\nElif: ----. It isn't very tiring, and I listen to music while I'm doing it.",
        "options": [
         "I don't mind it",
@@ -1921,6 +2260,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Selin: Whose turn is it to walk the dog today?\nBerk: ----. I walked him yesterday.\nSelin: OK, I'll take him to the park after lunch.",
        "options": [
         "It's my turn",
@@ -1933,6 +2273,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Ece's grandmother is trying to carry heavy bags upstairs. Ece wants to offer help. What can she say?",
        "options": [
         "Could you carry my bags?",
@@ -1945,6 +2286,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Dad: You mustn't leave your dirty socks on the floor, Ozan.\nWhat does Dad mean?",
        "options": [
         "You can leave your socks anywhere.",
@@ -1969,6 +2311,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "It's Ali's turn to cook dinner tonight, but he has a lot of homework. He wants his brother to cook tonight instead. What does Ali say?",
        "options": [
         "It's your turn to cook tomorrow.",
@@ -1981,6 +2324,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "The Kaya family's weekly rota\n| Day | Deniz | Arda |\n|---|---|---|\n| Monday | do the dishes | take out the rubbish |\n| Wednesday | water the plants | do the dishes |\n| Friday | take out the rubbish | feed the cat |\n| Saturday | tidy the room | tidy the room |",
        "question": "Which of the following is TRUE according to the rota?",
        "options": [
@@ -1999,6 +2343,26 @@
      "type": "lesson",
      "title": "Okuma: Evde görev paylaşımı",
      "description": "Bir blog yazısı ve bir sınıf anketi okuma",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Anket: most votes ve \"more … than\"",
+       "body": "*Which chore got the most votes?* en büyük sayıyı, *How many students…?* tek bir hücreyi sorar. *More students hate cleaning the windows than making the bed* gibi şıkta iki sayıyı karşılaştır. **CANNOT be answered** sorusunda ankette sorulmamış bilgiyi ara: anket \"en çok nefret edilen\"i sorduysa \"en çok sevilen\" cevapsızdır.",
+       "examples": [
+        "More students hate cleaning the windows than making the bed. — Cam silmekten nefret eden öğrenci, yatak toplamaktan nefret edenden fazla."
+       ],
+       "tip": "Anket \"hate\" diye sorduysa \"like\" sorusunun cevabı yoktur. Sorunun fiilini anketin başlığıyla karşılaştır."
+      },
+      {
+       "id": "r2",
+       "title": "NOT TRUE sorusunda kişi, iş, gün",
+       "body": "Blog metninde *Which is NOT TRUE?* sorusu çoğunlukla bir **gün** ya da **kişi** değiştirilerek kurulur: metinde ütüyü başkası yapıyorsa *Defne does the ironing* doğru değildir. Her şıkta kişi, iş ve günü üçlü olarak metinle eşleştir.",
+       "examples": [
+        "Kaan feeds the cat, and Defne waters the plants. — Kaan kediyi besler, Defne bitkileri sular."
+       ],
+       "tip": "Kişi + iş + gün: üçü de tutmalı. LGS genellikle yalnızca birini değiştirir, sen üçünü de kontrol et."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
@@ -2015,6 +2379,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "My name is Defne and I live in İzmir with my parents and my little brother, Kaan. Last month, my mum made a weekly rota for the housework because she was always too tired. Now everyone has a duty. I have to make my bed and water the plants every day. On Saturdays, I vacuum the carpets. Kaan is only seven, so he doesn't have to do much. He feeds our cat and helps Dad set the table. Dad cooks dinner on weekdays, and Mum does the shopping. I don't mind most chores, but I really hate ironing. It's so tiring! Luckily, Dad does the ironing. The new rota is fair, and our house isn't messy anymore. Mum is happier, too, because now she has time to read.",
        "question": "Which of the following is one of Kaan's chores?",
        "options": [
@@ -2028,6 +2393,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "My name is Defne and I live in İzmir with my parents and my little brother, Kaan. Last month, my mum made a weekly rota for the housework because she was always too tired. Now everyone has a duty. I have to make my bed and water the plants every day. On Saturdays, I vacuum the carpets. Kaan is only seven, so he doesn't have to do much. He feeds our cat and helps Dad set the table. Dad cooks dinner on weekdays, and Mum does the shopping. I don't mind most chores, but I really hate ironing. It's so tiring! Luckily, Dad does the ironing. The new rota is fair, and our house isn't messy anymore. Mum is happier, too, because now she has time to read.",
        "question": "Which of the following is NOT TRUE according to the text?",
        "options": [
@@ -2041,6 +2407,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "My name is Defne and I live in İzmir with my parents and my little brother, Kaan. Last month, my mum made a weekly rota for the housework because she was always too tired. Now everyone has a duty. I have to make my bed and water the plants every day. On Saturdays, I vacuum the carpets. Kaan is only seven, so he doesn't have to do much. He feeds our cat and helps Dad set the table. Dad cooks dinner on weekdays, and Mum does the shopping. I don't mind most chores, but I really hate ironing. It's so tiring! Luckily, Dad does the ironing. The new rota is fair, and our house isn't messy anymore. Mum is happier, too, because now she has time to read.",
        "question": "Which question is NOT answered in the text?",
        "options": [
@@ -2067,6 +2434,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Class 8-B survey: Which chore do you hate most? (30 students)\n| Chore | Students |\n|---|---|\n| doing the dishes | 11 |\n| ironing the clothes | 8 |\n| taking out the rubbish | 6 |\n| cleaning the windows | 3 |\n| making the bed | 2 |",
        "question": "Which chore got the most votes?",
        "options": [
@@ -2080,6 +2448,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Class 8-B survey: Which chore do you hate most? (30 students)\n| Chore | Students |\n|---|---|\n| doing the dishes | 11 |\n| ironing the clothes | 8 |\n| taking out the rubbish | 6 |\n| cleaning the windows | 3 |\n| making the bed | 2 |",
        "question": "How many students hate taking out the rubbish most?",
        "options": [
@@ -2093,6 +2462,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Class 8-B survey: Which chore do you hate most? (30 students)\n| Chore | Students |\n|---|---|\n| doing the dishes | 11 |\n| ironing the clothes | 8 |\n| taking out the rubbish | 6 |\n| cleaning the windows | 3 |\n| making the bed | 2 |",
        "question": "Which of the following is TRUE according to the survey?",
        "options": [
@@ -2106,6 +2476,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Class 8-B survey: Which chore do you hate most? (30 students)\n| Chore | Students |\n|---|---|\n| doing the dishes | 11 |\n| ironing the clothes | 8 |\n| taking out the rubbish | 6 |\n| cleaning the windows | 3 |\n| making the bed | 2 |",
        "question": "Which question CANNOT be answered using the survey?",
        "options": [
@@ -2274,9 +2645,32 @@
      "type": "lesson",
      "title": "Bilim kelimeleri",
      "description": "Deney, icat, mucit, laboratuvar gibi temel bilim kelimeleri",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "invent mi, discover mu?",
+       "body": "**invent** daha önce hiç olmayan bir şeyi **icat etmek**tir (*a new battery*). **discover** zaten var olan ama bilinmeyen bir şeyi **keşfetmek**tir (*moons of Jupiter, penicillin*). İcat eden **inventor**, icadın kendisi **invention**dır. Soru *It didn't exist before* diyorsa cevap *invent*tir.",
+       "examples": [
+        "Mr. Kaya invented a new kind of battery. — Bay Kaya yeni bir pil türü icat etti.",
+        "Galileo discovered four moons of Jupiter. — Galileo Jüpiter'in dört uydusunu keşfetti."
+       ],
+       "tip": "Uydu zaten oradaydı: discover. Pil yoktu, yapıldı: invent. \"didn't exist before\" = invent."
+      },
+      {
+       "id": "r2",
+       "title": "Bilim kelimeleri: kişi, yer, araç",
+       "body": "Kelimeyi işlevle eşle: **scientist** bilim insanı, **laboratory** deney yapılan yer, **microscope** küçük şeyleri büyütür, **telescope** uzaktakileri yakınlaştırır. **data** toplanan bilgi, **result** sonuç, **award** ödül demektir. Kişi bildiren *-or/-ist* ile şey bildiren *-ion* eklerini karıştırma.",
+       "examples": [
+        "We can see cells with a microscope. — Hücreleri mikroskopla görebiliriz.",
+        "Thomas Edison was a famous inventor. — Thomas Edison ünlü bir mucitti."
+       ],
+       "tip": "mikro = küçük, tele = uzak. Hücre için micro-, yıldız için tele-scope."
+      }
+     ],
      "exercises": [
       {
        "type": "select",
+       "rule": "r2",
        "prompt": "deney",
        "answer": "experiment",
        "choices": [
@@ -2300,6 +2694,7 @@
       },
       {
        "type": "select",
+       "rule": "r2",
        "prompt": "mikroskop",
        "answer": "microscope",
        "choices": [
@@ -2323,6 +2718,7 @@
       },
       {
        "type": "match",
+       "rule": "r1",
        "pairs": [
         [
          "bilim insanı",
@@ -2348,6 +2744,7 @@
       },
       {
        "type": "select",
+       "rule": "r2",
        "prompt": "aşı",
        "answer": "vaccine",
        "choices": [
@@ -2371,6 +2768,7 @@
       },
       {
        "type": "match",
+       "rule": "r2",
        "pairs": [
         [
          "sonuç",
@@ -2396,6 +2794,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "Thomas Edison was a famous ___. He made more than a thousand inventions.",
        "translation": "Thomas Edison ünlü bir mucitti. Binden fazla icat yaptı.",
        "choices": [
@@ -2407,6 +2806,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Our school has a ---- with test tubes and chemicals. We do our science experiments there.",
        "options": [
         "library",
@@ -2419,6 +2819,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "A ---- makes very small things look bigger, so we can see cells with it.",
        "options": [
         "telescope",
@@ -2431,6 +2832,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mr. Kaya ---- a new kind of battery last year. It didn't exist before, and now it is used in many phones.",
        "options": [
         "discovered",
@@ -2443,6 +2845,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "For our project, we collected ---- about the weather for a month: the temperature, the rain and the wind.",
        "options": [
         "data",
@@ -2455,6 +2858,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Aziz Sancar won an important ---- in 2015: the Nobel Prize in Chemistry.",
        "options": [
         "engine",
@@ -2472,9 +2876,32 @@
      "type": "lesson",
      "title": "Buluş ve deney kalıpları",
      "description": "is made of, is used for, was invented by kalıpları ve deney adımları",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Edilgen yapı: is made / was invented by",
+       "body": "İşi **kimin yaptığı** değil, işin **kendisi** önemliyse edilgen yapı kullanılır: **be + V3**. Şimdiki zamanda *is/are + V3* (*Glass is made from sand.*), geçmişte *was/were + V3* (*Penicillin was discovered in 1928.*). Yapan kişi **by** ile eklenir. Tekil-çoğul uyumuna dikkat: *telescopes **are** used*.",
+       "examples": [
+        "Glass is made from sand. — Cam kumdan yapılır.",
+        "The battery was invented in 1800. — Pil 1800 yılında icat edildi."
+       ],
+       "tip": "Tarih varsa was, genel gerçekse is; özne çoğulsa are/were. \"Telescopes is\" gibi şık hep tuzaktır."
+      },
+      {
+       "id": "r2",
+       "title": "is used for / is made of",
+       "body": "Bir aletin amacı **is used for + -ing** ya da **is used to + yalın fiil** ile anlatılır: *A telescope is used to observe stars.* Neyden yapıldığı **is made of** (malzeme görünür) ya da **is made from** (malzeme dönüşmüş) ile söylenir. Deney adımları yine *First, Then, Finally* ile sıralanır.",
+       "examples": [
+        "A telescope is used to observe the stars. — Teleskop yıldızları gözlemlemek için kullanılır.",
+        "Our school robot is made of metal and plastic. — Okul robotumuz metal ve plastikten yapılmıştır."
+       ],
+       "tip": "Metal hâlâ metal: made of. Kum cama dönüştü: made from. Değişim varsa from."
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "Our school robot ___ made of metal and plastic.",
        "translation": "Okulumuzun robotu metal ve plastikten yapılmıştır.",
        "choices": [
@@ -2486,6 +2913,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The first computer mouse was ___ by Douglas Engelbart in the 1960s.",
        "translation": "İlk bilgisayar faresi 1960'larda Douglas Engelbart tarafından icat edildi.",
        "choices": [
@@ -2497,6 +2925,7 @@
       },
       {
        "type": "translate",
+       "rule": "r2",
        "text": "Teleskop yıldızları gözlemlemek için kullanılır.",
        "lang": "tr",
        "answers": [
@@ -2520,6 +2949,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Glass ---- from sand.",
        "options": [
         "makes",
@@ -2532,6 +2962,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Penicillin ---- by Alexander Fleming in 1928.",
        "options": [
         "discovered",
@@ -2544,6 +2975,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Today, smartphones ---- by millions of people all over the world.",
        "options": [
         "are used",
@@ -2556,6 +2988,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Galileo discovered four moons of Jupiter.\nWhich sentence has the same meaning?",
        "options": [
         "Galileo was discovered by four moons of Jupiter.",
@@ -2568,6 +3001,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Can: What did you do in the science club yesterday?\nEce: We ---- a volcano model and ---- what happened.",
        "options": [
         "make / watch",
@@ -2580,6 +3014,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Which sentence is NOT correct?",
        "options": [
         "Telescopes is used to look at stars.",
@@ -2592,6 +3027,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mert: ----?\nLisa: It was invented in 1800.",
        "options": [
         "Who was the battery invented by",
@@ -2604,6 +3040,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Read the steps of the experiment. Which word fits the blank?\nFirst, put some water in a glass. ----, add a spoon of salt. Finally, mix it and wait.",
        "options": [
         "Because",
@@ -2621,9 +3058,32 @@
      "type": "lesson",
      "title": "Diyaloglar ve durumlar",
      "description": "Bilim fuarı, deney ve müze diyalogları, zaman çizelgesi",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Bilim diyalogları: cevap soruyu yansıtır",
+       "body": "Cevap *It's used for measuring temperature* ise soru **What is … used for?**dır. Cevap *Because I want to find cures* ise soru **Why…?**dır. Müzede mucidi sormak için edilgen soru kurulur: **Who was this machine invented by?** Henüz bitmemiş iş için **Not yet** denir.",
+       "examples": [
+        "What is a thermometer used for? It's used for measuring temperature. — Termometre ne için kullanılır? Sıcaklığı ölçmek için.",
+        "Who was this machine invented by? — Bu makine kim tarafından icat edildi?"
+       ],
+       "tip": "Cevaptaki fiili soruda ara: \"used for\" cevabının sorusu da \"used for\" içerir."
+      },
+      {
+       "id": "r2",
+       "title": "Cesaret verme ve proje anlatma",
+       "body": "Deneyi başarısız olan birine **Don't give up! Let's try again.** gibi cesaret verici bir cümle söylenir; suçlayan ya da konuyu değiştiren şık elenir. Bir projenin ilk adımını anlatırken **First, we…** ve geçmiş zaman kullanılır: *First, we put some ice in a glass.*",
+       "examples": [
+        "Don't give up! Let's try it again. — Pes etme! Bir daha deneyelim.",
+        "First, we put some ice in a glass and measured its temperature. — Önce bir bardağa buz koyduk ve sıcaklığını ölçtük."
+       ],
+       "tip": "\"encourage\" gördüysen cümle umut vermeli: give up'ın önündeki Don't, umudun kapısı."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Ali: What is your project for the science fair?\nZeynep: ----.\nAli: Wow, that sounds interesting!",
        "options": [
         "I'm making a water filter from sand and stones",
@@ -2636,6 +3096,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Teacher: Did you finish your experiment, Can?\nCan: ----. I'm still waiting for the results.\nTeacher: OK, tell me when you finish.",
        "options": [
         "Yes, I finished it yesterday",
@@ -2648,6 +3109,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mert: ----?\nEce: It's used for measuring temperature.",
        "options": [
         "Who invented the thermometer",
@@ -2660,6 +3122,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Can: I want to be a scientist in the future.\nLisa: ----\nCan: Because I want to find cures for illnesses.",
        "options": [
         "Where do you want to work?",
@@ -2672,6 +3135,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Lisa is at a science museum. She sees an old machine and wants to learn the name of its inventor.\nWhat can she ask the guide?",
        "options": [
         "Who was this machine invented by?",
@@ -2684,6 +3148,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Zeynep's experiment didn't work and she feels sad. Her friend wants to encourage her.\nWhat can her friend say?",
        "options": [
         "Science is boring, forget it.",
@@ -2721,6 +3186,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Mert is presenting his science project to the class. He wants to explain the first step of his experiment.\nWhat can he say?",
        "options": [
         "First, we put some ice in a glass and measured its temperature.",
@@ -2750,6 +3216,26 @@
      "type": "lesson",
      "title": "Okuma: Bilimin izinde",
      "description": "Aziz Sancar'ın hikâyesi ve okul bilim fuarı programı",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Kelimenin anlamını bağlamdan bul",
+       "body": "*The word 'repair' is closest in meaning to…* sorusunda kelimeyi metindeki cümlesinde oku ve yerine her şıkkı koyup dene. Anlamı bozmayan şık doğrudur: *repair DNA* → **fix DNA**. Kelimeye yazılışça benzeyen ama anlamı farklı şıklar bilerek konur.",
+       "examples": [
+        "Our cells can repair damaged DNA. — Hücrelerimiz hasarlı DNA'yı onarabilir."
+       ],
+       "tip": "Şıkkı cümleye yerleştir, sesli oku: anlam bozulmuyorsa o. Kelimeye benzeyen şık çoğunlukla anlamca en uzaktır."
+      },
+      {
+       "id": "r2",
+       "title": "Program tablosu: saat ve yer",
+       "body": "Fuar programında her satırda **saat, etkinlik, yer** vardır. *Where can students watch the robot show?* yer sütununu, *What time should she go?* saat sütununu ister. **CANNOT be answered** sorusunda programda olmayan bilgiyi (konuşmacının adı gibi) ara.",
+       "examples": [
+        "The robot show is in the sports hall at 10:00. — Robot gösterisi saat 10:00'da spor salonunda."
+       ],
+       "tip": "Önce satırı bul (etkinlik), sonra sütunu oku (saat mi, yer mi?). Komşu satır en sık tuzaktır."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
@@ -2779,6 +3265,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Aziz Sancar was born in 1946 in Savur, a small town in Mardin. He was a hard-working student. First, he studied medicine in İstanbul and worked as a doctor for a short time. Then, he became more interested in science, so he went to the USA to do research. He spent many years in his laboratory and studied how our cells repair their DNA. DNA carries the information of every living thing, and it can get damaged every day. In 2015, Sancar won the Nobel Prize in Chemistry with two other scientists. Today, his work helps many researchers who study cancer. Later, he gave his Nobel medal to Anıtkabir as a gift to the Turkish people.",
        "question": "The word 'repair' in the text is closest in meaning to ----.",
        "options": [
@@ -2818,6 +3305,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Kocatepe Middle School Science Fair: Friday\n| Time | Activity | Place |\n|---|---|---|\n| 09:30 | Robot show | Sports hall |\n| 10:30 | Volcano experiment | Laboratory 1 |\n| 11:30 | Talk: Life on other planets | Library |\n| 13:00 | Solar energy workshop | School garden |\n| 14:30 | Award ceremony | Sports hall |",
        "question": "Where can students watch the robot show?",
        "options": [
@@ -2831,6 +3319,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Kocatepe Middle School Science Fair: Friday\n| Time | Activity | Place |\n|---|---|---|\n| 09:30 | Robot show | Sports hall |\n| 10:30 | Volcano experiment | Laboratory 1 |\n| 11:30 | Talk: Life on other planets | Library |\n| 13:00 | Solar energy workshop | School garden |\n| 14:30 | Award ceremony | Sports hall |",
        "question": "Ece wants to learn about life on other planets. What time should she go?",
        "options": [
@@ -2844,6 +3333,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Kocatepe Middle School Science Fair: Friday\n| Time | Activity | Place |\n|---|---|---|\n| 09:30 | Robot show | Sports hall |\n| 10:30 | Volcano experiment | Laboratory 1 |\n| 11:30 | Talk: Life on other planets | Library |\n| 13:00 | Solar energy workshop | School garden |\n| 14:30 | Award ceremony | Sports hall |",
        "question": "Which of the following is TRUE according to the programme?",
        "options": [
@@ -2857,6 +3347,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "Kocatepe Middle School Science Fair: Friday\n| Time | Activity | Place |\n|---|---|---|\n| 09:30 | Robot show | Sports hall |\n| 10:30 | Volcano experiment | Laboratory 1 |\n| 11:30 | Talk: Life on other planets | Library |\n| 13:00 | Solar energy workshop | School garden |\n| 14:30 | Award ceremony | Sports hall |",
        "question": "Which question CANNOT be answered using the programme?",
        "options": [
@@ -2944,7 +3435,7 @@
         "Yes, you're right. The Sun moves around us.",
         "The Moon is bigger than the Sun.",
         "Actually, the Earth goes around the Sun.",
-        "Let's watch a film tonight."
+        "The Sun is a star, not a planet."
        ],
        "answer": 2,
        "explanation": "Mert kardeşini düzeltmek istiyor; doğru bilgi 'Actually, the Earth goes around the Sun.' 'Yes, you're right...' kardeşini onaylar, düzeltmez; üstelik bilgi de yanlıştır."
@@ -3025,9 +3516,32 @@
      "type": "lesson",
      "title": "Doğa olayları kelimeleri",
      "description": "Afetler, güvenlik ve çevreyle ilgili temel kelimeler",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Doğal afetler: sebebinden tanı",
+       "body": "Afet sorusu genellikle **sebebi ve sonucu** anlatır: deniz altında deprem + dev dalga → **tsunami**; günlerce yağmur + çamur ve kaya kayması → **landslide**; aylarca yağmur yok + kuruyan tarlalar → **drought**; dağdan inen kar kütlesi → **avalanche**. Anahtar kelimeyi (water, mud, snow, dry) yakala.",
+       "examples": [
+        "The crops died because of the long drought. — Uzun kuraklık yüzünden ekinler öldü.",
+        "Mud and rocks slid down the hill: a landslide. — Çamur ve kayalar tepeden kaydı: bir heyelan."
+       ],
+       "tip": "Su fazlası flood, su yokluğu drought, kar kayarsa avalanche, toprak kayarsa landslide."
+      },
+      {
+       "id": "r2",
+       "title": "Kurtarma ve çevre kelimeleri",
+       "body": "**rescue** tehlikedeki birini kurtarmak, **evacuate** bir yeri boşaltmak, **warn** uyarmaktır. **extinct** bir türün tamamen yok olmasıdır; **renewable energy** güneş ve rüzgâr gibi bitmeyen enerjidir. *never runs out* ifadesi *renewable* ipucudur.",
+       "examples": [
+        "Firefighters rescued a family from the house. — İtfaiyeciler evden bir aileyi kurtardı.",
+        "If we don't protect them, some animals will become extinct. — Onları korumazsak bazı hayvanların nesli tükenecek."
+       ],
+       "tip": "re-new-able: kendini yeniler, yani hiç bitmez. \"never runs out\" = renewable."
+      }
+     ],
      "exercises": [
       {
        "type": "select",
+       "rule": "r1",
        "prompt": "deprem",
        "answer": "earthquake",
        "choices": [
@@ -3051,6 +3565,7 @@
       },
       {
        "type": "match",
+       "rule": "r1",
        "pairs": [
         [
          "sel",
@@ -3076,6 +3591,7 @@
       },
       {
        "type": "select",
+       "rule": "r1",
        "prompt": "çığ",
        "answer": "avalanche",
        "choices": [
@@ -3099,6 +3615,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "An earthquake under the sea can cause huge waves. These waves can hit the coast very fast. What is the name of this natural disaster?",
        "options": [
         "drought",
@@ -3111,6 +3628,7 @@
       },
       {
        "type": "match",
+       "rule": "r2",
        "pairs": [
         [
          "küresel ısınma",
@@ -3159,6 +3677,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "The fields were dry and the crops died because of the long ___.",
        "translation": "Uzun süren kuraklık yüzünden tarlalar kurudu ve ekinler öldü.",
        "choices": [
@@ -3170,6 +3689,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "After days of heavy rain, mud and rocks slid down the hill and blocked the road. What happened?",
        "options": [
         "an avalanche",
@@ -3182,6 +3702,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Firefighters came quickly and ---- a family from the flooded house. Now everyone is safe.",
        "options": [
         "destroyed",
@@ -3194,6 +3715,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Many species of animals are in danger today. If we don't protect their homes, they will become ----.",
        "options": [
         "extinct",
@@ -3206,6 +3728,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "The sun and the wind give us ----. It is clean and it never runs out.",
        "options": [
         "air pollution",
@@ -3223,9 +3746,32 @@
      "type": "lesson",
      "title": "Tahmin, uyarı ve koşul kalıpları",
      "description": "will, be going to, should, Don't, Make sure ve If cümleleri",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Tahmin: will mi, be going to mu?",
+       "body": "**be going to** şu anki bir **kanıta** dayanan tahmindir: kara bulutlar var → *It's going to rain.* **will** ise genel tahmin, görüş ya da bilim insanlarının öngörüsüdür: *Summers will be hotter.* Cümlede *Look!* ya da gözle görülen bir işaret varsa going to seç.",
+       "examples": [
+        "Look at those dark clouds! It's going to rain. — Şu kara bulutlara bak! Yağmur yağacak.",
+        "Scientists say summers will be hotter in the future. — Bilim insanları gelecekte yazların daha sıcak olacağını söylüyor."
+       ],
+       "tip": "Gözünle görüyorsan going to, aklınla tahmin ediyorsan will. \"Look!\" kelimesi going to'nun bayrağıdır."
+      },
+      {
+       "id": "r2",
+       "title": "If cümlesi ve uyarı",
+       "body": "Gerçek koşul cümlesi: **If + geniş zaman, will + yalın fiil**: *If we don't save water, we won't have enough.* If tarafına *will* gelmez. Uyarı ve talimat **Don't…**, **Make sure you…**, **You shouldn't…** ile verilir. Bir sonucu bağlamak için **As a result** kullanılır.",
+       "examples": [
+        "If we don't recycle, there will be more rubbish. — Geri dönüşüm yapmazsak daha çok çöp olacak.",
+        "Don't use the lift during an earthquake. — Deprem sırasında asansörü kullanma."
+       ],
+       "tip": "If tarafı bugünde kalır, sonuç tarafı geleceğe gider: \"If we will…\" diye başlayan şık hep yanlıştır."
+      }
+     ],
      "exercises": [
       {
        "type": "fillBlank",
+       "rule": "r1",
        "text": "Look at those dark clouds! It ___ going to rain.",
        "translation": "Şu kara bulutlara bak! Yağmur yağacak.",
        "choices": [
@@ -3237,6 +3783,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Scientists say summers ---- hotter in the future because of global warming.",
        "options": [
         "will be",
@@ -3249,6 +3796,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mert: Look at the river! The water is very high and it's still raining.\nEce: You're right. It ---- flood the streets.",
        "options": [
         "going to",
@@ -3261,6 +3809,7 @@
       },
       {
        "type": "fillBlank",
+       "rule": "r2",
        "text": "If we don't save water, we ___ have enough water next summer.",
        "translation": "Su tasarrufu yapmazsak gelecek yaz yeterince suyumuz olmayacak.",
        "choices": [
@@ -3272,6 +3821,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "If people ---- too many trees, there will be more floods and landslides.",
        "options": [
         "cuts down",
@@ -3284,6 +3834,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Ece: The weather report says there will be a big storm tonight.\nMert: Then you ---- go out. It will be dangerous.",
        "options": [
         "should",
@@ -3296,6 +3847,7 @@
       },
       {
        "type": "translate",
+       "rule": "r2",
        "text": "Deprem sırasında asansörü kullanma.",
        "lang": "tr",
        "answers": [
@@ -3317,6 +3869,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Make sure you ---- your emergency kit in a place that is easy to reach.",
        "options": [
         "to keep",
@@ -3329,6 +3882,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "It didn't rain for six months. ----, the lakes had very little water.",
        "options": [
         "Because",
@@ -3341,6 +3895,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Which sentence gives a WARNING?",
        "options": [
         "Don't go near the river when there is a flood warning.",
@@ -3353,6 +3908,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "If we don't recycle, ----.",
        "options": [
         "we recycled paper last week",
@@ -3370,9 +3926,32 @@
      "type": "lesson",
      "title": "Diyaloglar ve durumlar",
      "description": "Acil durum çantası, güvenlik kuralları, tahminler ve tavsiyeler",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Acil durum: doğru davranış",
+       "body": "Afet sorularında tehlikeli davranışı tanı: depremde **drop, cover and hold on**, asansör değil merdiven; selde **higher ground**; fırtınada uzun ağacın altında durmak tehlikelidir. Acil durum çantasında **water, food, a flashlight, a whistle, a first aid kit** bulunur. *NOT good advice* sorusunda tehlikeli olanı ara.",
+       "examples": [
+        "Drop, cover and hold on during an earthquake. — Deprem sırasında çök, kapan, tutun.",
+        "Let's go to higher ground. We will be safe there. — Daha yüksek bir yere gidelim. Orada güvende oluruz."
+       ],
+       "tip": "Fırtınada ağaç altı, depremde asansör, selde bodrum: üçü de \"NOT good advice\" sorusunun hazır cevabıdır."
+      },
+      {
+       "id": "r2",
+       "title": "Tahmine katılma: I think so / I don't think so",
+       "body": "*Do you think it will snow?* sorusuna katılıyorsan **I think so**, katılmıyorsan **I don't think so** dersin. Boşluktan sonraki gerekçe yönü belirler: *The report says it will be sunny* → **I don't think so**. *What will happen if…?* sorusunun cevabı bir **will** sonucu olmalıdır.",
+       "examples": [
+        "I don't think so. The weather report says it will be sunny. — Sanmıyorum. Hava raporu güneşli olacağını söylüyor.",
+        "Animals will lose their homes. — Hayvanlar yuvalarını kaybedecek."
+       ],
+       "tip": "Gerekçe soruya ters düşüyorsa cevap \"I don't think so\". Önce gerekçeyi oku, sonra evet ya da hayır de."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Zeynep: What should we put in our emergency kit?\nCan: ----.\nZeynep: Good idea. I'll also add a first aid kit.",
        "options": [
         "The kit is in the cupboard",
@@ -3385,6 +3964,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Teacher: What should you do during an earthquake?\nMert: ----.",
        "options": [
         "I should run to the lift",
@@ -3397,18 +3977,20 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "It is a very hot and windy day. Lisa's friend wants to have a barbecue in the forest. Lisa wants to warn her.\nWhat can Lisa say?",
        "options": [
         "Don't light a fire here. It can cause a wildfire.",
         "Take your swimsuit with you.",
-        "I love walking in the snow.",
+        "Be careful! The sun is very hot today.",
         "Let's buy some more bread."
        ],
        "answer": 0,
-       "explanation": "Lisa arkadaşını uyarmak istiyor; sıcak ve rüzgârlı havada ormanda ateş yakmak yangına yol açabilir: 'Don't light a fire here. It can cause a wildfire.' Mayo, kar ve ekmek cümleleri uyarı değildir."
+       "explanation": "Lisa arkadaşını uyarmak istiyor; sıcak ve rüzgârlı havada ormanda ateş yakmak yangına yol açabilir: 'Don't light a fire here. It can cause a wildfire.' Güneş uyarısı yangın tehlikesini anlatmaz; mayo ve ekmek cümleleri ise uyarı değildir."
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Tom: Do you think it will snow tomorrow?\nEce: ----. The weather report says it will be sunny and warm.",
        "options": [
         "Yes, I'm sure it will",
@@ -3421,6 +4003,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Mert: Dad, the river is rising very fast!\nDad: ----. We will be safe there.",
        "options": [
         "Let's go down to the river",
@@ -3433,6 +4016,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Put the dialogue in the correct order.\n(I) Yes, we do. It's in the hall cupboard.\n(II) Do you have an emergency kit at home?\n(III) Great! Make sure you check it every six months.\n(IV) OK, I will. Thanks for the advice.",
        "options": [
         "I - II - IV - III",
@@ -3458,6 +4042,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "Which of the following is NOT good advice during a thunderstorm?",
        "options": [
         "Stay indoors if you can.",
@@ -3470,18 +4055,20 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "question": "Ece: What will happen if we don't protect the forests?\nTom: ----.",
        "options": [
         "Animals will lose their homes",
         "We planted trees last week",
         "Forests are green",
-        "I'm going to the cinema"
+        "We will plant more trees next week"
        ],
        "answer": 0,
        "explanation": "'What will happen if...?' sorusunun cevabı 'will' ile verilen bir sonuçtur: 'Animals will lose their homes.' 'We planted trees last week' geçmişte yapılanı anlatır, sorulan sonucu söylemez."
       },
       {
        "type": "choice",
+       "rule": "r1",
        "question": "There is a fire drill at school today. The principal is giving instructions to the students.\nWhat does she say?",
        "options": [
         "Run fast and push your friends.",
@@ -3499,9 +4086,30 @@
      "type": "lesson",
      "title": "Okuma: Depreme hazırlık ve Yeşil Hafta",
      "description": "Depreme hazırlık yazısı ve çevre haftası programı",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Ana fikir mi, ayrıntı mı?",
+       "body": "*What is the main idea of the text?* sorusunda metnin her paragrafını kapsayan genel cümleyi seç: *Being prepared helps us stay safer.* Tek bir öneri (mobilyayı duvara sabitle) ayrıntıdır, ana fikir değildir. *NOT mentioned* sorusunda çanta listesini tek tek işaretle; listede olmayan eşya cevaptır.",
+       "examples": [
+        "Being prepared helps us stay safer in an earthquake. — Hazırlıklı olmak depremde daha güvende kalmamıza yardım eder."
+       ],
+       "tip": "Ana fikir \"yazar bunu bize neden yazdı?\" sorusunun cevabıdır. Tek bir öneri ana fikir olamaz."
+      },
+      {
+       "id": "r2",
+       "title": "Haftalık program: gün sütunu",
+       "body": "Program sorularında **gün** ve **etkinlik** eşleşir. *On which days do students need to bring gloves?* sorusunda \"gloves\" kelimesinin geçtiği **tüm** günleri bul; tek gün yazan şık eksik kalır. *NOT answered* sorusunda programda olmayan bir saat ya da kişi bilgisini ara.",
+       "examples": [
+        "Bring gloves on Tuesday and Friday. — Salı ve cuma günü eldiven getir."
+       ],
+       "tip": "\"days\" çoğulsa birden fazla gün ara. Soru kökündeki tekil-çoğul ayrımı cevabın uzunluğunu söyler."
+      }
+     ],
      "exercises": [
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Be Ready for Earthquakes\nMany parts of Türkiye are in an earthquake zone, so earthquakes happen here quite often. We can't stop earthquakes, and scientists can't tell us the exact time of the next one. But we can be ready! First, every family should prepare an emergency kit. It should include water, some food, a flashlight, a whistle, batteries and a first aid kit. Second, heavy furniture like bookcases should be fixed to the walls. Third, families should choose a safe meeting place outside, like a park. During an earthquake, remember: drop, cover and hold on. After the shaking stops, leave the building carefully and don't use the lift. If you are ready, you will feel much safer and calmer.",
        "question": "Which of the following is TRUE according to the text?",
        "options": [
@@ -3515,6 +4123,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Be Ready for Earthquakes\nMany parts of Türkiye are in an earthquake zone, so earthquakes happen here quite often. We can't stop earthquakes, and scientists can't tell us the exact time of the next one. But we can be ready! First, every family should prepare an emergency kit. It should include water, some food, a flashlight, a whistle, batteries and a first aid kit. Second, heavy furniture like bookcases should be fixed to the walls. Third, families should choose a safe meeting place outside, like a park. During an earthquake, remember: drop, cover and hold on. After the shaking stops, leave the building carefully and don't use the lift. If you are ready, you will feel much safer and calmer.",
        "question": "Which of the following is NOT mentioned as something in an emergency kit?",
        "options": [
@@ -3541,6 +4150,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Be Ready for Earthquakes\nMany parts of Türkiye are in an earthquake zone, so earthquakes happen here quite often. We can't stop earthquakes, and scientists can't tell us the exact time of the next one. But we can be ready! First, every family should prepare an emergency kit. It should include water, some food, a flashlight, a whistle, batteries and a first aid kit. Second, heavy furniture like bookcases should be fixed to the walls. Third, families should choose a safe meeting place outside, like a park. During an earthquake, remember: drop, cover and hold on. After the shaking stops, leave the building carefully and don't use the lift. If you are ready, you will feel much safer and calmer.",
        "question": "Which question is NOT answered in the text?",
        "options": [
@@ -3554,6 +4164,7 @@
       },
       {
        "type": "choice",
+       "rule": "r1",
        "passage": "Be Ready for Earthquakes\nMany parts of Türkiye are in an earthquake zone, so earthquakes happen here quite often. We can't stop earthquakes, and scientists can't tell us the exact time of the next one. But we can be ready! First, every family should prepare an emergency kit. It should include water, some food, a flashlight, a whistle, batteries and a first aid kit. Second, heavy furniture like bookcases should be fixed to the walls. Third, families should choose a safe meeting place outside, like a park. During an earthquake, remember: drop, cover and hold on. After the shaking stops, leave the building carefully and don't use the lift. If you are ready, you will feel much safer and calmer.",
        "question": "What is the main idea of the text?",
        "options": [
@@ -3567,6 +4178,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "GREEN WEEK: Let's protect the environment together!\n| Day | Activity | Place |\n|---|---|---|\n| Monday | Recycling poster competition | Art room |\n| Tuesday | Tree planting | School garden |\n| Wednesday | Talk: Climate change and our future | Library |\n| Thursday | Save Energy Day: lights off at lunch | Whole school |\n| Friday | Beach cleaning | City beach |\nBring your gloves on Tuesday and Friday!",
        "question": "On which day can students learn about climate change?",
        "options": [
@@ -3580,6 +4192,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "GREEN WEEK: Let's protect the environment together!\n| Day | Activity | Place |\n|---|---|---|\n| Monday | Recycling poster competition | Art room |\n| Tuesday | Tree planting | School garden |\n| Wednesday | Talk: Climate change and our future | Library |\n| Thursday | Save Energy Day: lights off at lunch | Whole school |\n| Friday | Beach cleaning | City beach |\nBring your gloves on Tuesday and Friday!",
        "question": "Which of the following is TRUE according to the programme?",
        "options": [
@@ -3593,6 +4206,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "GREEN WEEK: Let's protect the environment together!\n| Day | Activity | Place |\n|---|---|---|\n| Monday | Recycling poster competition | Art room |\n| Tuesday | Tree planting | School garden |\n| Wednesday | Talk: Climate change and our future | Library |\n| Thursday | Save Energy Day: lights off at lunch | Whole school |\n| Friday | Beach cleaning | City beach |\nBring your gloves on Tuesday and Friday!",
        "question": "On which days do students need to bring gloves?",
        "options": [
@@ -3606,6 +4220,7 @@
       },
       {
        "type": "choice",
+       "rule": "r2",
        "passage": "GREEN WEEK: Let's protect the environment together!\n| Day | Activity | Place |\n|---|---|---|\n| Monday | Recycling poster competition | Art room |\n| Tuesday | Tree planting | School garden |\n| Wednesday | Talk: Climate change and our future | Library |\n| Thursday | Save Energy Day: lights off at lunch | Whole school |\n| Friday | Beach cleaning | City beach |\nBring your gloves on Tuesday and Friday!",
        "question": "Which question is NOT answered in the programme?",
        "options": [

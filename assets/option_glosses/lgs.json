@@ -1,0 +1,5885 @@
+{
+ "note": "LGS şıklarının Türkçesi: soru anahtarı (düğüm#sıra) → tr (şıkkın anlamı) ve why (neden doğru / hangi tuzak yüzünden olmaz), şık sırasıyla. Soru dosyalarına dokunmaz; yoksa hiçbir şey gösterilmez.",
+ "items": {
+  "ls1u1l1#6": {
+   "tr": [
+    "rahat, sakin, kafasına takmayan",
+    "kıskanç",
+    "patron taslağı, emir veren",
+    "keyfi çabuk değişen, huysuz"
+   ],
+   "why": [
+    "Doğru: 'calm and relaxed about everything' tam olarak easygoing kişiyi anlatır.",
+    "Olmaz: kıskançlıktan hiç söz edilmiyor; metinde olmayan bir özellik.",
+    "Olmaz: bossy başkalarına emir verir; Can'ın sakinliğiyle ilgisi yok.",
+    "Olmaz: moody'nin keyfi sık değişir; Can ise 'never gets angry', hep sakin."
+   ]
+  },
+  "ls1u1l1#7": {
+   "tr": [
+    "saklar",
+    "paylaşır",
+    "unutur",
+    "satar"
+   ],
+   "why": [
+    "Olmaz: cömert biri atıştırmalığını saklamaz; 'generous' ipucuyla çelişir.",
+    "Doğru: 'generous girl' ipucu; cömert biri yiyeceğini paylaşır (share with).",
+    "Olmaz: unutmak cömertlikle ilgili değil; ipucu kelimeyi kaçırma tuzağı.",
+    "Olmaz: arkadaşına satmak cömertlik değil; 'generous' tam tersini söylüyor."
+   ]
+  },
+  "ls1u1l1#8": {
+   "tr": [
+    "kaba, kötü kalpli",
+    "patron taslağı",
+    "kibar",
+    "huysuz, keyfi değişken"
+   ],
+   "why": [
+    "Olmaz: mean 'rude'a yakın anlamlı; soru zıt anlamlıyı (opposite) istiyor.",
+    "Olmaz: bossy de olumsuz bir özellik; rude'un zıttı olamaz.",
+    "Doğru: rude kaba, polite kibar; tam zıt anlamlı çift.",
+    "Olmaz: moody de olumsuz bir sıfat; zıt değil, kaba ile aynı tarafta."
+   ]
+  },
+  "ls1u1l1#9": {
+   "tr": [
+    "kıskanç",
+    "kaba",
+    "bencil",
+    "destek olan"
+   ],
+   "why": [
+    "Olmaz: Ece kıskançlık göstermiyor, aksine yardım teklif ediyor.",
+    "Olmaz: Ece'nin sözleri nazik ve teselli edici; kabalık yok.",
+    "Olmaz: bencil biri yardım teklif etmez; Ece 'I can help you' diyor.",
+    "Doğru: üzgün arkadaşını teselli edip ders çalışmasına yardım teklif ediyor."
+   ]
+  },
+  "ls1u1l1#10": {
+   "tr": [
+    "güvenilir",
+    "utangaç",
+    "patron taslağı",
+    "kıskanç"
+   ],
+   "why": [
+    "Doğru: sır tutar ve 'count on her' (ona güvenebilirim) = reliable.",
+    "Olmaz: utangaçlıktan söz edilmiyor; metinde olmayan bilgi.",
+    "Olmaz: Deniz'in emir verdiğine dair hiçbir ipucu yok.",
+    "Olmaz: 'true friend' anlatılıyor; kıskançlık olumsuz ve ilgisiz."
+   ]
+  },
+  "ls1u1l2#1": {
+   "tr": [
+    "Gelmeyi sever misin",
+    "Gelmek ister misin",
+    "Geldin mi (şimdiye dek)",
+    "Geldin mi (geçmişte)"
+   ],
+   "why": [
+    "Olmaz: 'Do you like' genel zevk sorar, davet etmez; 'tonight' bir davet.",
+    "Doğru: davet kalıbı 'Would you like to + fiil'; cevap 'I'd love to' da bunu doğruluyor.",
+    "Olmaz: Present Perfect geçmiş deneyim sorar; 'tonight' gelecekteki daveti anlatıyor.",
+    "Olmaz: geçmiş zaman sorusu; 'tonight' ile çelişir, davet değil."
+   ]
+  },
+  "ls1u1l2#3": {
+   "tr": [
+    "Üzgünüm, o gün meşgulüm.",
+    "Korkarım gelemem.",
+    "Harika görünüyor! Saat kaçta?",
+    "Belki başka zaman."
+   ],
+   "why": [
+    "Olmaz: kibar bir ret; soru kabulü (ACCEPTS) soruyor.",
+    "Olmaz: 'I'm afraid I can't' ret kalıbıdır, kabul değil.",
+    "Doğru: 'sounds great' kabul eder, saati sorarak gelmeye hazır olduğunu gösterir.",
+    "Olmaz: 'Maybe another time' daveti erteler, yani reddeder."
+   ]
+  },
+  "ls1u1l2#4": {
+   "tr": [
+    "gitmek (yalın)",
+    "gitmeye ne dersin (-ing)",
+    "gitmek (to'lu)",
+    "gitti"
+   ],
+   "why": [
+    "Olmaz: 'How about' sonrası yalın fiil gelmez; -ing gerekir.",
+    "Doğru: 'How about + fiil-ing' öneri kalıbıdır: How about going…?",
+    "Olmaz: 'How about to go' yanlış; to'lu fiil bu kalıba girmez.",
+    "Olmaz: geçmiş zaman; öneri 'after school' yani ileriye dönük."
+   ]
+  },
+  "ls1u1l2#6": {
+   "tr": [
+    "çünkü",
+    "ama",
+    "bu yüzden",
+    "veya"
+   ],
+   "why": [
+    "Doğru: geç kalmanın sebebi otobüsün bozulması; sebep bağlacı because.",
+    "Olmaz: 'but' zıtlık bildirir; burada zıtlık değil sebep var.",
+    "Olmaz: 'so' sonuç bildirir; sıra ters olurdu: bus broke down, so I was late.",
+    "Olmaz: 'or' seçenek sunar; iki olay arasında sebep ilişkisi kurmaz."
+   ]
+  },
+  "ls1u1l2#7": {
+   "tr": [
+    "Sana çok kızgınım",
+    "Hayır, teşekkürler",
+    "Rica ederim",
+    "Boş ver, önemli değil"
+   ],
+   "why": [
+    "Olmaz: sonraki cümle 'herkes unutur' diyerek affediyor; kızgınlık çelişir.",
+    "Olmaz: teklif reddederken kullanılır; özre cevap değildir.",
+    "Olmaz: teşekküre verilen cevap; Kerem teşekkür değil özür diliyor.",
+    "Doğru: özre 'Never mind' ile cevap verilir; 'herkes unutur' cümlesiyle uyumlu."
+   ]
+  },
+  "ls1u1l2#8": {
+   "tr": [
+    "Partine gelmeyi çok isterim.",
+    "Beni davet ettiğin için teşekkürler.",
+    "Gelemem çünkü piyano dersim var.",
+    "Parti saat kaçta başlıyor?"
+   ],
+   "why": [
+    "Olmaz: bu daveti kabul eder; soru reddetme sebebi istiyor.",
+    "Olmaz: teşekkür eder ama ne ret ne de sebep içerir.",
+    "Doğru: 'I can't come' ret, 'because I have a piano lesson' sebep.",
+    "Olmaz: saat sormak kabule yakındır; sebep vermez."
+   ]
+  },
+  "ls1u1l2#9": {
+   "tr": [
+    "Çok üzgünüm.",
+    "Özür dilerim.",
+    "Lütfen beni affet.",
+    "Lafı bile olmaz / Rica ederim."
+   ],
+   "why": [
+    "Olmaz: özür kalıbıdır; soru özür olmayanı (NOT) istiyor.",
+    "Olmaz: 'apologize' zaten özür dilemek demek.",
+    "Olmaz: af istemek de özür dilemenin bir yoludur.",
+    "Doğru: 'Don't mention it' teşekküre cevaptır, özür değil. NOT'u kaçırma!"
+   ]
+  },
+  "ls1u1l2#10": {
+   "tr": [
+    "Dürüst ve neşelidir.",
+    "Satranç oynamayı sever.",
+    "İyidir, teşekkürler.",
+    "Evime yakın oturur."
+   ],
+   "why": [
+    "Doğru: 'What is he like?' kişiliği sorar; cevap sıfatlarla verilir.",
+    "Olmaz: 'What does he like?' sorusunun cevabı; 'like' tuzağı.",
+    "Olmaz: 'How is he?' (nasıl, iyi mi) sorusuna cevaptır.",
+    "Olmaz: nerede oturduğunu söyler; kişilik sorusuna cevap değil."
+   ]
+  },
+  "ls1u1l3#0": {
+   "tr": [
+    "Üzgünüm, meşgulüm",
+    "Tabii, neden olmasın",
+    "Sanmıyorum",
+    "Belki bir dahaki sefere"
+   ],
+   "why": [
+    "Olmaz: ret; ardından 'robotları görmek istiyorum' gelmesi çelişir.",
+    "Doğru: kabul ifadesi; sonraki cümledeki istekle uyumlu.",
+    "Olmaz: ret anlamı taşır; Can'ın hevesli devamıyla uyuşmaz.",
+    "Olmaz: daveti erteler; Can ise gitmeye can atıyor."
+   ]
+  },
+  "ls1u1l3#1": {
+   "tr": [
+    "Evet, çok isterim",
+    "Eğlenceli görünüyor, ben de varım",
+    "Teşekkürler ama yapamam",
+    "Tabii, ne zaman başlıyor"
+   ],
+   "why": [
+    "Olmaz: kabul; ardından 'sınavlara çalışmalıyım' bahanesi gelmez.",
+    "Olmaz: 'count me in' katılırım demek; Zeynep'in 'That's OK' cevabına uymaz.",
+    "Doğru: kibar ret + sebep; Zeynep'in 'Maybe next term' demesi reddi gösterir.",
+    "Olmaz: kabul eden soru; boşluktan sonraki bahaneyle çelişir."
+   ]
+  },
+  "ls1u1l3#2": {
+   "tr": [
+    "Okula ne zaman geldin",
+    "Dün kimi ziyaret ettin",
+    "Pazartesi neredeydin",
+    "Pikniğe neden gelmedin"
+   ],
+   "why": [
+    "Olmaz: 'When' zaman sorar; cevap 'Because…' ile sebep veriyor.",
+    "Olmaz: 'Who' kişi sorar; cevap bir kişi değil sebep söylüyor.",
+    "Olmaz: 'Where' yer sorar; 'Because' ile başlayan cevap yer söylemez.",
+    "Doğru: 'Because' cevabı 'Why' sorusunu ister; gelmeme sebebi anlatılıyor."
+   ]
+  },
+  "ls1u1l3#3": {
+   "tr": [
+    "Davet – ret – yeni öneri – kabul",
+    "Davet – öneri – ret – kabul",
+    "Ret – davet – kabul – öneri",
+    "Öneri – ret – davet – kabul"
+   ],
+   "why": [
+    "Doğru: önce davet (II), ret (I), başka gün önerisi (IV), kabul (III).",
+    "Olmaz: 'How about next Saturday?' retten önce gelemez; önce reddedilmeli.",
+    "Olmaz: konuşma 'Sorry, I can't' ile başlamaz; önce selam ve davet gelir.",
+    "Olmaz: 'That's OK' bir retten sonra söylenir; ilk cümle olamaz."
+   ]
+  },
+  "ls1u1l3#4": {
+   "tr": [
+    "Harika fikir! Orada olacağım.",
+    "Davet için teşekkürler ama gelemem. Aile yemeğim var.",
+    "Tabii, cuma akşamı boşum.",
+    "Kuzenimi de getirebilir miyim?"
+   ],
+   "why": [
+    "Olmaz: kabul ediyor; ama Defne'nin o akşam aile yemeği var.",
+    "Doğru: kibar ret + gerçek sebep (family dinner); durumla birebir uyumlu.",
+    "Olmaz: 'boşum' diyor; durumda aile yemeği olduğu söyleniyor.",
+    "Olmaz: gelmeye hazırmış gibi soru soruyor; durum reddi gerektiriyor."
+   ]
+  },
+  "ls1u1l3#5": {
+   "tr": [
+    "Bisikletini ödünç verdiğin için teşekkürler.",
+    "Boş ver. Zaten eski bir bisikletti.",
+    "Bisikletin için çok üzgünüm. Tamirini ben ödeyeceğim.",
+    "Pazar günü bisiklete binmeye ne dersin?"
+   ],
+   "why": [
+    "Olmaz: teşekkür ediyor ama bozduğu için özür dilemiyor.",
+    "Olmaz: 'Never mind' özrü kabul edenin sözü; üstelik kaba bir bahane.",
+    "Doğru: özür diliyor ve zararı karşılamayı teklif ediyor.",
+    "Olmaz: öneri yapıyor; özür durumuyla ilgisi yok."
+   ]
+  },
+  "ls1u1l3#6": {
+   "tr": [
+    "Hiç dert etme",
+    "Rica ederim",
+    "Çok isterim",
+    "İyi şanslar"
+   ],
+   "why": [
+    "Doğru: özrü kabul eder; 'It was an accident' ile uyumlu.",
+    "Olmaz: teşekküre cevaptır; Tom teşekkür değil özür diliyor.",
+    "Olmaz: daveti kabul ederken söylenir; burada davet yok.",
+    "Olmaz: sınava ya da işe başlayana söylenir; özre cevap değil."
+   ]
+  },
+  "ls1u1l3#7": {
+   "tr": [
+    "Hiç kimse arkadaşının özür dilemesini beklemiyor.",
+    "On öğrenci tartışmadan sonra hiçbir şey yapmıyor.",
+    "Özür bekleyenlerden daha çok öğrenci başka bir arkadaşla konuşuyor.",
+    "Yirmi öğrenci önce özür diliyor."
+   ],
+   "why": [
+    "Olmaz: tabloda 15 öğrenci özür bekliyor; 'nobody' yanlış.",
+    "Olmaz: hiçbir şey yapmayanlar 5 kişi; 10 başka satırın sayısı.",
+    "Olmaz: başka arkadaşla konuşan 10, özür bekleyen 15; karşılaştırma ters.",
+    "Doğru: tabloda 'I apologize first' satırı 20 öğrenci."
+   ]
+  },
+  "ls1u1l3#8": {
+   "tr": [
+    "Üzgünüm, bu akşam gelemem.",
+    "Merak etme. Sırrın bende güvende.",
+    "Boş ver. Herkes hata yapar.",
+    "Sinemaya gitmeye ne dersin?"
+   ],
+   "why": [
+    "Olmaz: daveti reddetme cümlesi; sır tutma durumuyla ilgisi yok.",
+    "Doğru: 'kimseye söyleme' isteğine en uygun söz: sırrın güvende.",
+    "Olmaz: özrü kabul ederken söylenir; arkadaş özür dilemiyor.",
+    "Olmaz: konuyu değiştiren bir öneri; duruma cevap vermiyor."
+   ]
+  },
+  "ls1u1l3#9": {
+   "tr": [
+    "Bütün akşam boşum",
+    "İngilizceyi gerçekten seviyorum",
+    "Ödevin kolay",
+    "Bu akşam piyano dersim var"
+   ],
+   "why": [
+    "Olmaz: 'I can't' dedikten sonra 'boşum' demek çelişir.",
+    "Olmaz: yardım edememenin sebebi değil; boşluk bir bahane istiyor.",
+    "Olmaz: kaba ve sebep değil; neden yardım edemediğini açıklamıyor.",
+    "Doğru: 'I can't' + sebep: bu akşam piyano dersi var."
+   ]
+  },
+  "ls1u1l4#0": {
+   "tr": [
+    "Zeynep'i kütüphaneye davet etmek için",
+    "Dükkânda yardım istemek için",
+    "Arkadaşından özür dilemek için",
+    "Yeni telefonunu anlatmak için"
+   ],
+   "why": [
+    "Olmaz: kütüphane yalnızca beklenen yer; davet kafeye.",
+    "Olmaz: dükkânda yardım eden Elif'in kendisi; yardım istemiyor.",
+    "Doğru: e-posta 'I'm writing to say sorry' diye başlıyor; amaç özür.",
+    "Olmaz: telefonun yalnızca şarjı bitmiş; telefon tanıtılmıyor."
+   ]
+  },
+  "ls1u1l4#1": {
+   "tr": [
+    "Telefonunu kaybetti.",
+    "Telefonunun şarjı bitmişti.",
+    "Zeynep'in numarası yoktu.",
+    "Babası telefonunu aldı."
+   ],
+   "why": [
+    "Olmaz: telefon kaybolmadı; metinde olmayan bilgi.",
+    "Doğru: 'My phone's battery was dead, so I couldn't call you.'",
+    "Olmaz: numaradan hiç söz edilmiyor.",
+    "Olmaz: babası telefonu değil, dükkânda yardım istedi; iki bilgi karıştırılmış."
+   ]
+  },
+  "ls1u1l4#2": {
+   "tr": [
+    "Zeynep'e ödevinde yardım etmeyi",
+    "Yine kütüphanenin önünde buluşmayı",
+    "Pazar günü Zeynep'in evine gitmeyi",
+    "Zeynep'e kafede sıcak çikolata ısmarlamayı"
+   ],
+   "why": [
+    "Olmaz: ödevden söz edilmiyor.",
+    "Olmaz: kütüphane dünkü buluşma yeri; yeni teklif kafe.",
+    "Olmaz: gün cumartesi, yer kafe; 'Sunday' ve 'ev' yanlış.",
+    "Doğru: 'I'll buy you a hot chocolate' + yeni kafe teklifi."
+   ]
+  },
+  "ls1u1l4#3": {
+   "tr": [
+    "Zeynep Elif'i nerede bekledi?",
+    "Elif neden ayrılamadı?",
+    "Dün saat kaçta buluşmayı planladılar?",
+    "Elif cumartesi nereye gitmek istiyor?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: kütüphanenin önünde.",
+    "Olmaz: cevabı var: babasına dükkânda yardım etti.",
+    "Doğru: buluşma saati hiç verilmiyor; sadece 'bir saat beklediği' yazıyor.",
+    "Olmaz: cevabı var: yeni kafeye. Soru cevaplanMAyanı istiyor."
+   ]
+  },
+  "ls1u1l4#4": {
+   "tr": [
+    "Zeynep, Elif'i bir saat bekledi.",
+    "Elif buluşmalarını unuttu.",
+    "Elif'in babası ona kızgındı.",
+    "Zeynep, Elif'i birçok kez aradı."
+   ],
+   "why": [
+    "Doğru: 'you waited for me in front of the library for an hour.'",
+    "Olmaz: unutmadı; telefonu kapandı ve dükkânda kaldı.",
+    "Olmaz: babasının kızgın olduğu yazmıyor; sadece yardıma ihtiyacı vardı.",
+    "Olmaz: Zeynep'in aradığı söylenmiyor; Elif arayamadığını yazıyor."
+   ]
+  },
+  "ls1u1l4#5": {
+   "tr": [
+    "Bir parti için özür dilemek",
+    "Arkadaşlarını pijama partisine davet etmek",
+    "Doğum günü hediyesi istemek",
+    "Bir daveti reddetmek"
+   ],
+   "why": [
+    "Olmaz: özür yok; mesaj sevinçle bir parti duyuruyor.",
+    "Doğru: 'I'm having a sleepover… Please come' açık bir davet.",
+    "Olmaz: hediye istenmiyor; getirilecekler pijama ve uyku tulumu.",
+    "Olmaz: daveti reddeden değil, davet eden kişi Melis."
+   ]
+  },
+  "ls1u1l4#6": {
+   "tr": [
+    "Pizza ve içecek",
+    "En sevdikleri filmler",
+    "Doğum günü pastası",
+    "Pijama ve uyku tulumu"
+   ],
+   "why": [
+    "Olmaz: pizza yenecek ama misafir getirmeyecek; bilgi çarpıtılmış.",
+    "Olmaz: film izlenecek ama getirmeleri istenmiyor.",
+    "Olmaz: pastadan söz edilmiyor.",
+    "Doğru: 'bring your pyjamas and a sleeping bag'."
+   ]
+  },
+  "ls1u1l4#7": {
+   "tr": [
+    "Misafirler saat kaçta gelmeli?",
+    "Arkadaşlar Melis'e ne zamana kadar cevap vermeli?",
+    "Melis kaç yaşına girecek?",
+    "Kahvaltıyı nerede yapacaklar?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: saat 7'de.",
+    "Olmaz: cevabı var: çarşambaya kadar.",
+    "Doğru: doğum günü olduğu yazıyor ama yaşı hiç verilmiyor.",
+    "Olmaz: cevabı var: bir kafede."
+   ]
+  },
+  "ls1u1l4#8": {
+   "tr": [
+    "Ben de varım! Saat 7'de görüşürüz.",
+    "Üzgünüm Melis, gelemem. Bu hafta sonu büyükanne ve büyükbabamı ziyaret ediyorum.",
+    "Kendi uyku tulumumu getirebilir miyim?",
+    "Doğum günün kutlu olsun! Pijamamı getireceğim."
+   ],
+   "why": [
+    "Olmaz: kabul ediyor; Ece hafta sonu başka şehirde.",
+    "Doğru: kibar ret ve gerçek sebep; Ece'nin durumuna uyuyor.",
+    "Olmaz: gelecekmiş gibi soru soruyor; durum reddi gerektiriyor.",
+    "Olmaz: pijama getireceğini söyleyerek kabul ediyor."
+   ]
+  },
+  "ls1u1t#0": {
+   "tr": [
+    "cömert",
+    "kibar",
+    "keyfi çabuk değişen, huysuz",
+    "rahat, sakin"
+   ],
+   "why": [
+    "Olmaz: cömertlik paylaşmakla ilgili; duygu değişimi anlatılmıyor.",
+    "Olmaz: kibarlıktan söz edilmiyor.",
+    "Doğru: bir dakika mutlu, sonra kızgın: moody.",
+    "Olmaz: easygoing hep sakindir; Kerem'in tam tersi."
+   ]
+  },
+  "ls1u1t#1": {
+   "tr": [
+    "barıştılar",
+    "yalan söylediler",
+    "sözünü bozdu",
+    "reddettiler"
+   ],
+   "why": [
+    "Doğru: 'now they are friends again' = make up (barışmak).",
+    "Olmaz: yalan söylemek arkadaşlığı düzeltmez.",
+    "Olmaz: söz bozmak tekrar arkadaş olmayı açıklamaz.",
+    "Olmaz: neyi reddettikleri belli değil; tekrar dost olmalarına uymaz."
+   ]
+  },
+  "ls1u1t#2": {
+   "tr": [
+    "unutmak için (yanlış yapı)",
+    "unuttuğum için",
+    "unut (yalın)",
+    "unutmaya (yanlış yapı)"
+   ],
+   "why": [
+    "Olmaz: 'sorry forgot to' dilbilgisi olarak bozuk.",
+    "Doğru: 'sorry for + fiil-ing': I'm sorry for forgetting…",
+    "Olmaz: 'for'dan sonra yalın fiil gelmez; zaten edat da yok.",
+    "Olmaz: 'to forgetting' yanlış; 'sorry'den sonra 'for + -ing' gelir."
+   ]
+  },
+  "ls1u1t#3": {
+   "tr": [
+    "zorunda (he/she için)",
+    "zorunda olarak",
+    "zorundayım (yanlış yapı)",
+    "zorundayım"
+   ],
+   "why": [
+    "Olmaz: özne 'I'; 'has to' he/she/it içindir.",
+    "Olmaz: -ing hâli tek başına yüklem olamaz.",
+    "Olmaz: 'must' ile 'to' kullanılmaz: must clean.",
+    "Doğru: I + have to + yalın fiil: I have to clean my room."
+   ]
+  },
+  "ls1u1t#4": {
+   "tr": [
+    "Hiç önemli değil",
+    "Sana gerçekten çok kırgınım",
+    "Yardımın için çok teşekkürler",
+    "Tabii, çok isterim"
+   ],
+   "why": [
+    "Olmaz: affediyor; ama ardından 'I trusted you!' sitemi geliyor.",
+    "Doğru: sitemle uyumlu; Ece de 'haklısın' diye karşılık veriyor.",
+    "Olmaz: sırrı yayılan biri teşekkür etmez.",
+    "Olmaz: davet kabulü; burada davet yok."
+   ]
+  },
+  "ls1u1t#5": {
+   "tr": [
+    "Teneffüste bizimle takılmak ister misin?",
+    "Neden bu kadar utangaçsın?",
+    "Üzgünüm, yapamam. Meşgulüm.",
+    "Boş ver. Önemli değil."
+   ],
+   "why": [
+    "Doğru: yalnız oturan yeni arkadaşa dostça bir davet.",
+    "Olmaz: kırıcı bir soru; arkadaş canlısı değil.",
+    "Olmaz: ret cümlesi; Arda sana bir şey teklif etmedi.",
+    "Olmaz: özre cevap; durumda özür yok."
+   ]
+  },
+  "ls1u1t#6": {
+   "tr": [
+    "'Komik'i erkeklerden daha çok kız seçti.",
+    "'Cömert', 'komik' kadar oy aldı.",
+    "'Dürüst' sınıfta en popüler özellik.",
+    "'Destekleyici' erkeklerde kızlardan daha popüler."
+   ],
+   "why": [
+    "Olmaz: funny'yi 5 erkek, 2 kız seçti; erkekler daha çok.",
+    "Olmaz: generous 4, funny 7 oy; eşit değil.",
+    "Doğru: honest 6+5=11 oyla en yüksek.",
+    "Olmaz: supportive erkeklerde 2, kızlarda 6; karşılaştırma ters."
+   ]
+  },
+  "ls1u1t#7": {
+   "tr": [
+    "Heyecanlı",
+    "Kızgın",
+    "Sıkılmış",
+    "Yalnız"
+   ],
+   "why": [
+    "Olmaz: metinde heyecandan söz edilmiyor.",
+    "Olmaz: Kaan kızgın değildi.",
+    "Olmaz: 'bored' Emir'le ilgili cümlede geçiyor: hiç sıkılmıyor. Kelime tuzağı.",
+    "Doğru: 'I didn't know anyone and I felt very lonely.'"
+   ]
+  },
+  "ls1u1t#8": {
+   "tr": [
+    "Komiktir.",
+    "Yemeğini Kaan'la paylaştı.",
+    "Futbol takımının kaptanıdır.",
+    "Kaan partisini kaçırınca kızmadı."
+   ],
+   "why": [
+    "Olmaz: metinde var: 'very funny'.",
+    "Olmaz: metinde var: sandviçini paylaştı.",
+    "Doğru: futbol oynamaya çağırdı ama kaptan olduğu hiç yazmıyor.",
+    "Olmaz: metinde var: 'he wasn't angry'. Soru söylenMEyeni istiyor."
+   ]
+  },
+  "ls1u1t#9": {
+   "tr": [
+    "Hastaydı.",
+    "Emir'e kızgındı.",
+    "Ders çalışması gerekiyordu.",
+    "Başka bir şehre taşındı."
+   ],
+   "why": [
+    "Doğru: 'I had the flu' = grip olmuştu, yani hastaydı.",
+    "Olmaz: kızgın olan da yoktu; Emir bile kızmadı.",
+    "Olmaz: ders çalışmaktan söz edilmiyor.",
+    "Olmaz: taşınma geçen yıl oldu, partiyle ilgisi yok."
+   ]
+  },
+  "ls1u2l1#5": {
+   "tr": [
+    "klasik",
+    "rap",
+    "rock",
+    "halk (müziği)"
+   ],
+   "why": [
+    "Doğru: Mozart ve Beethoven klasik müzik bestecileridir.",
+    "Olmaz: rap çağdaş bir tür; Mozart'la ilgisi yok.",
+    "Olmaz: rock elektro gitarlı modern müzik; ipucu besteciler.",
+    "Olmaz: folk halk müziğidir; ipucundaki isimler klasik bestecilere ait."
+   ]
+  },
+  "ls1u2l1#6": {
+   "tr": [
+    "keman",
+    "gitar",
+    "davul",
+    "piyano"
+   ],
+   "why": [
+    "Olmaz: keman yayla çalınır, sopayla vurulmaz.",
+    "Olmaz: gitarın telleri parmakla çalınır.",
+    "Doğru: 'hits them with two sticks' = iki bagetle vurulan davul.",
+    "Olmaz: piyanonun tuşlarına parmakla basılır, sopa yok."
+   ]
+  },
+  "ls1u2l1#8": {
+   "tr": [
+    "(bisiklet vb.) sürmek",
+    "(internette) gezinmek",
+    "biriktirmek",
+    "asmak, takılmak"
+   ],
+   "why": [
+    "Olmaz: ride bisiklet/at için; 'the net' ile kullanılmaz.",
+    "Doğru: 'surf the net' internette gezinmek demek; kalıp ifade.",
+    "Olmaz: collect pul gibi şeyler biriktirmektir; net ile olmaz.",
+    "Olmaz: 'hang out' arkadaşlarla takılmak; 'hang the net' anlamsız."
+   ]
+  },
+  "ls1u2l1#9": {
+   "tr": [
+    "her zaman",
+    "genellikle",
+    "nadiren",
+    "sık sık"
+   ],
+   "why": [
+    "Olmaz: yılda bir iki kez gitmek 'her zaman' değildir.",
+    "Olmaz: usually çoğu zaman demek; yılda bir iki kez az.",
+    "Doğru: 'only once or twice a year' çok seyrek: rarely.",
+    "Olmaz: often sık demek; 'only' kelimesi azlığı vurguluyor."
+   ]
+  },
+  "ls1u2l1#10": {
+   "tr": [
+    "heyecan verici",
+    "eğlendirici",
+    "sinir bozucu",
+    "sıkıcı"
+   ],
+   "why": [
+    "Olmaz: heyecanlı filmde uyuyakalınmaz.",
+    "Olmaz: eğlenceli film izleyeni uyutmaz.",
+    "Olmaz: sinir bozucu biri insanı kızdırır, uyutmaz; yakın ama ipucu uyku.",
+    "Doğru: 'I fell asleep' (uyuyakaldım) sıkıcı filmi gösterir."
+   ]
+  },
+  "ls1u2l2#1": {
+   "tr": [
+    "üzerinde",
+    "içinde",
+    "-de",
+    "-e (düşkün)"
+   ],
+   "why": [
+    "Olmaz: 'fond' ile on kullanılmaz; Türkçedeki '-e' bizi yanıltabilir.",
+    "Olmaz: 'in' interested ile gelir, fond ile değil.",
+    "Olmaz: 'at' good ile gelir (good at); fond ile değil.",
+    "Doğru: kalıp 'be fond of + -ing': bir şeye düşkün olmak."
+   ]
+  },
+  "ls1u2l2#2": {
+   "tr": [
+    "Haftada iki kez.",
+    "Kız kardeşimle.",
+    "Spor merkezinde.",
+    "Evet, çok severim."
+   ],
+   "why": [
+    "Doğru: 'How often' sıklık sorar; cevap 'twice a week'.",
+    "Olmaz: 'Who with?' (kiminle) sorusunun cevabı.",
+    "Olmaz: 'Where?' (nerede) sorusunun cevabı.",
+    "Olmaz: evet/hayır cevabı; 'How often' evet/hayır sorusu değildir."
+   ]
+  },
+  "ls1u2l2#4": {
+   "tr": [
+    "asla … (yanlış sıra)",
+    "asla geç kalmaz",
+    "asla (fiilsiz)",
+    "asla değiller (çoğul)"
+   ],
+   "why": [
+    "Olmaz: sıklık zarfı 'be' fiilinden önce değil sonra gelir.",
+    "Doğru: am/is/are + never: She is never late.",
+    "Olmaz: 'late' sıfat; cümlede fiil (is) eksik kalır.",
+    "Olmaz: özne 'she' tekil; 'are' çoğul öznelere göre."
+   ]
+  },
+  "ls1u2l2#5": {
+   "tr": [
+    "Satranç oynamayı tercih ederim.",
+    "Satrancı filmlere tercih ederim.",
+    "Film izlemeyi tercih ederim.",
+    "Satranç oynamaya çok hevesliyim."
+   ],
+   "why": [
+    "Olmaz: ardından 'satranç çok yavaş' diyor; satrancı seçmez.",
+    "Olmaz: satranç seçimi; sonraki cümleyle çelişir.",
+    "Doğru: satrancı yavaş bulan Lisa film izlemeyi seçer.",
+    "Olmaz: satranca hevesli biri 'too slow' demez."
+   ]
+  },
+  "ls1u2l2#6": {
+   "tr": [
+    "sorun etmem, aldırmam",
+    "nefret ederim",
+    "dayanamam",
+    "sevmem"
+   ],
+   "why": [
+    "Doğru: 'I don't love it… It's not a problem' = don't mind (sorun değil).",
+    "Olmaz: 'nefret' çok güçlü; 'It's not a problem for me' ile çelişir.",
+    "Olmaz: can't stand dayanamamak; Ece için sorun değil.",
+    "Olmaz: dislike olumsuz; Ece için dans 'not a problem'."
+   ]
+  },
+  "ls1u2l2#8": {
+   "tr": [
+    "TV izlemeyi kitap okumaktan çok severim.",
+    "Ne kitap okumayı ne TV izlemeyi severim.",
+    "Hiç kitap okumam ve TV izlemem.",
+    "Kitap okumayı TV izlemekten çok severim."
+   ],
+   "why": [
+    "Olmaz: anlam ters çevrilmiş; tercih kitap, TV değil.",
+    "Olmaz: ikisini de sevmediğini söylüyor; asıl cümle kitabı seçiyor.",
+    "Olmaz: 'never' anlamı tamamen değiştirir.",
+    "Doğru: 'prefer A to B' = A'yı B'den çok sevmek."
+   ]
+  },
+  "ls1u2l2#9": {
+   "tr": [
+    "üzerinde",
+    "-e (ilgili)",
+    "-in",
+    "-de"
+   ],
+   "why": [
+    "Olmaz: interested ile 'on' kullanılmaz.",
+    "Doğru: kalıp 'be interested in + -ing'.",
+    "Olmaz: 'of' fond ile gelir (fond of), interested ile değil.",
+    "Olmaz: 'at' good/bad ile gelir; interested ile değil."
+   ]
+  },
+  "ls1u2l2#10": {
+   "tr": [
+    "kalmak (to'lu)",
+    "kalmak (-ing)",
+    "kalmak (yalın)",
+    "kalır"
+   ],
+   "why": [
+    "Olmaz: 'would rather'dan sonra to kullanılmaz.",
+    "Olmaz: -ing 'prefer' ile olur; 'would rather' yalın fiil ister.",
+    "Doğru: would rather + yalın fiil: I'd rather stay at home.",
+    "Olmaz: -s takısı almaz; 'd rather'dan sonra fiil yalındır."
+   ]
+  },
+  "ls1u2l3#0": {
+   "tr": [
+    "On üç yaşındayım.",
+    "Grubumla sık sık davul çalarım.",
+    "Dün bir konsere gittim.",
+    "Cumartesi öğleden sonra boşum."
+   ],
+   "why": [
+    "Olmaz: yaş sorusunun cevabı; boş zaman sorulmuyor.",
+    "Doğru: 'usually … spare time' rutin sorusu; geniş zamanla bir hobi.",
+    "Olmaz: geçmiş zaman, tek bir olay; soru alışkanlık soruyor.",
+    "Olmaz: ne zaman boş olduğunu söyler; boş zamanda ne yaptığını değil."
+   ]
+  },
+  "ls1u2l3#1": {
+   "tr": [
+    "Bir enstrüman çalabilir misin?",
+    "Kulaklıklarını nereden alıyorsun?",
+    "Konsere ne zaman gittin?",
+    "Ne tür müzik seversin?"
+   ],
+   "why": [
+    "Olmaz: cevap çalgıdan değil sevdiği müzik türünden söz ediyor.",
+    "Olmaz: 'Where' yer sorar; cevapta mağaza yok.",
+    "Olmaz: 'When' geçmiş zaman sorar; cevap geniş zamanlı bir zevk.",
+    "Doğru: 'I'm really into rap' müzik türü sorusunun cevabı."
+   ]
+  },
+  "ls1u2l3#2": {
+   "tr": [
+    "Pek değil, ona düşkün değilim.",
+    "Evet, ona bayılıyorum.",
+    "Tabii, her gün yaparım.",
+    "Ona çok hevesliyim."
+   ],
+   "why": [
+    "Doğru: sonraki cümle 'tehlikeli buluyorum'; olumsuz cevap gerekir.",
+    "Olmaz: bayılan biri 'dangerous' diye şikâyet etmez.",
+    "Olmaz: her gün yapan biri tehlikeli bulup uzak durmaz.",
+    "Olmaz: 'keen on' hevesli demek; devamındaki eleştiriyle çelişir."
+   ]
+  },
+  "ls1u2l3#3": {
+   "tr": [
+    "Cevap – soru – sıklık – soru",
+    "Soru – sıklık sorusu – cevap – sıklık",
+    "Kulüp sorusu – evet – ne sıklıkla? – haftada iki",
+    "Sıklık sorusu – cevap – kulüp sorusu – evet"
+   ],
+   "why": [
+    "Olmaz: 'Yes' cevabı bir sorudan önce gelemez.",
+    "Olmaz: 'there' bir kulübe işaret eder; kulüp henüz söylenmedi.",
+    "Doğru: II soru, I 'evet, satranç', IV 'ne sıklıkla?', III 'haftada iki'.",
+    "Olmaz: 'there' neresi belli olmadan sorulmaz; konuşma tersten."
+   ]
+  },
+  "ls1u2l3#4": {
+   "tr": [
+    "Futbol izlemeyi severim ama oynamaya dayanamam.",
+    "Arkadaşlarımla futbol oynamaktan hoşlanırım.",
+    "Futbolla hiç ilgilenmem.",
+    "Futbol oynamak en sevdiğim hobi."
+   ],
+   "why": [
+    "Doğru: izlemeyi seviyor, oynamaktan nefret ediyor; ikisi de var.",
+    "Olmaz: oynamaktan nefret ettiği söyleniyor.",
+    "Olmaz: izlemeyi çok seviyor; 'hiç ilgilenmem' yanlış.",
+    "Olmaz: oynamayı sevmiyor; hobi olamaz."
+   ]
+  },
+  "ls1u2l3#5": {
+   "tr": [
+    "Harika! Alışverişe gitmeyi çok severim.",
+    "Alışverişe gitmek bana uyar. Eğlenceli.",
+    "Alışveriş filmlerden daha heyecanlı.",
+    "Alışverişe gitmektense sinemaya gitmeyi tercih ederim."
+   ],
+   "why": [
+    "Olmaz: Elif alışverişi sıkıcı buluyor.",
+    "Olmaz: 'It's fun' diyor; Elif için alışveriş sıkıcı.",
+    "Olmaz: karşılaştırma ters; Elif sinemayı tercih ediyor.",
+    "Doğru: would rather A than B: sinemayı alışverişe tercih ediyor."
+   ]
+  },
+  "ls1u2l3#6": {
+   "tr": [
+    "Çizgi roman okumak en az popüler etkinlik.",
+    "Video oyunu oynamak en popüler etkinlik.",
+    "Arkadaşlarla takılandan daha çok öğrenci spor yapıyor.",
+    "Öğrencilerin yarısı satranç oynuyor."
+   ],
+   "why": [
+    "Olmaz: en az olan satranç (2); çizgi roman 4.",
+    "Doğru: video oyunları 11 kişiyle en yüksek.",
+    "Olmaz: spor 5, takılmak 8; karşılaştırma ters.",
+    "Olmaz: 30 kişinin yarısı 15; satranç sadece 2."
+   ]
+  },
+  "ls1u2l3#7": {
+   "tr": [
+    "Evet, her zaman öyle yaparım.",
+    "Genellikle 10'da kalkarım.",
+    "Çünkü sabah 8'de yüzme dersim var.",
+    "Böylece öğlene kadar uyuyabilirim."
+   ],
+   "why": [
+    "Olmaz: 'Why' evet/hayır sorusu değil; 'Yes' cevap olmaz.",
+    "Olmaz: saat söyler, sebep değil; üstelik 'erken' ile çelişir.",
+    "Doğru: 'Why' sorusuna 'Because…' ile mantıklı bir sebep.",
+    "Olmaz: erken kalkıp öğlene kadar uyumak çelişki."
+   ]
+  },
+  "ls1u2l3#8": {
+   "tr": [
+    "Kuyrukta beklemekten hoşlanıyor.",
+    "Kuyrukta beklemekten nefret ediyor.",
+    "Kuyrukta beklemeyi sorun etmiyor.",
+    "Kuyrukta beklemeye hevesli."
+   ],
+   "why": [
+    "Olmaz: 'can't stand' tam tersini söyler.",
+    "Doğru: can't stand = dayanamamak, nefret etmek.",
+    "Olmaz: 'doesn't mind' sorun değil demek; Ece bu yüzden online alışveriş yapıyor.",
+    "Olmaz: keen on hevesli demek; anlam ters."
+   ]
+  },
+  "ls1u2l3#9": {
+   "tr": [
+    "Tabii, harika bir gitaristim.",
+    "Üzgünüm, müzikten nefret ederim.",
+    "Evet, her gün çalarım.",
+    "Teşekkürler ama gitar çalamam."
+   ],
+   "why": [
+    "Olmaz: harika gitarist kabul ederdi; 'But I can sing' anlamsızlaşır.",
+    "Olmaz: müzikten nefret eden şarkı söylemeyi teklif etmez.",
+    "Olmaz: her gün çalan biri 'But I can sing' diye başka teklif yapmaz.",
+    "Doğru: gitar çalamıyor, 'But' ile şarkı söylemeyi öneriyor."
+   ]
+  },
+  "ls1u2l4#0": {
+   "tr": [
+    "Ödevini yapar.",
+    "TV izler.",
+    "Dans kursuna gider.",
+    "Arkadaşlarıyla AVM'de buluşur."
+   ],
+   "why": [
+    "Doğru: 'After school, I usually do my homework first.'",
+    "Olmaz: TV'yi nadiren izliyor (rarely).",
+    "Olmaz: kursa gitmiyor, odasında dans çalışıyor.",
+    "Olmaz: AVM hafta sonu ve 'sometimes'; okul sonrası değil."
+   ]
+  },
+  "ls1u2l4#1": {
+   "tr": [
+    "K-pop hayranı.",
+    "Evde dans çalışıyor.",
+    "Sık sık TV izliyor.",
+    "Dans öğretmeni olmak istiyor."
+   ],
+   "why": [
+    "Olmaz: doğru bilgi; 'big fan of K-pop'.",
+    "Olmaz: doğru bilgi; odasında bir saat çalışıyor.",
+    "Doğru: metinde 'rarely watch TV' yazıyor; 'often' yanlış. NOT'u gör!",
+    "Olmaz: doğru bilgi; hayali dans öğretmeni olmak."
+   ]
+  },
+  "ls1u2l4#2": {
+   "tr": [
+    "Ceren kaç yaşında?",
+    "Ceren hafta içi saat kaçta kalkıyor?",
+    "Ceren hafta sonu ne zaman evde olmalı?",
+    "Ceren'in en sevdiği grubun adı ne?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: on dört.",
+    "Olmaz: cevabı var: 6.45.",
+    "Olmaz: cevabı var: akşam 7'de.",
+    "Doğru: grubun adı hiç verilmiyor; sadece 'favourite band' deniyor."
+   ]
+  },
+  "ls1u2l4#3": {
+   "tr": [
+    "Uyumak istiyor.",
+    "K-pop'u hiç sevmiyor.",
+    "Ödevini yapıyor.",
+    "Dans adımlarını öğreniyor."
+   ],
+   "why": [
+    "Olmaz: uykudan söz edilmiyor.",
+    "Doğru: 'can't stand K-pop, so he wears headphones'.",
+    "Olmaz: ödev Ceren'le ilgili bir bilgi; kardeşe ait değil.",
+    "Olmaz: dansı öğrenen kardeş değil, Ceren."
+   ]
+  },
+  "ls1u2l4#4": {
+   "tr": [
+    "hafta sonu dışarı çıkınca akşam 7'de evde olmalı",
+    "hafta içi okula yürüyerek gidiyor",
+    "dansı bir kursta çalışıyor",
+    "arkadaşlarıyla hiç buluşmuyor"
+   ],
+   "why": [
+    "Doğru: 'My parents want me home by 7 p.m.'",
+    "Olmaz: okul servisine biniyor (school bus).",
+    "Olmaz: dansı kendi odasında çalışıyor.",
+    "Olmaz: 'never' geç kalmakla ilgili; arkadaşlarıyla bazen buluşuyor."
+   ]
+  },
+  "ls1u2l4#5": {
+   "tr": [
+    "Fotoğraf Kulübü'ne katılamaz.",
+    "Önce bir fotoğraf makinesi almalı.",
+    "Kulüpte telefonunu kullanabilir.",
+    "Merkez ücretsiz fotoğraf makinesi veriyor."
+   ],
+   "why": [
+    "Olmaz: not 'camera or phone' diyor; katılabilir.",
+    "Olmaz: telefon da kabul ediliyor; makine şart değil.",
+    "Doğru: 'Bring your camera or phone' telefonun yettiğini söylüyor.",
+    "Olmaz: 'free' satranç tahtaları için; makine verilmiyor."
+   ]
+  },
+  "ls1u2l4#6": {
+   "tr": [
+    "Cuma günleri Müzik Grubu",
+    "Salı günleri Sokak Dansı Kulübü",
+    "Cumartesi günleri Satranç Kulübü",
+    "Pazartesi günleri Fotoğraf Kulübü"
+   ],
+   "why": [
+    "Olmaz: grup müzik içindir; Ela dansa meraklı.",
+    "Doğru: dans kulübü salı-perşembe ve 'No experience needed'.",
+    "Olmaz: satranç dansla ilgisiz.",
+    "Olmaz: fotoğraf kulübü dans etmeyi içermez."
+   ]
+  },
+  "ls1u2l4#7": {
+   "tr": [
+    "Müzik Grubu",
+    "Sokak Dansı Kulübü",
+    "Fotoğraf Kulübü",
+    "Satranç Kulübü"
+   ],
+   "why": [
+    "Olmaz: grup cuma günü; hafta sonu değil.",
+    "Olmaz: dans salı ve perşembe.",
+    "Olmaz: fotoğraf pazartesi ve çarşamba.",
+    "Doğru: tek hafta sonu kulübü cumartesi günkü satranç."
+   ]
+  },
+  "ls1u2l4#8": {
+   "tr": [
+    "Müzik Grubu'nu kim yönetiyor?",
+    "Üyelik ne kadar?",
+    "Üyeler kaç yaşında olmalı?",
+    "Satranç Kulübü ne zaman toplanıyor?"
+   ],
+   "why": [
+    "Doğru: tabloda öğretmen ya da yönetici adı yok.",
+    "Olmaz: cevabı var: 50 lira.",
+    "Olmaz: cevabı var: 12-16 yaş.",
+    "Olmaz: cevabı var: cumartesi 10-12."
+   ]
+  },
+  "ls1u2t#0": {
+   "tr": [
+    "sürmek",
+    "biriktirmek",
+    "(internette) gezinmek",
+    "sohbet etmek"
+   ],
+   "why": [
+    "Olmaz: pul sürülmez; ride bisiklet/at içindir.",
+    "Doğru: pul albümü = collect stamps (pul biriktirmek).",
+    "Olmaz: surf internet ya da dalga içindir.",
+    "Olmaz: chat insanlarla yapılır, pulla değil."
+   ]
+  },
+  "ls1u2t#1": {
+   "tr": [
+    "sıkıcı",
+    "sinir bozucu",
+    "heyecan verici",
+    "rahatlatıcı"
+   ],
+   "why": [
+    "Olmaz: herkes dans edip şarkı söylüyorsa sıkıcı değildir.",
+    "Olmaz: sinir bozucu konserde kimse eşlik etmez.",
+    "Doğru: herkes dans edip şarkı söylüyor: exciting.",
+    "Olmaz: relaxing sakinlik anlatır; coşkulu konsere uymaz."
+   ]
+  },
+  "ls1u2t#2": {
+   "tr": [
+    "-e (tercih)",
+    "-den (karşılaştırma)",
+    "-den (kaynak)",
+    "ile"
+   ],
+   "why": [
+    "Doğru: kalıp 'prefer A to B'.",
+    "Olmaz: 'than' 'rather … than' ya da '-er than' ile; prefer ile değil.",
+    "Olmaz: Türkçe '-den' tuzağı; prefer ile from kullanılmaz.",
+    "Olmaz: with tercih kalıbına girmez."
+   ]
+  },
+  "ls1u2t#3": {
+   "tr": [
+    "yüzmeye gitmek",
+    "tenis oynamak (to'lu)",
+    "tenis oynamak (-ing)",
+    "tenis oynamak (yalın)"
+   ],
+   "why": [
+    "Olmaz: su çok soğuk diyor; yüzmeyi seçmez.",
+    "Olmaz: would rather'dan sonra to gelmez.",
+    "Olmaz: would rather -ing almaz.",
+    "Doğru: would rather + yalın fiil ve soğuk su yüzünden tenis."
+   ]
+  },
+  "ls1u2t#4": {
+   "tr": [
+    "Kuzenlerin nerede yaşıyor?",
+    "Hafta sonları genellikle ne yaparsın?",
+    "Arkadaşların kaç yaşında?",
+    "Okulunu seviyor musun?"
+   ],
+   "why": [
+    "Olmaz: cevapta yer yok; kuzenler sadece geçiyor.",
+    "Doğru: 'usually' ile rutin etkinlikler anlatılıyor.",
+    "Olmaz: cevapta yaş yok.",
+    "Olmaz: evet/hayır sorusu; cevap etkinlikleri sıralıyor."
+   ]
+  },
+  "ls1u2t#5": {
+   "tr": [
+    "Bütün gece dans edelim!",
+    "Dans etmeye çok hevesliyim.",
+    "Dans etmektense oturup sohbet etmeyi tercih ederim.",
+    "Arkadaşlarımla asla sohbet etmem."
+   ],
+   "why": [
+    "Olmaz: Onur dans etmeyi sevmiyor.",
+    "Olmaz: keen on hevesli demek; durumla çelişir.",
+    "Doğru: would rather A than B: sohbeti dansa tercih ediyor.",
+    "Olmaz: Onur sohbet etmeyi tercih ediyor; 'never' tersi."
+   ]
+  },
+  "ls1u2t#6": {
+   "tr": [
+    "Rap kızlarda erkeklerden daha popüler.",
+    "Pop sınıfın en popüler müziği.",
+    "Sınıfta kimse halk müziği sevmiyor.",
+    "Rock'ı kızlardan çok erkek seviyor."
+   ],
+   "why": [
+    "Olmaz: rap 7 erkek, 3 kız; ters karşılaştırma.",
+    "Doğru: pop 4+9=13 oyla en yüksek.",
+    "Olmaz: halk müziğini 4 kişi seçmiş; 'nobody' yanlış.",
+    "Olmaz: rock 2 erkek, 3 kız; kızlar daha çok."
+   ]
+  },
+  "ls1u2t#7": {
+   "tr": [
+    "Okula otobüsle gidiyor.",
+    "Hafta içi sık sık video oyunu oynuyor.",
+    "Haftada bir keman dersi var.",
+    "Sinemaya kız kardeşiyle gidiyor."
+   ],
+   "why": [
+    "Olmaz: kız kardeşiyle yürüyerek gidiyor.",
+    "Olmaz: hafta içi nadiren (rarely) oynuyor.",
+    "Doğru: dersi sadece çarşambaları; haftada bir.",
+    "Olmaz: sinemaya kuzenleriyle gidiyor; kardeş okul yolunda."
+   ]
+  },
+  "ls1u2t#8": {
+   "tr": [
+    "Pek sevmiyor.",
+    "Çok hevesli.",
+    "Futbola tercih ediyor.",
+    "Klasik müziği çok seviyor."
+   ],
+   "why": [
+    "Doğru: 'I don't enjoy them much.'",
+    "Olmaz: keen değil; zevk almadığını söylüyor.",
+    "Olmaz: futboldan söz ediyor ama kemanı tercih ettiği yazmıyor.",
+    "Olmaz: klasik müziği seven annesi; kişi tuzağı."
+   ]
+  },
+  "ls1u2t#9": {
+   "tr": [
+    "Tom okula kimle yürüyor?",
+    "Tom'un keman dersi ne zaman?",
+    "Tom geçen ay nereye gitti?",
+    "Tom'un futbol takımının adı ne?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: kız kardeşiyle.",
+    "Olmaz: cevabı var: çarşambaları.",
+    "Olmaz: cevabı var: Londra'da bir rock konserine.",
+    "Doğru: parkta futbol oynuyor ama takım adı yok."
+   ]
+  },
+  "ls1u3l1#6": {
+   "tr": [
+    "rendelemek",
+    "haşlamak, kaynatmak",
+    "dökmek",
+    "fırında pişirmek"
+   ],
+   "why": [
+    "Olmaz: yumurta rendelenip suda pişirilmez.",
+    "Doğru: su dolu tencerede sekiz dakika = boil (haşlamak).",
+    "Olmaz: pour sıvıyı dökmektir; yumurta pişirmez.",
+    "Olmaz: bake fırında pişirmektir; tencere ve su ile uyuşmaz."
+   ]
+  },
+  "ls1u3l1#7": {
+   "tr": [
+    "dilimlemek",
+    "kabuğunu soymak",
+    "dökmek",
+    "doğramak"
+   ],
+   "why": [
+    "Olmaz: süt dilimlenmez.",
+    "Olmaz: süt ya da su soyulmaz.",
+    "Doğru: iki cümlede de sıvı var: süt bardağa, su ele dökülür.",
+    "Olmaz: sıvılar doğranmaz; chop sebze içindir."
+   ]
+  },
+  "ls1u3l1#8": {
+   "tr": [
+    "aşçı",
+    "ocak, pişirme aleti",
+    "garson",
+    "yemek tarifi"
+   ],
+   "why": [
+    "Doğru: yemek yapan kişi 'cook'; -er eki tuzağına düşme.",
+    "Olmaz: cooker ocak/fırın demek, kişi değil; klasik tuzak.",
+    "Olmaz: garson restoranda çalışır ama yemek yapmaz, servis eder.",
+    "Olmaz: recipe tarif demek, kişi değil."
+   ]
+  },
+  "ls1u3l1#9": {
+   "tr": [
+    "dökmek",
+    "servis etmek",
+    "karıştırmak",
+    "kabuğunu soymak"
+   ],
+   "why": [
+    "Olmaz: patates dökülmez; pour sıvılar içindir.",
+    "Olmaz: servis son adım; 'first' ve 'skin' ipuçlarına uymaz.",
+    "Olmaz: stir karıştırmak; kabukla ilgisi yok.",
+    "Doğru: 'We don't eat the skin' = kabuğunu soy: peel."
+   ]
+  },
+  "ls1u3l1#10": {
+   "tr": [
+    "bir fincan",
+    "bir dilim",
+    "bir bardak",
+    "bir tutam"
+   ],
+   "why": [
+    "Olmaz: fincan sıvı içindir; ekmek fincanla ölçülmez.",
+    "Doğru: ekmek dilimle gelir: a slice of bread.",
+    "Olmaz: bardak sıvı içindir.",
+    "Olmaz: tutam tuz gibi toz şeyler içindir."
+   ]
+  },
+  "ls1u3l2#1": {
+   "tr": [
+    "İlk olarak",
+    "Önce, -den önce",
+    "Sonra, ardından",
+    "Son olarak"
+   ],
+   "why": [
+    "Olmaz: 'First' zaten ilk adımda kullanıldı.",
+    "Olmaz: 'Before' bağlaçtır, ardından bir cümle gerekir; tek başına adım bildirmez.",
+    "Doğru: ilk ve son adımın arası: Next.",
+    "Olmaz: 'Finally' sonraki cümlede, son adım için."
+   ]
+  },
+  "ls1u3l2#3": {
+   "tr": [
+    "Sıcak tavaya dokunma.",
+    "(yanlış yapı) Dokunmayı yapma.",
+    "(yanlış yapı) Değil dokun.",
+    "(yanlış yapı) Dokunmadın."
+   ],
+   "why": [
+    "Doğru: olumsuz emir: Don't + yalın fiil.",
+    "Olmaz: Don't'tan sonra -ing gelmez.",
+    "Olmaz: emir 'Not' ile başlamaz; Don't gerekir.",
+    "Olmaz: don't ile geçmiş zaman fiili kullanılmaz; emir de değil."
+   ]
+  },
+  "ls1u3l2#4": {
+   "tr": [
+    "Ne kadar (sayılamayan)",
+    "Ne kadar süre",
+    "Ne sıklıkla",
+    "Kaç tane"
+   ],
+   "why": [
+    "Olmaz: yumurta sayılabilir; How much sayılamayanlar için.",
+    "Olmaz: süre sorar; cevap 'üç' bir sayı.",
+    "Olmaz: sıklık sorar; cevap 'üç' adet.",
+    "Doğru: sayılabilir çoğul 'eggs' için How many."
+   ]
+  },
+  "ls1u3l2#6": {
+   "tr": [
+    "(yanlış) bir süt ve iki yumurta",
+    "biraz süt ve iki yumurta",
+    "(yanlış) biraz süt ve iki yumurta (tekil)",
+    "(yanlış) bir sütler ve bir yumurta"
+   ],
+   "why": [
+    "Olmaz: süt sayılamaz; 'a milk' denmez.",
+    "Doğru: sayılamayan için some milk, sayılabilir için two eggs.",
+    "Olmaz: 'two egg' yanlış; iki ve üzeri -s alır.",
+    "Olmaz: milk çoğul olmaz ve 'a' almaz."
+   ]
+  },
+  "ls1u3l2#7": {
+   "tr": [
+    "Kahvaltıda servis edilir.",
+    "On dakika pişir.",
+    "Yumurta, domates ve yeşil biber gerekir.",
+    "Dün yaptım."
+   ],
+   "why": [
+    "Olmaz: ne zaman yendiğini söyler; malzeme sorulmuş.",
+    "Olmaz: pişirme süresi; 'What do I need?' malzeme ister.",
+    "Doğru: 'What do I need?' sorusuna malzeme listesi.",
+    "Olmaz: geçmiş bir olay; soruyu cevaplamaz."
+   ]
+  },
+  "ls1u3l2#8": {
+   "tr": [
+    "yapar",
+    "yapıyor",
+    "yaptı / yapılmış",
+    "yapılır"
+   ],
+   "why": [
+    "Olmaz: ayran kendisi bir şey yapmaz; edilgen gerekir.",
+    "Olmaz: şimdiki zaman etken; ayran yapan değil yapılan.",
+    "Olmaz: 'is' olmadan made tek başına yüklem olmaz.",
+    "Doğru: tarif anlatırken edilgen: is made with (ile yapılır)."
+   ]
+  },
+  "ls1u3l2#9": {
+   "tr": [
+    "servis edilir",
+    "servis eder",
+    "servis ediyor",
+    "servis edilir (çoğul)"
+   ],
+   "why": [
+    "Doğru: mantı servis edilen şey; tekil edilgen: is served.",
+    "Olmaz: etken; mantı kimseye servis yapmaz.",
+    "Olmaz: 'is' olmadan -ing yüklem olamaz.",
+    "Olmaz: mantı tek yemek adı; 'are' çoğul özne ister."
+   ]
+  },
+  "ls1u3l2#10": {
+   "tr": [
+    "doldurulur (tekil)",
+    "doldurulur (çoğul)",
+    "doldurur",
+    "dolduruyor"
+   ],
+   "why": [
+    "Olmaz: 'peppers' çoğul; 'is' değil 'are' gerekir.",
+    "Doğru: çoğul özne + edilgen: Stuffed peppers are filled with…",
+    "Olmaz: biberler doldurmaz, doldurulur; etken yapı yanlış.",
+    "Olmaz: yardımcı fiil yok, -ing tek başına yüklem olmaz."
+   ]
+  },
+  "ls1u3l3#0": {
+   "tr": [
+    "Pişmesi bir saat sürer",
+    "Fırından aldım",
+    "Buzdolabına koy",
+    "Peynir ve ince yufkayla yapılır"
+   ],
+   "why": [
+    "Olmaz: süre söyler; 'What's in it?' içindekileri sorar.",
+    "Olmaz: büyükanne kendisi yaptığını ima ediyor; içerik sorusuna cevap değil.",
+    "Olmaz: bir talimat; soruya cevap vermez.",
+    "Doğru: içindekileri söyler; 'I also add parsley' ile devam eder."
+   ]
+  },
+  "ls1u3l3#1": {
+   "tr": [
+    "Önce sebzeleri yıka ve salatalıkları dilimle.",
+    "Son olarak büyük bir kâsede servis et.",
+    "Çok sağlıklı bir yemek.",
+    "Salatayı pek sevmem."
+   ],
+   "why": [
+    "Doğru: 'What should I do first?' sorusuna 'First…' ile ilk adım.",
+    "Olmaz: 'Finally' son adım; soru ilk adımı istiyor.",
+    "Olmaz: yorum; adım söylemiyor.",
+    "Olmaz: kişisel zevk; soruyu cevaplamıyor."
+   ]
+  },
+  "ls1u3l3#2": {
+   "tr": [
+    "Tabakları nerede tutuyoruz?",
+    "Ne kadar koymalıyım?",
+    "Akşam yemeği ne zaman hazır?",
+    "Ne kadar süre pişirmeliyim?"
+   ],
+   "why": [
+    "Olmaz: cevap 'Just a pinch' bir miktar; yer sorulmamış.",
+    "Doğru: 'Just a pinch' miktar cevabı; sayılamayan tuz için How much.",
+    "Olmaz: zaman sorusu; cevap miktar veriyor.",
+    "Olmaz: süre sorusu; 'a pinch' süre değil."
+   ]
+  },
+  "ls1u3l3#3": {
+   "tr": [
+    "Önce suyu çaydanlıkta kaynat.",
+    "Sonra çay yapraklarını küçük demliğe koy.",
+    "Son olarak çayı bardaklara dök ve servis et.",
+    "Ondan sonra on beş dakika bekle."
+   ],
+   "why": [
+    "Olmaz: 'First' ilk adımdır; son adım sorulmuş.",
+    "Olmaz: 'Next' ara adım.",
+    "Doğru: son adım 'Finally' ile anlatılır: dök ve servis et.",
+    "Olmaz: 'After that' ara adım; demlemeden sonra servis gelir."
+   ]
+  },
+  "ls1u3l3#4": {
+   "tr": [
+    "Hayır, teşekkürler. Tek başıma yapabilirim",
+    "Şu an aç değilim",
+    "Çok tuzlu olmuş",
+    "Evet, lütfen. Çok naziksin"
+   ],
+   "why": [
+    "Olmaz: yardımı reddediyor ama hemen iş veriyor; çelişki.",
+    "Olmaz: açlıkla ilgisi yok; yardım teklifine cevap değil.",
+    "Olmaz: yemeğin tadı sorulmadı.",
+    "Doğru: teklifi kabul eder, sonra görev verir."
+   ]
+  },
+  "ls1u3l3#5": {
+   "tr": [
+    "Bu çorba çok güzel kokuyor.",
+    "Dikkat et! Yağ çok ısınıyor.",
+    "Tabakları uzatır mısın?",
+    "Biraz daha tuz ekle, lütfen."
+   ],
+   "why": [
+    "Olmaz: övgüye 'Oh, sorry!' denmez.",
+    "Doğru: uyarı; öğrenci özür dileyip ocağı kısıyor (turn down the heat).",
+    "Olmaz: tabak isteğine ocağı kısarak cevap verilmez.",
+    "Olmaz: tuz isteğine 'ateşi kısarım' cevabı uymaz."
+   ]
+  },
+  "ls1u3l3#6": {
+   "tr": [
+    "Yoğurtla yapılan soğuk bir içecek.",
+    "Kırmızı mercimekle yapılan bir çorba.",
+    "Cevizli ve şerbetli tatlı bir tatlı.",
+    "Uzun bir yassı ekmek. Üstünde peynir ya da etle fırında pişer."
+   ],
+   "why": [
+    "Olmaz: bu ayran; pide değil.",
+    "Olmaz: bu mercimek çorbası.",
+    "Olmaz: bu baklava.",
+    "Doğru: pide uzun yassı ekmek, üstü peynirli ya da kıymalı."
+   ]
+  },
+  "ls1u3l3#7": {
+   "tr": [
+    "Tarif – istek – sonraki adım – ne yapayım?",
+    "İstek – ilk adım – sonra? – sonraki adım",
+    "İstek – sonra? – sonraki adım – ilk adım",
+    "Sonra? – istek – ilk adım – sonraki adım"
+   ],
+   "why": [
+    "Olmaz: tarif, istenmeden başlayamaz.",
+    "Doğru: III istek, II 'First…', I 'next?', IV 'Then…'.",
+    "Olmaz: 'What do I do next?' ilk adımdan önce sorulmaz.",
+    "Olmaz: konuşma 'Great! What next?' ile başlayamaz."
+   ]
+  },
+  "ls1u3l3#8": {
+   "tr": [
+    "Sütlaç en ucuz yemek.",
+    "Omlet makarnadan pahalı.",
+    "Makarna rendelenmiş peynirle servis ediliyor.",
+    "Çorba taze ekmekle servis ediliyor."
+   ],
+   "why": [
+    "Olmaz: en ucuz çorba (60 TL); sütlaç 70 TL.",
+    "Olmaz: omlet 90, makarna 120 TL; ters.",
+    "Doğru: 'Chicken pasta – grated cheese'.",
+    "Olmaz: çorba limonla; ekmek omletle geliyor."
+   ]
+  },
+  "ls1u3l3#9": {
+   "tr": [
+    "Evet, öyle",
+    "Hayır, değil",
+    "Evet, öyleler (çoğul)",
+    "Hayır, yapmam"
+   ],
+   "why": [
+    "Doğru: 'Is this soup…?' sorusuna 'Yes, it is'; devamı da mercimek diyor.",
+    "Olmaz: ardından 'red lentil soup' diyor; hayır çelişir.",
+    "Olmaz: özne 'this soup' tekil; 'they are' olmaz.",
+    "Olmaz: soru 'Is' ile; 'don't' ile cevap verilmez."
+   ]
+  },
+  "ls1u3l4#0": {
+   "tr": [
+    "Lisa'nın en sevdiği restoran",
+    "Kuzeninin doğum günü partisi",
+    "Lisa'nın yapmayı öğrendiği bir tatlı",
+    "Yemek kursu için alışveriş"
+   ],
+   "why": [
+    "Olmaz: restoran değil, bir yemek kursu anlatılıyor.",
+    "Olmaz: kuzen kursa birlikte gittiği kişi; parti yok.",
+    "Doğru: e-posta sütlaç yapmayı öğrenmesini anlatıyor.",
+    "Olmaz: alışverişten söz edilmiyor."
+   ]
+  },
+  "ls1u3l4#1": {
+   "tr": [
+    "pirinci tereyağında kızartmak",
+    "pirinci haşlamak",
+    "sütü karıştırmak",
+    "kâseleri buzdolabına koymak"
+   ],
+   "why": [
+    "Doğru: pirinç suda haşlandı; tereyağında kızartma yok.",
+    "Olmaz: metinde var: 'boiled the rice in water'.",
+    "Olmaz: metinde var: yirmi dakika karıştırdılar.",
+    "Olmaz: metinde var: 'left them in the fridge'."
+   ]
+  },
+  "ls1u3l4#2": {
+   "tr": [
+    "Şef çok hızlı konuştu.",
+    "Pirinci yaktı.",
+    "Tarçını sevmedi.",
+    "Uzun süre karıştırmak zorunda kaldı."
+   ],
+   "why": [
+    "Olmaz: şefin hızlı konuştuğu yazmıyor.",
+    "Olmaz: şef 'yoksa süt yanar' dedi; yanan bir şey yok.",
+    "Olmaz: tarçın sadece servis için geçiyor.",
+    "Doğru: yirmi dakika karıştırdı, 'my arm got really tired'."
+   ]
+  },
+  "ls1u3l4#3": {
+   "tr": [
+    "Onlara sütlaç yapmayı kim öğretti?",
+    "Karışımı ne kadar süre karıştırdılar?",
+    "Ne kadar pirinç kullandılar?",
+    "Lisa ailesi için ne zaman yapacak?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: şef.",
+    "Olmaz: cevabı var: yirmi dakika.",
+    "Doğru: pirincin miktarı hiç verilmiyor.",
+    "Olmaz: cevabı var: gelecek hafta."
+   ]
+  },
+  "ls1u3l4#4": {
+   "tr": [
+    "genellikle soğuk yenir",
+    "balla sıcak servis edilir",
+    "tavada pişirilir",
+    "şekersiz yapılır"
+   ],
+   "why": [
+    "Doğru: 'It is served cold'.",
+    "Olmaz: soğuk ve tarçınla servis edilir; bal yok.",
+    "Olmaz: tencerede ve fırında; tava yok.",
+    "Olmaz: süt ve şeker eklendi."
+   ]
+  },
+  "ls1u3l4#5": {
+   "tr": [
+    "mantı kebaptan daha popüler",
+    "karnıyarık en popüler yemek",
+    "lahmacun mantıdan daha az popüler",
+    "sadece üç öğrenci kebabı seviyor"
+   ],
+   "why": [
+    "Olmaz: mantı 8, kebap 9; ters.",
+    "Olmaz: karnıyarık 4 oy; en düşüklerden.",
+    "Doğru: lahmacun 6, mantı 8.",
+    "Olmaz: 3 'diğer yemekler'in sayısı; kebap 9."
+   ]
+  },
+  "ls1u3l4#6": {
+   "tr": [
+    "12",
+    "14",
+    "15",
+    "17"
+   ],
+   "why": [
+    "Olmaz: 12 değil; sayıları doğru topla.",
+    "Doğru: mantı 8 + lahmacun 6 = 14.",
+    "Olmaz: 15 = kebap 9 + lahmacun 6; yanlış satırlar toplanmış.",
+    "Olmaz: 17 = kebap 9 + mantı 8; yanlış satır."
+   ]
+  },
+  "ls1u3l4#7": {
+   "tr": [
+    "Patlıcanla yapılıyor.",
+    "Yoğurt sosuyla servis ediliyor.",
+    "Hızlı ve ucuz.",
+    "Tatlı bir yemek."
+   ],
+   "why": [
+    "Doğru: tabloda karnıyarık için 'made with aubergines'.",
+    "Olmaz: yoğurt sosu mantının sebebi; satır karıştırılmış.",
+    "Olmaz: 'quick and cheap' lahmacunun sebebi.",
+    "Olmaz: tatlı değil; tabloda böyle bir bilgi yok."
+   ]
+  },
+  "ls1u3l4#8": {
+   "tr": [
+    "Soruyu kaç öğrenci cevapladı?",
+    "Öğrenciler mantıyı neden seviyor?",
+    "Kaç öğrenci kebabı seçti?",
+    "Lahmacun nasıl yapılır?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: 30 öğrenci.",
+    "Olmaz: cevabı var: yoğurt ve sarımsak sosu.",
+    "Olmaz: cevabı var: 9.",
+    "Doğru: tabloda tarif yok; yapılışı anlatılmıyor."
+   ]
+  },
+  "ls1u3t#0": {
+   "tr": [
+    "Dök",
+    "Erit",
+    "Dilimle",
+    "Karıştır"
+   ],
+   "why": [
+    "Olmaz: patates dökülmez.",
+    "Olmaz: patates eritilmez.",
+    "Doğru: 'into thin pieces' = ince dilimler: slice.",
+    "Olmaz: karıştırmak parçalara ayırmaz."
+   ]
+  },
+  "ls1u3t#1": {
+   "tr": [
+    "eritmek",
+    "kabuğunu soymak",
+    "kavurmak, fırında kızartmak",
+    "servis etmek"
+   ],
+   "why": [
+    "Doğru: sert çikolata sıcak su üstünde eritilir: melt.",
+    "Olmaz: çikolata soyulmaz.",
+    "Olmaz: roast et/kuruyemiş için; çikolata eritilir.",
+    "Olmaz: servis son adım; tereyağıyla karıştırma daha sonra."
+   ]
+  },
+  "ls1u3t#2": {
+   "tr": [
+    "Kaç tane",
+    "Ne kadar",
+    "Ne sıklıkla",
+    "Ne kadar süre"
+   ],
+   "why": [
+    "Olmaz: garlic burada sayılamayan kullanılmış; How much gerekir.",
+    "Doğru: sayılamayan 'garlic' için How much; cevap 'Not much'.",
+    "Olmaz: sıklık sorar; cevap miktar.",
+    "Olmaz: süre sorar; cevap miktar."
+   ]
+  },
+  "ls1u3t#3": {
+   "tr": [
+    "servis eder",
+    "servis ediyor",
+    "servis edilir",
+    "servis edilir (çoğul)"
+   ],
+   "why": [
+    "Olmaz: lahmacun servis yapmaz, servis edilir.",
+    "Olmaz: etken şimdiki zaman; anlam bozulur.",
+    "Doğru: tekil 'It' + edilgen: is served with.",
+    "Olmaz: 'It' tekil; 'are' olmaz."
+   ]
+  },
+  "ls1u3t#4": {
+   "tr": [
+    "Makarnayı tencereye koy ve biraz tuz ekle.",
+    "Son olarak makarnayı tabaklarda servis et.",
+    "Tencereyi yıka ve kaldır.",
+    "Hiç makarnamız yok."
+   ],
+   "why": [
+    "Doğru: su kaynadı, sıradaki adım; Can da 'ne kadar pişireyim?' diyor.",
+    "Olmaz: 'Finally' son adım; daha pişirme bile başlamadı.",
+    "Olmaz: kaynayan suyla tencere yıkanmaz; diyaloğun devamıyla çelişir.",
+    "Olmaz: makarna yoksa 'ne kadar pişireyim?' sorusu anlamsız."
+   ]
+  },
+  "ls1u3t#5": {
+   "tr": [
+    "Çorba yenmeyecek kadar soğuk.",
+    "Fırını ısıtır mısınız?",
+    "Daha fazla istemiyorum. Berbat.",
+    "Bu çok lezzetli! Tarifini alabilir miyim?"
+   ],
+   "why": [
+    "Olmaz: şikâyet; Elif yemeği çok seviyor.",
+    "Olmaz: misafirin fırınla ilgili ricası duruma uymaz.",
+    "Olmaz: kaba ve durumun tersi.",
+    "Doğru: yemeği övüp tarif istemek en uygun ve kibar söz."
+   ]
+  },
+  "ls1u3t#6": {
+   "tr": [
+    "Undan daha fazla süt gerekir.",
+    "İki yumurta gerekir.",
+    "Krepte şeker yok.",
+    "Bir fincan şeker gerekir."
+   ],
+   "why": [
+    "Olmaz: un 2 fincan, süt 1; ters.",
+    "Doğru: 'eggs – 2'.",
+    "Olmaz: bir kaşık şeker var.",
+    "Olmaz: şeker 1 kaşık; 'cup' sütün ölçüsü."
+   ]
+  },
+  "ls1u3t#7": {
+   "tr": [
+    "un",
+    "yağ",
+    "şeker",
+    "tuz"
+   ],
+   "why": [
+    "Olmaz: hamurda var.",
+    "Olmaz: hamurda biraz yağ var.",
+    "Doğru: hamurda un, su, yağ ve tuz var; şeker yok.",
+    "Olmaz: bir tutam tuz kullanıldı."
+   ]
+  },
+  "ls1u3t#8": {
+   "tr": [
+    "Domatesleri dilimledi ve peyniri rendeledi.",
+    "Pizzayı fırında pişirdi.",
+    "Pizzaya mantar ekledi.",
+    "Peynirin yarısını yedi."
+   ],
+   "why": [
+    "Doğru: 'During that time, I sliced… and grated…'.",
+    "Olmaz: pişirme en son, beklemeden sonra.",
+    "Olmaz: mantarı gelecek sefere istiyor.",
+    "Olmaz: peyniri yiyen kız kardeşi Ela; kişi tuzağı."
+   ]
+  },
+  "ls1u3t#9": {
+   "tr": [
+    "Pizzayı ne kadar pişirdiler?",
+    "Peynirin bir kısmını kim yedi?",
+    "Kaan bir dahaki sefere ne eklemek istiyor?",
+    "Pizzayı kaç kişi yedi?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: on beş dakika.",
+    "Olmaz: cevabı var: Ela.",
+    "Olmaz: cevabı var: mantar.",
+    "Doğru: 'everybody' deniyor ama kaç kişi olduğu yok."
+   ]
+  },
+  "ls1u4l1#3": {
+   "tr": [
+    "şarj etmek",
+    "numarayı tuşlamak",
+    "iptal etmek",
+    "telefonu açmak, cevap vermek"
+   ],
+   "why": [
+    "Doğru: pil 'almost empty' ise çare şarj etmek; 'charge it' pili doldurur.",
+    "Olmaz: numara tuşlamak pili doldurmaz; telefon kelimesi diye seçme.",
+    "Olmaz: iptal edilecek bir plan yok, sorun boşalan pil.",
+    "Olmaz: çalan bir telefon yok; açmak pili şarj etmez."
+   ]
+  },
+  "ls1u4l1#6": {
+   "tr": [
+    "boş, müsait",
+    "meşgul",
+    "yanlış",
+    "müsait, uygun"
+   ],
+   "why": [
+    "Olmaz: Mert büyükannesiyle konuşuyordu; hat boş değil, tam tersi.",
+    "Doğru: o an başkasıyla konuşan birinin hattı meşguldür: busy.",
+    "Olmaz: 'wrong' yanlış numara içindir; Mert'in numarası doğru.",
+    "Olmaz: müsait olsaydı Can ona ulaşırdı; ipucu 'talking to his grandma'."
+   ]
+  },
+  "ls1u4l1#8": {
+   "tr": [
+    "sesli mesaj",
+    "yanlış numara",
+    "görüntülü arama",
+    "kısa mesaj"
+   ],
+   "why": [
+    "Olmaz: sesli mesajda karşılıklı konuşma ve yüz yok.",
+    "Olmaz: her pazar bilerek aranan büyükanne yanlış numara olamaz.",
+    "Doğru: 'see her face on the screen' görüntülü aramadır.",
+    "Olmaz: yazılı mesajda ne konuşma ne de yüz var."
+   ]
+  },
+  "ls1u4l1#9": {
+   "tr": [
+    "sinyal, çekim",
+    "rehberdeki kişi",
+    "ahize",
+    "randevu"
+   ],
+   "why": [
+    "Olmaz: 'dentist signal' diye bir şey yok; saate bağlanan randevudur.",
+    "Olmaz: rehberdeki kişi saat üçte gidilecek bir şey değil.",
+    "Olmaz: ahize telefonun parçası, diş hekimiyle ilgisi yok.",
+    "Doğru: 'a dentist appointment at three' saatli diş hekimi randevusu."
+   ]
+  },
+  "ls1u4l1#10": {
+   "tr": [
+    "ertelemek",
+    "onaylamak",
+    "davet etmek",
+    "iptal etmek"
+   ],
+   "why": [
+    "Doğru: plan 'until next Sunday' ileri tarihe alınıyor: postpone.",
+    "Olmaz: onaylamak planı aynen tutmak demek; piknik yapılamıyor.",
+    "Olmaz: davet etmek 'until next Sunday' ile anlam kurmaz.",
+    "Olmaz: iptal planı tamamen bitirir; 'until next Sunday' yeni tarih veriyor."
+   ]
+  },
+  "ls1u4l2#0": {
+   "tr": [
+    "arıyorum",
+    "benim adım (eksik)",
+    "işte burada",
+    "ben … (telefonda)"
+   ],
+   "why": [
+    "Olmaz: 'I'm calling Burak' Burak'ı aradığını söyler, kendini değil.",
+    "Olmaz: 'my name Burak' fiilsiz kalır; 'my name is' olmalıydı.",
+    "Olmaz: 'here is' bir şeyi uzatırken denir, telefonda tanıtma değil.",
+    "Doğru: telefonda kendini 'This is Burak.' diye tanıtırsın."
+   ]
+  },
+  "ls1u4l2#2": {
+   "tr": [
+    "Hatta kalın lütfen.",
+    "Mesaj alayım mı?",
+    "Kim arıyor acaba?",
+    "Üzgünüm, yanlış numara."
+   ],
+   "why": [
+    "Olmaz: 'bekleyin' denince Selin adını söylemez; cevap kim olduğunu belirtiyor.",
+    "Olmaz: mesaj teklifine 'It's Selin' denmez, 'Yes, please' denirdi.",
+    "Doğru: Selin 'It's Selin' diyor; anne arayanın kim olduğunu sormuş.",
+    "Olmaz: Elif'in annesi açtı, yani numara doğru."
+   ]
+  },
+  "ls1u4l2#4": {
+   "tr": [
+    "şu an müsait değil",
+    "hat boş",
+    "şu an sizinle konuşuyor",
+    "doğru numarayı aradınız"
+   ],
+   "why": [
+    "Doğru: toplantıdaki biri konuşamaz; 'I'm afraid' kötü haber getirir.",
+    "Olmaz: hattın boş olması 'He's in a meeting' bilgisini açıklamaz.",
+    "Olmaz: konuşan resepsiyonist, Mr. Brown toplantıda.",
+    "Olmaz: 'I'm afraid' ile iyi haber verilmez; toplantı bilgisiyle bağ yok."
+   ]
+  },
+  "ls1u4l2#5": {
+   "tr": [
+    "Sonra konuşuruz.",
+    "Şimdilik hoşça kal.",
+    "Kim arıyor acaba?",
+    "O zaman yarın görüşürüz."
+   ],
+   "why": [
+    "Olmaz: bu bir veda sözü, yani konuşmayı bitirmek için kullanılır.",
+    "Olmaz: 'Bye for now' tam da kapatırken söylenir.",
+    "Doğru: arayanın kim olduğu konuşmanın başında sorulur; veda değil.",
+    "Olmaz: yarına sözleşip kapatmak için kullanılır, yani veda."
+   ]
+  },
+  "ls1u4l2#6": {
+   "tr": [
+    "yanlış numarayı aradınız",
+    "hat meşgul",
+    "bekleyin lütfen",
+    "mesaj alırım"
+   ],
+   "why": [
+    "Doğru: 'No, it isn't' burası pizzacı değil; adam yanlış numarayı aramış.",
+    "Olmaz: hat meşgul olsa zaten konuşamazlardı.",
+    "Olmaz: beklese de pizza gelmez; burası pizzacı değil.",
+    "Olmaz: yanlış yeri arayan birinden mesaj alınmaz."
+   ]
+  },
+  "ls1u4l2#7": {
+   "tr": [
+    "O kimi ziyaret ediyor?",
+    "Ona ne söylememi istersin?",
+    "Hat neden meşgul?",
+    "Telefonunu nereden aldın?"
+   ],
+   "why": [
+    "Olmaz: konu mesaj; kimin ziyaret edildiği sorulmuyor.",
+    "Doğru: mesaj bırakmak isteyene 'ne söyleyeyim?' diye sorulur.",
+    "Olmaz: şu an konuşuyorlar, hat meşgul değil.",
+    "Olmaz: telefonun nereden alındığı mesajla ilgisiz."
+   ]
+  },
+  "ls1u4l2#9": {
+   "tr": [
+    "ziyaret ettim",
+    "ziyaret edeceğim (planlı)",
+    "ziyaret eder",
+    "ziyaret ediyor (eksik)"
+   ],
+   "why": [
+    "Olmaz: soru hafta sonu planı; geçmiş zaman olmaz.",
+    "Doğru: bilet alınmış, plan hazır; önceden plan 'am going to'.",
+    "Olmaz: 'visits' he/she ile gelir; 'I' ile olmaz.",
+    "Olmaz: 'visiting' tek başına fiil olamaz, 'am' eksik."
+   ]
+  },
+  "ls1u4l2#10": {
+   "tr": [
+    "açtım",
+    "açar",
+    "açmak (eksik)",
+    "açarım, ben açayım"
+   ],
+   "why": [
+    "Olmaz: telefon şu an çalıyor; geçmiş zaman uymaz.",
+    "Olmaz: 'answers' he/she ile gelir; 'I' ile değil.",
+    "Olmaz: 'I to answer' fiilsiz kalır, cümle eksik.",
+    "Doğru: o an verilen karar 'will' ile söylenir: 'I'll answer it.'"
+   ]
+  },
+  "ls1u4l3#0": {
+   "tr": [
+    "Bir saniye bekle",
+    "Üzgünüm, yanlış numara",
+    "Şu an dışarıda",
+    "Hat meşgul"
+   ],
+   "why": [
+    "Doğru: 'I'll get her' ve Ayşe geliyor; önce 'bir saniye bekle' denir.",
+    "Olmaz: Ayşe'nin kardeşi açtı, numara doğru.",
+    "Olmaz: dışarıda olsa Ayşe telefona gelemezdi.",
+    "Olmaz: meşgul hatta kimse açamaz, konuşma sürmez."
+   ]
+  },
+  "ls1u4l3#1": {
+   "tr": [
+    "Mesaj alayım mı?",
+    "Seni geri ararım.",
+    "Üzgünüm, hat meşgul.",
+    "Evet, benim."
+   ],
+   "why": [
+    "Olmaz: mesaj başkası için alınır; aranan Gül'ün kendisi.",
+    "Olmaz: geri arayacaksa öğretmen konuşmaya devam edemezdi.",
+    "Olmaz: hat meşgul olsa bu konuşma olmazdı.",
+    "Doğru: 'Is that Gül?' sorusuna 'Yes, speaking.' (Evet, benim) denir."
+   ]
+  },
+  "ls1u4l3#2": {
+   "tr": [
+    "Bekle, onu senin için çağırayım.",
+    "Evet, benim.",
+    "Üzgünüm, dışarıda. Mesaj alayım mı?",
+    "Yanlış numarayı aradın."
+   ],
+   "why": [
+    "Olmaz: Elif gitar dersinde; evde olmayan biri çağrılamaz.",
+    "Olmaz: 'Yes, speaking' aranan kişinin kendisi der; açan kardeşi.",
+    "Doğru: Elif evde yok; kardeşi bunu söyleyip mesaj teklif eder.",
+    "Olmaz: Elif'in evi aranmış; numara doğru."
+   ]
+  },
+  "ls1u4l3#3": {
+   "tr": [
+    "Bütün gün evde kalacağım.",
+    "Star Sineması'nda film izleyeceğiz. Bize katılmak ister misin?",
+    "Cumartesi gelemem.",
+    "Seni sonra ararım."
+   ],
+   "why": [
+    "Olmaz: evde kalmak davet değil; 'Great idea' cevabına uymaz.",
+    "Doğru: 'Great idea! I'll meet you there' bir daveti kabul ediyor.",
+    "Olmaz: Burak 'Why?' sorusunu açıklamalı; gelemem demek mantıksız.",
+    "Olmaz: 'there' denecek bir yer ya da plan söylemiyor."
+   ]
+  },
+  "ls1u4l3#4": {
+   "tr": [
+    "Cuma için randevu alabilir miyim?",
+    "Cumadaki randevumu onaylar mısınız?",
+    "Cumadaki randevumu iptal etmek istiyorum.",
+    "Cuma günü erken orada olacağım."
+   ],
+   "why": [
+    "Olmaz: zaten randevusu var; yeni randevu almıyor.",
+    "Olmaz: onaylamak 'geleceğim' demek; Kerem gidemiyor.",
+    "Doğru: gidemeyen kişi randevusunu iptal ettirir: cancel.",
+    "Olmaz: 'he can't go' dendi; erken gelmek tam tersi."
+   ]
+  },
+  "ls1u4l3#5": {
+   "tr": [
+    "mesaj teklifi → tanıtma → veda → mesaj",
+    "tanıtma → mesaj bırakma → teklif → veda",
+    "mesaj bırakma → teklif → tanıtma → veda",
+    "tanıtma → Nil yok, mesaj teklifi → mesaj → veda"
+   ],
+   "why": [
+    "Olmaz: kimse aramadan 'Can I take a message?' denmez.",
+    "Olmaz: Kerem mesaj teklif edilmeden 'Sure' diyor.",
+    "Olmaz: konuşma selamla değil mesajla başlamış olur.",
+    "Doğru: tanıtır, Nil kütüphanede, mesajını bırakır, vedalaşırlar."
+   ]
+  },
+  "ls1u4l3#6": {
+   "tr": [
+    "Telefonla arama en popüler etkinlik.",
+    "Görüntülü arama ve oyun eşit derecede popüler.",
+    "Öğrencilerin yarısı telefonu kısa mesaj için kullanıyor.",
+    "Görüntülü aramadan çok telefonla arama yapan var."
+   ],
+   "why": [
+    "Olmaz: telefonla arama 15 ile en sonda; tersini söylüyor.",
+    "Doğru: ikisi de 30 öğrenci; 'equally popular' eşit demek.",
+    "Olmaz: yarısı 60 olurdu; kısa mesaj 45. 'Half' tuzağı.",
+    "Olmaz: arama 15, görüntülü 30; 'more' tersine çevrilmiş."
+   ]
+  },
+  "ls1u4l3#7": {
+   "tr": [
+    "Tabii, neden olmasın",
+    "Kulağa eğlenceli geliyor",
+    "Çok isterdim ama gelemem",
+    "Tamam, orada görüşürüz"
+   ],
+   "why": [
+    "Olmaz: kabul ediyor; ama Can bütün gün dükkânda olacak.",
+    "Olmaz: hevesli kabul; sonraki cümle reddin sebebi.",
+    "Doğru: 'all day' meşgul; kibarca reddetmek 'I'd love to, but I can't'.",
+    "Olmaz: buluşmayı kabul ediyor, sebep cümlesiyle çelişir."
+   ]
+  },
+  "ls1u4l3#8": {
+   "tr": [
+    "Şimdi konuşamam. Seni sonra ararım.",
+    "Bekle, onu çağırayım.",
+    "Üzgünüm, yanlış numara.",
+    "Ozan'la görüşebilir miyim lütfen?"
+   ],
+   "why": [
+    "Doğru: konuşamayınca bunu söyleyip sonra aramaya söz verirsin.",
+    "Olmaz: başka birini çağırırken denir; Ozan seni aradı.",
+    "Olmaz: Ozan arkadaşın, seni bilerek aradı.",
+    "Olmaz: arayan Ozan'ın kendisi; onu istemek anlamsız."
+   ]
+  },
+  "ls1u4l3#9": {
+   "tr": [
+    "Sesli mesaj bırakacak.",
+    "Mr. Aydın'ı saat üçten sonra tekrar arayacak.",
+    "Toplantıya gidecek.",
+    "Sekretere kısa mesaj gönderecek."
+   ],
+   "why": [
+    "Olmaz: Ali mesaj bırakmıyor, 'I'll try again' diyor.",
+    "Doğru: toplantı üçe kadar; 'try again when it finishes' üçten sonra arar.",
+    "Olmaz: toplantıya gitmekten hiç söz edilmiyor.",
+    "Olmaz: yazılı mesaj yok; tekrar arayacak."
+   ]
+  },
+  "ls1u4l4#0": {
+   "tr": [
+    "Defne'nin büyükannesine yeni telefonunu kullanmayı nasıl öğrettiği",
+    "Defne'nin amcasının neden Almanya'da yaşadığı",
+    "ucuz bir akıllı telefon nasıl seçilir",
+    "Defne'nin en sevdiği telefon uygulamaları"
+   ],
+   "why": [
+    "Doğru: metin baştan sona büyükanneye telefonu öğretmeyi anlatıyor.",
+    "Olmaz: amca yalnızca bir ayrıntı; ana fikir ayrıntıdan seçilmez.",
+    "Olmaz: fiyat ya da telefon seçimi metinde yok.",
+    "Olmaz: Defne'nin kendi uygulamalarından hiç söz edilmiyor."
+   ]
+  },
+  "ls1u4l4#1": {
+   "tr": [
+    "Büyükanne telefonunu geçen yıl aldı.",
+    "Defne büyükannesini her pazar ziyaret ediyor.",
+    "Büyükanne konuşurken amcayı ekranda görebiliyor.",
+    "Büyükanne telefonunu şarj etmeyi hiç unutmuyor."
+   ],
+   "why": [
+    "Olmaz: metinde 'Last month' var, geçen yıl değil.",
+    "Olmaz: ziyaret 'Every Saturday', pazar değil; gün tuzağı.",
+    "Doğru: 'sees his face on the screen' görüntülü aramayı anlatıyor.",
+    "Olmaz: 'often forgets' sık sık unutuyor; 'never' tam tersi."
+   ]
+  },
+  "ls1u4l4#2": {
+   "tr": [
+    "Defne büyükannesini ne zaman ziyaret ediyor?",
+    "Defne'nin amcası nerede yaşıyor?",
+    "Defne yarın büyükannesine ne öğretecek?",
+    "Büyükannenin telefonu ne kadara mal oldu?"
+   ],
+   "why": [
+    "Olmaz: cevabı metinde var: 'Every Saturday'.",
+    "Olmaz: cevabı metinde var: Germany.",
+    "Olmaz: cevabı metinde var: voice messages.",
+    "Doğru: telefonun fiyatı metinde hiç geçmiyor."
+   ]
+  },
+  "ls1u4l4#3": {
+   "tr": [
+    "Evinde çekim yok.",
+    "Pili şarj etmeyi unutuyor.",
+    "Telefonla konuşmayı sevmiyor.",
+    "Defne telefonu kapatıyor."
+   ],
+   "why": [
+    "Olmaz: çekim sorunu metinde geçmiyor; makul ama kanıtsız.",
+    "Doğru: 'forgets to charge the battery, so … her phone is off'.",
+    "Olmaz: büyükanne her akşam arıyor; konuşmayı seviyor.",
+    "Olmaz: Defne telefonu kapatmıyor, ona öğretiyor."
+   ]
+  },
+  "ls1u4l4#4": {
+   "tr": [
+    "Büyükannenin telefonunda klavye yok.",
+    "Amcası kısa mesaj okumuyor.",
+    "Büyükanne için yazı yazmak yavaş.",
+    "Sesli mesaj daha ucuz."
+   ],
+   "why": [
+    "Olmaz: büyükanne kısa mesaj attı, yani klavye var.",
+    "Olmaz: amcanın mesaj okuyup okumadığı söylenmiyor.",
+    "Doğru: metin 'because typing is slow for her' diyor.",
+    "Olmaz: fiyat metinde geçmiyor."
+   ]
+  },
+  "ls1u4l4#5": {
+   "tr": [
+    "Annem",
+    "Nermin teyze",
+    "Kemal enişte",
+    "Efe"
+   ],
+   "why": [
+    "Olmaz: mesaj anneye yazılmış ('To: Mum'); alan o değil.",
+    "Olmaz: Nermin teyze arayan kişi, mesajı alan değil.",
+    "Olmaz: Kemal enişte sadece mesajda adı geçen kişi.",
+    "Doğru: notun sonunda 'Taken by: Efe' yazıyor."
+   ]
+  },
+  "ls1u4l4#6": {
+   "tr": [
+    "Nermin teyze yemeği cuma yapmak istiyor.",
+    "Nermin teyze sabah aradı.",
+    "Nermin teyze aradığında annem işteydi.",
+    "Kemal eniştenin cuma günü randevusu var."
+   ],
+   "why": [
+    "Doğru: 'postpone Thursday's dinner until Friday' yemek cumaya kalıyor.",
+    "Olmaz: arama saati 5:30 p.m., yani akşamüstü.",
+    "Olmaz: annem işte değil, pazardaydı ('at the market').",
+    "Olmaz: randevu perşembe akşamı; cuma yemeğin yeni günü."
+   ]
+  },
+  "ls1u4l4#7": {
+   "tr": [
+    "Efe'ye kısa mesaj göndermek",
+    "Nermin teyzenin ev numarasını aramak",
+    "Kemal enişteyle doktora gitmek",
+    "Nermin teyze için yemek pişirmek"
+   ],
+   "why": [
+    "Olmaz: mesaj Efe'ye değil Nermin teyzeye dönülmeli.",
+    "Doğru: 'call her back tonight' ve 'call the home number' yazıyor.",
+    "Olmaz: doktor randevusu eniştenin; anneden istenmiyor.",
+    "Olmaz: yemek pişirmek notta istenmiyor."
+   ]
+  },
+  "ls1u4l4#8": {
+   "tr": [
+    "Nermin teyze yemeği neden ertelemek istiyor?",
+    "Nermin teyze aradığında annem neredeydi?",
+    "Nermin teyzenin ev numarası ne?",
+    "Cuma günkü yemek saat kaçta?"
+   ],
+   "why": [
+    "Olmaz: sebep yazıyor: Kemal eniştenin doktor randevusu.",
+    "Olmaz: yazıyor: annem pazardaydı.",
+    "Doğru: 'call the home number' deniyor ama numara yazılmamış.",
+    "Olmaz: yazıyor: 7 p.m."
+   ]
+  },
+  "ls1u4t#0": {
+   "tr": [
+    "sinyal, çekim",
+    "pil",
+    "ahize",
+    "rehber (kişi listesi)"
+   ],
+   "why": [
+    "Olmaz: 'signal list' diye bir liste yok; çekim numara tutmaz.",
+    "Olmaz: pil bir liste değil, numara saklamaz.",
+    "Olmaz: ahize telefonun parçası, numara listesi değil.",
+    "Doğru: numaraların tutulduğu liste 'contact list', yani rehber."
+   ]
+  },
+  "ls1u4t#1": {
+   "tr": [
+    "uygulama",
+    "sinyal, çekim",
+    "arayan kişi",
+    "mesaj"
+   ],
+   "why": [
+    "Olmaz: uygulama olmaması aramayı engellemez.",
+    "Doğru: köyde çekim yoksa arama gitmez: 'no signal'.",
+    "Olmaz: 'no caller' anlamsız; arayan zaten Bora.",
+    "Olmaz: mesaj yokluğu aramanın neden olmadığını açıklamaz."
+   ]
+  },
+  "ls1u4t#2": {
+   "tr": [
+    "… görüşebilir miyim (kibar)",
+    "siz … abilir misiniz (hatalı)",
+    "… görüşüyor muyum",
+    "… görüşecek miyim"
+   ],
+   "why": [
+    "Doğru: telefonda kibar istek kalıbı 'Could I speak to …?'",
+    "Olmaz: 'may you' kalıbı İngilizcede yok; may 'I' ile izin ister.",
+    "Olmaz: 'do I speak' izin istemez, alışkanlık sorar.",
+    "Olmaz: 'will I speak' gelecek tahmini; ricada kullanılmaz."
+   ]
+  },
+  "ls1u4t#3": {
+   "tr": [
+    "yaptım",
+    "yapmak için (hatalı)",
+    "yapıyordum",
+    "yapacağım (planlı)"
+   ],
+   "why": [
+    "Olmaz: arama saat sekizde, yani ileride; geçmiş olmaz.",
+    "Olmaz: 'I make to' dil bilgisi olarak yanlış.",
+    "Olmaz: geçmişte süren eylem; ama plan geleceğe ait.",
+    "Doğru: saati belli, hazırlığı yapılan plan: 'am going to make'."
+   ]
+  },
+  "ls1u4t#4": {
+   "tr": [
+    "Mesaj bırakabilir miyim?",
+    "Mesaj alayım mı?",
+    "Bekle, onu çağırayım.",
+    "Kim arıyor acaba?"
+   ],
+   "why": [
+    "Olmaz: 'leave' arayanın sözü; babanın 'take' demesi gerekir.",
+    "Doğru: evde olmayan biri için açan kişi 'Can I take a message?' der.",
+    "Olmaz: Doğa evde değil, çağrılamaz.",
+    "Olmaz: Pelin 'Yes, please' diyor; kim sorusuna böyle cevap verilmez."
+   ]
+  },
+  "ls1u4t#5": {
+   "tr": [
+    "Selam Can, ben Mert. Müsait olunca beni geri ara.",
+    "Alo, kim arıyor acaba?",
+    "Bekle, onu senin için çağırayım.",
+    "Üzgünüm, yanlış numarayı aradınız."
+   ],
+   "why": [
+    "Doğru: sesli mesajda kendini tanıtıp geri aranmayı istersin.",
+    "Olmaz: bunu telefonu açan sorar; Mert arayan kişi.",
+    "Olmaz: başkasını çağırmak açan kişinin işidir.",
+    "Olmaz: yanlış numarayı söyleyen telefonu açan olur, arayan değil."
+   ]
+  },
+  "ls1u4t#6": {
+   "tr": [
+    "Yüzme dersi bu hafta pazartesi.",
+    "Basketbol dersi iptal.",
+    "Bu hafta tenis dersi yok.",
+    "Satranç dersi cumaya ertelendi."
+   ],
+   "why": [
+    "Olmaz: pazartesi her zamanki gün; bu hafta çarşamba. Sütun tuzağı.",
+    "Olmaz: basketbol iptal değil, cumartesiye alındı.",
+    "Doğru: tenis için 'cancelled' yazıyor; bu hafta ders yok.",
+    "Olmaz: satranç yine perşembe; erteleme yok."
+   ]
+  },
+  "ls1u4t#7": {
+   "tr": [
+    "Pili bitmişti.",
+    "Piyano dersindeydi.",
+    "Bilim Merkezi'ndeydi.",
+    "Gürültülü bir düğündeydi."
+   ],
+   "why": [
+    "Olmaz: pil şimdi zayıf ('now'); dün gece değil. Zaman tuzağı.",
+    "Olmaz: piyano dersi Selin'in, Lisa'nın değil.",
+    "Olmaz: Bilim Merkezi cumartesi planı, dün gece değil.",
+    "Doğru: 'I was at my cousin's wedding and it was really noisy'."
+   ]
+  },
+  "ls1u4t#8": {
+   "tr": [
+    "Selin onlara öğle yemeğinde katılacak.",
+    "Arda cumartesi gelemez.",
+    "Sabah 10'da parkta buluşacaklar.",
+    "Lisa, Ece'nin onu bu akşam aramasını istiyor."
+   ],
+   "why": [
+    "Doğru: 'she's going to meet us at lunch' yazıyor.",
+    "Olmaz: Arda geliyor, kamerasını bile getirecek.",
+    "Olmaz: 10'da buluşma Science Centre'da; park öğle yemeği için.",
+    "Olmaz: Lisa arama değil yazılı mesaj istiyor: 'text me'."
+   ]
+  },
+  "ls1u4t#9": {
+   "tr": [
+    "Arda ne getirecek?",
+    "Selin'in piyano dersi kaçta bitiyor?",
+    "Öğle yemeğini nerede yiyecekler?",
+    "Nerede buluşacaklar?"
+   ],
+   "why": [
+    "Olmaz: cevabı mesajda: his camera.",
+    "Doğru: piyano dersi var ama bitiş saati hiç yazmıyor.",
+    "Olmaz: cevabı mesajda: in the park.",
+    "Olmaz: cevabı mesajda: at the Science Centre."
+   ]
+  },
+  "ls1u5l1#6": {
+   "tr": [
+    "çevrim içi",
+    "güvenli",
+    "çevrim dışı",
+    "paylaşılan, ortak"
+   ],
+   "why": [
+    "Olmaz: interneti olmayan çevrim içi olamaz; tam tersi.",
+    "Olmaz: 'secure' bir siteyi anlatır, kişinin bağlantısını değil.",
+    "Doğru: 'no internet connection' çoğu zaman çevrim dışı demek.",
+    "Olmaz: 'shared' bir dosya ya da bilgisayar için kullanılır."
+   ]
+  },
+  "ls1u5l1#7": {
+   "tr": [
+    "yüklemek",
+    "giriş yapmak",
+    "çıkış yapmak",
+    "takip etmek"
+   ],
+   "why": [
+    "Olmaz: dosya yüklemek için şifre yazılmaz; hesaba girilir.",
+    "Doğru: kullanıcı adı ve şifre hesaba giriş içindir: log in.",
+    "Olmaz: çıkış için şifre gerekmez; in/out tuzağı.",
+    "Olmaz: 'follow to her account' yapısı yanlış ve anlamsız."
+   ]
+  },
+  "ls1u5l1#8": {
+   "tr": [
+    "dijital ayak izi",
+    "arama motoru",
+    "e-posta eki",
+    "bağlantı"
+   ],
+   "why": [
+    "Doğru: gönderi, yorum ve beğeniler internette iz bırakır.",
+    "Olmaz: arama motoru bir araçtır, senin bıraktıkların değil.",
+    "Olmaz: ek e-postaya iliştirilen dosyadır.",
+    "Olmaz: bağlantı internete erişimdir, paylaşımlarını anlatmaz."
+   ]
+  },
+  "ls1u5l1#9": {
+   "tr": [
+    "gizlilik",
+    "araştırma",
+    "internetten alışveriş",
+    "siber zorbalık"
+   ],
+   "why": [
+    "Olmaz: gizlilik korunması gereken bir hak; kırıcı mesaj değil.",
+    "Olmaz: araştırma bilgi aramaktır.",
+    "Olmaz: alışveriş mesaj göndermekle ilgisiz.",
+    "Doğru: 'mean messages … again and again' siber zorbalıktır."
+   ]
+  },
+  "ls1u5l1#10": {
+   "tr": [
+    "profil",
+    "virüs",
+    "anket",
+    "şifre"
+   ],
+   "why": [
+    "Olmaz: profil bilgisayarı yavaşlatmaz, pencere açtırmaz.",
+    "Doğru: yavaşlık ve kendi açılan pencereler virüs belirtisi.",
+    "Olmaz: anketin bilgisayar arızasıyla ilgisi yok.",
+    "Olmaz: şifre olması bilgisayarı yavaşlatmaz; belirtilere uymaz."
+   ]
+  },
+  "ls1u5l2#1": {
+   "tr": [
+    "Haftada üç kez",
+    "Günde yaklaşık bir saat",
+    "Video izlemek ve arkadaşlarımla sohbet etmek için kullanırım",
+    "Evet, her gün kullanırım"
+   ],
+   "why": [
+    "Olmaz: sıklık bildiriyor; 'How often' cevabı.",
+    "Olmaz: süre bildiriyor; 'How long' cevabı.",
+    "Doğru: 'What … for?' amaç sorar; 'I use it to …' amaç verir.",
+    "Olmaz: 'Yes' evet/hayır sorusuna verilir; bu bir 'what' sorusu."
+   ]
+  },
+  "ls1u5l2#3": {
+   "tr": [
+    "-memelisin (yasak)",
+    "zorunda değilsin",
+    "-meli",
+    "-ebilirsin"
+   ],
+   "why": [
+    "Doğru: su ve yiyecek bilgisayara zarar verir; bu bir yasak: mustn't.",
+    "Olmaz: 'don't have to' gerek yok demek; yasak bildirmez.",
+    "Olmaz: zarar veren şeyi önermek gerekçeyle çelişir.",
+    "Olmaz: izin vermek 'damage the computers' uyarısına ters."
+   ]
+  },
+  "ls1u5l2#4": {
+   "tr": [
+    "Onu oyun oynamak için kullanırım",
+    "Hemen şarj etsen iyi olur",
+    "Derse katılmamalısın",
+    "Sana katılmıyorum"
+   ],
+   "why": [
+    "Olmaz: amaç anlatıyor; Ece'nin sorununa çözüm değil.",
+    "Doğru: pil bitiyor, ders yakın; tavsiye 'You'd better charge it'.",
+    "Olmaz: ders kaçırma yasağı mantıksız; sorun pil.",
+    "Olmaz: Ece görüş bildirmedi; karşı çıkılacak fikir yok."
+   ]
+  },
+  "ls1u5l2#5": {
+   "tr": [
+    "Tamamen katılıyorum",
+    "Haklısın",
+    "Aynen öyle",
+    "Katılmıyorum"
+   ],
+   "why": [
+    "Olmaz: katılıyor; ama Can oyunların faydasını savunuyor.",
+    "Olmaz: 'haklısın' katılmaktır; sonraki cümleyle çelişir.",
+    "Olmaz: 'Exactly' tam katılma bildirir.",
+    "Doğru: Can oyunların yararını söyleyerek Mert'e karşı çıkıyor."
+   ]
+  },
+  "ls1u5l2#6": {
+   "tr": [
+    "Öğrencilerin çoğunluğu her gün sosyal medya kullanıyor",
+    "Sadece birkaç öğrenci sosyal medya kullanıyor",
+    "Öğrencilerin yarısı hiç sosyal medya kullanmıyor",
+    "Öğrencilerin hepsi her gün sosyal medya kullanıyor"
+   ],
+   "why": [
+    "Doğru: yüzde 80 yarıdan fazla; 'the majority' çoğunluk.",
+    "Olmaz: 'only a few' çok az demek; yüzde 80 değil.",
+    "Olmaz: kullanmayan yüzde 20; yarısı değil.",
+    "Olmaz: 'all' yüzde 100 olurdu; abartı tuzağı."
+   ]
+  },
+  "ls1u5l2#7": {
+   "tr": [
+    "Ona adresi hemen vermelisin",
+    "Güvendiğin bir yetişkine söylemelisin",
+    "Ona evinin fotoğrafını göndersen iyi olur",
+    "Hemen cevap vermek zorundasın"
+   ],
+   "why": [
+    "Olmaz: yabancıya adres vermek tehlikeli.",
+    "Doğru: kişisel bilgi isteyen yabancıyı bir yetişkine söylersin.",
+    "Olmaz: ev fotoğrafı da adresi ele verir.",
+    "Olmaz: yabancıya cevap vermek zorunda değilsin."
+   ]
+  },
+  "ls1u5l2#8": {
+   "tr": [
+    "-memelisiniz (yasak)",
+    "-meli, zorundasınız",
+    "-meli (tavsiye)",
+    "zorunda değilsiniz, gerek yok"
+   ],
+   "why": [
+    "Olmaz: yasak yok; 'there are computers' sadece gerek yok diyor.",
+    "Olmaz: odada bilgisayar varken getirmek zorunlu olmaz.",
+    "Olmaz: bilgisayar varken getirmeyi önermek anlamsız.",
+    "Doğru: odada bilgisayar var, getirmeye gerek yok: don't have to."
+   ]
+  },
+  "ls1u5l2#9": {
+   "tr": [
+    "Şifreni sık sık değiştirmelisin (hatalı: to)",
+    "Kişisel fotoğraf paylaşmamalısın (hatalı: -s)",
+    "Şifreni sık sık değiştirmelisin",
+    "Garip bağlantılara tıklamamalısın (hatalı: to)"
+   ],
+   "why": [
+    "Olmaz: should'dan sonra 'to' gelmez.",
+    "Olmaz: must not'tan sonra fiil yalın olur, '-s' almaz.",
+    "Doğru: should + yalın fiil: 'should change'.",
+    "Olmaz: mustn't'tan sonra 'to' gelmez."
+   ]
+  },
+  "ls1u5l3#0": {
+   "tr": [
+    "Sana katılıyorum",
+    "Sanmıyorum",
+    "Korkarım katılmıyorum",
+    "Bu doğru değil"
+   ],
+   "why": [
+    "Doğru: Tom dersleri tekrar izleyebildiğini söyleyip Lisa'yı destekliyor.",
+    "Olmaz: karşı çıkıyor; ama Tom'un gerekçesi yararı anlatıyor.",
+    "Olmaz: kibar ret; sonraki cümle destek veriyor.",
+    "Olmaz: 'not true' karşı çıkmak; gerekçeyle çelişir."
+   ]
+  },
+  "ls1u5l3#1": {
+   "tr": [
+    "Tabii, hemen indir",
+    "Elbette, devam et",
+    "Evet, sorun yok",
+    "Henüz değil"
+   ],
+   "why": [
+    "Olmaz: hemen izin veriyor; anne 'önce kontrol edelim' diyor.",
+    "Olmaz: izin veriyor; virüs uyarısıyla çelişir.",
+    "Olmaz: 'no problem' derken virüs uyarısı yapılmaz.",
+    "Doğru: 'Let's check it together first' şimdilik izin yok demek."
+   ]
+  },
+  "ls1u5l3#2": {
+   "tr": [
+    "Hesabını benimle paylaşmalısın",
+    "Günde iki kez giriş yaparım",
+    "'Şifremi unuttum'a tıklayıp yenisini oluşturmalısın",
+    "Sosyal medya kullanmıyorum"
+   ],
+   "why": [
+    "Olmaz: hesap paylaşmak güvensiz; 'Good idea' denmez.",
+    "Olmaz: kendi alışkanlığını anlatıyor, tavsiye vermiyor.",
+    "Doğru: Ece 'Good idea, I'll try it' diyor; işe yarar tavsiye bu.",
+    "Olmaz: Ece'nin sorununa hiçbir çözüm sunmuyor."
+   ]
+  },
+  "ls1u5l3#3": {
+   "tr": [
+    "Ne sıklıkla fotoğraf paylaşırsın",
+    "Her gün internette ne kadar zaman geçirirsin",
+    "İnterneti ne için kullanırsın",
+    "Hangi uygulamaları seversin"
+   ],
+   "why": [
+    "Olmaz: 'How often' sıklık sorar; cevap süre veriyor.",
+    "Doğru: 'About two hours a day' süre; süre 'How long' ile sorulur.",
+    "Olmaz: amaç sorusuna 'to chat' gibi cevap gelirdi.",
+    "Olmaz: cevapta bir uygulama adı yok."
+   ]
+  },
+  "ls1u5l3#4": {
+   "tr": [
+    "soru → sebep → tavsiye → teşekkür",
+    "sebep → soru → teşekkür → tavsiye",
+    "soru → tavsiye → sebep → teşekkür",
+    "tavsiye → sebep → soru → teşekkür"
+   ],
+   "why": [
+    "Doğru: yorgunsun mu → gece yarısına kadar sohbet → tavsiye → teşekkür.",
+    "Olmaz: 'Yes' cevabı sorudan önce gelemez.",
+    "Olmaz: tavsiye, sebep öğrenilmeden verilmiş olur.",
+    "Olmaz: konuşma tavsiyeyle başlayamaz."
+   ]
+  },
+  "ls1u5l3#5": {
+   "tr": [
+    "Fotoğrafımı paylaştığın için teşekkürler!",
+    "Benim daha çok fotoğrafımı paylaşır mısın?",
+    "Lütfen fotoğrafı sil. Önce bana sormalısın",
+    "Bence bu fotoğraf harika"
+   ],
+   "why": [
+    "Olmaz: Zeynep üzgün; teşekkür etmek duruma ters.",
+    "Olmaz: izinsiz paylaşımdan üzülen biri daha fazlasını istemez.",
+    "Doğru: üzgün olduğu için silinmesini ve izin sorulmasını ister.",
+    "Olmaz: fotoğrafı övmek üzüntüyle çelişir."
+   ]
+  },
+  "ls1u5l3#6": {
+   "tr": [
+    "Şifreni profiline yazsan iyi olur",
+    "Şifreni arkadaşlarınla paylaşmak zorundasın",
+    "Adını şifre olarak kullanmalısın",
+    "Her hesap için farklı bir şifre kullanmalısın"
+   ],
+   "why": [
+    "Olmaz: profile yazılan şifreyi herkes görür.",
+    "Olmaz: şifre paylaşmak güvenliği bozar.",
+    "Olmaz: ad kolay tahmin edilir; güvensiz şifre.",
+    "Doğru: aynı şifre riskli; çözüm her hesaba farklı şifre."
+   ]
+  },
+  "ls1u5l3#7": {
+   "tr": [
+    "Öğrencilerin çoğu interneti sohbet için kullanıyor",
+    "Ödev internete girmenin en popüler sebebi",
+    "Oyun oynayandan çok video izleyen var",
+    "Oyun oynayan ve sohbet eden sayısı aynı"
+   ],
+   "why": [
+    "Olmaz: sohbet 35 ile en az; 'most' tersine çevrilmiş.",
+    "Doğru: 70 ile en büyük sayı ödev.",
+    "Olmaz: video 45, oyun 50; 'more' yanlış tarafta.",
+    "Olmaz: oyun 50, sohbet 35; eşit değil."
+   ]
+  },
+  "ls1u5l3#8": {
+   "tr": [
+    "Mert",
+    "Lisa",
+    "Ece",
+    "Can"
+   ],
+   "why": [
+    "Olmaz: Mert her gün iki saati aşıyor (3 ve 5 saat).",
+    "Olmaz: Lisa hafta içi uyuyor ama hafta sonu 3 saat. 'Every day' tuzağı.",
+    "Doğru: Ece en çok 2 saat; hiçbir gün sınırı aşmıyor.",
+    "Olmaz: Can hafta içi 1 saat ama hafta sonu 4 saat."
+   ]
+  },
+  "ls1u5l3#9": {
+   "tr": [
+    "Bence internetten alışveriş kolay ama riskli olabilir",
+    "Ne sıklıkla internetten alışveriş yaparsın?",
+    "İnternetten alışveriş yapmamalısın",
+    "Yarın alışveriş merkezine gidelim"
+   ],
+   "why": [
+    "Doğru: görüş 'In my opinion' ile bildirilir.",
+    "Olmaz: soru soruyor; görüş bildirmiyor.",
+    "Olmaz: 'mustn't' yasak koyar, kişisel görüş değil.",
+    "Olmaz: öneri yapıyor; görüş değil."
+   ]
+  },
+  "ls1u5l4#0": {
+   "tr": [
+    "Telefonu bozuldu",
+    "Öğretmeni bununla ilgili ödev verdi",
+    "Yeni bir dizüstü bilgisayar almak istedi",
+    "İnternette çok fazla zaman geçirdi"
+   ],
+   "why": [
+    "Olmaz: bozuk telefon metinde yok.",
+    "Olmaz: öğretmen ödevi geçmiyor; kendi kararı.",
+    "Olmaz: dizüstü bilgisayardan söz edilmiyor.",
+    "Doğru: günde beş saat çevrim içiymiş ve buna şaşırmış."
+   ]
+  },
+  "ls1u5l4#1": {
+   "tr": [
+    "Selin sosyal medya hesaplarını sildi",
+    "Meydan okuma ilk günden kolaydı",
+    "Selin meydan okuma sırasında daha çok uyudu",
+    "Selin interneti araştırma için kullanmayı bıraktı"
+   ],
+   "why": [
+    "Olmaz: silmedi, hafta içi çıkış yaptı ('logged out').",
+    "Olmaz: 'At first, it was really difficult' diyor.",
+    "Doğru: 'I slept more and read two books' yazıyor.",
+    "Olmaz: interneti araştırma için harika buluyor."
+   ]
+  },
+  "ls1u5l4#2": {
+   "tr": [
+    "Selin meydan okumadan önce günde kaç saat çevrim içiydi?",
+    "Selin hangi şarkıcıları takip ediyor?",
+    "Selin kaç kitap okudu?",
+    "Selin hesaplarından ne zaman çıkış yaptı?"
+   ],
+   "why": [
+    "Olmaz: cevabı metinde var: beş saat.",
+    "Doğru: şarkıcı takip ettiğini söylüyor ama adlarını vermiyor.",
+    "Olmaz: cevabı metinde var: iki kitap.",
+    "Olmaz: cevabı metinde var: hafta içi."
+   ]
+  },
+  "ls1u5l4#3": {
+   "tr": [
+    "Yararlı ama hayatımızı yönetmemeli",
+    "Zaman kaybı",
+    "Öğrenciler onu araştırma için kullanmamalı",
+    "Sadece sohbet için iyi"
+   ],
+   "why": [
+    "Doğru: 'great for research, but we shouldn't let it control our lives'.",
+    "Olmaz: interneti harika buluyor; zaman kaybı demiyor.",
+    "Olmaz: tam tersine araştırma için öneriyor.",
+    "Olmaz: 'only' ile daraltılmış; metin araştırmayı öne çıkarıyor."
+   ]
+  },
+  "ls1u5l4#4": {
+   "tr": [
+    "Daha çok video izledi",
+    "Bütün gün arkadaşlarıyla sohbet etti",
+    "Yeni şarkıcılar takip etti",
+    "İki kitap okudu"
+   ],
+   "why": [
+    "Olmaz: video izlemek meydan okumadan önceki alışkanlığı.",
+    "Olmaz: sohbet de eskiden yaptığı şey; zaman tuzağı.",
+    "Olmaz: şarkıcı takibi de önceki alışkanlık.",
+    "Doğru: meydan okuma sırasında 'read two books'."
+   ]
+  },
+  "ls1u5l4#5": {
+   "tr": [
+    "kendi şifreleriyle giriş yapmak",
+    "uygulama indirmek",
+    "çalışmalarını okul bulutuna kaydetmek",
+    "laboratuvarı cuma günü kullanmak"
+   ],
+   "why": [
+    "Olmaz: bu zorunlu ('must'), yasak değil.",
+    "Doğru: 'You mustn't play games or download apps.'",
+    "Olmaz: bu bir tavsiye ('should'), yasak değil.",
+    "Olmaz: laboratuvar pazartesiden cumaya açık."
+   ]
+  },
+  "ls1u5l4#6": {
+   "tr": [
+    "Öğrenciler kendi dizüstülerini getirmek zorunda",
+    "Laboratuvar hafta sonu açık",
+    "Öğrenciler çıkmadan önce oturumu kapatmalı",
+    "Öğrenciler arkadaşının kullanıcı adını kullanabilir"
+   ],
+   "why": [
+    "Olmaz: 'don't have to bring a laptop' zorunlu değil diyor.",
+    "Olmaz: sadece pazartesi–cuma öğle arası açık.",
+    "Doğru: 'You must log out before you leave.'",
+    "Olmaz: herkes kendi kullanıcı adıyla girmeli."
+   ]
+  },
+  "ls1u5l4#7": {
+   "tr": [
+    "Laboratuvar ne zaman açık?",
+    "Laboratuvarda kaç bilgisayar var?",
+    "Öğrenciler çalışmalarını nereye kaydetmeli?",
+    "Laboratuvardaki öğretmen kim?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: hafta içi öğle arası.",
+    "Olmaz: cevabı var: 25 bilgisayar.",
+    "Olmaz: cevabı var: okul bulutu.",
+    "Doğru: duyuruda öğretmenin adı hiç geçmiyor."
+   ]
+  },
+  "ls1u5l4#8": {
+   "tr": [
+    "Yapmasan iyi olur. Laboratuvarda oyun yasak",
+    "Tabii. Önce indirmen gerekiyor",
+    "Benim şifremi kullanmayı unutma",
+    "Dizüstünü getir. Orada bilgisayar yok"
+   ],
+   "why": [
+    "Doğru: kural oyunu yasaklıyor; arkadaşı onu uyarır.",
+    "Olmaz: hem oyun hem indirme yasak.",
+    "Olmaz: herkes kendi şifresiyle girmeli.",
+    "Olmaz: laboratuvarda 25 bilgisayar var."
+   ]
+  },
+  "ls1u5t#0": {
+   "tr": [
+    "güvenli",
+    "çevrim dışı",
+    "popüler",
+    "yavaş"
+   ],
+   "why": [
+    "Doğru: adres yanındaki kilit sitenin güvenli olduğunu gösterir.",
+    "Olmaz: çevrim dışı siteden alışveriş yapılamaz.",
+    "Olmaz: popüler olmak güvenli olmak değil; kilit güvenliği gösterir.",
+    "Olmaz: kilit hızla ilgili değil."
+   ]
+  },
+  "ls1u5t#1": {
+   "tr": [
+    "şifreler",
+    "bilgisayar korsanları",
+    "anketler",
+    "ekler (e-posta eki)"
+   ],
+   "why": [
+    "Olmaz: fotoğraflar şifre olarak gönderilmez.",
+    "Olmaz: korsan bir kişi; fotoğraf göndermekle ilgisi yok.",
+    "Olmaz: anket fotoğraf taşımaz.",
+    "Doğru: e-postayla gönderilen dosya 'attachment', yani ek."
+   ]
+  },
+  "ls1u5t#2": {
+   "tr": [
+    "-memelisin (yasak)",
+    "-sen iyi olur",
+    "zorunda değilsin",
+    "-memelisin (tavsiye)"
+   ],
+   "why": [
+    "Olmaz: erken yatmayı yasaklar; sınav sebebiyle çelişir.",
+    "Doğru: yarın sınav var; anne tavsiye ediyor: had better.",
+    "Olmaz: 'gerek yok' demek; sınav varken mantıksız.",
+    "Olmaz: erken yatma 'yapma' denmez; olumsuz tuzağı."
+   ]
+  },
+  "ls1u5t#3": {
+   "tr": [
+    "Dizüstünü ne sıklıkla kullanırsın",
+    "Dizüstünü ne zaman aldın",
+    "Dizüstünü ne için kullanırsın",
+    "Dizüstün nerede"
+   ],
+   "why": [
+    "Olmaz: sıklık sorusuna 'every day' gibi cevap gelir.",
+    "Olmaz: zaman sorusuna 'last year' gibi cevap gelir.",
+    "Doğru: 'I use it for research' amaç; amaç 'What … for?' ile sorulur.",
+    "Olmaz: yer sorusuna 'on my desk' gibi cevap gelir."
+   ]
+  },
+  "ls1u5t#4": {
+   "tr": [
+    "Tamamen katılıyorum",
+    "Bundan pek emin değilim",
+    "Kesinlikle doğru",
+    "Kesinlikle haklısın"
+   ],
+   "why": [
+    "Olmaz: katılıyor; ama Can karşı bir gerekçe veriyor.",
+    "Doğru: Can karşı çıkıyor; Lisa da 'maybe you're right' diyor.",
+    "Olmaz: tam katılma; Can'ın gerekçesiyle çelişir.",
+    "Olmaz: katılırsa Lisa 'maybe you're right' demezdi."
+   ]
+  },
+  "ls1u5t#5": {
+   "tr": [
+    "Bunu bir öğretmene ya da ailene anlatmalısın",
+    "Sen de kırıcı yorumlar yazsan iyi olur",
+    "Sadece daha çok fotoğraf paylaş",
+    "Boş ver. Önemli değil"
+   ],
+   "why": [
+    "Doğru: her gün kırıcı yorum siber zorbalık; bir yetişkine söylenir.",
+    "Olmaz: karşılık vermek zorbalığı büyütür.",
+    "Olmaz: daha çok paylaşmak sorunu çözmez.",
+    "Olmaz: sorunu küçümsüyor; zorbalık önemlidir."
+   ]
+  },
+  "ls1u5t#6": {
+   "tr": [
+    "Dizüstüler tabletlerden daha popüler",
+    "Öğrencilerin sadece yüzde onu en çok akıllı telefon kullanıyor",
+    "Öğrencilerin çoğunluğu en çok akıllı telefon kullanıyor",
+    "Tablet ve dizüstü eşit derecede popüler"
+   ],
+   "why": [
+    "Olmaz: tablet 20, dizüstü 15; tersine çevrilmiş.",
+    "Olmaz: yüzde 10 masaüstünün; satır karıştırma tuzağı.",
+    "Doğru: yüzde 55 yarıdan fazla: majority.",
+    "Olmaz: 20 ve 15 eşit değil."
+   ]
+  },
+  "ls1u5t#7": {
+   "tr": [
+    "Burak onun hesabını sildi",
+    "Ozan akıllı telefonunu kaybetti",
+    "Kimse onun videosunu izlemedi",
+    "Burak sormadan onun videosunu paylaştı"
+   ],
+   "why": [
+    "Olmaz: hesap silme metinde yok.",
+    "Olmaz: telefon kaybı metinde yok.",
+    "Olmaz: 200'den fazla kişi izlemiş; tam tersi.",
+    "Doğru: 'I posted a funny video … I didn't ask him first'."
+   ]
+  },
+  "ls1u5t#8": {
+   "tr": [
+    "Videoyu sil",
+    "Ozan'a uzun bir mesaj gönder",
+    "Ozan'dan yüz yüze özür dile",
+    "Fotoğraflarını paylaşmadan önce arkadaşlarına sor"
+   ],
+   "why": [
+    "Olmaz: bu Ayla'nın ilk tavsiyesi.",
+    "Doğru: Ayla 'face to face, not in a message' diyor; mesaj önermiyor.",
+    "Olmaz: bu Ayla'nın tavsiyesi.",
+    "Olmaz: bu da Ayla'nın tavsiyesi: 'always ask your friends'."
+   ]
+  },
+  "ls1u5t#9": {
+   "tr": [
+    "Burak kaç yaşında?",
+    "Videoyu kaç kişi izledi?",
+    "Burak hangi uygulamayı kullandı?",
+    "Burak ne paylaştı?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: 13.",
+    "Olmaz: cevabı var: 200'den fazla kişi.",
+    "Doğru: 'social media' deniyor ama uygulamanın adı yok.",
+    "Olmaz: cevabı var: komik bir video."
+   ]
+  },
+  "ls2u1l1#3": {
+   "tr": [
+    "rafting",
+    "serbest paraşüt",
+    "kaya tırmanışı",
+    "ata binme"
+   ],
+   "why": [
+    "Doğru: hızlı nehirde lastik botla inmek rafting'dir.",
+    "Olmaz: serbest paraşütte uçaktan atlanır, nehir yok.",
+    "Olmaz: kaya tırmanışında bot yok, kayaya çıkılır.",
+    "Olmaz: ata binmek karada yapılır."
+   ]
+  },
+  "ls2u1l1#6": {
+   "tr": [
+    "sörf",
+    "kayak",
+    "kano",
+    "tüplü dalış"
+   ],
+   "why": [
+    "Olmaz: sörf dalgada yapılır; 'I love snow' karı anlatıyor.",
+    "Doğru: kışın dağda, karda yapılan spor kayaktır.",
+    "Olmaz: kano suda yapılır, dağda değil.",
+    "Olmaz: tüplü dalış deniz altında yapılır."
+   ]
+  },
+  "ls2u1l1#8": {
+   "tr": [
+    "sıkıcı",
+    "güvenli",
+    "tehlikeli",
+    "rahatlatıcı"
+   ],
+   "why": [
+    "Olmaz: yükseklik korkusu 'sıkıcı' ile açıklanmaz.",
+    "Olmaz: 'too safe' korkuyla çelişir; tam tersi.",
+    "Doğru: 'afraid of heights' olan biri için fazla tehlikeli.",
+    "Olmaz: korkan biri onu rahatlatıcı bulmaz."
+   ]
+  },
+  "ls2u1l1#9": {
+   "tr": [
+    "zorlu iş, meydan okuma",
+    "vadi",
+    "macera",
+    "eğitmen"
+   ],
+   "why": [
+    "Olmaz: 'challenge' bir kişi değil; ipi gösteren biri lazım.",
+    "Olmaz: vadi bir yer, bir şey öğretemez.",
+    "Olmaz: macera bir olay; 'He has taught' bir kişiyi anlatır.",
+    "Doğru: yirmi yıldır tırmanış öğreten kişi eğitmendir."
+   ]
+  },
+  "ls2u1l1#10": {
+   "tr": [
+    "sıkıcı",
+    "unutulmaz",
+    "gergin, tedirgin",
+    "güvenli"
+   ],
+   "why": [
+    "Olmaz: sıkıcı bir gün ömür boyu hatırlanmaz.",
+    "Doğru: 'remember that day all my life' unutulmaz demek.",
+    "Olmaz: 'nervous' kişinin duygusu; bir gezi gergin olmaz.",
+    "Olmaz: güvenli olmak ömür boyu hatırlamayı açıklamaz."
+   ]
+  },
+  "ls2u1l2#1": {
+   "tr": [
+    "daha güvenli",
+    "en güvenli",
+    "daha daha güvenli (hatalı)",
+    "güvenli"
+   ],
+   "why": [
+    "Doğru: 'than' karşılaştırma ister; kısa sıfat -er alır: safer.",
+    "Olmaz: 'the safest' en üstünlük; 'than' ile gelmez.",
+    "Olmaz: 'more' ve '-er' birlikte kullanılmaz.",
+    "Olmaz: 'than' varken sıfat yalın kalamaz."
+   ]
+  },
+  "ls2u1l2#2": {
+   "tr": [
+    "…den daha heyecan verici",
+    "en heyecan verici",
+    "… kadar heyecan verici",
+    "heyecan verici"
+   ],
+   "why": [
+    "Olmaz: 'than' sonrası ikinci şey yok; 'of my life' en üstünlük ister.",
+    "Doğru: 'of my life' hayatımın en …'i demek: the most exciting.",
+    "Olmaz: 'as … as' iki şeyi eşitler; burada ikinci şey yok.",
+    "Olmaz: 'was exciting experience' artikelsiz ve eksik kalır."
+   ]
+  },
+  "ls2u1l2#4": {
+   "tr": [
+    "daha yorucu",
+    "en yorucu",
+    "… kadar yorucu",
+    "yorucu …den (hatalı)"
+   ],
+   "why": [
+    "Olmaz: 'more tiring' için 'than' gerekir; burada yok.",
+    "Olmaz: en üstünlük için bir grup gerekir; iki şey var.",
+    "Doğru: 'Both … very tiring' eşitlik: as tiring as.",
+    "Olmaz: 'tiring than' hatalı; -er ya da more eksik."
+   ]
+  },
+  "ls2u1l2#5": {
+   "tr": [
+    "daha eğlenceli",
+    "en eğlenceli",
+    "daha komik",
+    "… kadar eğlenceli"
+   ],
+   "why": [
+    "Olmaz: 'isn't more fun skiing' 'than' olmadan eksik.",
+    "Olmaz: en üstünlük iki şeyi karşılaştırmaz.",
+    "Olmaz: 'funnier' komik demek, ayrıca 'than' eksik.",
+    "Doğru: olumsuz eşitlik: 'isn't as fun as' … kadar eğlenceli değil."
+   ]
+  },
+  "ls2u1l2#6": {
+   "tr": [
+    "yeterince güvenli",
+    "fazla tehlikeli",
+    "en güvenli",
+    "… kadar güvenli"
+   ],
+   "why": [
+    "Olmaz: güvenliyse neden reddetsin? Korkuyla çelişir.",
+    "Doğru: reddediyor ve yükseklikten korkuyor: too dangerous.",
+    "Olmaz: en güvenli olsa reddetmezdi.",
+    "Olmaz: 'as safe as' ikinci şeyi olmayan yarım karşılaştırma."
+   ]
+  },
+  "ls2u1l2#8": {
+   "tr": [
+    "Sörfü kanoya tercih ederim",
+    "Sörfü kanodan daha çok tercih ederim (hatalı: than)",
+    "Kanodansa sörf yapmayı tercih ederim (hatalı: -ing)",
+    "Gitmeyi tercih ederim (hatalı: to)"
+   ],
+   "why": [
+    "Doğru: kalıp 'prefer X to Y'.",
+    "Olmaz: prefer ile 'than' değil 'to' kullanılır.",
+    "Olmaz: I'd rather'dan sonra fiil yalın olur: 'go surfing'.",
+    "Olmaz: I'd rather 'to' almaz; ayrıca soru seçim istiyor."
+   ]
+  },
+  "ls2u1l2#9": {
+   "tr": [
+    "Ayda iki kez",
+    "Kuzenlerimle",
+    "Dağlarda",
+    "Çünkü çok iyi yüzemiyorum"
+   ],
+   "why": [
+    "Olmaz: sıklık bildiriyor; soru 'Why'.",
+    "Olmaz: kimle olduğunu söylüyor; 'Who with' cevabı.",
+    "Olmaz: yer bildiriyor; 'Where' cevabı.",
+    "Doğru: 'Why' sebep sorar, cevap 'Because' ile gelir."
+   ]
+  },
+  "ls2u1l2#10": {
+   "tr": [
+    "daha yüksek",
+    "… kadar yüksek",
+    "en yüksek",
+    "daha yüksek (hatalı)"
+   ],
+   "why": [
+    "Olmaz: 'higher' iki şeyi kıyaslar; 'in Türkiye' hepsi demek.",
+    "Olmaz: 'as high as' eşitlik; ikinci şey yok.",
+    "Doğru: 'in Türkiye' tüm dağlar arasında: the highest.",
+    "Olmaz: 'high' kısa sıfat; 'more high' olmaz."
+   ]
+  },
+  "ls2u1l3#0": {
+   "tr": [
+    "Ne harika bir fikir",
+    "Bundan pek emin değilim",
+    "Tabii, gidelim",
+    "Sabırsızlanıyorum"
+   ],
+   "why": [
+    "Olmaz: hevesli kabul; ama Ece yüzme bilmiyor.",
+    "Doğru: Ece isteksiz, sebep söyleyip başka plan öneriyor.",
+    "Olmaz: kabul ediyor; 'instead' önerisiyle çelişir.",
+    "Olmaz: sabırsızlanan biri başka plan önermez."
+   ]
+  },
+  "ls2u1l3#1": {
+   "tr": [
+    "Üzgünüm, meşgulüm",
+    "Yapmasam daha iyi",
+    "Yükseklikten korkarım",
+    "Çok isterim"
+   ],
+   "why": [
+    "Olmaz: ret; ama Lisa uçmayı hep istemiş.",
+    "Olmaz: kibar ret; sonraki cümle heves gösteriyor.",
+    "Olmaz: korku bildiriyor; 'fly like a bird' hevesiyle çelişir.",
+    "Doğru: 'I've always wanted to fly' daveti kabul ediyor."
+   ]
+  },
+  "ls2u1l3#2": {
+   "tr": [
+    "Nereye gittin?",
+    "Kiminle gittin?",
+    "Nasıldı?",
+    "Ne zaman gideceksin?"
+   ],
+   "why": [
+    "Olmaz: cevapta yer yok; deneyim anlatılıyor.",
+    "Olmaz: cevapta kişi yok.",
+    "Doğru: 'scary at first, but then amazing' nasıl geçtiğini anlatıyor.",
+    "Olmaz: Ali zaten gitti; gelecek zaman sorusu uymaz."
+   ]
+  },
+  "ls2u1l3#3": {
+   "tr": [
+    "Merak etme. Eğitmen sana yardım edecek.",
+    "Kaya tırmanışı en sıkıcı spor.",
+    "Sinemaya gitmeyi tercih ederim.",
+    "Tırmanış sandığından daha tehlikeli."
+   ],
+   "why": [
+    "Doğru: gergin birini rahatlatırsın: 'Don't worry'.",
+    "Olmaz: dersi küçümsemek onu rahatlatmaz.",
+    "Olmaz: kendi tercihini söylüyor; arkadaşına destek değil.",
+    "Olmaz: onu daha da korkutur."
+   ]
+  },
+  "ls2u1l3#4": {
+   "tr": [
+    "Bungee jumping'i tercih ederim.",
+    "Tüplü dalışı tercih ederim.",
+    "Suyu sevmem.",
+    "Hiç deniz görmedim."
+   ],
+   "why": [
+    "Olmaz: deniz canlılarının bungee ile ilgisi yok.",
+    "Doğru: sebep 'I love sea animals'; onları dalışta görürsün.",
+    "Olmaz: suyu sevmeyen deniz canlıları için dalmaz.",
+    "Olmaz: tercih bildirmiyor; 'Why?' sorusu bunu izlemez."
+   ]
+  },
+  "ls2u1l3#5": {
+   "tr": [
+    "Katılmıyorum",
+    "Yanılıyorsun",
+    "Pek sayılmaz",
+    "Tamamen katılıyorum"
+   ],
+   "why": [
+    "Olmaz: karşı çıkıyor; Can ise Ece'yi destekliyor.",
+    "Olmaz: sert ret; gerekçe Ece'yi doğruluyor.",
+    "Olmaz: 'Not really' katılmamak; gerekçeyle çelişir.",
+    "Doğru: 'hiking is calm' diyerek Ece'nin fikrine katılıyor."
+   ]
+  },
+  "ls2u1l3#6": {
+   "tr": [
+    "Serbest paraşüt benim için en güvenli spor.",
+    "Uçaktan atlamak için sabırsızlanıyorum.",
+    "Serbest paraşütle atlamaktansa yürüyüşe gitmeyi tercih ederim.",
+    "Yürüyüş serbest paraşütten daha tehlikeli."
+   ],
+   "why": [
+    "Olmaz: Tom onu riskli buluyor; 'safest' tersi.",
+    "Olmaz: Tom yerde kalmayı seviyor; atlamaya hevesli değil.",
+    "Doğru: yer etkinliğini riskli spora tercih ediyor: I'd rather.",
+    "Olmaz: karşılaştırma ters çevrilmiş."
+   ]
+  },
+  "ls2u1l3#7": {
+   "tr": [
+    "Dünyanın en riskli sporu.",
+    "Eğitmenler deneyimli ve tüm ekipmanı kontrol ediyorlar.",
+    "Orada kimse kask takmıyor.",
+    "Arkadaşlarım onu sıkıcı buluyor."
+   ],
+   "why": [
+    "Olmaz: babayı daha çok endişelendirir.",
+    "Doğru: endişeli babaya güvenlik vurgulanır.",
+    "Olmaz: kasksızlık güvenliği daha da düşürür.",
+    "Olmaz: sıkıcılık güvenlik endişesine cevap değil."
+   ]
+  },
+  "ls2u1l3#8": {
+   "tr": [
+    "davet → ret ve tercih → 'Neden?' → sebep",
+    "davet → 'Neden?' → ret → sebep",
+    "ret → davet → sebep → 'Neden?'",
+    "'Neden?' → sebep → davet → ret"
+   ],
+   "why": [
+    "Doğru: davet, ret ve kamp tercihi, 'Really? Why?', sonra sebep.",
+    "Olmaz: 'Why?' henüz bir ret yokken sorulmuş olur.",
+    "Olmaz: davetten önce 'No, thanks' denemez.",
+    "Olmaz: konuşma 'Why?' ile başlayamaz."
+   ]
+  },
+  "ls2u1l3#9": {
+   "tr": [
+    "Yamaç paraşütü en popüler spor.",
+    "Sörfü denemek isteyen kayaktan az.",
+    "Kano kayak kadar popüler.",
+    "Yamaç paraşütü isteyen kanodan fazla."
+   ],
+   "why": [
+    "Olmaz: yamaç paraşütü 15 ile en az; 'most' ters.",
+    "Olmaz: sörf 25, kayak 20; 'fewer' yanlış tarafta.",
+    "Doğru: kano ve kayak 20'şer: as popular as.",
+    "Olmaz: 15, 20'den fazla değil."
+   ]
+  },
+  "ls2u1l4#0": {
+   "tr": [
+    "Tüplü dalış",
+    "Yamaç paraşütü",
+    "Bungee jumping",
+    "Rafting"
+   ],
+   "why": [
+    "Olmaz: dalış için sadece 'more relaxing' diyor.",
+    "Doğru: 'the most exciting experience of my life' paraşüt için.",
+    "Olmaz: bungee'yi hiç yapmadı.",
+    "Olmaz: rafting gelecek yaz planı; henüz yapmadı."
+   ]
+  },
+  "ls2u1l4#1": {
+   "tr": [
+    "Çünkü çok pahalıydı",
+    "Çünkü Deniz'in kardeşi gitmek istemedi",
+    "Çünkü Deniz onu diğer sporlardan daha riskli buluyor",
+    "Çünkü hava kötüydü"
+   ],
+   "why": [
+    "Olmaz: fiyattan hiç söz edilmiyor.",
+    "Olmaz: kardeşi tam tersine atlamak istiyordu; kişi karıştırma.",
+    "Doğru: 'I think it is riskier than the other sports'.",
+    "Olmaz: hava durumu metinde yok."
+   ]
+  },
+  "ls2u1l4#2": {
+   "tr": [
+    "Deniz Fethiye'de bir hafta kaldı.",
+    "Deniz dalışta bir kaplumbağa gördü.",
+    "Deniz dalışı paraşütten daha rahatlatıcı buldu.",
+    "Deniz geçen yaz rafting yaptı."
+   ],
+   "why": [
+    "Olmaz: doğru bilgi: 'spent a week in Fethiye'.",
+    "Olmaz: doğru bilgi: 'a big turtle'.",
+    "Olmaz: doğru bilgi: 'more relaxing than paragliding'.",
+    "Doğru: rafting 'Next summer' planı; geçmişte yapılmadı."
+   ]
+  },
+  "ls2u1l4#3": {
+   "tr": [
+    "Yamaç paraşütü uçuşu ne kadara mal oldu?",
+    "Deniz kaç yaşında?",
+    "Deniz su altında ne gördü?",
+    "Deniz gelecek yaz ne yapmak istiyor?"
+   ],
+   "why": [
+    "Doğru: fiyat metinde hiç yazmıyor.",
+    "Olmaz: cevabı var: 14.",
+    "Olmaz: cevabı var: renkli balıklar ve kaplumbağa.",
+    "Olmaz: cevabı var: rafting."
+   ]
+  },
+  "ls2u1l4#4": {
+   "tr": [
+    "Biraz gergin",
+    "Çok sıkılmış",
+    "Gerçekten kızgın",
+    "Çok yorgun"
+   ],
+   "why": [
+    "Doğru: 'I was a little nervous at first' ilk başı anlatıyor.",
+    "Olmaz: sıkıntıdan söz yok; deneyim heyecanlı.",
+    "Olmaz: kızgınlık metinde geçmiyor.",
+    "Olmaz: yorgunluk metinde geçmiyor."
+   ]
+  },
+  "ls2u1l4#5": {
+   "tr": [
+    "Rafting",
+    "Kaya tırmanışı",
+    "Ata binme",
+    "Bungee jumping"
+   ],
+   "why": [
+    "Olmaz: 450 TL ikinci en pahalı; en pahalı değil.",
+    "Olmaz: 350 TL.",
+    "Olmaz: 300 TL.",
+    "Doğru: 900 TL ile en pahalısı."
+   ]
+  },
+  "ls2u1l4#6": {
+   "tr": [
+    "Rafting",
+    "Kaya tırmanışı",
+    "Kano",
+    "Ata binme"
+   ],
+   "why": [
+    "Doğru: rafting 12+; 11 yaşındaki Elif yapamaz.",
+    "Olmaz: tırmanış 10+; Elif yapabilir.",
+    "Olmaz: kano 8+; Elif yapabilir.",
+    "Olmaz: ata binme 8+; Elif yapabilir."
+   ]
+  },
+  "ls2u1l4#7": {
+   "tr": [
+    "Kano rafting'den uzun sürüyor.",
+    "Ata binmek kaya tırmanışından ucuz.",
+    "Bungee jumping en uzun süren etkinlik.",
+    "Park hafta sonu kapalı."
+   ],
+   "why": [
+    "Olmaz: kano 1 saat, rafting 3 saat; tersi.",
+    "Doğru: 300 TL, 350 TL'den ucuz.",
+    "Olmaz: 15 dakika ile en kısası.",
+    "Olmaz: park 'open every day'."
+   ]
+  },
+  "ls2u1l4#8": {
+   "tr": [
+    "18 yaş ya da üstü olmalısın.",
+    "Kendi kaskını getirmelisin.",
+    "Yüzme bilmelisin.",
+    "900 TL ödemelisin."
+   ],
+   "why": [
+    "Olmaz: 18+ bungee için; satır karıştırma.",
+    "Olmaz: kasklar ücretsiz veriliyor.",
+    "Doğru: 'For rafting, you must know how to swim.'",
+    "Olmaz: 900 TL bungee'nin fiyatı."
+   ]
+  },
+  "ls2u1t#0": {
+   "tr": [
+    "bir kask",
+    "bir çadır",
+    "bir ip",
+    "bir can yeleği"
+   ],
+   "why": [
+    "Olmaz: kask başı korur, suda batmayı önlemez.",
+    "Olmaz: çadırın derin suyla ilgisi yok.",
+    "Olmaz: ip tırmanışta kullanılır; derin su için yelek gerekir.",
+    "Doğru: derin suda can yeleği verilir."
+   ]
+  },
+  "ls2u1t#1": {
+   "tr": [
+    "zorlu iş, meydan okuma",
+    "vadi",
+    "dalga",
+    "yükseklik"
+   ],
+   "why": [
+    "Doğru: zor ama pes etmeden başarılan iş 'challenge'.",
+    "Olmaz: vadi bir yer; 'It was hard' bir deneyimi anlatır.",
+    "Olmaz: dalga suda olur, tırmanışta değil.",
+    "Olmaz: yükseklik bir ölçü; 'a real height for me' anlamsız."
+   ]
+  },
+  "ls2u1t#2": {
+   "tr": [
+    "…den daha zor",
+    "… kadar zor (eksik)",
+    "en zor",
+    "daha zor (hatalı)"
+   ],
+   "why": [
+    "Olmaz: üç seçenek arasında seçim en üstünlük ister.",
+    "Olmaz: 'as difficult' ikinci 'as' olmadan eksik.",
+    "Doğru: üç spordan en zoru soruluyor: the most difficult.",
+    "Olmaz: uzun sıfat -er almaz; 'difficulter' yok."
+   ]
+  },
+  "ls2u1t#3": {
+   "tr": [
+    "gitmek (yalın)",
+    "gitmek (-ing)",
+    "gitmek (to)",
+    "gitti"
+   ],
+   "why": [
+    "Doğru: I'd rather + yalın fiil: 'I'd rather go'.",
+    "Olmaz: I'd rather -ing almaz.",
+    "Olmaz: en sık tuzak; I'd rather 'to' almaz.",
+    "Olmaz: geçmiş zaman bu kalıpla kullanılmaz."
+   ]
+  },
+  "ls2u1t#4": {
+   "tr": [
+    "Ne şanslısın!",
+    "Ben de gelebilir miyim?",
+    "Paraşütün nerede?",
+    "Çok tehlikeli değil mi?"
+   ],
+   "why": [
+    "Olmaz: sevinç bildiriyor; 'Don't worry' cevabı endişeye verilir.",
+    "Olmaz: istek bildiriyor; endişe değil.",
+    "Olmaz: yer sorusuna 'Don't worry' cevabı uymaz.",
+    "Doğru: Arda 'Don't worry' diyor; Nil endişelenmiş olmalı."
+   ]
+  },
+  "ls2u1t#5": {
+   "tr": [
+    "Sörf çok tehlikeli. Gitme.",
+    "Sörf yerine kayağa gitmeyi tercih ederim.",
+    "Korkma. Çok eğleneceksin!",
+    "Büyük dalgalar için yeterince cesur değilsin."
+   ],
+   "why": [
+    "Olmaz: cesaretlendirmiyor, korkutuyor.",
+    "Olmaz: kendi tercihini anlatıyor; Melis'e destek değil.",
+    "Doğru: gergin kardeşini 'Don't be scared' ile cesaretlendirir.",
+    "Olmaz: özgüvenini kırar."
+   ]
+  },
+  "ls2u1t#6": {
+   "tr": [
+    "Trekking tatili en pahalısı.",
+    "Kano tatili kamp tatili kadar ucuz.",
+    "Dağ bisikleti tatili en uzunu.",
+    "Dağ bisikleti tatili kano tatilinden daha kolay."
+   ],
+   "why": [
+    "Olmaz: en pahalı 3,000 TL ile bisiklet tatili.",
+    "Doğru: ikisi de 1,800 TL: as cheap as.",
+    "Olmaz: en uzun 4 gün ile trekking.",
+    "Olmaz: bisiklet 'medium', kano 'easy'; kano daha kolay."
+   ]
+  },
+  "ls2u1t#7": {
+   "tr": [
+    "Can kayalığa iki kez tırmandı.",
+    "Can dün kanoya gitti.",
+    "Trekking kısa ve kolaydı.",
+    "Can kayalığın tepesine ulaştı."
+   ],
+   "why": [
+    "Olmaz: iki kez tırmanan Efe; kişi karıştırma tuzağı.",
+    "Olmaz: kano yarın yapılacak; dün trekking vardı.",
+    "Olmaz: altı saat sürdü ve 'tiring' idi.",
+    "Doğru: 'In the end, I reached the top!'"
+   ]
+  },
+  "ls2u1t#8": {
+   "tr": [
+    "Yükseklik yüzünden",
+    "Kaskını unuttuğu için",
+    "Rehber orada olmadığı için",
+    "Yüzme bilmediği için"
+   ],
+   "why": [
+    "Doğru: 'I was scared because of the height'.",
+    "Olmaz: 'I wore a helmet' diyor; unutmadı.",
+    "Olmaz: rehber oradaydı, tırmanışı o öğretti.",
+    "Olmaz: yüzmeden hiç söz edilmiyor."
+   ]
+  },
+  "ls2u1t#9": {
+   "tr": [
+    "Dün ne kadar süre yürüdüler?",
+    "Yarın ne yapacaklar?",
+    "Kampta kaç öğrenci var?",
+    "Kayalığa iki kez kim tırmandı?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: altı saat.",
+    "Olmaz: cevabı var: gölde kano.",
+    "Doğru: kamptaki öğrenci sayısı yazmıyor.",
+    "Olmaz: cevabı var: Efe."
+   ]
+  },
+  "ls2u2l1#3": {
+   "tr": [
+    "simge yapı, önemli yer",
+    "rezervasyon",
+    "hediyelik eşya, hatıra",
+    "gezi, yolculuk"
+   ],
+   "why": [
+    "Olmaz: landmark Galata Kulesi gibi bir yapıdır; çantaya koyup getirilmez.",
+    "Olmaz: booking otel ya da bilet ayırtmaktır, hediye edilen bir eşya değil.",
+    "Doğru: gezi dönüşü getirilen küçük hatıra hediye souvenir'dır.",
+    "Olmaz: trip gezinin kendisidir; halı gezi değil, geziden getirilen şeydir."
+   ]
+  },
+  "ls2u2l1#6": {
+   "tr": [
+    "huzurlu, sakin",
+    "sessiz",
+    "antik, çok eski",
+    "kalabalık"
+   ],
+   "why": [
+    "Olmaz: yüzlerce insan ve oturacak yer yok; huzurlu bir plaj böyle olmaz.",
+    "Olmaz: quiet ipucunun tam tersi; kalabalık bir yer sessiz olmaz.",
+    "Olmaz: ancient tarihi yapılar içindir; ipucu kalabalığı anlatıyor, yaşı değil.",
+    "Doğru: hundreds of people ve oturacak yer bulamamak kalabalık demektir."
+   ]
+  },
+  "ls2u2l1#8": {
+   "tr": [
+    "nefes kesici, büyüleyici",
+    "sıkıcı",
+    "berbat, korkunç",
+    "gürültülü"
+   ],
+   "why": [
+    "Doğru: herkes fotoğraf çekiyorsa manzara büyüleyicidir: breathtaking.",
+    "Olmaz: sıkıcı bir manzaranın herkes fotoğrafını çekmez; ipucu olumlu.",
+    "Olmaz: terrible olumsuz; beyaz traverten ve fotoğraf ipucuyla çelişir.",
+    "Olmaz: noisy ses için söylenir; manzaranın görüntüsünü anlatmaz."
+   ]
+  },
+  "ls2u2l1#9": {
+   "tr": [
+    "hostel, ucuz konaklama yeri",
+    "rehberli tur",
+    "hediyelik eşya",
+    "uçuş"
+   ],
+   "why": [
+    "Olmaz: hostel kalınacak yerdir; size şehri gezdiren bir rehber sunmaz.",
+    "Doğru: ipucu 'A local guide showed us': rehberli tura katılmışlar.",
+    "Olmaz: hediyelik eşyaya katılınmaz; join a souvenir anlamsız.",
+    "Olmaz: eski şehirde kaybolmamak için uçuşa katılınmaz; rehber ipucuna uymaz."
+   ]
+  },
+  "ls2u2l1#10": {
+   "tr": [
+    "pasaportlar",
+    "biletler",
+    "kalıntılar, harabeler",
+    "bagaj, valizler"
+   ],
+   "why": [
+    "Olmaz: pasaport turistin cebindedir; tapınaktan kalan şey olamaz.",
+    "Olmaz: biletlerin arasında yürünmez; 'of old temples' kalıntı ister.",
+    "Doğru: antik şehirde eski tapınaktan kalan parçalar ruins'tir.",
+    "Olmaz: luggage yolcunun eşyasıdır; antik şehirden kalmaz."
+   ]
+  },
+  "ls2u2l2#1": {
+   "tr": [
+    "ziyaret eder (geniş zaman)",
+    "ziyaret etti",
+    "ziyaret etmiş bulunuyor (present perfect)",
+    "ziyaret edecek"
+   ],
+   "why": [
+    "Olmaz: visits her zaman olanı anlatır; 'two years ago' geçmişi gösteriyor.",
+    "Doğru: 'two years ago' belli bir geçmiş zaman; past simple visited gelir.",
+    "Olmaz: tuzak bu! 'ago' ile present perfect kullanılmaz.",
+    "Olmaz: will gelecek içindir; 'two years ago' ile çelişir."
+   ]
+  },
+  "ls2u2l2#2": {
+   "tr": [
+    "Dün müzeye gittik. (goed yanlış)",
+    "Gaziantep'te yerel yemeği denedim.",
+    "Kaleyi gördün mü? (saw yanlış)",
+    "Sarayı ziyaret etmedi. (visited yanlış)"
+   ],
+   "why": [
+    "Olmaz: go düzensizdir; geçmişi went olur, goed diye kelime yok.",
+    "Doğru: try → tried, düzgün bir past simple cümlesi.",
+    "Olmaz: Did varsa fiil yalın kalır: Did you see?",
+    "Olmaz: didn't zaten geçmişi gösterir; fiil yalın olmalı: didn't visit."
+   ]
+  },
+  "ls2u2l2#4": {
+   "tr": [
+    "Trabzon'da bulunuyor.",
+    "Eski duvar resimleriyle ünlü.",
+    "Geçen yaz orayı ziyaret ettim.",
+    "Oraya otobüsle gitmelisin."
+   ],
+   "why": [
+    "Doğru: Where yer sorar; It is located in ... yeri söyler.",
+    "Olmaz: neyle ünlü olduğunu söylüyor; soru 'nerede' diye soruyor.",
+    "Olmaz: kendi gezisini anlatıyor, yerin nerede olduğunu söylemiyor.",
+    "Olmaz: nasıl gidileceğini öneriyor; soru yerin kendisini soruyor."
+   ]
+  },
+  "ls2u2l2#5": {
+   "tr": [
+    "Geçen yıl oraya gitmedim.",
+    "Soğuk ve yağmurluydu.",
+    "Karadeniz'e yakın.",
+    "Baklava gibi yemekleriyle ünlü."
+   ],
+   "why": [
+    "Olmaz: kendi gezisini söylüyor; turistlerin neden gittiğini açıklamıyor.",
+    "Olmaz: soru 'neden' diye soruyor, bu cevap havayı anlatıyor.",
+    "Olmaz: soru 'neden', bu yer söylüyor; üstelik Gaziantep Karadeniz'de değil.",
+    "Doğru: Why sorusuna sebep verir: yemekleriyle ünlü."
+   ]
+  },
+  "ls2u2l2#7": {
+   "tr": [
+    "Oteli beğendin mi?",
+    "Nerede kaldın?",
+    "Hiç Efes'e gittin mi?",
+    "Orada ne alacaksın?"
+   ],
+   "why": [
+    "Olmaz: Did ile sorulsaydı cevap 'Yes, I did' olurdu, 'Yes, I have' değil.",
+    "Olmaz: Where sorusuna evet/hayır ile cevap verilmez.",
+    "Doğru: 'Yes, I have' cevabı Have you ever ...? sorusuna uyar.",
+    "Olmaz: What sorusuna 'Yes' denmez; üstelik gelecek zaman soruluyor."
+   ]
+  },
+  "ls2u2l2#8": {
+   "tr": [
+    "Evet, gittim. Harikaydı.",
+    "Hayır, yapmam. Meşgulüm.",
+    "Hayır, gitmedim. Ama gitmeyi çok isterim.",
+    "Evet, öyleyim. Çok güzel."
+   ],
+   "why": [
+    "Olmaz: tuzak! Have you ever ...? sorusuna did ile değil have ile cevap verilir.",
+    "Olmaz: don't geniş zaman cevabıdır; soru have ile soruldu.",
+    "Doğru: Have you ever ...? → No, I haven't. Kalıp tam uyuyor.",
+    "Olmaz: am, be fiiliyle sorulan soruya cevaptır; soru have ile kurulmuş."
+   ]
+  },
+  "ls2u2l2#9": {
+   "tr": [
+    "Orada ne yaptın?",
+    "Oraya nasıl gittin?",
+    "Kiminle gittin?",
+    "Ne zaman döndün?"
+   ],
+   "why": [
+    "Doğru: Elif yüzdüğünü ve kaleyi gezdiğini anlatıyor; yaptıkları soruluyor.",
+    "Olmaz: How ulaşımı sorar; cevapta otobüs, uçak yok.",
+    "Olmaz: Who kişiyi sorar; cevapta hiç kişi geçmiyor.",
+    "Olmaz: When zaman sorar; cevap bir tarih değil, yapılanlar."
+   ]
+  },
+  "ls2u2l2#10": {
+   "tr": [
+    "Geçen hafta sonu evde kaldım.",
+    "Hiç yurt dışına çıkmadım.",
+    "Yerel yemeği denemedik.",
+    "Galata Kulesi'ni kaçırma. Manzara harika!"
+   ],
+   "why": [
+    "Olmaz: kendi hafta sonunu anlatıyor; Can öneri istedi.",
+    "Olmaz: kendi deneyimi; İstanbul için öneri değil.",
+    "Olmaz: geçmişte yapmadığını söylüyor; tavsiye vermiyor.",
+    "Doğru: What do you recommend? sorusuna Don't miss ... ile öneri verilir."
+   ]
+  },
+  "ls2u2l3#0": {
+   "tr": [
+    "Hayır, denemedim.",
+    "Evet, denedim.",
+    "Hayır, denemedim (have ile).",
+    "Evet, denedim (have ile)."
+   ],
+   "why": [
+    "Olmaz: Tom her gün künefe yemiş; cevap olumlu olmalı.",
+    "Doğru: Did you ...? → Yes, I did. Her gün künefe yemiş.",
+    "Olmaz: hem olumsuz hem de Did sorusuna have ile cevap verilmez.",
+    "Olmaz: anlam doğru ama tuzak: Did sorusu did ile cevaplanır."
+   ]
+  },
+  "ls2u2l3#1": {
+   "tr": [
+    "Müze beşte kapanıyor.",
+    "Bu hatırayı dün aldım.",
+    "Havalimanı otobüsü gecikti.",
+    "İyi akşamlar. İki gecelik rezervasyonum var."
+   ],
+   "why": [
+    "Olmaz: müze saati söylemek pasaport istenmesine yol açmaz.",
+    "Olmaz: otele girişte hediyelik eşya konuşulmaz; pasaport ipucuna uymaz.",
+    "Olmaz: otobüs haberine resepsiyon teşekkür edip pasaport istemez.",
+    "Doğru: otele giriş yapılıyor; rezervasyon söylenince pasaport istenir."
+   ]
+  },
+  "ls2u2l3#2": {
+   "tr": [
+    "Efes'e hiç gitmedim.",
+    "Rahat ayakkabı giymelisin, çok yürüyeceksin.",
+    "Bu akşam sinemaya gidelim mi?",
+    "Orada hiçbir şey almadım."
+   ],
+   "why": [
+    "Olmaz: Ali geçen hafta Efes'e gitti; bu cümle yanlış bilgi olur.",
+    "Doğru: tavsiye isteniyor; You should ... tavsiye kalıbıdır.",
+    "Olmaz: davet ediyor; Ece Efes için tavsiye istemişti.",
+    "Olmaz: kendi alışverişini anlatıyor; tavsiye değil."
+   ]
+  },
+  "ls2u2l3#3": {
+   "tr": [
+    "Turistler Kapalıçarşı'yı öğle yemeğinden önce geziyor.",
+    "Ayasofya turun ilk durağı.",
+    "Turistler 11:30'da öğle yemeği yiyor.",
+    "Gün Boğaz'da tekne turuyla bitiyor."
+   ],
+   "why": [
+    "Olmaz: Kapalıçarşı 14:30'da, yemek 13:00'te; yani yemekten sonra.",
+    "Olmaz: ilk satır 9:00 Topkapı Sarayı; Ayasofya ikinci.",
+    "Olmaz: 11:30 Ayasofya'nın saati; yemek 13:00'te. Satırı karıştırma!",
+    "Doğru: son satır 17:00 Boat trip on the Bosphorus."
+   ]
+  },
+  "ls2u2l3#4": {
+   "tr": [
+    "Yıllar önce açıldı.",
+    "Buradaki kebabı denemelisin.",
+    "Düz git ve bankadan sola dön.",
+    "Geçen yıl orayı ziyaret ettim."
+   ],
+   "why": [
+    "Olmaz: müzenin tarihini söylüyor; turist yol soruyor.",
+    "Olmaz: yemek öneriyor; nasıl gidileceğini anlatmıyor.",
+    "Doğru: How can I get to ...? yol sorar; cevap yol tarifi olmalı.",
+    "Olmaz: kendi ziyaretini anlatıyor; yol tarifi değil."
+   ]
+  },
+  "ls2u2l3#5": {
+   "tr": [
+    "Soru → evet → ne kadar kaldın? → bir hafta",
+    "Soru → ne kadar kaldın? → evet → bir hafta",
+    "'Evet' ile başlıyor, soru sonra geliyor",
+    "Süre sorusuyla başlıyor, sıra ters"
+   ],
+   "why": [
+    "Doğru: soru, cevap, süre sorusu ve süre cevabı sırayla gelir.",
+    "Olmaz: gidip gitmediği öğrenilmeden süre sorulmaz.",
+    "Olmaz: 'Yes, I have' ile konuşma başlamaz; önce soru gelmeli.",
+    "Olmaz: 'Really?' bir şeye tepkidir; konuşmanın başında olamaz."
+   ]
+  },
+  "ls2u2l3#6": {
+   "tr": [
+    "Şu mavi nazar boncuğuna ne dersiniz? El yapımı.",
+    "Üzgünüm, pazar günleri kapalıyız.",
+    "Müze postanenin yanında.",
+    "Uçuşunuz dokuzda kalkıyor."
+   ],
+   "why": [
+    "Doğru: Tom 'mavi sever, alırım' diyor; satıcı mavi bir şey önermiş.",
+    "Olmaz: dükkân kapalıysa Tom 'alırım' diyemez.",
+    "Olmaz: yer bilgisi; Tom'un hediye isteğine cevap değil.",
+    "Olmaz: uçuş bilgisi; satıcı hediye önermeli."
+   ]
+  },
+  "ls2u2l3#7": {
+   "tr": [
+    "Geçen yaz evde kaldım.",
+    "Kapadokya plajlarıyla ünlüdür.",
+    "Bana Paris'ten hediye almayı unutma.",
+    "Bir mağara otelde kalmalısın. Harika bir deneyim."
+   ],
+   "why": [
+    "Olmaz: kendi yazını anlatıyor; kuzen nerede kalacağını soruyor.",
+    "Olmaz: Kapadokya iç bölgede, plajı yok; kalacak yer de önermiyor.",
+    "Olmaz: kuzen Paris'e değil Kapadokya'ya gidiyor.",
+    "Doğru: nerede kalınacağı soruluyor; You should ... ile öneri veriliyor."
+   ]
+  },
+  "ls2u2l3#8": {
+   "tr": [
+    "Otobüs on dakika sonra kalkıyor.",
+    "Bu tiyatro 2. yüzyılda yapıldı.",
+    "Lütfen burada fotoğraf çekmeyin.",
+    "Hediyelik eşya dükkânı sağınızda."
+   ],
+   "why": [
+    "Olmaz: otobüs saati; turist yapının yaşına şaşırıyor.",
+    "Doğru: '2,000 yaşında!' tepkisi yapım tarihini duyunca gelir.",
+    "Olmaz: yasak söylüyor; yaşla ilgili tepki getirmez.",
+    "Olmaz: dükkânın yeri; '2,000 yıllık' tepkisine uymaz."
+   ]
+  },
+  "ls2u2l3#9": {
+   "tr": [
+    "İyi tatiller!",
+    "Cam kenarı koltuk istiyorum, lütfen.",
+    "Affedersiniz, valizim gelmedi. Yardım eder misiniz?",
+    "Tur onda başlıyor."
+   ],
+   "why": [
+    "Olmaz: iyi dilek; Lisa'nın valiz sorununu anlatmıyor.",
+    "Olmaz: koltuk uçağa binmeden istenir; valiz sorununu çözmez.",
+    "Doğru: valiz gelmemiş; sorunu söyleyip yardım istiyor.",
+    "Olmaz: tur saati; valiz kaybına uygun bir cümle değil."
+   ]
+  },
+  "ls2u2l4#0": {
+   "tr": [
+    "Kapadokya'da bir hafta kaldı",
+    "sıcak hava balonuyla uçtu",
+    "balonları sabah erkenden izledi",
+    "çok hediyelik eşya aldı"
+   ],
+   "why": [
+    "Olmaz: metinde 'three nights' yazıyor, bir hafta değil.",
+    "Olmaz: tuzak! Balonları izlemiş (watched), binmemiş.",
+    "Doğru: saat beşte kalkıp balonları izlemişler.",
+    "Olmaz: 'I didn't buy many souvenirs' diyor; tam tersi."
+   ]
+  },
+  "ls2u2l4#1": {
+   "tr": [
+    "Deniz'in ailesi Kapadokya'ya nasıl gitti?",
+    "Deniz'in ailesi nerede kaldı?",
+    "Deniz hangi yerel yemeği denedi?",
+    "Deniz büyükannesine ne aldı?"
+   ],
+   "why": [
+    "Doğru: ulaşım (araba, uçak...) metinde hiç geçmiyor.",
+    "Olmaz: cevabı var: a cave hotel.",
+    "Olmaz: cevabı var: testi kebabı.",
+    "Olmaz: cevabı var: a small pottery bowl."
+   ]
+  },
+  "ls2u2l4#2": {
+   "tr": [
+    "yeraltı şehrini gece gezmek",
+    "sabahlar için sıcak giysi almak",
+    "modern bir otelde kalmak",
+    "yerel yemekten uzak durmak"
+   ],
+   "why": [
+    "Olmaz: metinde gece ziyareti önerisi yok.",
+    "Doğru: 'you should take a warm jacket because the mornings are cold'.",
+    "Olmaz: kendisi mağara otelde kaldı; modern otel önermiyor.",
+    "Olmaz: testi kebabını denedi; uzak dur demiyor."
+   ]
+  },
+  "ls2u2l4#3": {
+   "tr": [
+    "Yeni ve aydınlıktı.",
+    "Deniz orayı gezmedi.",
+    "Geçmişte orada kimse yaşamadı.",
+    "Eski ve biraz karanlıktı."
+   ],
+   "why": [
+    "Olmaz: metin 'very old and a bit dark' diyor; tam tersi.",
+    "Olmaz: 'we visited an underground city' diyor.",
+    "Olmaz: rehber 'the people who lived there' hakkında anlatmış.",
+    "Doğru: a bit dark = a little dark; eş anlamlı ifade tuzağına dikkat."
+   ]
+  },
+  "ls2u2l4#4": {
+   "tr": [
+    "Kapadokya'ya bir aile gezisi",
+    "testi kebabı nasıl pişirilir",
+    "sıcak hava balonlarının tarihi",
+    "Kapadokya'da bir çömlek dükkânı"
+   ],
+   "why": [
+    "Doğru: metin baştan sona aile gezisini anlatıyor; ana fikir bu.",
+    "Olmaz: kebap tek cümlede geçen bir ayrıntı; tarif verilmiyor.",
+    "Olmaz: balonlar sadece izleniyor; tarihçe yok.",
+    "Olmaz: çanak küçük bir ayrıntı; metin dükkânla ilgili değil."
+   ]
+  },
+  "ls2u2l4#5": {
+   "tr": [
+    "öğle yemeği fiyata dahil",
+    "tur bir hafta sürüyor",
+    "yedi yaşından küçükler ödeme yapmıyor",
+    "tekne gezisi son gün"
+   ],
+   "why": [
+    "Olmaz: 'only breakfast is included'; yalnızca kahvaltı dahil.",
+    "Olmaz: ilan 'three-day' diyor; üç gün.",
+    "Doğru: 'Children under 7 travel for free'.",
+    "Olmaz: tekne Day 2'de; son gün tiyatro ve alışveriş var."
+   ]
+  },
+  "ls2u2l4#6": {
+   "tr": [
+    "Tur rehberinin adı ne?",
+    "Tur kaç gün sürüyor?",
+    "Turistler Kekova'da ne görebilir?",
+    "İndirim nasıl alınır?"
+   ],
+   "why": [
+    "Doğru: ilanda rehberin adı hiç yok.",
+    "Olmaz: cevabı var: three-day.",
+    "Olmaz: cevabı var: su altındaki antik kent kalıntıları.",
+    "Olmaz: cevabı var: 1 Haziran'dan önce rezervasyon."
+   ]
+  },
+  "ls2u2l4#7": {
+   "tr": [
+    "Antik tiyatroyu gezmek.",
+    "Kekova'ya tekne gezisine çıkmak.",
+    "Otele yerleşmek.",
+    "Ayrılmadan hediyelik eşya almak."
+   ],
+   "why": [
+    "Olmaz: tiyatro Day 3'te; gün numarasını karıştırma.",
+    "Doğru: 'Day 2: Take a boat trip to Kekova'.",
+    "Olmaz: otele giriş Day 1'de.",
+    "Olmaz: alışveriş Day 3'te, son gün."
+   ]
+  },
+  "ls2u2l4#8": {
+   "tr": [
+    "Tura katılamazlar.",
+    "%10 indirimi alamazlar.",
+    "%10 daha az öderler.",
+    "Bir hafta kalmak zorundalar."
+   ],
+   "why": [
+    "Olmaz: ilanda geç kalan katılamaz yazmıyor; sadece indirim kaçar.",
+    "Doğru: indirim 1 Haziran'dan önce; 10 Haziran geç kalmış.",
+    "Olmaz: tuzak! Tam tersi; indirimin tarihi geçti.",
+    "Olmaz: tur üç gün; tarihle de ilgisi yok."
+   ]
+  },
+  "ls2u2t#0": {
+   "tr": [
+    "huzurlu (sıfat)",
+    "ada",
+    "yurt dışına",
+    "bilet"
+   ],
+   "why": [
+    "Olmaz: travelled peaceful olmaz; ipucu pasaport, yani yurt dışı.",
+    "Olmaz: travelled island denmez; isim tek başına yön bildirmez.",
+    "Doğru: pasaportu yoksa hiç yurt dışına çıkmamış: travelled abroad.",
+    "Olmaz: travelled ticket anlamsız; bilet seyahat edilen yer değil."
+   ]
+  },
+  "ls2u2t#1": {
+   "tr": [
+    "kamp alanı",
+    "saray",
+    "müze",
+    "rezervasyon"
+   ],
+   "why": [
+    "Doğru: çadırda uyuyup dışarıda yemek pişirmek kamp alanında olur.",
+    "Olmaz: sarayda çadırda uyunmaz; ipucu 'tents'.",
+    "Olmaz: müzede kalınmaz, yemek pişirilmez.",
+    "Olmaz: booking bir yer değil, yer ayırtmaktır; içinde kalınmaz."
+   ]
+  },
+  "ls2u2t#2": {
+   "tr": [
+    "Ziyaret ettin mi? (did ile)",
+    "Hiç ... gittin mi?",
+    "Gidiyor musun?",
+    "Sever misin?"
+   ],
+   "why": [
+    "Olmaz: cevap 'No, I didn't' olurdu; haven't uymaz.",
+    "Doğru: 'No, I haven't' cevabı Have you ever been to ...? sorusuna uyar.",
+    "Olmaz: Are sorusuna 'No, I'm not' denir, haven't değil.",
+    "Olmaz: Do sorusuna 'No, I don't' denir."
+   ]
+  },
+  "ls2u2t#3": {
+   "tr": [
+    "ziyaret ederiz",
+    "ziyaret edeceğiz",
+    "ziyaret ediyoruz",
+    "ziyaret ettik"
+   ],
+   "why": [
+    "Olmaz: geniş zaman; soru 'What did you do' ile geçmişi soruyor.",
+    "Olmaz: gelecek zaman; 'It was amazing' geçmişi gösteriyor.",
+    "Olmaz: şu anı anlatır; yapılmış bir geziyi anlatmaz.",
+    "Doğru: did ile soru + was ile tepki → past simple visited."
+   ]
+  },
+  "ls2u2t#4": {
+   "tr": [
+    "Ne önerirsin?",
+    "Ne zaman döndün?",
+    "Kiminle gittin?",
+    "Gezin nasıldı?"
+   ],
+   "why": [
+    "Doğru: Melis You should ... ile öneri veriyor; Kerem öneri istemiş.",
+    "Olmaz: Kerem henüz gitmedi; dönüşü sorulamaz.",
+    "Olmaz: geçmiş gezi sorusu; Kerem gelecek ay gidecek.",
+    "Olmaz: yapılmış geziyi sorar; Melis'in cevabı da öneri olmazdı."
+   ]
+  },
+  "ls2u2t#5": {
+   "tr": [
+    "Kız Kulesi'ni hiç görmedim.",
+    "Kule için bilet aldın mı?",
+    "Bu gezide Kız Kulesi'ni kaçırmayın!",
+    "Kız Kulesi dün kalabalıktı."
+   ],
+   "why": [
+    "Olmaz: rehber kendini anlatıyor; turistlere öneri yok.",
+    "Olmaz: soru soruyor; mutlaka gör demiyor.",
+    "Doğru: mutlaka görülecek yer → Don't miss ...!",
+    "Olmaz: geçmiş bilgi; öneri değil."
+   ]
+  },
+  "ls2u2t#6": {
+   "tr": [
+    "Öğrencilerin çoğu dağlara gitti.",
+    "En popüler yer deniz kenarıydı.",
+    "Öğrencilerin yarısı yurt dışına gitti.",
+    "Tarihi şehirlere dağlardan daha az öğrenci gitti."
+   ],
+   "why": [
+    "Olmaz: dağlar 6 kişi; en çok deniz kenarı (12).",
+    "Doğru: en büyük sayı 12, the seaside satırında.",
+    "Olmaz: yarısı 15 olurdu; yurt dışı sadece 4.",
+    "Olmaz: tarihi şehir 8, dağ 6; az değil fazla. Fewer tuzağı!"
+   ]
+  },
+  "ls2u2t#7": {
+   "tr": [
+    "Mert modern bir otelde kalıyor.",
+    "Mert Safranbolu'ya trenle gitti.",
+    "Mert mağarayı dün gezdi.",
+    "Mert Ayla'ya lokum aldı."
+   ],
+   "why": [
+    "Olmaz: eski bir Osmanlı evinde kalıyor.",
+    "Olmaz: 'by bus' yazıyor; otobüsle gitmiş.",
+    "Olmaz: mağara 'Tomorrow'; zamanı karıştırma.",
+    "Doğru: 'I bought a box for you'; for you Ayla'yı gösterir."
+   ]
+  },
+  "ls2u2t#8": {
+   "tr": [
+    "Mert Safranbolu'ya nasıl gitti?",
+    "Safranbolu neyle ünlü?",
+    "Mert Safranbolu'da ne kadar kalacak?",
+    "Rehber onlara ne gösterdi?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: by bus.",
+    "Olmaz: cevabı var: old Ottoman houses.",
+    "Doğru: geliş günü var ama kalış süresi yazmıyor.",
+    "Olmaz: cevabı var: the old bazaar."
+   ]
+  },
+  "ls2u2t#9": {
+   "tr": [
+    "rehberli tura katılmak",
+    "hediyelik eşya almak",
+    "eve dönmek",
+    "bir mağarayı gezmek"
+   ],
+   "why": [
+    "Olmaz: tura dün (Yesterday) katıldı.",
+    "Olmaz: lokumu dün öğleden sonra aldı.",
+    "Olmaz: dönüş günü e-postada yok.",
+    "Doğru: 'Tomorrow we're going to visit a cave'."
+   ]
+  },
+  "ls2u3l1#3": {
+   "tr": [
+    "ütülemek",
+    "elektrikli süpürgeyle süpürmek",
+    "beslemek",
+    "süpürgeyle süpürmek"
+   ],
+   "why": [
+    "Doğru: buruşuk (wrinkled) gömlek ütülenir.",
+    "Olmaz: vacuum halı içindir; gömlek süpürülmez.",
+    "Olmaz: feed hayvan içindir; gömlek beslenmez.",
+    "Olmaz: sweep yer içindir; buruşukluğu gidermez."
+   ]
+  },
+  "ls2u3l1#7": {
+   "tr": [
+    "sofrayı toplamak",
+    "yeri paspaslamak",
+    "çamaşırları asmak",
+    "sofrayı kurmak"
+   ],
+   "why": [
+    "Olmaz: tuzak! Clear yemekten sonra toplamaktır; misafir henüz gelmedi.",
+    "Olmaz: tabak, çatal, bardakla yer paspaslanmaz.",
+    "Olmaz: çamaşır asmanın tabak ve çatalla ilgisi yok.",
+    "Doğru: misafirden önce tabak, çatal, bardak koymak sofra kurmaktır."
+   ]
+  },
+  "ls2u3l1#8": {
+   "tr": [
+    "derli toplu",
+    "temiz",
+    "kolay",
+    "dağınık"
+   ],
+   "why": [
+    "Olmaz: her yer kıyafet ve kitap doluysa oda toplu değildir.",
+    "Olmaz: clean ipucunun tersini söyler.",
+    "Olmaz: easy bir işi anlatır; bir odanın durumunu anlatmaz.",
+    "Doğru: yerde her yerde kıyafet ve kitap → messy."
+   ]
+  },
+  "ls2u3l1#9": {
+   "tr": [
+    "çamaşır makinesi",
+    "bulaşık makinesi",
+    "süpürge",
+    "kova"
+   ],
+   "why": [
+    "Olmaz: tuzak! Washing machine kıyafet yıkar, tabak değil.",
+    "Doğru: tabakları elle yıkamıyorlarsa bulaşık makineleri var.",
+    "Olmaz: süpürge yer süpürür; tabakla ilgisi yok.",
+    "Olmaz: kova su taşır; tabak yıkamaz."
+   ]
+  },
+  "ls2u3l1#10": {
+   "tr": [
+    "adil",
+    "sıkıcı",
+    "kirli",
+    "dağınık"
+   ],
+   "why": [
+    "Doğru: her işi o yapıyor, kardeşi hiç yardım etmiyor → It isn't fair!",
+    "Olmaz: şikâyet işin paylaşımıyla ilgili; sıkıcılıkla değil.",
+    "Olmaz: dirty bir şeyin durumunu anlatır; haksızlığı değil.",
+    "Olmaz: messy oda içindir; iş bölümünü anlatmaz."
+   ]
+  },
+  "ls2u3l2#2": {
+   "tr": [
+    "zorunda (I/you/we/they ile)",
+    "zorunda (he/she/it ile)",
+    "zorunda değil (I/you ile)",
+    "(hatalı yapı)"
+   ],
+   "why": [
+    "Olmaz: özne Zeynep (she); she ile has to gelir.",
+    "Doğru: Zeynep = she → has to; 'her responsibility' zorunluluk bildirir.",
+    "Olmaz: she ile doesn't gerekir; sorumluluk ipucuyla da çelişir.",
+    "Olmaz: haven't to diye bir yapı yok; olumsuzu doesn't have to."
+   ]
+  },
+  "ls2u3l2#3": {
+   "tr": [
+    "-meli, zorunda",
+    "zorunda",
+    "-memeli, yasak",
+    "zorunda değil"
+   ],
+   "why": [
+    "Olmaz: dokunmak zorunlu değil; tehlikeli olduğu için yasak.",
+    "Olmaz: have to zorunluluk bildirir; burada yasak gerekiyor.",
+    "Doğru: elini yakabilirsin → dokunmak yasak: mustn't.",
+    "Olmaz: tuzak! Don't have to 'gerek yok' der, yasak anlamı vermez."
+   ]
+  },
+  "ls2u3l2#4": {
+   "tr": [
+    "zorunda değilim",
+    "zorundayım",
+    "-meliyim",
+    "zorunda (he/she ile)"
+   ],
+   "why": [
+    "Doğru: 'onda kadar uyuyabilirim' → erken kalkmaya gerek yok.",
+    "Olmaz: zorunluluk; 'sleep until ten' ile çelişir.",
+    "Olmaz: must da zorunluluk; cumartesi rahatlığıyla çelişir.",
+    "Olmaz: has to I ile kullanılmaz; anlam da ters."
+   ]
+  },
+  "ls2u3l2#6": {
+   "tr": [
+    "Kim kirletti?",
+    "Yeri paspaslayayım mı?",
+    "Temizlik yapmaktan nefret ederim.",
+    "Temizlemek zorunda mısın?"
+   ],
+   "why": [
+    "Olmaz: suçlu arıyor; anne buna teşekkür edip kovayı göstermez.",
+    "Doğru: anne teşekkür edip kovayı gösteriyor; Shall I ...? teklif kalıbı.",
+    "Olmaz: teşekkür getirecek bir cümle değil.",
+    "Olmaz: soru soruyor, yardım teklif etmiyor."
+   ]
+  },
+  "ls2u3l2#7": {
+   "tr": [
+    "Evet, yapabilirdim.",
+    "Hayır, yapmam.",
+    "Tabii, sorun değil.",
+    "Evet, yaptım."
+   ],
+   "why": [
+    "Olmaz: Could you ...? ricasına 'Yes, I could' diye cevap verilmez.",
+    "Olmaz: olumsuz; oysa Elif 'hemen yaparım' diyor.",
+    "Doğru: ricayı kabul ediyor; devamında 'I'll do it right now'.",
+    "Olmaz: did geçmiş sorusunun cevabı; rica şimdi yapılıyor."
+   ]
+  },
+  "ls2u3l2#8": {
+   "tr": [
+    "Ben de.",
+    "Sana katılıyorum.",
+    "Ben de ondan nefret ederim.",
+    "Sahi mi? Bence fena değil."
+   ],
+   "why": [
+    "Olmaz: Lisa'ya katılır; Tom ise ütüyü sevdiğini söylüyor.",
+    "Olmaz: katılmak 'I actually like it' ile çelişir.",
+    "Olmaz: nefret ettiğini söyler; devamı 'aslında severim'.",
+    "Doğru: I don't mind = rahatsız olmam; Tom katılmıyor."
+   ]
+  },
+  "ls2u3l2#9": {
+   "tr": [
+    "Bitkileri sulamak zorunda mıyım?",
+    "Balığı besledin mi?",
+    "Gömleğimi ütüler misin?",
+    "Bitkiler nerede?"
+   ],
+   "why": [
+    "Doğru: 'No, you don't' cevabı Do I have to ...? sorusuna uyar.",
+    "Olmaz: Did sorusunun cevabı 'No, I didn't' olurdu.",
+    "Olmaz: ricaya 'No, you don't' denmez; konu da bitkiler.",
+    "Olmaz: Where sorusuna evet/hayır ile cevap verilmez."
+   ]
+  },
+  "ls2u3l2#10": {
+   "tr": [
+    "Sofrayı toplaman yasak.",
+    "Sofrayı toplamak zorundasın.",
+    "Sofrayı toplamalısın.",
+    "Sofrayı toplamak zorunda değilsin."
+   ],
+   "why": [
+    "Olmaz: tuzak! Mustn't yasak bildirir; 'gerek yok' değil.",
+    "Olmaz: zorunluluk bildirir; anlam tam tersi.",
+    "Olmaz: must zorunluluktur; 'gerekli değil' ile çelişir.",
+    "Doğru: It isn't necessary = don't have to."
+   ]
+  },
+  "ls2u3l3#0": {
+   "tr": [
+    "Hemen yapmalısın.",
+    "Çamaşırı sevmem.",
+    "Çamaşır makinesi nerede?",
+    "Ben senin için yaparım, anne."
+   ],
+   "why": [
+    "Olmaz: annesine emir veriyor; teşekkür getirmez.",
+    "Olmaz: yardım etmiyor; anne neden teşekkür etsin?",
+    "Olmaz: yer soruyor; yardım teklifi değil.",
+    "Doğru: annesi teşekkür ediyor; demek ki yardım teklif edilmiş."
+   ]
+  },
+  "ls2u3l3#1": {
+   "tr": [
+    "Kıyafetleri hemen katla!",
+    "Kıyafetleri katlamama yardım eder misin, lütfen?",
+    "Kıyafet katlamak benim için sorun değil.",
+    "Kıyafetleri katlamamalısın."
+   ],
+   "why": [
+    "Olmaz: emir cümlesi; Tuna kibar olmak istiyor.",
+    "Doğru: kibar rica Could you ..., please? ile yapılır.",
+    "Olmaz: kendi fikrini söylüyor; yardım istemiyor.",
+    "Olmaz: yasak koyuyor; yardım istemenin tersi."
+   ]
+  },
+  "ls2u3l3#2": {
+   "tr": [
+    "Hayır, onu hiç kurmam.",
+    "Evet, kurdum.",
+    "Tabii, beş dakika sonra.",
+    "Geçen yıl kurmuştum."
+   ],
+   "why": [
+    "Olmaz: kaba bir ret; ödevi bitince yardım edeceği anlaşılıyor.",
+    "Olmaz: did geçmiş cevabıdır; rica şimdi için.",
+    "Doğru: ödevini bitiriyor; biraz sonra yardım edecek.",
+    "Olmaz: ilgisiz geçmiş bilgi; ricaya cevap değil."
+   ]
+  },
+  "ls2u3l3#3": {
+   "tr": [
+    "Benim için sorun değil.",
+    "Ona hiç dayanamam.",
+    "Hayır, hiç yapmam.",
+    "Gerçekten sıkıcı."
+   ],
+   "why": [
+    "Doğru: yorucu değil, müzik dinliyor → işten rahatsız değil.",
+    "Olmaz: çok olumsuz; 'not very tiring' ile çelişir.",
+    "Olmaz: 'while I'm doing it' diyor; demek ki yapıyor.",
+    "Olmaz: olumsuz; oysa müzikle keyifle yaptığını anlatıyor."
+   ]
+  },
+  "ls2u3l3#4": {
+   "tr": [
+    "Sıra bende.",
+    "Sıra sende.",
+    "Benim köpeğim yok.",
+    "Çok aç."
+   ],
+   "why": [
+    "Olmaz: Berk dün kendisi gezdirdi; sıra onda olamaz.",
+    "Doğru: Berk dün gezdirdi, Selin de parka götüreceğini söylüyor.",
+    "Olmaz: 'I walked him yesterday' diyor; köpek var.",
+    "Olmaz: kimin sırası olduğunu söylemiyor."
+   ]
+  },
+  "ls2u3l3#5": {
+   "tr": [
+    "Çantalarımı taşır mısın?",
+    "Onları taşımak zorundasın.",
+    "Çantaları senin için taşıyayım mı, büyükanne?",
+    "Sana yardım etmek zorunda değilim."
+   ],
+   "why": [
+    "Olmaz: tuzak! Bu Ece'nin yardım istemesi; teklif değil.",
+    "Olmaz: büyükanneye zorunluluk yüklüyor; yardım teklifi değil.",
+    "Doğru: yardım teklifi Shall I ...? ile yapılır.",
+    "Olmaz: yardımı reddediyor; amaç teklif etmek."
+   ]
+  },
+  "ls2u3l3#6": {
+   "tr": [
+    "Çoraplarını her yere bırakabilirsin.",
+    "Çoraplarını yıkamana gerek yok.",
+    "Çorapların temiz.",
+    "Çoraplarını yere bırakmak yasak."
+   ],
+   "why": [
+    "Olmaz: izin veriyor; mustn't yasaktır, tam tersi.",
+    "Olmaz: tuzak! 'Gerek yok' don't have to'dur; mustn't yasak bildirir.",
+    "Olmaz: baba 'dirty socks' diyor; temiz değil.",
+    "Doğru: mustn't = yasak; yere bırakmak yasak."
+   ]
+  },
+  "ls2u3l3#7": {
+   "tr": [
+    "Rica → teklif → evet + ek rica → sorun yok",
+    "'Tabii anne' ile başlıyor",
+    "Rica → evet lütfen → teklif → sorun yok",
+    "'Evet lütfen' ile başlıyor"
+   ],
+   "why": [
+    "Doğru: rica, kabul ve teklif, yeni istek, son kabul sırayla gelir.",
+    "Olmaz: 'Of course' bir ricaya cevaptır; başta olamaz.",
+    "Olmaz: 'Yes, please' bir teklife cevaptır; teklif henüz yapılmadı.",
+    "Olmaz: 'Yes, please' konuşmanın ilk cümlesi olamaz."
+   ]
+  },
+  "ls2u3l3#8": {
+   "tr": [
+    "Yarın yemek pişirme sırası sende.",
+    "Dün akşam yemeği ben pişirdim.",
+    "Değişelim mi? Bu akşam sen pişirirsen yarın ben pişiririm.",
+    "Akşam yemeği pişirmeyi çok severim."
+   ],
+   "why": [
+    "Olmaz: değişiklik önermiyor; bu akşamki sorunu çözmez.",
+    "Olmaz: geçmişi anlatıyor; kardeşinden bir şey istemiyor.",
+    "Doğru: swap ile sırayı değiştirmeyi öneriyor.",
+    "Olmaz: bu akşam pişirmek istemiyor; durumla çelişir."
+   ]
+  },
+  "ls2u3l3#9": {
+   "tr": [
+    "Deniz pazartesi çöpü çıkarıyor.",
+    "Arda cuma günü kediyi besliyor.",
+    "Çarşamba iki çocuk da bitkileri suluyor.",
+    "Deniz'in cumartesi hiç işi yok."
+   ],
+   "why": [
+    "Olmaz: pazartesi çöp Arda'da; Deniz bulaşık yıkıyor. Sütunu karıştırma!",
+    "Doğru: Friday satırında Arda: feed the cat.",
+    "Olmaz: çarşamba Arda bulaşık yıkıyor; bitkiler sadece Deniz'de.",
+    "Olmaz: cumartesi ikisi de odasını topluyor."
+   ]
+  },
+  "ls2u3l4#0": {
+   "tr": [
+    "Çünkü Kaan sadece yedi yaşındaydı.",
+    "Çünkü hep çok yorgundu.",
+    "Çünkü Defne ütüden nefret ediyordu.",
+    "Çünkü babası istedi."
+   ],
+   "why": [
+    "Olmaz: bu Kaan'ın az iş yapmasının sebebi; çizelgenin değil.",
+    "Doğru: 'because she was always too tired'.",
+    "Olmaz: metinde var ama çizelgenin sebebi değil.",
+    "Olmaz: metinde babanın istediği geçmiyor."
+   ]
+  },
+  "ls2u3l4#1": {
+   "tr": [
+    "Kediyi beslemek",
+    "Halıları süpürmek",
+    "Akşam yemeği pişirmek",
+    "Alışveriş yapmak"
+   ],
+   "why": [
+    "Doğru: 'He feeds our cat' Kaan için söyleniyor.",
+    "Olmaz: halıları Defne süpürüyor; kişiyi karıştırma.",
+    "Olmaz: yemeği baba pişiriyor.",
+    "Olmaz: alışverişi anne yapıyor."
+   ]
+  },
+  "ls2u3l4#2": {
+   "tr": [
+    "Defne her gün bitkileri suluyor.",
+    "Alışverişi anne yapıyor.",
+    "Defne cumartesi günleri ütü yapıyor.",
+    "Baba hafta içi akşam yemeği pişiriyor."
+   ],
+   "why": [
+    "Olmaz: bu metinde var, doğru bilgi; soru doğru olmayanı istiyor.",
+    "Olmaz: bu metinde var; NOT TRUE kelimesini kaçırma.",
+    "Doğru: ütüyü baba yapıyor; Defne cumartesi halı süpürüyor.",
+    "Olmaz: metinde var; doğru bilgi."
+   ]
+  },
+  "ls2u3l4#3": {
+   "tr": [
+    "Defne nerede yaşıyor?",
+    "Kaan kaç yaşında?",
+    "Alışverişi kim yapıyor?",
+    "Bulaşığı kim yıkıyor?"
+   ],
+   "why": [
+    "Olmaz: cevabı var: İzmir.",
+    "Olmaz: cevabı var: seven.",
+    "Olmaz: cevabı var: Mum.",
+    "Doğru: bulaşıktan metinde hiç söz edilmiyor."
+   ]
+  },
+  "ls2u3l4#4": {
+   "tr": [
+    "Haksız olduğunu düşünüyor.",
+    "Adil olduğunu düşünüyor.",
+    "Sıkıcı buluyor.",
+    "Değiştirmek istiyor."
+   ],
+   "why": [
+    "Olmaz: unfair tam tersi; Defne 'fair' diyor.",
+    "Doğru: 'The new rota is fair'.",
+    "Olmaz: çizelge için böyle demiyor; ütüyü yorucu buluyor.",
+    "Olmaz: memnun; değiştirmekten söz etmiyor."
+   ]
+  },
+  "ls2u3l4#5": {
+   "tr": [
+    "bulaşık yıkamak",
+    "kıyafet ütülemek",
+    "yatak toplamak",
+    "pencere silmek"
+   ],
+   "why": [
+    "Doğru: en büyük sayı 11, bulaşık satırında.",
+    "Olmaz: 8 oyla ikinci; en çok değil.",
+    "Olmaz: 2 oyla en az; most ile fewest'i karıştırma.",
+    "Olmaz: sadece 3 oy."
+   ]
+  },
+  "ls2u3l4#6": {
+   "tr": [
+    "Üç",
+    "Sekiz",
+    "Altı",
+    "On bir"
+   ],
+   "why": [
+    "Olmaz: 3 pencere silmenin sayısı; satırı karıştırma.",
+    "Olmaz: 8 ütünün sayısı.",
+    "Doğru: taking out the rubbish satırında 6 yazıyor.",
+    "Olmaz: 11 bulaşığın sayısı."
+   ]
+  },
+  "ls2u3l4#7": {
+   "tr": [
+    "En çok nefret edilen iş ütü.",
+    "Kimse yatak toplamaktan nefret etmiyor.",
+    "On öğrenci en çok çöp çıkarmaktan nefret ediyor.",
+    "Pencere silmeyi seçen, yatak toplamayı seçenden fazla."
+   ],
+   "why": [
+    "Olmaz: ütü 8; en çok bulaşık (11).",
+    "Olmaz: 2 öğrenci seçmiş; 'kimse' yanlış.",
+    "Olmaz: çöp 6, on değil.",
+    "Doğru: pencere 3, yatak 2; 3 > 2."
+   ]
+  },
+  "ls2u3l4#8": {
+   "tr": [
+    "Ankete kaç öğrenci katıldı?",
+    "En az oyu hangi iş aldı?",
+    "Kaç öğrenci en çok ütüden nefret ediyor?",
+    "Öğrenciler en çok hangi işi seviyor?"
+   ],
+   "why": [
+    "Olmaz: başlıkta yazıyor: 30 students.",
+    "Olmaz: tablodan bulunur: making the bed (2).",
+    "Olmaz: tabloda var: 8.",
+    "Doğru: anket nefreti soruyor; sevilen iş bilinmez."
+   ]
+  },
+  "ls2u3t#0": {
+   "tr": [
+    "yatağı toplamak",
+    "evcil hayvanı beslemek",
+    "yeri paspaslamak",
+    "kıyafetleri katlamak"
+   ],
+   "why": [
+    "Olmaz: kova ve ıslak yerle yatak toplanmaz.",
+    "Olmaz: hayvan beslemek yeri temizlemez.",
+    "Doğru: ıslak, kirli yer + kova → mop the floor.",
+    "Olmaz: kıyafet katlamanın kovayla ilgisi yok."
+   ]
+  },
+  "ls2u3t#1": {
+   "tr": [
+    "yorucu",
+    "derli toplu",
+    "kolay",
+    "haftalık"
+   ],
+   "why": [
+    "Doğru: dört saat süren iş yorucudur: tiring.",
+    "Olmaz: tidy bir yeri anlatır; işin zorluğunu değil.",
+    "Olmaz: tuzak! 'takes four hours' kolay olmadığını gösteriyor.",
+    "Olmaz: weekly sıklık bildirir; 'really ...!' tepkisine uymaz."
+   ]
+  },
+  "ls2u3t#2": {
+   "tr": [
+    "(have ile olumsuz kısa cevap)",
+    "yasak",
+    "(he/she ile olumsuz)",
+    "(I ile olumsuz) hayır, değilim"
+   ],
+   "why": [
+    "Olmaz: Do you have to ...? sorusu do ile cevaplanır, haven't ile değil.",
+    "Olmaz: mustn't okula gitmenin yasak olduğunu söylerdi; anlam bozulur.",
+    "Olmaz: doesn't I ile kullanılmaz.",
+    "Doğru: Do you have to ...? → No, I don't."
+   ]
+  },
+  "ls2u3t#3": {
+   "tr": [
+    "Beslemek zorunda mıyım?",
+    "Besleyeyim mi?",
+    "Besledin mi?",
+    "Beslemek zorunda mısın?"
+   ],
+   "why": [
+    "Olmaz: cevap 'Yes, you do' olurdu; 'Yes, please' teklife verilir.",
+    "Doğru: 'Yes, please. Thanks!' bir teklife cevaptır: Shall I ...?",
+    "Olmaz: Did sorusuna 'Yes, I did' denir; 'Yes, please' değil.",
+    "Olmaz: Ayşe'ye zorunluluk soruyor; teklif değil."
+   ]
+  },
+  "ls2u3t#4": {
+   "tr": [
+    "Tabii, hadi gidelim.",
+    "Üzgünüm, şu an gelemem.",
+    "Evet, yaptım.",
+    "Zorunda değilim."
+   ],
+   "why": [
+    "Olmaz: kabul ediyor; ama bulaşık sırası ve 'maybe later' ret gösteriyor.",
+    "Doğru: bulaşık sırası onda; Burak 'belki sonra' diyor.",
+    "Olmaz: did geçmiş cevabıdır; soru şimdi gelip gelemeyeceği.",
+    "Olmaz: davete cevap olmaz; sonraki cümleyle bağlanmaz."
+   ]
+  },
+  "ls2u3t#5": {
+   "tr": [
+    "Ayakkabılarını çıkarmak zorunda değilsin.",
+    "Koltuğu senin için temizleyeyim mi?",
+    "Islak ayakkabılarını koltuğa koymamalısın.",
+    "Ayakkabılarını koltuğa koyar mısın?"
+   ],
+   "why": [
+    "Olmaz: gerek yok diyor; Arda yasak koymak istiyor.",
+    "Olmaz: teklif ediyor; yasaklamıyor.",
+    "Doğru: yasak mustn't ile söylenir.",
+    "Olmaz: tam tersi; bunu yapmasını rica ediyor."
+   ]
+  },
+  "ls2u3t#6": {
+   "tr": [
+    "Ömer haftada iki kez çöpü çıkarıyor.",
+    "Ela salı günü alışveriş yapıyor.",
+    "Anne cumartesi pencereleri siliyor.",
+    "Köpeği yalnızca Ela gezdiriyor."
+   ],
+   "why": [
+    "Doğru: Monday and Thursday = haftada iki kez.",
+    "Olmaz: salı alışverişi baba yapıyor.",
+    "Olmaz: pencereleri Ela siliyor; anne çarşamba çamaşır yıkıyor.",
+    "Olmaz: 'Ela and Ömer' yazıyor; only tuzağına dikkat."
+   ]
+  },
+  "ls2u3t#7": {
+   "tr": [
+    "Çünkü hastaydılar.",
+    "Çünkü kuzeni istedi.",
+    "Çünkü onun sırasıydı.",
+    "Çünkü yeni bir daireye taşınıyorlar."
+   ],
+   "why": [
+    "Olmaz: e-postada hastalık geçmiyor.",
+    "Olmaz: kuzeni sadece birlikte çalıştı; sebep değil.",
+    "Olmaz: sıradan hiç söz edilmiyor.",
+    "Doğru: 'because they are moving to a new flat next week'."
+   ]
+  },
+  "ls2u3t#8": {
+   "tr": [
+    "Yerleri süpürdü.",
+    "Pencereleri sildi.",
+    "Akşam yemeği pişirdi.",
+    "Kıyafetleri katladı."
+   ],
+   "why": [
+    "Olmaz: bunu yaptı: 'I swept the floors'.",
+    "Olmaz: bunu yaptı: 'cleaned the windows'.",
+    "Doğru: yemeği büyükanne pişirdi; 'we didn't have to cook'.",
+    "Olmaz: kuzeniyle katladı; bunu yaptı."
+   ]
+  },
+  "ls2u3t#9": {
+   "tr": [
+    "Evde kitap okumak",
+    "Büyükanne ve büyükbabasına yine yardım etmek",
+    "Odasını toplamak",
+    "Tuna ile futbol oynamak"
+   ],
+   "why": [
+    "Olmaz: kitabı geçen pazar okudu; gelecek cumartesi değil.",
+    "Olmaz: gelecek cumartesi 'I'm free' diyor.",
+    "Olmaz: e-postada oda toplamaktan söz yok.",
+    "Doğru: 'Do you want to play football in the park?'"
+   ]
+  },
+  "ls2u4l1#6": {
+   "tr": [
+    "kütüphane",
+    "spor salonu",
+    "laboratuvar",
+    "kantin"
+   ],
+   "why": [
+    "Olmaz: kütüphanede kitap okunur; deney tüpü ve kimyasal orada olmaz.",
+    "Olmaz: spor salonunda spor yapılır, deney değil.",
+    "Doğru: deney tüpleri, kimyasallar ve deney: hepsi laboratuvarı anlatıyor.",
+    "Olmaz: kantinde yemek yenir; 'experiments' ipucuna uymuyor."
+   ]
+  },
+  "ls2u4l1#7": {
+   "tr": [
+    "teleskop",
+    "mikroskop",
+    "uydu",
+    "pil"
+   ],
+   "why": [
+    "Olmaz: teleskop da büyütür ama uzaktaki yıldızlar için; hücre görülmez.",
+    "Doğru: çok küçük şeyleri büyütüp hücreyi gösteren alet mikroskoptur.",
+    "Olmaz: uydu uzayda dolaşır, küçük şeyleri büyütmez.",
+    "Olmaz: pil enerji verir, bir şeyi büyük göstermez."
+   ]
+  },
+  "ls2u4l1#8": {
+   "tr": [
+    "keşfetti",
+    "gözlemledi",
+    "icat etti",
+    "ölçtü"
+   ],
+   "why": [
+    "Olmaz: tuzak! Keşfetmek var olanı bulmaktır; pil 'daha önce yoktu'.",
+    "Olmaz: gözlemlemek sadece bakmaktır; yeni pil ortaya çıkarmaz.",
+    "Doğru: 'It didn't exist before' yani daha önce yoktu; ilk kez yapmak icat etmektir.",
+    "Olmaz: ölçmek bir şeyin boyunu, ısısını bulmaktır; yeni bir şey yapmaz."
+   ]
+  },
+  "ls2u4l1#9": {
+   "tr": [
+    "veri",
+    "yer çekimi",
+    "motorlar",
+    "ödüller"
+   ],
+   "why": [
+    "Doğru: sıcaklık, yağmur, rüzgâr bilgisi toplanıyor; toplanan bilgi veridir.",
+    "Olmaz: yer çekimi bir kuvvettir, bir ay boyunca toplanmaz.",
+    "Olmaz: motorların hava durumuyla ilgisi yok.",
+    "Olmaz: ödül toplanmaz, kazanılır; hava bilgisiyle de ilgisiz."
+   ]
+  },
+  "ls2u4l1#10": {
+   "tr": [
+    "motor",
+    "icat",
+    "deney",
+    "ödül"
+   ],
+   "why": [
+    "Olmaz: motor kazanılmaz; Nobel bir makine değil.",
+    "Olmaz: tuzak! Bilimle ilgili ama icat yapılır, 'won' ile kazanılmaz.",
+    "Olmaz: deney de yapılır, kazanılmaz; 'won' ipucuna uymuyor.",
+    "Doğru: 'won' ve 'Nobel Prize' bir ödülü gösteriyor."
+   ]
+  },
+  "ls2u4l2#3": {
+   "tr": [
+    "yapar",
+    "yaptı",
+    "yapılır",
+    "yapıyor"
+   ],
+   "why": [
+    "Olmaz: cam bir şey yapmaz, yapılır; etken fiil anlamı bozar.",
+    "Olmaz: 'is' eksik; tek başına 'made' edilgen olmaz.",
+    "Doğru: cam kumdan yapılır; genel bilgi için is + V3.",
+    "Olmaz: şimdiki zaman camı iş yapan biri gibi gösterir."
+   ]
+  },
+  "ls2u4l2#4": {
+   "tr": [
+    "keşfetti",
+    "keşfedildi",
+    "keşfedilir",
+    "keşfeder"
+   ],
+   "why": [
+    "Olmaz: penisilin keşfetmez, keşfedilir; 'by Fleming' edilgen ister.",
+    "Doğru: 'in 1928' geçmiş + 'by' edilgen: was discovered.",
+    "Olmaz: edilgen ama geniş zaman; 1928 ile çelişir.",
+    "Olmaz: hem etken hem geniş zaman; 'by' ve 1928'e uymaz."
+   ]
+  },
+  "ls2u4l2#5": {
+   "tr": [
+    "kullanılır (çoğul)",
+    "kullanıldı",
+    "kullanır",
+    "kullanılır (tekil)"
+   ],
+   "why": [
+    "Doğru: 'Today' + çoğul 'smartphones': are used.",
+    "Olmaz: 'Today' ipucu var; were used geçmişi anlatır.",
+    "Olmaz: telefonlar kullanmaz, kullanılır; 'by' edilgen ister.",
+    "Olmaz: tuzak! Zaman doğru ama 'smartphones' çoğul, 'is' olmaz."
+   ]
+  },
+  "ls2u4l2#6": {
+   "tr": [
+    "Galileo, Jüpiter'in dört uydusu tarafından keşfedildi.",
+    "Jüpiter'in dört uydusu Galileo tarafından keşfedilir.",
+    "Jüpiter'in dört uydusu Galileo tarafından keşfediyordu (hatalı).",
+    "Jüpiter'in dört uydusu Galileo tarafından keşfedildi."
+   ],
+   "why": [
+    "Olmaz: anlam ters döndü; keşfeden Galileo, keşfedilen uydular.",
+    "Olmaz: cümle geçmişte, 'are' zamanı değiştiriyor.",
+    "Olmaz: edilgende V3 gelir; 'discovering' yanlış.",
+    "Doğru: geçmiş + çoğul özne: were discovered by Galileo."
+   ]
+  },
+  "ls2u4l2#7": {
+   "tr": [
+    "yaparız / izleriz",
+    "yaptık / izledik",
+    "yapıyoruz / izliyoruz",
+    "yapacağız / izleyeceğiz"
+   ],
+   "why": [
+    "Olmaz: geniş zaman; soru 'yesterday' diyor.",
+    "Doğru: 'yesterday' geçmiş ister: made / watched.",
+    "Olmaz: şimdi olanı anlatır, dünü değil.",
+    "Olmaz: gelecek zaman; dün olmuş bir şey anlatılıyor."
+   ]
+  },
+  "ls2u4l2#8": {
+   "tr": [
+    "Teleskoplar yıldızlara bakmak için kullanılır (hatalı: is).",
+    "Ekmek undan yapılır.",
+    "Arabalar fabrikalarda yapılır.",
+    "Bilim hakkında birçok kitap yazıldı."
+   ],
+   "why": [
+    "Doğru: yanlış cümle bu; çoğul 'Telescopes' ile 'are used' olmalı.",
+    "Olmaz: tekil 'Bread' + is made doğru bir cümle.",
+    "Olmaz: çoğul 'Cars' + are made doğru.",
+    "Olmaz: çoğul 'books' + were written doğru; soru YANLIŞ olanı arıyor."
+   ]
+  },
+  "ls2u4l2#9": {
+   "tr": [
+    "Pil kim tarafından icat edildi",
+    "Pil ne için kullanılır",
+    "Pil ne zaman icat edildi",
+    "Piller nerede yapılır"
+   ],
+   "why": [
+    "Olmaz: kişi soruyor ama Lisa isim değil yıl söylüyor.",
+    "Olmaz: amaç soruyor; cevap 'used for' olurdu.",
+    "Doğru: cevap 'in 1800' yani yıl; yıl 'When' ile sorulur.",
+    "Olmaz: yer soruyor; cevapta yer yok, yıl var."
+   ]
+  },
+  "ls2u4l2#10": {
+   "tr": [
+    "Çünkü",
+    "Önce",
+    "Son olarak",
+    "Sonra"
+   ],
+   "why": [
+    "Olmaz: sebep bağlacı; burada adımlar sıralanıyor.",
+    "Olmaz: 'Before' yalnız başına adım sırası vermez; anlam bozulur.",
+    "Olmaz: tuzak! 'Finally' zaten son adımda var, ortaya gelmez.",
+    "Doğru: First → Then → Finally; orta adım 'Then'."
+   ]
+  },
+  "ls2u4l3#0": {
+   "tr": [
+    "Kum ve taşlardan su filtresi yapıyorum",
+    "Geçen yıl fen dersini sevmedim",
+    "Fuar okulun spor salonunda",
+    "Ağabeyim mühendis"
+   ],
+   "why": [
+    "Doğru: proje soruluyor, bu cevap projeyi anlatıyor; 'interesting' ona uyuyor.",
+    "Olmaz: projeyi değil, geçmişteki bir duyguyu söylüyor.",
+    "Olmaz: tuzak! Fuarla ilgili ama yeri söylüyor, projeyi değil.",
+    "Olmaz: soru projeyi soruyor, ağabey hakkında değil."
+   ]
+  },
+  "ls2u4l3#1": {
+   "tr": [
+    "Evet, dün bitirdim",
+    "Henüz değil",
+    "Tabii, işte sonuçlarım",
+    "Evet, başarılı oldu"
+   ],
+   "why": [
+    "Olmaz: 'still waiting for the results' ile çelişiyor; deney bitmemiş.",
+    "Doğru: sonuçları hâlâ bekliyor, yani deney henüz bitmedi.",
+    "Olmaz: sonuç veriyor ama Can sonuçları hâlâ bekliyor.",
+    "Olmaz: sonucu bilmiyor ki başarılı desin; bekliyor."
+   ]
+  },
+  "ls2u4l3#2": {
+   "tr": [
+    "Termometreyi kim icat etti",
+    "Termometreyi nereden aldın",
+    "Termometre kaç yaşında",
+    "Termometre ne için kullanılır"
+   ],
+   "why": [
+    "Olmaz: kişi soruyor; Ece kişi değil kullanım amacı söylüyor.",
+    "Olmaz: yer soruyor; cevapta mağaza yok.",
+    "Olmaz: yaş soruyor; cevapta yıl ya da yaş yok.",
+    "Doğru: 'It's used for measuring' amacı anlatır; sorusu 'What ... used for'."
+   ]
+  },
+  "ls2u4l3#3": {
+   "tr": [
+    "Nerede çalışmak istiyorsun?",
+    "Ne zaman karar verdin?",
+    "Neden bilim insanı olmak istiyorsun?",
+    "En sevdiğin ders ne?"
+   ],
+   "why": [
+    "Olmaz: yer soruyor; 'Because' ile yer söylenmez.",
+    "Olmaz: soru 'ne zaman' diye soruyor, cevap 'because' ile sebep veriyor.",
+    "Doğru: 'Because...' cevabı 'Why' sorusuna gelir.",
+    "Olmaz: cevap ders adı değil, sebep veriyor."
+   ]
+  },
+  "ls2u4l3#4": {
+   "tr": [
+    "Bu makine kim tarafından icat edildi?",
+    "Bilet ne kadar?",
+    "Müze ne zaman kapanıyor?",
+    "Hediyelik eşya dükkânı nerede?"
+   ],
+   "why": [
+    "Doğru: Lisa mucidi, yani kişiyi öğrenmek istiyor.",
+    "Olmaz: fiyat soruyor; mucitle ilgisi yok.",
+    "Olmaz: müzede sorulabilir ama saat sorar, mucidi değil.",
+    "Olmaz: yer soruyor; Lisa makinenin mucidini merak ediyor."
+   ]
+  },
+  "ls2u4l3#5": {
+   "tr": [
+    "Bilim sıkıcı, unut gitsin.",
+    "Projen umurumda değil.",
+    "Neden bu kadar zor bir proje seçtin?",
+    "Pes etme! Hadi tekrar deneyelim."
+   ],
+   "why": [
+    "Olmaz: cesaret vermiyor, vazgeçmeye itiyor.",
+    "Olmaz: kaba ve ilgisiz; arkadaşını hiç desteklemiyor.",
+    "Olmaz: tuzak! Kibar bir soru gibi ama suçluyor, cesaret vermiyor.",
+    "Doğru: 'Don't give up' tam olarak cesaret verme cümlesidir."
+   ]
+  },
+  "ls2u4l3#6": {
+   "tr": [
+    "Önce soru, sonra haber, cevap, tebrik",
+    "Haber, soru, cevap, tebrik",
+    "Haber, cevap, soru, tebrik",
+    "Tebrik, haber, soru, cevap"
+   ],
+   "why": [
+    "Olmaz: haber verilmeden 'Ne icat ettin?' diye sorulamaz.",
+    "Doğru: önce haber (III), soru (I), cevap (II), en son tebrik (IV).",
+    "Olmaz: cevap (II), sorudan (I) önce gelmiş.",
+    "Olmaz: tebrik, kazandığını duymadan önce gelemez."
+   ]
+  },
+  "ls2u4l3#7": {
+   "tr": [
+    "ilk aşı",
+    "telefon patenti",
+    "penisilinin keşfi",
+    "Ay'a iniş"
+   ],
+   "why": [
+    "Olmaz: aşı 1796'da; 1900'den çok önce.",
+    "Olmaz: telefon patenti 1876; 1900'den önce.",
+    "Doğru: 1928, 1900 ile 1950 arasındaki tek olay.",
+    "Olmaz: Ay'a iniş 1969; 1950'den sonra."
+   ]
+  },
+  "ls2u4l3#8": {
+   "tr": [
+    "Önce bir bardağa buz koyduk ve sıcaklığını ölçtük.",
+    "Son olarak raporumuzu yazıp panoya astık.",
+    "Geçen yıl bilim fuarında ödül kazandık.",
+    "Küçükken deneyleri sevmezdim."
+   ],
+   "why": [
+    "Doğru: ilk adım 'First' ile anlatılır.",
+    "Olmaz: tuzak! Deney adımı ama 'Finally' son adımdır, ilk değil.",
+    "Olmaz: ödülden söz ediyor; deney adımı değil.",
+    "Olmaz: geçmiş bir duygu; ilk adımı anlatmıyor."
+   ]
+  },
+  "ls2u4l3#9": {
+   "tr": [
+    "Şu an kitap okuyorum",
+    "Gazeteler bu aralar pahalı",
+    "Film izlemeyi tercih ederim",
+    "Bence matbaa"
+   ],
+   "why": [
+    "Olmaz: tuzak! Kitap geçiyor ama bir icat söylemiyor.",
+    "Olmaz: gazeteden söz ediyor ama soru en önemli icadı soruyor.",
+    "Olmaz: bir tercih söylüyor; icat sorusuna cevap değil.",
+    "Doğru: kitap ve gazeteyi kolay okutan icat matbaa; 'Without it' ona bağlanıyor."
+   ]
+  },
+  "ls2u4l4#0": {
+   "tr": [
+    "İstanbul'da doğdu.",
+    "Araştırma yapmadan önce tıp okudu.",
+    "Nobel Ödülü'nü tek başına kazandı.",
+    "Hiç doktor olarak çalışmadı."
+   ],
+   "why": [
+    "Olmaz: tuzak! İstanbul'da okudu; doğum yeri Savur, Mardin.",
+    "Doğru: 'First, he studied medicine... Then... research'.",
+    "Olmaz: 'with two other scientists' diyor; tek başına değil.",
+    "Olmaz: 'worked as a doctor for a short time' diyor."
+   ]
+  },
+  "ls2u4l4#1": {
+   "tr": [
+    "Aziz Sancar nerede doğdu?",
+    "İstanbul'da ne okudu?",
+    "Kaç çocuğu var?",
+    "Nobel Ödülü'nü ne zaman kazandı?"
+   ],
+   "why": [
+    "Olmaz: metinde var: Savur, Mardin.",
+    "Olmaz: metinde var: tıp (medicine).",
+    "Doğru: çocuklarından hiç söz edilmiyor; cevapsız soru bu.",
+    "Olmaz: metinde var: 2015."
+   ]
+  },
+  "ls2u4l4#2": {
+   "tr": [
+    "kırmak",
+    "satmak",
+    "bulmak",
+    "tamir etmek, onarmak"
+   ],
+   "why": [
+    "Olmaz: tuzak! 'damaged' ile ilgili ama kırmak onarmanın tersidir.",
+    "Olmaz: hücreler DNA'yı satmaz; anlamla ilgisiz.",
+    "Olmaz: bulmak onarmak değildir; hasarı gidermez.",
+    "Doğru: repair = onarmak = fix."
+   ]
+  },
+  "ls2u4l4#3": {
+   "tr": [
+    "araştırma yapmak için",
+    "doktor olarak çalışmak için",
+    "tıp okumak için",
+    "Anıtkabir'i ziyaret etmek için"
+   ],
+   "why": [
+    "Doğru: 'he went to the USA to do research'.",
+    "Olmaz: doktorluk ABD'den önce, Türkiye'deydi.",
+    "Olmaz: tıbbı İstanbul'da okudu, ABD'de değil.",
+    "Olmaz: Anıtkabir'e madalyasını verdi; ABD'ye gidiş sebebi değil."
+   ]
+  },
+  "ls2u4l4#4": {
+   "tr": [
+    "DNA hakkında bir kitap",
+    "Nobel madalyasını",
+    "ilk mikroskobunu",
+    "doktor çantasını"
+   ],
+   "why": [
+    "Olmaz: tuzak! DNA metinde geçiyor ama kitap hediye edilmiyor.",
+    "Doğru: 'he gave his Nobel medal to Anıtkabir'.",
+    "Olmaz: metinde mikroskoptan hiç söz edilmiyor.",
+    "Olmaz: doktorluk geçiyor ama çanta verildiği yazmıyor."
+   ]
+  },
+  "ls2u4l4#5": {
+   "tr": [
+    "kütüphanede",
+    "Laboratuvar 1'de",
+    "okul bahçesinde",
+    "spor salonunda"
+   ],
+   "why": [
+    "Olmaz: kütüphanede gezegen konuşması var.",
+    "Olmaz: Laboratuvar 1'de yanardağ deneyi var.",
+    "Olmaz: bahçede güneş enerjisi atölyesi var.",
+    "Doğru: tabloda Robot show → Sports hall."
+   ]
+  },
+  "ls2u4l4#6": {
+   "tr": [
+    "09.30'da",
+    "11.30'da",
+    "13.00'te",
+    "14.30'da"
+   ],
+   "why": [
+    "Olmaz: 09.30'da robot gösterisi var.",
+    "Doğru: 11.30 → 'Talk: Life on other planets'.",
+    "Olmaz: 13.00'te güneş enerjisi atölyesi var.",
+    "Olmaz: 14.30'da ödül töreni var."
+   ]
+  },
+  "ls2u4l4#7": {
+   "tr": [
+    "Ödül töreni günün son etkinliği.",
+    "Yanardağ deneyi kütüphanede.",
+    "Güneş enerjisi atölyesi 10.30'da başlıyor.",
+    "Robot gösterisi ve konuşma aynı yerde."
+   ],
+   "why": [
+    "Doğru: en geç saat 14.30 ve o saatte ödül töreni var.",
+    "Olmaz: yanardağ deneyi Laboratuvar 1'de.",
+    "Olmaz: atölye 13.00'te; 10.30'da yanardağ deneyi var.",
+    "Olmaz: tuzak! Ödül töreni ve robot aynı yerde; konuşma kütüphanede."
+   ]
+  },
+  "ls2u4l4#8": {
+   "tr": [
+    "Ödül töreni nerede?",
+    "Yanardağ deneyi saat kaçta başlıyor?",
+    "Gezegenler konuşmasını kim yapacak?",
+    "Bilim fuarı hangi gün?"
+   ],
+   "why": [
+    "Olmaz: tabloda var: Sports hall.",
+    "Olmaz: tabloda var: 10.30.",
+    "Doğru: konuşmacının adı programda hiç yok.",
+    "Olmaz: tuzak! Gün tabloda değil başlıkta: Friday."
+   ]
+  },
+  "ls2u4t#0": {
+   "tr": [
+    "elektrik",
+    "yer çekimi",
+    "sıcaklık",
+    "teknoloji"
+   ],
+   "why": [
+    "Olmaz: elektrik nesneleri yere çekmez.",
+    "Doğru: düşen elmayı yere çeken kuvvet yer çekimidir.",
+    "Olmaz: sıcaklık bir şeyin düşmesine sebep olmaz.",
+    "Olmaz: teknoloji bir kuvvet değildir."
+   ]
+  },
+  "ls2u4t#1": {
+   "tr": [
+    "tehlikeli",
+    "katı",
+    "yenilenebilir",
+    "kimyasal"
+   ],
+   "why": [
+    "Olmaz: 'never run out' tükenmemek demek; tehlikeyle ilgisi yok.",
+    "Olmaz: katı bir maddenin hâlidir; güneş ve rüzgâr katı değil.",
+    "Doğru: hiç tükenmeyen enerji yenilenebilir enerjidir.",
+    "Olmaz: kimyasal olmak tükenmemek anlamına gelmez."
+   ]
+  },
+  "ls2u4t#2": {
+   "tr": [
+    "yapılmıştır (is made)",
+    "yaptı",
+    "yapar",
+    "yapıyordu"
+   ],
+   "why": [
+    "Doğru: soru 'What is it made of?'; cevap aynı kalıpla: It is made of.",
+    "Olmaz: 'is' eksik; tek başına 'made' edilgen olmaz.",
+    "Olmaz: roket bir şey yapmaz, yapılır.",
+    "Olmaz: geçmişte süren bir eylem; roketi yapan kişi gibi gösterir."
+   ]
+  },
+  "ls2u4t#3": {
+   "tr": [
+    "geliştirilir",
+    "geliştirdi",
+    "geliştirildi (hatalı biçim)",
+    "geliştirildi"
+   ],
+   "why": [
+    "Olmaz: geniş zaman; 'in 1879' geçmiş ister.",
+    "Olmaz: ampul geliştirmez; 'by Edison' edilgen ister.",
+    "Olmaz: tuzak! Edilgende V3 gelir: developed, develop değil.",
+    "Doğru: 1879 + by Thomas Edison: was developed."
+   ]
+  },
+  "ls2u4t#4": {
+   "tr": [
+    "Buzu ne zaman aldın?",
+    "Ne öğrenmek istiyorsun?",
+    "Dondurucuyu kim icat etti?",
+    "Bir torba buz ne kadar?"
+   ],
+   "why": [
+    "Olmaz: soru 'ne zaman' diye soruyor, Ece amacını söylüyor.",
+    "Doğru: Ece 'I want to see...' diye öğrenmek istediğini anlatıyor.",
+    "Olmaz: kişi soruyor; Ece hiç kişi söylemiyor.",
+    "Olmaz: fiyat soruyor; cevapta fiyat yok."
+   ]
+  },
+  "ls2u4t#5": {
+   "tr": [
+    "Evet, haklısın. Güneş bizim etrafımızda döner.",
+    "Ay, Güneş'ten büyüktür.",
+    "Aslında Dünya, Güneş'in etrafında döner.",
+    "Güneş bir yıldızdır, gezegen değildir."
+   ],
+   "why": [
+    "Olmaz: kardeşini onaylıyor; durum 'düzeltmek' istiyor.",
+    "Olmaz: hem yanlış bilgi hem de konuyu düzeltmiyor.",
+    "Doğru: 'Actually' ile kibarca düzeltip doğru bilgiyi veriyor.",
+    "Olmaz: tuzak! Bilgi doğru ama kardeşin yanlışını (kim kimin etrafında) düzeltmiyor."
+   ]
+  },
+  "ls2u4t#6": {
+   "tr": [
+    "Öğrencilerin çoğu doktor olmak istiyor.",
+    "Araştırmacı olmak isteyenlerden daha çok öğrenci astronot olmak istiyor.",
+    "Mühendislik en az sevilen meslek.",
+    "Öğrencilerin yarısı mühendis olmak istiyor."
+   ],
+   "why": [
+    "Olmaz: doktor 27; en çok seçilen mühendis (34).",
+    "Doğru: astronot 21, araştırmacı 18; 21 daha fazla.",
+    "Olmaz: mühendis en az değil, en çok seçilen (34).",
+    "Olmaz: tuzak! Yarısı 50 eder; mühendis 34."
+   ]
+  },
+  "ls2u4t#7": {
+   "tr": [
+    "fizik ve matematik okumak için",
+    "Pierre Curie ile tanışmak için",
+    "Nobel Ödülü kazanmak için",
+    "yeni bir laboratuvar açmak için"
+   ],
+   "why": [
+    "Doğru: Polonya'da kadınlar üniversiteye gidemiyordu; Paris'te okudu.",
+    "Olmaz: tuzak! Pierre ile Paris'e gittikten sonra tanıştı.",
+    "Olmaz: ödül yıllar sonra geldi; gidiş sebebi değil.",
+    "Olmaz: laboratuvar açtığı yazmıyor; küçük bir laboratuvarda çalıştılar."
+   ]
+  },
+  "ls2u4t#8": {
+   "tr": [
+    "keşfettiği elementlerin adları",
+    "ilk Nobel'ini kazandığı yıl",
+    "memleketinin adı",
+    "kaç çocuğu olduğu"
+   ],
+   "why": [
+    "Olmaz: metinde var: polonium and radium.",
+    "Olmaz: metinde var: 1903.",
+    "Olmaz: metinde var: Poland.",
+    "Doğru: çocuk sayısından hiç söz edilmiyor."
+   ]
+  },
+  "ls2u4t#9": {
+   "tr": [
+    "İki Nobel'ini de 1903'te kazandı.",
+    "Varşova'da bir üniversitede fizik okudu.",
+    "Polonyum'a memleketinin adını verdi.",
+    "Pierre Curie radyumu tek başına keşfetti."
+   ],
+   "why": [
+    "Olmaz: tuzak! 1903 ilk ödül; ikincisi 1911.",
+    "Olmaz: Polonya'da üniversiteye gidemedi; Paris'te okudu.",
+    "Doğru: 'She named polonium after her home country, Poland.'",
+    "Olmaz: 'they discovered' diyor; ikisi birlikte keşfetti."
+   ]
+  },
+  "ls2u5l1#3": {
+   "tr": [
+    "kuraklık",
+    "heyelan",
+    "tsunami",
+    "kar fırtınası"
+   ],
+   "why": [
+    "Olmaz: kuraklık suyun azlığıdır; dev dalga değil.",
+    "Olmaz: tuzak! Heyelan da afet ama karada toprak kayar, dalga olmaz.",
+    "Doğru: deniz altı depremi + dev dalgalar = tsunami.",
+    "Olmaz: kar fırtınası denizle ve dalgayla ilgili değil."
+   ]
+  },
+  "ls2u5l1#7": {
+   "tr": [
+    "bir çığ",
+    "bir heyelan",
+    "bir kuraklık",
+    "bir kasırga"
+   ],
+   "why": [
+    "Olmaz: tuzak! Çığ da yamaçtan kayar ama kardır, çamur ve kaya değil.",
+    "Doğru: yağmurdan sonra çamur ve kayalar tepeden kaydı: heyelan.",
+    "Olmaz: kuraklık yağmursuzluktur; burada günlerce yağmur var.",
+    "Olmaz: kasırga güçlü rüzgârdır; toprak kayması değil."
+   ]
+  },
+  "ls2u5l1#8": {
+   "tr": [
+    "yok etti",
+    "kirletti",
+    "geri dönüştürdü",
+    "kurtardı"
+   ],
+   "why": [
+    "Olmaz: 'everyone is safe' ile çelişiyor.",
+    "Olmaz: insan kirletilmez; anlamsız olur.",
+    "Olmaz: geri dönüşüm eşyalar içindir, insanlar için değil.",
+    "Doğru: 'Now everyone is safe'; aileyi kurtardılar."
+   ]
+  },
+  "ls2u5l1#9": {
+   "tr": [
+    "nesli tükenmiş",
+    "güvende",
+    "yenilenebilir",
+    "tehlikeli"
+   ],
+   "why": [
+    "Doğru: yuvaları korunmazsa nesilleri tükenir.",
+    "Olmaz: korumazsak güvende olmazlar; cümleyle çelişir.",
+    "Olmaz: enerji için kullanılır, hayvanlar için değil.",
+    "Olmaz: tuzak! 'in danger' ile karışıyor; hayvanlar tehlikeli olmaz, tehlikede olur."
+   ]
+  },
+  "ls2u5l1#10": {
+   "tr": [
+    "hava kirliliği",
+    "yenilenebilir enerji",
+    "küresel ısınma",
+    "karbon ayak izi"
+   ],
+   "why": [
+    "Olmaz: kirlilik temiz değildir; 'clean' ile çelişir.",
+    "Doğru: temiz ve hiç bitmeyen: yenilenebilir enerji.",
+    "Olmaz: küresel ısınma bir sorun, enerji kaynağı değil.",
+    "Olmaz: karbon ayak izi bir ölçü; güneş ve rüzgâr bunu vermez."
+   ]
+  },
+  "ls2u5l2#1": {
+   "tr": [
+    "olacak",
+    "idi (çoğul)",
+    "idi (tekil)",
+    "olmuştu"
+   ],
+   "why": [
+    "Doğru: 'in the future' tahmin ister: will be.",
+    "Olmaz: geçmiş zaman; 'in the future' ile çelişir.",
+    "Olmaz: geçmiş ve tekil; hem zaman hem özne uymuyor.",
+    "Olmaz: geçmişin de geçmişi; gelecekle ilgisi yok."
+   ]
+  },
+  "ls2u5l2#2": {
+   "tr": [
+    "-ecek (is eksik)",
+    "-ecek (çoğul)",
+    "-ecek (tekil)",
+    "idi"
+   ],
+   "why": [
+    "Olmaz: tuzak! 'going to' önünde 'is' ister.",
+    "Olmaz: 'It' tekil; 'are' olmaz.",
+    "Doğru: gördüğü işarete dayalı tahmin: It is going to.",
+    "Olmaz: geçmiş; üstelik 'was flood' anlamsız."
+   ]
+  },
+  "ls2u5l2#4": {
+   "tr": [
+    "keserse (tekil)",
+    "keserse",
+    "kesecekse",
+    "kesmek (-ing)"
+   ],
+   "why": [
+    "Olmaz: 'people' çoğul; -s takısı almaz.",
+    "Doğru: If kısmı geniş zaman + çoğul özne: cut down.",
+    "Olmaz: tuzak! If'li kısımda will kullanılmaz.",
+    "Olmaz: -ing'li biçim tek başına fiil olamaz."
+   ]
+  },
+  "ls2u5l2#5": {
+   "tr": [
+    "çıkmalısın",
+    "(hatalı) -meli to",
+    "çıkabilirsin",
+    "çıkmamalısın"
+   ],
+   "why": [
+    "Olmaz: 'It will be dangerous' diyor; çıkmayı önermez.",
+    "Olmaz: must'tan sonra 'to' gelmez.",
+    "Olmaz: izin veriyor; tehlike uyarısıyla çelişir.",
+    "Doğru: tehlikeli olacak, yani tavsiye: shouldn't go out."
+   ]
+  },
+  "ls2u5l2#7": {
+   "tr": [
+    "saklamak (to)",
+    "saklamak (-ing)",
+    "sakla, bulundur",
+    "sakladın"
+   ],
+   "why": [
+    "Olmaz: 'Make sure you' sonrası 'to' gelmez.",
+    "Olmaz: -ing biçimi bu kalıba uymaz.",
+    "Doğru: Make sure you + yalın fiil: keep.",
+    "Olmaz: geçmiş zaman; uyarı/tavsiye cümlesine uymaz."
+   ]
+  },
+  "ls2u5l2#8": {
+   "tr": [
+    "Çünkü",
+    "Sonuç olarak",
+    "Ama",
+    "Eğer"
+   ],
+   "why": [
+    "Olmaz: tuzak! 'Because' sebep verir; ikinci cümle sonuç.",
+    "Doğru: yağmur yok → göllerde az su: sonuç bildirir.",
+    "Olmaz: zıtlık yok; iki cümle aynı yönde.",
+    "Olmaz: koşul yok; olmuş bir şey anlatılıyor."
+   ]
+  },
+  "ls2u5l2#9": {
+   "tr": [
+    "Sel uyarısı varken nehrin yanına gitme.",
+    "Dün hava çok güneşliydi.",
+    "Ağabeyim ormanda yürüyüş yapmayı sever.",
+    "Yarın büyükannemi ziyaret edeceğim."
+   ],
+   "why": [
+    "Doğru: 'Don't' ile başlayan bir uyarı.",
+    "Olmaz: geçmişteki havayı anlatıyor, uyarı değil.",
+    "Olmaz: bir hobiyi anlatıyor; kimseyi uyarmıyor.",
+    "Olmaz: bir plan söylüyor; uyarı değil."
+   ]
+  },
+  "ls2u5l2#10": {
+   "tr": [
+    "geçen hafta kâğıt geri dönüştürdük",
+    "dünyada daha çok çöp olacak",
+    "geçmişte daha az çöp vardı",
+    "bütün çöpler yakında yok oluyor"
+   ],
+   "why": [
+    "Olmaz: geçmiş zaman; koşulun sonucu 'will' ister.",
+    "Doğru: If + geniş zaman, sonuç will: daha çok çöp olacak.",
+    "Olmaz: geçmişi anlatıyor; koşulun sonucu değil.",
+    "Olmaz: anlam ters; geri dönüşüm yoksa çöp azalmaz. 'will' de yok."
+   ]
+  },
+  "ls2u5l3#0": {
+   "tr": [
+    "Çanta dolapta",
+    "Geçen ay aldım",
+    "Depremler tehlikelidir",
+    "Biraz su, yiyecek, el feneri ve düdük"
+   ],
+   "why": [
+    "Olmaz: yer söylüyor; soru içine ne koyacaklarını soruyor.",
+    "Olmaz: zaman söylüyor; eşyalar sorulmuş.",
+    "Olmaz: doğru bir bilgi ama soruya cevap değil.",
+    "Doğru: çantaya konacak eşyaları sayıyor; 'Good idea' buna uyuyor."
+   ]
+  },
+  "ls2u5l3#1": {
+   "tr": [
+    "Asansöre koşmalıyım",
+    "Pencerenin yanında durmalıyım",
+    "Çök, kapan, tutun yapmalıyım",
+    "Balkona çıkmalıyım"
+   ],
+   "why": [
+    "Olmaz: depremde asansör kullanılmaz.",
+    "Olmaz: pencere camı kırılabilir; güvenli değil.",
+    "Doğru: deprem anında yapılacak doğru hareket bu.",
+    "Olmaz: balkon tehlikelidir; içeride çök-kapan-tutun yapılır."
+   ]
+  },
+  "ls2u5l3#2": {
+   "tr": [
+    "Burada ateş yakma. Orman yangınına yol açabilir.",
+    "Mayonu yanına al.",
+    "Dikkat et! Bugün güneş çok yakıcı.",
+    "Biraz daha ekmek alalım."
+   ],
+   "why": [
+    "Doğru: sıcak ve rüzgârlı havada ateşe karşı uyarıyor.",
+    "Olmaz: uyarı değil; mangalla ve ormanla ilgisi yok.",
+    "Olmaz: tuzak! Bu da bir uyarı ama konu ateş ve yangın, güneş değil.",
+    "Olmaz: mangal hazırlığına katılıyor; uyarmıyor."
+   ]
+  },
+  "ls2u5l3#3": {
+   "tr": [
+    "Evet, eminim yağacak",
+    "Tabii, eldivenlerini al",
+    "Sanmıyorum",
+    "Dün çok kar yağdı"
+   ],
+   "why": [
+    "Olmaz: arkasından 'sunny and warm' geliyor; çelişki.",
+    "Olmaz: kar bekliyor gibi; hava raporu güneşli diyor.",
+    "Doğru: rapor güneşli ve sıcak diyor; kar yağacağını düşünmüyor.",
+    "Olmaz: soru yarını soruyor; dün değil."
+   ]
+  },
+  "ls2u5l3#4": {
+   "tr": [
+    "Hadi nehre inelim",
+    "Hadi yüksek bir yere çıkalım",
+    "Hadi bodrumda kalalım",
+    "Hadi su kenarında piknik yapalım"
+   ],
+   "why": [
+    "Olmaz: nehir yükselirken nehre inmek çok tehlikeli.",
+    "Doğru: selde yükseğe çıkılır; 'We will be safe there'.",
+    "Olmaz: tuzak! İçeride gibi görünür ama bodrumu ilk su basar.",
+    "Olmaz: sel tehlikesinde su kenarı güvenli değil."
+   ]
+  },
+  "ls2u5l3#5": {
+   "tr": [
+    "Cevap, soru, teşekkür, tavsiye",
+    "Soru, tavsiye, cevap, teşekkür",
+    "Soru, cevap, tavsiye, teşekkür",
+    "Tavsiye, cevap, soru, teşekkür"
+   ],
+   "why": [
+    "Olmaz: soru sorulmadan 'Yes, we do' denmez.",
+    "Olmaz: tavsiye (III), 'Yes, we do' cevabından önce gelemez.",
+    "Doğru: soru (II), cevap (I), tavsiye (III), teşekkür (IV).",
+    "Olmaz: diyalog tavsiyeyle başlayamaz; önce soru gelir."
+   ]
+  },
+  "ls2u5l3#6": {
+   "tr": [
+    "Ailelerin yarısında düdük var.",
+    "Bütün ailelerde ilk yardım çantası var.",
+    "El fenerinden çok düdüğü olan aile var.",
+    "Ailelerin çoğunun çantasında su var."
+   ],
+   "why": [
+    "Olmaz: tuzak! Yarısı 20 eder; düdük 10 ailede.",
+    "Olmaz: ilk yardım çantası 40 değil, 22 ailede.",
+    "Olmaz: ters; el feneri 30, düdük 10.",
+    "Doğru: 40 ailenin 36'sında su var; bu çoğunluk."
+   ]
+  },
+  "ls2u5l3#7": {
+   "tr": [
+    "Mümkünse içeride kal.",
+    "Pencerelerden uzak dur.",
+    "Dışarıda uzun bir ağacın altında dur.",
+    "Fırtınadan önce telefonunu şarj et."
+   ],
+   "why": [
+    "Olmaz: bu iyi bir tavsiye; soru İYİ OLMAYANI soruyor.",
+    "Olmaz: doğru tavsiye; cam kırılabilir.",
+    "Doğru: yıldırım yüksek yerlere düşer; ağaç altı tehlikeli.",
+    "Olmaz: akıllıca bir hazırlık; kötü tavsiye değil."
+   ]
+  },
+  "ls2u5l3#8": {
+   "tr": [
+    "Hayvanlar yuvalarını kaybedecek",
+    "Geçen hafta ağaç diktik",
+    "Ormanlar yeşildir",
+    "Gelecek hafta daha çok ağaç dikeceğiz"
+   ],
+   "why": [
+    "Doğru: 'What will happen if...?' sorusuna will ile sonuç veriyor.",
+    "Olmaz: geçmişte yapılanı anlatıyor; sonuç söylemiyor.",
+    "Olmaz: genel bir bilgi; ormanı korumazsak ne olacağını söylemiyor.",
+    "Olmaz: tuzak! 'will' var ama bir plan; korumazsak olacak sonucu söylemiyor."
+   ]
+  },
+  "ls2u5l3#9": {
+   "tr": [
+    "Hızlı koşun ve arkadaşlarınızı itin.",
+    "Masanızın altına saklanın ve bekleyin.",
+    "Bütün kitaplarınızı ve çantalarınızı yanınıza alın.",
+    "Asansörü kullanmayın. Sakince okul bahçesine yürüyün."
+   ],
+   "why": [
+    "Olmaz: koşmak ve itmek kazaya yol açar.",
+    "Olmaz: tuzak! Bu deprem kuralı; yangında binadan çıkılır.",
+    "Olmaz: eşya toplamak zaman kaybettirir.",
+    "Doğru: yangın tatbikatında asansör yok, sakince toplanma alanına."
+   ]
+  },
+  "ls2u5l4#0": {
+   "tr": [
+    "Bilim insanları depremin tam zamanını söyleyebilir.",
+    "Türkiye'de depremler nadiren olur.",
+    "Ağır mobilyalar duvara sabitlenmeli.",
+    "Depremden sonra asansör kullanmalısın."
+   ],
+   "why": [
+    "Olmaz: metin tam tersini diyor: 'can't tell us the exact time'.",
+    "Olmaz: metne göre depremler 'quite often' yani sık olur.",
+    "Doğru: 'heavy furniture... should be fixed to the walls'.",
+    "Olmaz: metin 'don't use the lift' diyor."
+   ]
+  },
+  "ls2u5l4#1": {
+   "tr": [
+    "düdük",
+    "dizüstü bilgisayar",
+    "el feneri",
+    "piller"
+   ],
+   "why": [
+    "Olmaz: düdük listede var.",
+    "Doğru: listede laptop yok; tek yabancı eşya bu.",
+    "Olmaz: el feneri listede var.",
+    "Olmaz: piller listede var."
+   ]
+  },
+  "ls2u5l4#2": {
+   "tr": [
+    "içermek",
+    "atmak",
+    "unutmak",
+    "satmak"
+   ],
+   "why": [
+    "Doğru: çantanın içinde bunlar olmalı: include = contain.",
+    "Olmaz: tuzak! Atmak tam tersi; eşyalar çantada kalmalı.",
+    "Olmaz: unutmak bir şeyi koymak değil, koymamak olur.",
+    "Olmaz: satmak çantaya bir şey eklemez."
+   ]
+  },
+  "ls2u5l4#3": {
+   "tr": [
+    "Aileler depremden sonra nerede buluşabilir?",
+    "Acil durum çantasında ne olmalı?",
+    "Aileler ağır mobilyalarla ne yapmalı?",
+    "Bir deprem genellikle ne kadar sürer?"
+   ],
+   "why": [
+    "Olmaz: metinde var: parka benzer güvenli bir yer.",
+    "Olmaz: metinde var: su, yiyecek, el feneri...",
+    "Olmaz: metinde var: duvara sabitlenmeli.",
+    "Doğru: depremin süresi metinde hiç geçmiyor."
+   ]
+  },
+  "ls2u5l4#4": {
+   "tr": [
+    "Hazırlıklı olmak depremde daha güvende kalmamızı sağlar.",
+    "Depremler bilim insanlarınca durdurulabilir.",
+    "Parklar piknik için en iyi yerlerdir.",
+    "Aileler yeni mobilya almalı."
+   ],
+   "why": [
+    "Doğru: metnin tamamı hazırlığı anlatıyor ve 'safer' diye bitiyor.",
+    "Olmaz: metin 'We can't stop earthquakes' diyor.",
+    "Olmaz: park sadece buluşma yeri örneği; ana fikir değil.",
+    "Olmaz: tuzak! Mobilya geçiyor ama sabitlemek için, yenisini almak için değil."
+   ]
+  },
+  "ls2u5l4#5": {
+   "tr": [
+    "Pazartesi",
+    "Salı",
+    "Perşembe",
+    "Çarşamba"
+   ],
+   "why": [
+    "Olmaz: pazartesi geri dönüşüm afişi yarışması var.",
+    "Olmaz: salı ağaç dikimi var.",
+    "Olmaz: tuzak! Perşembe enerji günü; iklim konuşması değil.",
+    "Doğru: çarşamba 'Climate change and our future' konuşması var."
+   ]
+  },
+  "ls2u5l4#6": {
+   "tr": [
+    "Konuşma resim odasında.",
+    "Öğrenciler okul bahçesine ağaç dikecek.",
+    "Plaj temizliği perşembe günü.",
+    "Öğrencilerin pazartesi eldivene ihtiyacı var."
+   ],
+   "why": [
+    "Olmaz: konuşma kütüphanede; resim odasında yarışma var.",
+    "Doğru: salı, Tree planting, School garden.",
+    "Olmaz: plaj temizliği cuma günü.",
+    "Olmaz: eldiven salı ve cuma için."
+   ]
+  },
+  "ls2u5l4#7": {
+   "tr": [
+    "Pazartesi ve çarşamba",
+    "Perşembe ve cuma",
+    "Salı ve cuma",
+    "Salı ve perşembe"
+   ],
+   "why": [
+    "Olmaz: o günler yarışma ve konuşma; eldiven gerekmez.",
+    "Olmaz: cuma doğru ama perşembe enerji günü.",
+    "Doğru: 'Bring your gloves on Tuesday and Friday!'",
+    "Olmaz: salı doğru ama perşembe değil, cuma."
+   ]
+  },
+  "ls2u5l4#8": {
+   "tr": [
+    "Ağaç dikimi saat kaçta başlıyor?",
+    "Konuşma nerede?",
+    "Yarışmanın konusu ne?",
+    "Plaj temizliği hangi gün?"
+   ],
+   "why": [
+    "Doğru: programda saat hiç yok; bu soru cevapsız.",
+    "Olmaz: tabloda var: Library.",
+    "Olmaz: tabloda var: geri dönüşüm afişi.",
+    "Olmaz: tabloda var: Friday."
+   ]
+  },
+  "ls2u5t#0": {
+   "tr": [
+    "sel",
+    "kuraklık",
+    "çığ",
+    "(yanardağ) patlama"
+   ],
+   "why": [
+    "Olmaz: sel suyun fazlalığıdır; nehirler boş, çelişki.",
+    "Doğru: sekiz aydır yağmur yok, nehirler boş: kuraklık.",
+    "Olmaz: çığ kardır; yağmursuzlukla ilgisi yok.",
+    "Olmaz: patlama yanardağla ilgili; çiftçinin derdi su."
+   ]
+  },
+  "ls2u5t#1": {
+   "tr": [
+    "kirletti",
+    "geri dönüştürdü",
+    "tahliye etti",
+    "tahmin etti"
+   ],
+   "why": [
+    "Olmaz: polis insanları kirletmez; anlamsız.",
+    "Olmaz: geri dönüşüm eşyalar içindir.",
+    "Doğru: köylerden güvenli yere çıkardılar: tahliye.",
+    "Olmaz: tuzak! Afetle ilgili ama tahmin etmek insanları taşımaz."
+   ]
+  },
+  "ls2u5t#2": {
+   "tr": [
+    "yükseldi",
+    "yükselen (-ing)",
+    "yükseliyordu",
+    "yükselecek"
+   ],
+   "why": [
+    "Olmaz: geçmiş; soru 'in the future' diyor.",
+    "Olmaz: yardımcı fiil olmadan -ing kullanılmaz.",
+    "Olmaz: geçmişte süren eylem; gelecekle uymaz.",
+    "Doğru: gelecek tahmini: will rise."
+   ]
+  },
+  "ls2u5t#3": {
+   "tr": [
+    "yağarsa",
+    "yağacaksa",
+    "yağdıysa",
+    "yağan (-ing)"
+   ],
+   "why": [
+    "Doğru: If'li kısım geniş zaman: If it rains, we will...",
+    "Olmaz: tuzak! If'li kısımda will kullanılmaz.",
+    "Olmaz: geçmiş zaman; yarınki piknikle uymaz.",
+    "Olmaz: -ing tek başına fiil olamaz."
+   ]
+  },
+  "ls2u5t#4": {
+   "tr": [
+    "Daha büyük bir araba almalısın.",
+    "Işıkları bütün gün açık bırak.",
+    "Araba yerine yürüyebilir ya da bisiklete binebilirsin.",
+    "Geçen yaz plaja gittim."
+   ],
+   "why": [
+    "Olmaz: büyük araba karbon ayak izini artırır.",
+    "Olmaz: enerji israfı; ayak izini büyütür.",
+    "Doğru: 'okul on dakika' cevabı yürüme/bisiklet önerisine uyuyor.",
+    "Olmaz: fikir vermiyor; geçmiş bir anı."
+   ]
+  },
+  "ls2u5t#5": {
+   "tr": [
+    "Hemen asansöre binelim!",
+    "Masanın altında çök, kapan, tutun!",
+    "Pencerenin yanında dur!",
+    "Hemen merdivenlerden koş!"
+   ],
+   "why": [
+    "Olmaz: depremde asansör en tehlikeli yerdir.",
+    "Doğru: sarsıntı sırasında masanın altında çök-kapan-tutun.",
+    "Olmaz: cam kırılabilir; pencere kenarı tehlikeli.",
+    "Olmaz: tuzak! Sarsıntı sürerken koşmak düşmeye yol açar."
+   ]
+  },
+  "ls2u5t#6": {
+   "tr": [
+    "Geri dönüşüm yapanlar, poşet kullananların iki katı.",
+    "Öğrencilerin çoğu ağaç dikiyor.",
+    "Öğrencilerin yarısı enerji tasarrufu yapıyor.",
+    "Geri dönüşüm yapan, enerji tasarrufu yapandan az."
+   ],
+   "why": [
+    "Doğru: 48, 24'ün iki katı.",
+    "Olmaz: ağaç dikenler en az: 12.",
+    "Olmaz: tuzak! 120'nin yarısı 60; enerji 36.",
+    "Olmaz: ters; geri dönüşüm 48, enerji 36."
+   ]
+  },
+  "ls2u5t#7": {
+   "tr": [
+    "sıcak yazları sevdiği için",
+    "öğretmeni istediği için",
+    "Antalya'yı ziyaret etmek istediği için",
+    "kasabasının yakınında orman yangını olduğu için"
+   ],
+   "why": [
+    "Olmaz: yazların ısınmasından şikâyetçi; sevmiyor.",
+    "Olmaz: metinde öğretmenden hiç söz edilmiyor.",
+    "Olmaz: Kerem zaten Antalya'da yaşıyor.",
+    "Doğru: 'After the fire... we started a nature club'."
+   ]
+  },
+  "ls2u5t#8": {
+   "tr": [
+    "İtfaiyeciler üç gün çalıştı.",
+    "Kulüp üyeleri ağaç dikiyor.",
+    "Kulüp üyeleri çöp topluyor.",
+    "Kulüp üyeleri eski telefonları geri dönüştürüyor."
+   ],
+   "why": [
+    "Olmaz: metinde var: 'worked for three days'.",
+    "Olmaz: metinde var: 'we plant trees'.",
+    "Olmaz: metinde var: 'collect rubbish'.",
+    "Doğru: telefonlardan hiç söz edilmiyor."
+   ]
+  },
+  "ls2u5t#9": {
+   "tr": [
+    "Orman yangınları gelecek yıl duracak.",
+    "Zor olacak ama ormanları koruyabiliriz.",
+    "Yazlar daha soğuk olacak.",
+    "Kimse ormanları koruyamaz."
+   ],
+   "why": [
+    "Olmaz: bilim insanları daha çok yangın olacağını söylüyor.",
+    "Doğru: 'it's going to be hard, but... we will protect our forests'.",
+    "Olmaz: metin yazların ısındığını söylüyor.",
+    "Olmaz: tuzak! 'hard' diyor ama umutlu; 'kimse koruyamaz' demiyor."
+   ]
+  }
+ }
+}
