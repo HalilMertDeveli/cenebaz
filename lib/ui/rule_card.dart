@@ -46,6 +46,7 @@ class RuleCardView extends StatelessWidget {
                 ExampleBox(en: _en(e), tr: _tr(e)),
                 const SizedBox(height: 4),
               ],
+              if (rule.tip case final tip?) ...[const SizedBox(height: 8), RuleTipLine(tip: tip)],
             ],
           ),
         ),
@@ -58,6 +59,58 @@ class RuleCardView extends StatelessWidget {
   static String _tr(String e) {
     final i = e.indexOf(' — ');
     return i < 0 ? '' : e.substring(i + 3).trim();
+  }
+}
+
+/// "Aklında kalsın": a rule's one-line memory hook on a soft amber band with
+/// a light bulb, so it stands apart from the explanation.
+class RuleTipLine extends StatelessWidget {
+  const RuleTipLine({super.key, required this.tip, this.compact = false});
+
+  final String tip;
+
+  /// Smaller text and padding (lists such as the lesson-end recap).
+  final bool compact;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    final tone = Brand.tone(p.accent);
+    return Container(
+      key: const Key('rule-tip'),
+      padding: EdgeInsets.all(compact ? 8 : 12),
+      decoration: BoxDecoration(
+        color: p.accentBg,
+        borderRadius: BorderRadius.circular(compact ? 10 : 14),
+        border: Border.all(color: p.accent.withValues(alpha: 0.45)),
+      ),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Icon(Icons.lightbulb_rounded, color: tone, size: compact ? 18 : 22),
+          SizedBox(width: compact ? 6 : 8),
+          Expanded(
+            child: Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(
+                    text: 'Aklında kalsın: ',
+                    style: TextStyle(color: tone, fontWeight: FontWeight.w900),
+                  ),
+                  TextSpan(text: tip),
+                ],
+              ),
+              style: TextStyle(
+                color: p.ink,
+                fontWeight: FontWeight.w700,
+                fontSize: compact ? 13 : 15,
+                height: 1.35,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
   }
 }
 

@@ -1,3 +1,4 @@
+import '../data/mistake_card.dart';
 import '../models/notes.dart';
 import '../models/vocab.dart';
 import 'review_queue.dart';
@@ -15,6 +16,7 @@ class ReviewCardData {
     this.highlight,
     this.note,
     this.noteLabel,
+    this.rule = false,
   });
 
   /// Review box key.
@@ -40,11 +42,15 @@ class ReviewCardData {
   /// "Sık hata", "Notlarım", "Hafıza ipucu".
   final String? noteLabel;
 
+  /// A rule card: [en] is the rule's Turkish title, [tr] its explanation
+  /// (simple markdown) and [note] the "Aklında kalsın" tip. Not read aloud.
+  final bool rule;
+
   /// Both faces as one sentence for screen readers.
-  String get frontLabel => [en, ?sub, ?tag].join('. ');
+  String get frontLabel => rule ? 'Kural: $en' : [en, ?sub, ?tag].join('. ');
 
   String get backLabel => [
-    '$en: $tr',
+    '$en: ${rule ? tr.replaceAll('*', '') : tr}',
     if (exampleEn != null) 'Örnek: $exampleEn',
     ?exampleTr,
     if (note != null) '${noteLabel ?? 'Not'}: $note',
@@ -60,6 +66,25 @@ class ReviewCardData {
     note: w.story,
     noteLabel: w.story == null ? null : 'Hafıza ipucu',
   );
+
+  /// A rule card queued after a wrong answer (see `ruleMistakeCard`):
+  /// title first; explanation, tip and first example on the back.
+  factory ReviewCardData.fromRule(MistakeCardInfo c) {
+    final ex = c.example?.trim();
+    final dash = ex?.indexOf(' — ') ?? -1;
+    final tip = c.why.trim();
+    return ReviewCardData(
+      id: c.id,
+      en: c.en,
+      tr: c.tr,
+      tag: c.kind,
+      exampleEn: ex == null || ex.isEmpty ? null : (dash < 0 ? ex : ex.substring(0, dash).trim()),
+      exampleTr: ex == null || dash < 0 ? null : ex.substring(dash + 3).trim(),
+      note: tip.isEmpty ? null : tip,
+      noteLabel: tip.isEmpty ? null : 'Aklında kalsın',
+      rule: true,
+    );
+  }
 }
 
 String _norm(String s) => s.trim().toLowerCase();

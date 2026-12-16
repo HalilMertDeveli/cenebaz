@@ -197,14 +197,14 @@ class _SrsReviewScreenState extends ConsumerState<SrsReviewScreen> {
     final entries = entryIndex(ref.watch(ydsVocabProvider).value ?? const []);
     final notes = ref.watch(notesProvider).value;
     final fresh = _fresh.contains(c.id) && !_again.contains(c.id);
+    final info = ref.read(progressProvider).mistakeCard(c.id);
     return ReviewDeck(
       key: ValueKey('card-$_pos'),
-      card: reviewCardFor(
-        c,
-        entries: entries,
-        notes: notes,
-        why: ref.read(progressProvider).mistakeCard(c.id)?.why,
-      ),
+      // A rule missed in a lesson: title first, then explanation, example
+      // and "Aklında kalsın".
+      card: info != null && isRuleCardId(c.id)
+          ? ReviewCardData.fromRule(info)
+          : reviewCardFor(c, entries: entries, notes: notes, why: info?.why),
       behind: _cards.length - _pos - 1,
       color: Brand.primary,
       badge: (label: fresh ? 'YENİ' : 'TEKRAR', color: fresh ? Brand.accent : Brand.primary),

@@ -10,6 +10,7 @@ import '../exercises/common.dart' show SpeakerButton;
 import '../services/speech.dart';
 import '../study/review_card_data.dart';
 import '../theme.dart';
+import 'markdown_text.dart';
 import 'mascot.dart';
 import 'motion.dart';
 
@@ -93,8 +94,9 @@ class _ReviewDeckState extends ConsumerState<ReviewDeck> with TickerProviderStat
     _move.addListener(() {
       if (_moveTween != null) setState(() => _dx = _moveTween!.value);
     });
-    // The word is read out when the card opens, if sounds are on.
-    if (ref.read(appSettingsProvider).sound) {
+    // The word is read out when the card opens, if sounds are on (a rule
+    // card's Turkish title is not).
+    if (ref.read(appSettingsProvider).sound && !widget.card.rule) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) ref.read(speechProvider).say(widget.card.en);
       });
@@ -360,34 +362,36 @@ class _ReviewDeckState extends ConsumerState<ReviewDeck> with TickerProviderStat
             ],
           ),
           Expanded(
-            child: Column(
-              mainAxisAlignment: MainAxisAlignment.center,
-              children: [
-                FittedBox(
-                  fit: BoxFit.scaleDown,
-                  child: Text(
-                    c.en,
-                    key: const Key('srs-front'),
-                    textAlign: TextAlign.center,
-                    style: TextStyle(
-                      fontSize: 44,
-                      fontWeight: FontWeight.w900,
-                      color: Brand.ink,
-                      letterSpacing: -0.5,
-                    ),
+            child: c.rule
+                ? _ruleFront(c)
+                : Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      FittedBox(
+                        fit: BoxFit.scaleDown,
+                        child: Text(
+                          c.en,
+                          key: const Key('srs-front'),
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            fontSize: 44,
+                            fontWeight: FontWeight.w900,
+                            color: Brand.ink,
+                            letterSpacing: -0.5,
+                          ),
+                        ),
+                      ),
+                      if (c.sub case final s?) ...[
+                        const SizedBox(height: 6),
+                        Text(
+                          s,
+                          style: TextStyle(color: Brand.muted, fontSize: 16, fontStyle: FontStyle.italic),
+                        ),
+                      ],
+                      const SizedBox(height: 18),
+                      SpeakerButton(text: c.en, size: 52),
+                    ],
                   ),
-                ),
-                if (c.sub case final s?) ...[
-                  const SizedBox(height: 6),
-                  Text(
-                    s,
-                    style: TextStyle(color: Brand.muted, fontSize: 16, fontStyle: FontStyle.italic),
-                  ),
-                ],
-                const SizedBox(height: 18),
-                SpeakerButton(text: c.en, size: 52),
-              ],
-            ),
           ),
           Row(
             mainAxisAlignment: MainAxisAlignment.center,
@@ -396,7 +400,7 @@ class _ReviewDeckState extends ConsumerState<ReviewDeck> with TickerProviderStat
               const SizedBox(width: 6),
               Flexible(
                 child: Text(
-                  'Anlamını düşün, sonra kartı çevir',
+                  c.rule ? 'Kuralı hatırla, sonra kartı çevir' : 'Anlamını düşün, sonra kartı çevir',
                   key: const Key('srs-hint'),
                   style: TextStyle(color: Brand.muted, fontWeight: FontWeight.w600),
                 ),
@@ -412,6 +416,25 @@ class _ReviewDeckState extends ConsumerState<ReviewDeck> with TickerProviderStat
       ),
     );
   }
+
+  /// A rule card's front: its Turkish title, wrapped (no speaker).
+  Widget _ruleFront(ReviewCardData c) => Column(
+    mainAxisAlignment: MainAxisAlignment.center,
+    children: [
+      Icon(Icons.auto_stories_rounded, size: 40, color: Brand.tone(widget.color)),
+      const SizedBox(height: 14),
+      Flexible(
+        child: SingleChildScrollView(
+          child: Text(
+            c.en,
+            key: const Key('srs-front'),
+            textAlign: TextAlign.center,
+            style: TextStyle(fontSize: 28, fontWeight: FontWeight.w900, color: Brand.ink, height: 1.2),
+          ),
+        ),
+      ),
+    ],
+  );
 
   Widget _back() {
     final c = widget.card;
@@ -431,7 +454,7 @@ class _ReviewDeckState extends ConsumerState<ReviewDeck> with TickerProviderStat
                   style: TextStyle(color: Brand.muted, fontWeight: FontWeight.w800, fontSize: 16),
                 ),
               ),
-              SpeakerButton(text: c.en, size: 38),
+              if (!c.rule) SpeakerButton(text: c.en, size: 38),
             ],
           ),
           Expanded(
@@ -441,11 +464,17 @@ class _ReviewDeckState extends ConsumerState<ReviewDeck> with TickerProviderStat
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   const SizedBox(height: 4),
-                  Text(
-                    c.tr,
-                    key: const Key('srs-back'),
-                    style: TextStyle(fontSize: 32, fontWeight: FontWeight.w900, color: tone, height: 1.15),
-                  ),
+                  if (c.rule)
+                    KeyedSubtree(
+                      key: const Key('srs-back'),
+                      child: MarkdownText(c.tr, color: tone),
+                    )
+                  else
+                    Text(
+                      c.tr,
+                      key: const Key('srs-back'),
+                      style: TextStyle(fontSize: 32, fontWeight: FontWeight.w900, color: tone, height: 1.15),
+                    ),
                   if (c.exampleEn case final ex?) ...[
                     const SizedBox(height: 18),
                     Container(
@@ -459,7 +488,8 @@ class _ReviewDeckState extends ConsumerState<ReviewDeck> with TickerProviderStat
                           Text.rich(
                             highlightWord(
                               ex,
-                              c.highlight ?? c.en,
+                              // A rule's title is not in its example.
+                              c.rule ? '' : c.highlight ?? c.en,
                               TextStyle(fontSize: 17, height: 1.35, color: Brand.ink),
                               TextStyle(fontWeight: FontWeight.w900, color: tone),
                             ),

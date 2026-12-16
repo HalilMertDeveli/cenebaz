@@ -168,6 +168,10 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   /// Rule cards already shown in this session.
   final Set<String> _shownRules = {};
 
+  /// Ids of this lesson's rule cards whose questions were answered wrong in
+  /// this session (queued for review; marked in the lesson-end recap).
+  final Set<String> _missedRules = {};
+
   /// The rule card of [item]'s lesson that the item practises, if any.
   RuleCard? _ruleOf(LessonItem item) => _nodes[nodeOfKey(item.key)]?.ruleById(item.ex.rule);
 
@@ -422,7 +426,23 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         );
         _saveMistakeCard();
       }
+      _queueRule();
     }
+  }
+
+  /// A wrong answer to a question that practises a rule card: the card goes
+  /// to "Tekrar kartları", due tomorrow, then in three days.
+  void _queueRule() {
+    final item = _current;
+    final rule = _ruleOf(item);
+    if (rule == null) return;
+    final nodeId = nodeOfKey(item.key);
+    if (nodeId == widget.nodeId) _missedRules.add(rule.id);
+    ref
+        .read(progressProvider.notifier)
+        .queueRuleReview(
+          ruleMistakeCard(rule, nodeId: nodeId, key: item.key, day: dayKey(ref.read(clockProvider)())),
+        );
   }
 
   /// Word meanings for mistake cards, read once per lesson.
@@ -644,6 +664,10 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     final stoicStats = resultQuote == null
         ? null
         : StoicStats.of(ref.read(progressProvider), ref.read(clockProvider)());
+    // "Bu derste öğrendiklerin": the lesson's rule cards, missed ones first.
+    final lessonRules = widget.mode == LessonMode.lesson
+        ? recapRules(_nodes[widget.nodeId], _missedRules)
+        : const <RuleCard>[];
     showEndSequence(nav, [
       (next) => LessonResultScreen(
         reward: reward,
@@ -655,6 +679,9 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         stoicStats: stoicStats,
         showStreak: !reward.streakExtended,
         showQuests: !hasQuestStep(reward),
+        rules: lessonRules,
+        missedRules: _missedRules,
+        ruleColor: widget.color,
         onContinue: next,
         headline: switch (widget.mode) {
           LessonMode.test => widget.passHeadline ?? 'Ünite sınavını geçtin!',

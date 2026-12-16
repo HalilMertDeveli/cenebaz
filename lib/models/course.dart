@@ -173,20 +173,35 @@ class Exercise {
 
 /// A short rule taught inside a lesson, right before the exercises that
 /// practise it: a title, a few lines of Turkish explanation (simple markdown:
-/// **bold**, *italic*) and example sentences ("English — Türkçe").
+/// **bold**, *italic*), example sentences ("English — Türkçe") and an
+/// optional one-line memory hook ([tip], "Aklında kalsın").
 class RuleCard {
-  const RuleCard({required this.id, required this.title, required this.body, this.examples = const []});
+  const RuleCard({
+    required this.id,
+    required this.title,
+    required this.body,
+    this.examples = const [],
+    this.tip,
+  });
 
   final String id;
   final String title;
   final String body;
   final List<String> examples;
 
+  /// "Aklında kalsın": a one-line memory hook in plain text, shown under the
+  /// explanation and examples. Null when the card has none.
+  final String? tip;
+
   factory RuleCard.fromJson(Map<String, dynamic> j) => RuleCard(
     id: j['id'] as String,
     title: j['title'] as String,
     body: (j['body'] as String?) ?? '',
     examples: ((j['examples'] as List?) ?? const []).cast<String>(),
+    tip: switch (j['tip']) {
+      final String t when t.trim().isNotEmpty => t.trim(),
+      _ => null,
+    },
   );
 }
 
