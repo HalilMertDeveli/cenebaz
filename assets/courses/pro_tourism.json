@@ -16,6 +16,28 @@
           "type": "lesson",
           "title": "Karşılama",
           "description": "welcome, how can I help you, reservation",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "help you, help to you değil",
+              "body": "Türkçede \"size yardım\" deriz, ama İngilizcede *help* nesnesini doğrudan alır: **help you**, araya *to* girmez. Resepsiyonun açılış cümlesi hep aynıdır: *How can I help you?* Daha resmî bir otelde *How may I help you?* de duyarsın.",
+              "examples": [
+                "How can I help you? — Size nasıl yardımcı olabilirim?",
+                "Can I help you with your bags? — Çantalarınıza yardım edebilir miyim?"
+              ],
+              "tip": "Help ile you arasına kimse giremez: help you, yapışık ikiz gibi."
+            },
+            {
+              "id": "r2",
+              "title": "Rezervasyon ve isim sorusu",
+              "body": "\"Rezervasyonunuz var mı?\" İngilizcede *have* ile ve **a** ile kurulur: *Do you have a reservation?* İsim sorarken *What is your name?* doğrudur ama misafire sert gelebilir; resepsiyonda **May I have your name, please?** daha zariftir.",
+              "examples": [
+                "Do you have a reservation? — Rezervasyonunuz var mı?",
+                "May I have your name, please? — Adınızı alabilir miyim, lütfen?"
+              ],
+              "tip": "Misafirden bir şey isterken \"May I have…\" de: ismi bile ondan rica ediyormuş gibi."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -59,6 +81,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "How can I ___ you?",
               "translation": "Size nasıl yardımcı olabilirim?",
               "answer": "help",
@@ -70,6 +93,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Do you have a reservation?",
               "answers": [
                 "Do you have a reservation?"
@@ -102,6 +126,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "How can I help you?",
               "lang": "en",
               "answers": [
@@ -144,6 +169,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Do you have a ___?",
               "translation": "Rezervasyonunuz var mı?",
               "answer": "reservation",
@@ -155,6 +181,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Adınız nedir, lütfen?",
               "lang": "tr",
               "answers": [
@@ -187,6 +214,28 @@
           "type": "lesson",
           "title": "Check-in",
           "description": "passport, room key, floor, nights",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Rica ederken Could I…?",
+              "body": "Misafirden belge isterken emir cümlesi (*Give me your passport*) kaba durur. **Could I see…?** ya da **May I see…?** ile sor, sonuna *please* ekle. İmza isterken de *Could you sign here, please?* yumuşaktır.",
+              "examples": [
+                "Could I see your passport, please? — Pasaportunuzu görebilir miyim, lütfen?",
+                "Could you sign here, please? — Burayı imzalar mısınız, lütfen?"
+              ],
+              "tip": "Could bir eldiven gibidir: aynı isteği yumuşak bir elle uzatır."
+            },
+            {
+              "id": "r2",
+              "title": "Kat ve gece: on the third floor",
+              "body": "Türkçedeki \"-de\" katlar için İngilizcede **on** olur: *on the third floor*, *on the ground floor*. Sıra sayısı kullanılır: *first, second, third*. Kalış süresi sorulurken gece çoğuldur: *How many nights…?*",
+              "examples": [
+                "Your room is on the third floor. — Odanız üçüncü katta.",
+                "How many nights will you stay? — Kaç gece kalacaksınız?"
+              ],
+              "tip": "Kat bir zemin, sen üstüne basarsın: ON the floor."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -213,6 +262,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Pasaportunuzu görebilir miyim, lütfen?",
               "lang": "tr",
               "answers": [
@@ -234,6 +284,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Your room is on the third ___.",
               "translation": "Odanız üçüncü katta.",
               "answer": "floor",
@@ -319,6 +370,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "How many ___ will you stay?",
               "translation": "Kaç gece kalacaksınız?",
               "answer": "nights",
@@ -330,6 +382,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Lütfen burayı imzalayın.",
               "lang": "tr",
               "answers": [
@@ -349,6 +402,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Could I see your passport, please?",
               "translation": "Pasaportunuzu görebilir miyim, lütfen?"
             }
@@ -468,6 +522,28 @@
           "type": "lesson",
           "title": "Otel bilgileri",
           "description": "breakfast time, check-out, pool, lobby",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Saatler: at, from…to, until",
+              "body": "Tek bir saat için **at** kullan: *Check-out is at twelve.* Bir aralık için **from 7 to 10**, bir bitiş anı için **until** gelir: *open until seven*. Türkçedeki \"-e kadar\" çoğu zaman *until* demektir.",
+              "examples": [
+                "Breakfast is served from 7 to 10. — Kahvaltı 7'den 10'a kadar servis edilir.",
+                "The pool is open until seven. — Havuz yediye kadar açık."
+              ],
+              "tip": "At bir nokta, from-to bir köprü, until bir duvar: saati hangisi tutuyor, ona bak."
+            },
+            {
+              "id": "r2",
+              "title": "Yön: on your left",
+              "body": "Bir yerin misafire göre konumunu anlatırken **on your left / on your right** dersin. *in your left* ya da sadece *left* yanlıştır. Elinle de göster; sözle jest birlikte en anlaşılır tariftir.",
+              "examples": [
+                "The elevator is on your left. — Asansör solunuzda.",
+                "The restaurant is on your right. — Restoran sağınızda."
+              ],
+              "tip": "Sağ ve sol, kat gibi bir yüzey: onlar için de ON."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -494,6 +570,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kahvaltı yedide başlar.",
               "lang": "tr",
               "answers": [
@@ -514,6 +591,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Breakfast is served ___ 7 to 10.",
               "translation": "Kahvaltı 7'den 10'a kadar servis edilir.",
               "answer": "from",
@@ -525,6 +603,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Breakfast is served from 7 to 10.",
               "answers": [
                 "Breakfast is served from 7 to 10."
@@ -600,6 +679,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The elevator is on your ___.",
               "translation": "Asansör solunuzda.",
               "answer": "left",
@@ -611,6 +691,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Havuz akşam yediye kadar açık.",
               "lang": "tr",
               "answers": [
@@ -636,6 +717,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Breakfast is served from 7 to 10.",
               "translation": "Kahvaltı 7'den 10'a kadar servis edilir."
             }
@@ -669,6 +751,28 @@
           "type": "lesson",
           "title": "Oda eşyaları",
           "description": "towel, pillow, blanket, air conditioning",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Teklif: Would you like…?",
+              "body": "Misafire bir şey önerirken **Would you like…?** kullan; *Do you want…?* arkadaşça ama hizmette kaba kaçar. Ardından isim gelir: *an extra pillow*. Tekil sayılabilir isimde *a/an* unutulmaz.",
+              "examples": [
+                "Would you like an extra pillow? — Ekstra bir yastık ister misiniz?",
+                "Would you like another blanket? — Bir battaniye daha ister misiniz?"
+              ],
+              "tip": "Do you want? markette, Would you like? otelde: tepsiyi gümüşe koy."
+            },
+            {
+              "id": "r2",
+              "title": "Arıza ve söz: not working, I'll…",
+              "body": "Bir cihaz çalışmıyorsa **is not working** de; Türkçedeki \"açılmıyor\" için *not open* kullanılmaz. Çözümü hemen bir sözle bağla: **I'll check… / I'll bring…** Kısa *I'll* o an verilen kararı gösterir.",
+              "examples": [
+                "The air conditioning is not working. — Klima çalışmıyor.",
+                "I'll bring new towels right away. — Hemen yeni havlu getireceğim."
+              ],
+              "tip": "Şikâyet gelince ilk kelimen I'll olsun: misafir sorunu değil, çözümü duysun."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -695,6 +799,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Hemen yeni havlu getireceğim.",
               "lang": "tr",
               "answers": [
@@ -719,6 +824,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The air conditioning is not ___.",
               "translation": "Klima çalışmıyor.",
               "answer": "working",
@@ -730,6 +836,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Would you like an extra pillow?",
               "answers": [
                 "Would you like an extra pillow?"
@@ -762,6 +869,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Would you like an extra blanket?",
               "lang": "en",
               "answers": [
@@ -816,6 +924,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Klimayı kontrol edeceğim.",
               "lang": "tr",
               "answers": [
@@ -837,6 +946,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Would you like an extra pillow?",
               "translation": "Ekstra bir yastık ister misiniz?"
             }
@@ -847,6 +957,28 @@
           "type": "lesson",
           "title": "Oda servisi ve uyandırma",
           "description": "room service, wake-up call, order",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sipariş sorusu: would like to",
+              "body": "Ne istediğini sorarken **What would you like to order?** de. *would like* sonrası fiil gelirse araya **to** girer: *would like to order, would like to drink*. İsim gelirse *to* yoktur: *I'd like a coffee.*",
+              "examples": [
+                "What would you like to order? — Ne sipariş etmek istersiniz?",
+                "What time would you like your wake-up call? — Uyandırma aramanızı saat kaçta istersiniz?"
+              ],
+              "tip": "Like ile fiil arasına bir \"to\" köprüsü kur; isimse köprüye gerek yok."
+            },
+            {
+              "id": "r2",
+              "title": "in twenty minutes = 20 dakika içinde",
+              "body": "Gelecekte \"-dakika sonra / içinde\" için **in** kullanılır: *in twenty minutes*. *after twenty minutes* geçmişteki bir olayı anlatırken kullanılır. Misafire net süre vermek güven verir.",
+              "examples": [
+                "Your order will arrive in twenty minutes. — Siparişiniz yirmi dakika içinde gelecek.",
+                "I will call you in ten minutes. — Sizi on dakika içinde arayacağım."
+              ],
+              "tip": "Saati ileri sarıyorsan IN: in ten minutes, saat kumunun içindesin."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -897,6 +1029,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What time would you like your wake-up ___?",
               "translation": "Uyandırma aramanızı saat kaçta istersiniz?",
               "answer": "call",
@@ -908,6 +1041,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Your order will arrive in twenty minutes.",
               "answers": [
                 "Your order will arrive in twenty minutes."
@@ -940,6 +1074,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Your order will arrive in twenty minutes.",
               "lang": "en",
               "answers": [
@@ -995,6 +1130,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ne sipariş etmek istersiniz?",
               "lang": "tr",
               "answers": [
@@ -1013,6 +1149,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "What would you like to order?",
               "translation": "Ne sipariş etmek istersiniz?"
             }
@@ -1132,6 +1269,28 @@
           "type": "lesson",
           "title": "Wi-Fi ve diğer istekler",
           "description": "Wi-Fi password, safe, wardrobe, extra bed",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Hemen: right away",
+              "body": "\"Hemen\" demenin en doğal hizmet karşılığı **right away**dir; *immediately* de olur ama daha resmîdir. *right now* ise \"şu anda\" anlamına kayar. Söz cümlesiyle kullan: *I'll send someone right away.*",
+              "examples": [
+                "I'll send someone right away. — Hemen birini gönderiyorum.",
+                "Of course, I'll bring it right away. — Tabii, hemen getiriyorum."
+              ],
+              "tip": "Right away: sağa dönüp hemen yola çıkan bir kat görevlisi düşün."
+            },
+            {
+              "id": "r2",
+              "title": "Kapanış: anything else?",
+              "body": "Bir isteği çözünce konuşmayı **Is there anything else I can do for you?** ile kapat. Soru cümlesinde *something* değil **anything** gelir. Bu cümle \"işim bitti\" değil \"hâlâ buradayım\" mesajı verir.",
+              "examples": [
+                "Is there anything else I can do for you? — Sizin için yapabileceğim başka bir şey var mı?",
+                "Anything else, sir? — Başka bir şey, efendim?"
+              ],
+              "tip": "Soruda some uyur, any uyanır: anything else?"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1220,6 +1379,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Is there anything else I can do for you?",
               "lang": "en",
               "answers": [
@@ -1265,6 +1425,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Of course, I'll send someone ___ away.",
               "translation": "Tabii ki, hemen birini gönderiyorum.",
               "answer": "right",
@@ -1276,6 +1437,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hemen birini gönderiyorum.",
               "lang": "tr",
               "answers": [
@@ -1298,6 +1460,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Is there anything else I can do for you?",
               "translation": "Sizin için yapabileceğim başka bir şey var mı?"
             }
@@ -1331,6 +1494,28 @@
           "type": "lesson",
           "title": "Sipariş almak",
           "description": "menu, table, ready to order, drinks",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "A table for two",
+              "body": "\"İki kişilik masa\" için *kişilik* kelimesi çevrilmez: **a table for two**. Garson kapıda sadece *Table for two?* diye de sorabilir. Kişi sayısını *for* taşır.",
+              "examples": [
+                "A table for two? — İki kişilik masa mı?",
+                "We'd like a table for four, please. — Dört kişilik bir masa istiyoruz, lütfen."
+              ],
+              "tip": "Masa kimin için? FOR two: kişilik eki İngilizcede for'a dönüşür."
+            },
+            {
+              "id": "r2",
+              "title": "ready to / would like to",
+              "body": "Sipariş sorularında fiil öncesi **to** vardır: *Are you ready to order?*, *What would you like to drink?* Türkçede \"sipariş vermeye hazır\" -meye ekiyle kurulur; İngilizcede onun yerini *to* alır.",
+              "examples": [
+                "Are you ready to order? — Sipariş vermeye hazır mısınız?",
+                "What would you like to drink? — Ne içmek istersiniz?"
+              ],
+              "tip": "Türkçenin -meye/-mek eki İngilizcede fiilin önüne geçer: to order."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1357,6 +1542,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Sipariş vermeye hazır mısınız?",
               "lang": "tr",
               "answers": [
@@ -1386,6 +1572,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Are you ready to order?",
               "answers": [
                 "Are you ready to order?"
@@ -1418,6 +1605,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "What would you like to drink?",
               "lang": "en",
               "answers": [
@@ -1459,6 +1647,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "A table for ___?",
               "translation": "İki kişilik masa mı?",
               "answer": "two",
@@ -1492,6 +1681,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Are you ready to order?",
               "translation": "Sipariş vermeye hazır mısınız?"
             }
@@ -1502,6 +1692,28 @@
           "type": "lesson",
           "title": "Öneriler ve alerjiler",
           "description": "recommend, allergy, spicy, vegetarian",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Öneri: I recommend the fish",
+              "body": "*recommend* önerilen şeyi doğrudan alır: **I recommend the grilled fish.** Türkçeden çevirip *I recommend you the fish* deme. Kişiyi eklemek istersen *I recommend it to you* ya da daha doğal *You should try…* kullan.",
+              "examples": [
+                "I recommend the grilled fish. — Izgara balığı tavsiye ederim.",
+                "I recommend the lentil soup today. — Bugün mercimek çorbasını öneririm."
+              ],
+              "tip": "Recommend tek bir şeyi kucaklar: önce yemeği söyle, misafiri araya sokma."
+            },
+            {
+              "id": "r2",
+              "title": "Alerji: any allergies, contains",
+              "body": "Alerji sorusu çoğulla ve **any** ile kurulur: *Do you have any allergies?* Yemekte ne olduğunu söylerken \"içinde var\" yerine **contains** kullan: *This dish contains nuts.* Bu fiil üçüncü tekil *-s* alır.",
+              "examples": [
+                "Do you have any allergies? — Herhangi bir alerjiniz var mı?",
+                "This dish contains nuts. — Bu yemekte kuruyemiş var."
+              ],
+              "tip": "Contains = içinde gizli olan; alerjide sürpriz istemeyiz, açıkça söyle."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1528,6 +1740,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Herhangi bir alerjiniz var mı?",
               "lang": "tr",
               "answers": [
@@ -1548,6 +1761,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ the grilled fish.",
               "translation": "Izgara balığı tavsiye ederim.",
               "answer": "recommend",
@@ -1559,6 +1773,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "This dish contains nuts.",
               "answers": [
                 "This dish contains nuts."
@@ -1632,6 +1847,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "This dish ___ nuts.",
               "translation": "Bu yemekte kuruyemiş var.",
               "answer": "contains",
@@ -1665,6 +1881,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I recommend the grilled fish.",
               "translation": "Izgara balığı tavsiye ederim."
             }
@@ -1784,6 +2001,28 @@
           "type": "lesson",
           "title": "Bar ve hesap",
           "description": "bill, card, cash, tip, ice",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Hesap ve ödeme: by card",
+              "body": "Restoranda hesaba **bill** denir; *Here is your bill.* Ödeme yolu *by card* ya da *in cash* ile söylenir. Türkçe \"kartla\" deyince *with card* demek akla gelir ama en doğal kalıp **pay by card**dır.",
+              "examples": [
+                "Would you like to pay by card? — Kartla mı ödemek istersiniz?",
+                "Here is your bill. Thank you! — Hesabınız burada. Teşekkürler!"
+              ],
+              "tip": "Kart BY, nakit IN: by card, in cash; ikisini karıştırma."
+            },
+            {
+              "id": "r2",
+              "title": "Some ice: sayılamayanlar",
+              "body": "*ice, water, coffee* sayılamaz; önlerine *a* ya da *many* gelmez. Teklifte **some** kullanılır: *Would you like some ice?* Soru olsa da teklif ettiğinde *any* değil *some* daha naziktir.",
+              "examples": [
+                "Would you like some ice? — Biraz buz ister misiniz?",
+                "Would you like some water? — Biraz su ister misiniz?"
+              ],
+              "tip": "Buzu tek tek saymazsın: kovayla verirsin, some ice."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1810,6 +2049,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kartla mı ödemek istersiniz?",
               "lang": "tr",
               "answers": [
@@ -1832,6 +2072,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Here is your ___. Thank you!",
               "translation": "Hesabınız burada. Teşekkürler!",
               "answer": "bill",
@@ -1843,6 +2084,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Would you like some ice?",
               "answers": [
                 "Would you like some ice?"
@@ -1917,6 +2159,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Would you like ___ ice?",
               "translation": "Biraz buz ister misiniz?",
               "answer": "some",
@@ -1948,6 +2191,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Here is your bill.",
               "translation": "Hesabınız burada."
             }
@@ -1981,6 +2225,28 @@
           "type": "lesson",
           "title": "Tur saatleri ve buluşma",
           "description": "tour, meeting point, guide, bus",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sürmek: take",
+              "body": "\"Tur dört saat sürüyor\" İngilizcede **The tour takes about four hours.** olur. Süre için *take* kullanılır; *continues* ya da *lasts* daha az yaygındır. Özne tur, otobüs ya da yolculuk olur.",
+              "examples": [
+                "The tour takes about four hours. — Tur yaklaşık dört saat sürüyor.",
+                "The boat trip takes two hours. — Tekne turu iki saat sürüyor."
+              ],
+              "tip": "Zaman bir paket: tur onu alır götürür, takes four hours."
+            },
+            {
+              "id": "r2",
+              "title": "Program saatleri: starts at nine",
+              "body": "Belli bir programa bağlı saatler için **geniş zaman** kullanılır: *The tour starts at nine. The bus leaves at eight.* Gelecek olsa bile *will* gerekmez. Saatin önünde **at** durur.",
+              "examples": [
+                "The tour starts at nine. — Tur saat dokuzda başlıyor.",
+                "The bus leaves at eight. — Otobüs saat sekizde kalkıyor."
+              ],
+              "tip": "Tarifeler yarına da olsa geniş zamandır: otobüs saati takvime kazınmıştır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2007,6 +2273,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Tur saat dokuzda başlıyor.",
               "lang": "tr",
               "answers": [
@@ -2040,6 +2307,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Please be in the lobby at eight thirty.",
               "answers": [
                 "Please be in the lobby at eight thirty.",
@@ -2073,6 +2341,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "The bus leaves at eight.",
               "lang": "en",
               "answers": [
@@ -2116,6 +2385,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The tour ___ about four hours.",
               "translation": "Tur yaklaşık dört saat sürüyor.",
               "answer": "takes",
@@ -2157,6 +2427,28 @@
           "type": "lesson",
           "title": "Yol tarifi",
           "description": "straight, left, right, corner, opposite",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "next to ve opposite",
+              "body": "\"Yanında\" için **next to** iki kelimedir; *to* düşerse cümle bozulur. \"Karşısında\" için **opposite** tek başına yeter, arkasına *to* gelmez: *opposite the museum*. Türkçede ikisi de \"-nın …-ında\" olduğu için karışır.",
+              "examples": [
+                "The museum is next to the bank. — Müze bankanın yanında.",
+                "The bank is opposite the museum. — Banka müzenin karşısında."
+              ],
+              "tip": "Next to'nun bir ortağı var (to), opposite yalnız gezer."
+            },
+            {
+              "id": "r2",
+              "title": "Tarif emir kipiyle",
+              "body": "Yol tarifi kaba değil, net olmalıdır; İngilizcede **emir kipi** normaldir: *Go straight, turn left.* Dönüş yerini *at the corner* ile ver. Sona bir *please* eklemek yeterince naziktir.",
+              "examples": [
+                "Go straight and turn left. — Düz gidin ve sola dönün.",
+                "Turn right at the corner. — Köşeden sağa dönün."
+              ],
+              "tip": "Tarifte fiille başla: Go, Turn, Take. Önce hareket, sonra yer."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2183,6 +2475,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Düz gidin ve sola dönün.",
               "lang": "tr",
               "answers": [
@@ -2203,6 +2496,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The museum is ___ to the bank.",
               "translation": "Müze bankanın yanında.",
               "answer": "next",
@@ -2249,6 +2543,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Turn right at the corner.",
               "lang": "en",
               "answers": [
@@ -2289,6 +2584,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The bank is ___ the museum.",
               "translation": "Banka müzenin karşısında.",
               "answer": "opposite",
@@ -2322,6 +2618,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Go straight and turn left.",
               "translation": "Düz gidin ve sola dönün."
             }
@@ -2434,6 +2731,28 @@
           "type": "lesson",
           "title": "Fiyatlar ve biletler",
           "description": "ticket, price, free, discount, included",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dahil: included in the price",
+              "body": "\"Fiyata dahil\" için **included in the price** kalıbı kullanılır; edat *in*dir. Dahil değilse *not included* dersin. Misafir en çok bunu sorar, bu yüzden net söyle.",
+              "examples": [
+                "Lunch is included in the price. — Öğle yemeği fiyata dahil.",
+                "Drinks are not included. — İçecekler dahil değil."
+              ],
+              "tip": "Dahil olan şey fiyatın İÇİNDE durur: included IN."
+            },
+            {
+              "id": "r2",
+              "title": "free = ücretsiz, per person",
+              "body": "Turizmde **free** çoğunlukla \"ücretsiz\" demektir, \"özgür\" değil. Kişi başı fiyat için **per person** kullanılır: *twenty euros per person*. Yaş sınırı için *under six* \"altı yaş altı\" demektir.",
+              "examples": [
+                "Children under six are free. — Altı yaş altı çocuklar ücretsiz.",
+                "The ticket is twenty euros per person. — Bilet kişi başı yirmi euro."
+              ],
+              "tip": "Bilet gişesinde free gördüysen cüzdanını kapat: ödemiyorsun."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2460,6 +2779,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bilet kişi başı yirmi euro.",
               "lang": "tr",
               "answers": [
@@ -2483,6 +2803,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Lunch is ___ in the price.",
               "translation": "Öğle yemeği fiyata dahil.",
               "answer": "included",
@@ -2494,6 +2815,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Children under six are free.",
               "answers": [
                 "Children under six are free."
@@ -2526,6 +2848,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Lunch is included in the price.",
               "lang": "en",
               "answers": [
@@ -2569,6 +2892,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Children under six are ___.",
               "translation": "Altı yaş altı çocuklar ücretsiz.",
               "answer": "free",
@@ -2603,6 +2927,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Lunch is included in the price.",
               "translation": "Öğle yemeği fiyata dahil."
             }
@@ -2636,6 +2961,28 @@
           "type": "lesson",
           "title": "Kibarca özür dilemek",
           "description": "sorry, apologize, noise, manager",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Özür: sorry for, apologize for",
+              "body": "Özrün sebebi **for** ile gelir: *sorry for the inconvenience, apologize for the noise.* *apologize* tek başına bir fiildir, *make an apology* demeye gerek yok. *inconvenience* \"rahatsızlık\" için en kibar kelimedir.",
+              "examples": [
+                "I'm very sorry for the inconvenience. — Rahatsızlık için çok özür dilerim.",
+                "I apologize for the noise. — Gürültü için özür dilerim."
+              ],
+              "tip": "Özrün bir sebebi vardır, sebep FOR ile gelir."
+            },
+            {
+              "id": "r2",
+              "title": "Önce anla, sonra çöz",
+              "body": "Şikâyet eden misafire önce empati göster: **I understand.** Sonra eyleme geç: *Let me check that for you.* Hemen \"Bu bizim hatamız değil\" demek misafiri kızdırır. Çözümü *We can…* ile öner.",
+              "examples": [
+                "I understand. Let me check that for you. — Anlıyorum. Sizin için kontrol edeyim.",
+                "We can give you another room. — Size başka bir oda verebiliriz."
+              ],
+              "tip": "Şikâyete iki adım: kalp (I understand), sonra el (Let me…)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2662,6 +3009,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Rahatsızlık için çok özür dilerim.",
               "lang": "tr",
               "answers": [
@@ -2685,6 +3033,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ for the noise.",
               "translation": "Gürültü için özür dilerim.",
               "answer": "apologize",
@@ -2696,6 +3045,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I understand. Let me check that for you.",
               "answers": [
                 "I understand. Let me check that for you."
@@ -2728,6 +3078,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I understand how you feel.",
               "lang": "en",
               "answers": [
@@ -2780,6 +3131,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Size başka bir oda verebiliriz.",
               "lang": "tr",
               "answers": [
@@ -2800,6 +3152,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I'm very sorry for the inconvenience.",
               "translation": "Rahatsızlık için çok özür dilerim."
             }
@@ -2810,6 +3163,28 @@
           "type": "lesson",
           "title": "Arızalar",
           "description": "broken, shower, light, hot water, technician",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Arızayı söylemek: broken, no hot water",
+              "body": "Bir eşya kırılmış ya da bozulmuşsa **broken** dersin: *The shower is broken.* Bir şey hiç yoksa *there is no*: *There is no hot water.* Türkçedeki \"su gelmiyor\" kelimesi kelimesine çevrilmez.",
+              "examples": [
+                "The light in the bathroom is broken. — Banyodaki ışık bozuk.",
+                "There is no hot water. — Sıcak su yok."
+              ],
+              "tip": "Water does not come deme: İngilizcede su gelmez, sadece yoktur (there is no)."
+            },
+            {
+              "id": "r2",
+              "title": "Net zamanla söz ver",
+              "body": "Arızaya cevap verirken belirsiz *soon* yerine süre ver: **The technician will come in ten minutes.** Hemen bakılacaksa *We'll check it right away.* Net süre misafirin sabrını artırır.",
+              "examples": [
+                "The technician will come in ten minutes. — Teknisyen on dakika içinde gelecek.",
+                "We'll check it right away. — Hemen kontrol edeceğiz."
+              ],
+              "tip": "Soon bir sis bulutu, in ten minutes bir saat kadranı: misafire kadranı göster."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2836,6 +3211,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Teknisyen on dakika içinde gelecek.",
               "lang": "tr",
               "answers": [
@@ -2858,6 +3234,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The shower is ___.",
               "translation": "Duş bozuk.",
               "answer": "broken",
@@ -2869,6 +3246,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "The technician will come in ten minutes.",
               "answers": [
                 "The technician will come in ten minutes."
@@ -2901,6 +3279,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The light in the bathroom is broken.",
               "lang": "en",
               "answers": [
@@ -2943,6 +3322,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There is no hot ___.",
               "translation": "Sıcak su yok.",
               "answer": "water",
@@ -2954,6 +3334,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Hemen kontrol edeceğiz.",
               "lang": "tr",
               "answers": [
@@ -2977,6 +3358,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "The technician will come in ten minutes.",
               "translation": "Teknisyen on dakika içinde gelecek."
             }
@@ -3096,6 +3478,28 @@
           "type": "lesson",
           "title": "Transfer ve check-out",
           "description": "airport, driver, delay, luggage, check-out",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Did you enjoy your stay?",
+              "body": "*enjoy* nesne ister: **enjoy your stay**, *enjoy the meal*. Tek başına *Did you enjoy?* yarım kalır. Türkçedeki \"memnun kaldınız mı\" bu kalıpla en doğal karşılığını bulur.",
+              "examples": [
+                "Did you enjoy your stay? — Konaklamanızdan memnun kaldınız mı?",
+                "I hope you enjoyed your holiday. — Umarım tatilinizden keyif almışsınızdır."
+              ],
+              "tip": "Enjoy yalnız kalamaz; yanına neyi sevdiğini koy: enjoy YOUR STAY."
+            },
+            {
+              "id": "r2",
+              "title": "luggage çoğul olmaz",
+              "body": "**luggage** sayılamaz: *luggages* denmez, *a luggage* da denmez. Tek tek saymak istersen *bags* ya da *suitcases* kullan. Fiil tekildir: *Your luggage is in the lobby.*",
+              "examples": [
+                "We can keep your luggage in the lobby. — Bavullarınızı lobide saklayabiliriz.",
+                "You have three bags. — Üç çantanız var."
+              ],
+              "tip": "Luggage bir yığın, bags tek tek: saymak istiyorsan bag'e dön."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3145,6 +3549,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Did you ___ your stay?",
               "translation": "Konaklamanızdan memnun kaldınız mı?",
               "answer": "enjoy",
@@ -3205,6 +3610,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "bavul",
               "answer": "luggage",
               "choices": [
@@ -3239,6 +3645,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bavullarınızı lobide saklayabiliriz.",
               "lang": "tr",
               "answers": [
@@ -3262,6 +3669,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Did you enjoy your stay?",
               "translation": "Konaklamanızdan memnun kaldınız mı?"
             }
@@ -3296,6 +3704,28 @@
           "type": "lesson",
           "title": "Check-in ve bagaj",
           "description": "check in, boarding pass, suitcase, window seat, carry-on",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Koltuk istemek: I'd like a window seat",
+              "body": "Kontuarda istek bildirirken *I want* kaba durur; **I'd like…** ya da **Could I have…?** kullan. Görevli *window or aisle seat?* diye sorar: *aisle* koridor tarafıdır ve *s* okunmaz. Birlikte oturmak için *Can we sit together?*",
+              "examples": [
+                "I'd like a window seat, please. — Cam kenarı bir koltuk istiyorum, lütfen.",
+                "Would you like a window or an aisle seat? — Cam kenarı mı koridor tarafı mı istersiniz?"
+              ],
+              "tip": "Aisle'ı \"ayl\" oku: koridorda s sessizce yürür."
+            },
+            {
+              "id": "r2",
+              "title": "too = fazla, sorun var",
+              "body": "**too** bir sorunu anlatır: *too heavy* \"fazla ağır, sınırı aşıyor\". *very heavy* sadece \"çok ağır\"dır, sorun söylemez. Bagaj kontuarında *too* duyarsan ek ücret ya da çantayı hafifletme gelir.",
+              "examples": [
+                "Your bag is too heavy. — Çantanız fazla ağır.",
+                "This carry-on is too big for the cabin. — Bu kabin çantası kabin için fazla büyük."
+              ],
+              "tip": "Too duyunca cüzdanını kontrol et: sınır aşıldı demektir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3356,6 +3786,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Would you like a window or an aisle seat?",
               "answers": [
                 "Would you like a window or an aisle seat?"
@@ -3431,6 +3862,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Your bag is too ___. It's twenty-five kilos.",
               "translation": "Çantanız çok ağır. Yirmi beş kilo.",
               "answer": "heavy",
@@ -3442,6 +3874,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Cam kenarı bir koltuk istiyorum, lütfen.",
               "lang": "tr",
               "answers": [
@@ -3464,6 +3897,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Can we sit together, please?",
               "translation": "Yan yana oturabilir miyiz, lütfen?"
             }
@@ -3474,6 +3908,28 @@
           "type": "lesson",
           "title": "Kapı, rötar ve pasaport kontrolü",
           "description": "gate, boarding, delayed, canceled, passport control, purpose of your visit",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "delayed ve canceled",
+              "body": "Rötar için **delayed** sıfatı kullanılır: *My flight is delayed by an hour.* Süreyi *by* taşır. İptal için *canceled*; her ikisi de *is* ile gelir. Panodaki *on time* zamanında demektir.",
+              "examples": [
+                "My flight is delayed by an hour. — Uçuşum bir saat rötarlı.",
+                "The flight to Rome is canceled. — Roma uçuşu iptal edildi."
+              ],
+              "tip": "Rötarın ne kadar olduğunu BY söyler: delayed BY two hours."
+            },
+            {
+              "id": "r2",
+              "title": "Pasaport kontrolü: on vacation",
+              "body": "Ziyaret amacı sorulursa (*What is the purpose of your visit?*) kısa ve **on** ile cevap ver: *on vacation, on business*. Süreyi *for one week* ile ekle. Uzun hikâye anlatmak gerekmez.",
+              "examples": [
+                "I'm here on vacation for one week. — Bir haftalığına tatil için buradayım.",
+                "I'm here on business. — İş için buradayım."
+              ],
+              "tip": "Tatil ve iş birer yolculuk: ON vacation, ON business, yolun üstündesin."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3500,6 +3956,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Uçuşum bir saat rötarlı.",
               "lang": "tr",
               "answers": [
@@ -3524,6 +3981,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "What is the purpose of your ___?",
               "translation": "Ziyaretinizin amacı nedir?",
               "answer": "visit",
@@ -3567,6 +4025,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I'm here on vacation for one week.",
               "lang": "en",
               "answers": [
@@ -3611,6 +4070,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The flight to Rome is ___. Please go to the airline desk.",
               "translation": "Roma uçuşu iptal edildi. Lütfen havayolu masasına gidin.",
               "answer": "canceled",
@@ -3643,6 +4103,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "How long will you stay here?",
               "translation": "Burada ne kadar kalacaksınız?"
             }
@@ -3776,6 +4237,28 @@
           "type": "lesson",
           "title": "Şehre ulaşım",
           "description": "How can I get to, How long does it take, shuttle bus, taxi stand, fare",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Zaman take, para cost",
+              "body": "Süre sorarken **How long does it take?**, fiyat sorarken **How much is it?** ya da *How much does it cost?* kullanılır. Türkçede ikisi de \"ne kadar\" olduğu için karışır. Soruda *long* varsa zaman, *much* varsa para.",
+              "examples": [
+                "How long does it take to the hotel? — Otele ne kadar sürer?",
+                "How much is a taxi to the city center? — Şehir merkezine taksi ne kadar?"
+              ],
+              "tip": "Long saatin, much cüzdanın sorusu: \"ne kadar\"ı ikiye böl."
+            },
+            {
+              "id": "r2",
+              "title": "get to / take you to",
+              "body": "Bir yere ulaşmayı sorarken **How can I get to…?** kalıbı en doğalıdır. Birini bir yere götürmek için **take someone to**: *I can take you to the hotel.* Her ikisinde de yönü *to* verir.",
+              "examples": [
+                "How can I get to the city center? — Şehir merkezine nasıl gidebilirim?",
+                "I can take you to the hotel. — Sizi otele götürebilirim."
+              ],
+              "tip": "Get to = varmak, take to = götürmek; ikisinde de ok TO'yu gösterir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3802,6 +4285,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Şehir merkezine nasıl gidebilirim?",
               "lang": "tr",
               "answers": [
@@ -3824,6 +4308,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "How long does it ___ to the hotel?",
               "translation": "Otele ne kadar sürer?",
               "answer": "take",
@@ -3867,6 +4352,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "How much is a taxi to the city center?",
               "lang": "en",
               "answers": [
@@ -3920,6 +4406,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Sizi otele götürebilirim.",
               "lang": "tr",
               "answers": [
@@ -4054,6 +4541,28 @@
           "type": "lesson",
           "title": "Fiyat sormak",
           "description": "How much is it?, How much does it cost?, expensive, cheap, I'm just looking",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "How much is / does it cost",
+              "body": "Fiyat sormanın iki yolu var: **How much is this…?** ve **How much does this… cost?** İkincisinde *cost* fiildir ve *does* ile gelir; *pay* ya da *buy* kullanılmaz. Cevap: *It costs fifty lira.*",
+              "examples": [
+                "How much is this scarf? — Bu eşarp ne kadar?",
+                "How much does this lamp cost? — Bu lamba ne kadar?"
+              ],
+              "tip": "Does geldiyse cost da gelir: soruda ikisi el ele."
+            },
+            {
+              "id": "r2",
+              "title": "Kibarca geçiştirmek",
+              "body": "Satıcıya hemen *No!* deme. **I'm just looking, thanks.** ilgiyi yumuşakça erteler. Fiyat yüksekse *It's a bit expensive for me.* de; *a bit* sözü yumuşatır, kapıyı pazarlığa açık bırakır.",
+              "examples": [
+                "I'm just looking, thanks. — Sadece bakıyorum, teşekkürler.",
+                "It's a bit expensive for me. — Benim için biraz pahalı."
+              ],
+              "tip": "A bit, sert bir hayıra eklenen bir kaşık şeker gibidir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4080,6 +4589,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu halı ne kadar?",
               "lang": "tr",
               "answers": [
@@ -4101,6 +4611,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "How much does this lamp ___?",
               "translation": "Bu lamba ne kadar?",
               "answer": "cost",
@@ -4112,6 +4623,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "It's a bit expensive for me.",
               "answers": [
                 "It's a bit expensive for me."
@@ -4196,6 +4708,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Sadece bakıyorum, teşekkürler.",
               "lang": "tr",
               "answers": [
@@ -4216,6 +4729,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "How much is this scarf?",
               "translation": "Bu eşarp ne kadar?"
             }
@@ -4226,6 +4740,28 @@
           "type": "lesson",
           "title": "Beden ve renk",
           "description": "size, color, try on, fitting room, bigger, too small",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Denemek: try on",
+              "body": "Kıyafet denemek için **try on** kullanılır; *try* tek başına \"tatmak/çabalamak\" olur. Zamir araya girer: **try it on, try this on**. *try on it* yanlıştır.",
+              "examples": [
+                "Can I try this on? — Bunu deneyebilir miyim?",
+                "Would you like to try it on? — Denemek ister misiniz?"
+              ],
+              "tip": "Kıyafeti üstüne giyersin: try it ON, it ise ortada sıkışır."
+            },
+            {
+              "id": "r2",
+              "title": "Büyük/küçük: bigger, too small",
+              "body": "Başka beden isterken karşılaştırma kullan: **a bigger size, a smaller size**. Olmuyorsa *too small / too big* de. Kısa sıfatlar *-er* alır; *big* sessiz harfi ikiler: *bigger*.",
+              "examples": [
+                "Do you have this in a bigger size? — Bunun daha büyük bedeni var mı?",
+                "It's too small for me. — Bana çok küçük."
+              ],
+              "tip": "Big büyüyünce g'si de çoğalır: bigger."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4252,6 +4788,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bunu deneyebilir miyim?",
               "lang": "tr",
               "answers": [
@@ -4273,6 +4810,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Do you have this in a ___ size?",
               "translation": "Bunun daha büyük bedeni var mı?",
               "answer": "bigger",
@@ -4316,6 +4854,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "It's too small for me.",
               "lang": "en",
               "answers": [
@@ -4387,6 +4926,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Would you like to try it on?",
               "translation": "Denemek ister misiniz?"
             }
@@ -4513,6 +5053,28 @@
           "type": "lesson",
           "title": "Pazarlık ve iade",
           "description": "discount, last price, receipt, refund, exchange, change",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "refund, exchange, change",
+              "body": "Üç kelime karışır: **refund** para iadesi, **exchange** ürünü başka biriyle değiştirmek, **change** ise para üstüdür. *exchange this for a smaller size* kalıbında *for* yeni ürünü gösterir.",
+              "examples": [
+                "I'd like to exchange this for a smaller size. — Bunu daha küçük bir bedenle değiştirmek istiyorum.",
+                "Here is your change and your receipt. — Buyurun, para üstünüz ve fişiniz."
+              ],
+              "tip": "Refund para geri, exchange ürün değiş, change cebe bozuk: üç kasa, üç kelime."
+            },
+            {
+              "id": "r2",
+              "title": "Pazarlık dili",
+              "body": "Pazarlıkta doğrudan *Too expensive!* yerine soru sor: **Is there a discount if I buy two?** Satıcı *This is my last price* derse daha inmeyecek demektir. Çarşıda nezaket iyi fiyat getirir.",
+              "examples": [
+                "Is there a discount if I buy two? — İki tane alırsam indirim var mı?",
+                "This is my last price. — Bu benim son fiyatım."
+              ],
+              "tip": "If I buy two: pazarlıkta en güçlü kart, alışverişi büyütmektir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4570,6 +5132,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Is there a discount if I buy two?",
               "answers": [
                 "Is there a discount if I buy two?"
@@ -4577,6 +5140,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "fiş",
@@ -4602,6 +5166,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I'd like to exchange this for a smaller size.",
               "lang": "en",
               "answers": [
@@ -4646,6 +5211,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sorry, we don't give refunds, but you can ___ it.",
               "translation": "Üzgünüm, para iadesi yapmıyoruz ama değiştirebilirsiniz.",
               "answer": "exchange",
@@ -4657,6 +5223,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu benim son fiyatım.",
               "lang": "tr",
               "answers": [
@@ -4678,6 +5245,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Here is your change and your receipt.",
               "translation": "Buyurun, para üstünüz ve fişiniz."
             }
@@ -4792,6 +5360,28 @@
           "type": "lesson",
           "title": "Alerji ve diyet istekleri",
           "description": "I'm allergic to, gluten-free, vegan, Does it contain, without",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "allergic to",
+              "body": "\"Fındığa alerjim var\" için **I'm allergic to hazelnuts.** Edat **to**dur, *from* ya da *against* değil. Alternatif: *I have a hazelnut allergy.* Garson bunu duyunca *I'll check with the chef* der.",
+              "examples": [
+                "I'm allergic to hazelnuts. — Fındığa alerjim var.",
+                "I'll check with the chef and come right back. — Şefe sorup hemen geri geleceğim."
+              ],
+              "tip": "Alerji bir oktur, hedefini TO ile vurur: allergic TO nuts."
+            },
+            {
+              "id": "r2",
+              "title": "without ve Does it contain…?",
+              "body": "İçinde bir şey var mı diye sormak için **Does this dish contain…?** Çıkarılmasını istemek için **without**: *Could you make it without butter?* Türkçedeki \"-sız/-siz\" eki çoğu zaman *without* olur.",
+              "examples": [
+                "Does this dish contain any dairy? — Bu yemekte hiç süt ürünü var mı?",
+                "Could you make it without butter? — Tereyağı olmadan yapabilir misiniz?"
+              ],
+              "tip": "Tereyağsız = without butter: -sız eki İngilizcede kelimenin önüne geçer."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4818,6 +5408,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Fındığa alerjim var.",
               "lang": "tr",
               "answers": [
@@ -4836,6 +5427,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Does this dish ___ any dairy?",
               "translation": "Bu yemekte hiç süt ürünü var mı?",
               "answer": "contain",
@@ -4879,6 +5471,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Could you make it without butter?",
               "lang": "en",
               "answers": [
@@ -4921,6 +5514,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'll check with the ___ and come right back.",
               "translation": "Şefe sorup hemen geri geleceğim.",
               "answer": "chef",
@@ -4958,6 +5552,28 @@
           "type": "lesson",
           "title": "Türk mutfağını anlatmak",
           "description": "It's made with, It's a kind of, I'd recommend, served with, You should try",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Yemeği anlatmak: made with, a kind of",
+              "body": "Bir yemeği bilmeyen misafire üç kalıp yeter: **It's made with…** (malzeme), **It's a kind of…** (ne tür bir şey), **It's served with…** (yanında ne gelir). *a kind of* sonrasında artikel gelmez: *a kind of soup*.",
+              "examples": [
+                "It's made with ground meat, onions and parsley. — Kıyma, soğan ve maydanozla yapılır.",
+                "It's usually served with yogurt. — Genellikle yoğurtla servis edilir."
+              ],
+              "tip": "Malzeme WITH, tür OF, garnitür WITH: menemen a kind OF eggs."
+            },
+            {
+              "id": "r2",
+              "title": "Öneri: You should try…",
+              "body": "Misafire yemek önerirken **You should try…** samimi, **I'd recommend…** daha resmîdir. *should* burada emir değil, dostça tavsiyedir. Sonuna sebep eklemek ikna eder: *It's our specialty.*",
+              "examples": [
+                "You should try the lentil soup. — Mercimek çorbasını denemelisiniz.",
+                "I'd recommend the eggplant kebab. — Patlıcan kebabını öneririm."
+              ],
+              "tip": "Should burada parmak sallamaz, göz kırpar: \"bunu kaçırma\"."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4984,6 +5600,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kıyma, soğan ve maydanozla yapılır.",
               "lang": "tr",
               "answers": [
@@ -5018,6 +5635,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It's usually served with yogurt and fresh herbs.",
               "answers": [
                 "It's usually served with yogurt and fresh herbs."
@@ -5050,6 +5668,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "You should try the lentil soup.",
               "lang": "en",
               "answers": [
@@ -5090,6 +5709,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Menemen is a kind ___ scrambled eggs with tomatoes and peppers.",
               "translation": "Menemen, domatesli ve biberli bir tür yumurta yemeğidir.",
               "answer": "of",
@@ -5122,6 +5742,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "I'd recommend the eggplant kebab. It's our specialty.",
               "translation": "Patlıcan kebabını öneririm. Bizim en meşhur yemeğimiz."
             }
@@ -5248,9 +5869,32 @@
           "type": "lesson",
           "title": "Hesap ve bahşiş",
           "description": "the check, Is service included?, pay separately, keep the change, tip",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "check ve bill",
+              "body": "Restoran hesabına Amerikan İngilizcesinde **check**, İngiliz İngilizcesinde **bill** denir; ikisi de doğrudur. Hesabı isterken *Could we have the check, please?* yeter. *Give me the bill* kaba kaçar.",
+              "examples": [
+                "Could we have the check, please? — Hesabı alabilir miyiz, lütfen?",
+                "Can we have the bill, please? — Hesabı alabilir miyiz, lütfen?"
+              ],
+              "tip": "Amerika'da check, Londra'da bill: hangisini söylesen garson anlar."
+            },
+            {
+              "id": "r2",
+              "title": "Bahşiş ve ayrı ödeme",
+              "body": "**Keep the change.** \"Üstü kalsın\" demektir ve bahşiş yerine geçer. Hesabı bölmek için **pay separately** ya da *split the check*. *tip* bahşiş, *change* para üstüdür; karıştırma.",
+              "examples": [
+                "Keep the change. — Üstü kalsın.",
+                "Can we pay separately, please? — Ayrı ayrı ödeyebilir miyiz, lütfen?"
+              ],
+              "tip": "Change cebe dönen bozuk para, tip masada kalan teşekkür."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "hesap (restoranda)",
               "answer": "check",
               "choices": [
@@ -5274,6 +5918,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hesabı alabilir miyiz, lütfen?",
               "lang": "tr",
               "answers": [
@@ -5308,6 +5953,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Can we pay separately, please?",
               "answers": [
                 "Can we pay separately, please?"
@@ -5340,6 +5986,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Keep the change.",
               "lang": "en",
               "answers": [
@@ -5379,6 +6026,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "In Turkey, people often leave a ___ of five to ten percent.",
               "translation": "Türkiye’de insanlar genellikle yüzde beş ile on arasında bahşiş bırakır.",
               "answer": "tip",
@@ -5390,6 +6038,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Kartla ayrı ayrı ödeyebilir miyiz?",
               "lang": "tr",
               "answers": [
@@ -5549,6 +6198,28 @@
           "type": "lesson",
           "title": "Eczanede",
           "description": "pharmacy, painkiller, I have a headache, prescription, twice a day",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I have a headache",
+              "body": "Ağrı anlatırken İngilizce **have** kullanır: *I have a headache* (başım ağrıyor). *-ache* ile biten kelimeler *a* alır: *a headache, a toothache*. Türkçedeki gibi *My head is aching* de olur ama daha az doğaldır.",
+              "examples": [
+                "I have a bad headache. — Başım çok ağrıyor.",
+                "I have a sore throat. — Boğazım ağrıyor."
+              ],
+              "tip": "İngilizcede ağrı bir eşya gibi taşınır: I HAVE a headache."
+            },
+            {
+              "id": "r2",
+              "title": "Doz: twice a day, after meals",
+              "body": "Sıklık *once, twice, three times* **a day** ile söylenir: *twice a day* (günde iki kez). Zaman *after/before meals*. *two times* da olur ama *twice* daha doğaldır.",
+              "examples": [
+                "Take one tablet three times a day. — Günde üç kez bir tablet alın.",
+                "Take it twice a day after meals. — Günde iki kez, yemeklerden sonra alın."
+              ],
+              "tip": "Once, twice, sonra three times: ilk ikisinin kendi adı var."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5575,6 +6246,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Başım çok ağrıyor.",
               "lang": "tr",
               "answers": [
@@ -5607,6 +6279,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Take one tablet three times a day.",
               "answers": [
                 "Take one tablet three times a day."
@@ -5683,6 +6356,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Take it twice a day ___ meals.",
               "translation": "Günde iki kez, yemeklerden sonra alın.",
               "answer": "after",
@@ -5715,6 +6389,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Excuse me, do you have something for a sore throat?",
               "translation": "Affedersiniz, boğaz ağrısı için bir şeyiniz var mı?"
             }
@@ -5725,6 +6400,28 @@
           "type": "lesson",
           "title": "Doktorda ve acil durumda",
           "description": "I need a doctor, symptoms, fever, Call an ambulance, How long have you had",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "How long have you had…?",
+              "body": "Süren bir durumun ne zamandır olduğunu sormak için **present perfect**: *How long have you had this pain?* Türkçedeki \"ne zamandır var\" geniş zamanla çevrilmez (*How long do you have* yanlış). Cevap *for three days* ya da *since Monday*.",
+              "examples": [
+                "How long have you had this pain? — Bu ağrı ne zamandır var?",
+                "I've had a fever since yesterday. — Dünden beri ateşim var."
+              ],
+              "tip": "Hâlâ süren ağrı: geçmişten bugüne köprü, have had."
+            },
+            {
+              "id": "r2",
+              "title": "Acilde artikel",
+              "body": "Türkçede artikel olmadığı için acil cümlelerde unutulur: **I need a doctor**, **Call an ambulance**, **the nearest hospital**. Herhangi biri yeterse *a/an*; tek ve belli olan için *the*.",
+              "examples": [
+                "Please call an ambulance. — Lütfen ambulans çağırın.",
+                "Where is the nearest hospital? — En yakın hastane nerede?"
+              ],
+              "tip": "En yakın tektir: the nearest. Herhangi bir doktor yeter: a doctor."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5751,6 +6448,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Doktora ihtiyacım var.",
               "lang": "tr",
               "answers": [
@@ -5768,6 +6466,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "How long have you ___ this pain?",
               "translation": "Bu ağrı ne zamandır var?",
               "answer": "had",
@@ -5779,6 +6478,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Please call an ambulance. It's an emergency.",
               "answers": [
                 "Please call an ambulance. It's an emergency."
@@ -5865,6 +6565,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "En yakın hastane nerede?",
               "lang": "tr",
               "answers": [
@@ -6016,6 +6717,28 @@
           "type": "lesson",
           "title": "Kayıp ve çalıntı",
           "description": "I lost my passport, My wallet was stolen, police report, consulate, lost and found",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "lost ve was stolen",
+              "body": "Kendin kaybettiysen etken: **I lost my passport.** Biri çaldıysa edilgen: **My wallet was stolen.** *steal* düzensizdir: *steal – stole – stolen*. *I stole* demek \"ben çaldım\" olur!",
+              "examples": [
+                "My wallet was stolen. — Cüzdanım çalındı.",
+                "I lost my passport. — Pasaportumu kaybettim."
+              ],
+              "tip": "I stole my wallet deme; hırsız sen olursun. Was stolen de."
+            },
+            {
+              "id": "r2",
+              "title": "When did you last see…?",
+              "body": "\"En son ne zaman gördünüz?\" İngilizcede **When did you last see…?** olur; *last* fiilin hemen önüne gelir. Polis ve kayıp eşya bürosu ilk bunu sorar.",
+              "examples": [
+                "When did you last see your bag? — Çantanızı en son ne zaman gördünüz?",
+                "I last saw it on the tram. — En son tramvayda gördüm."
+              ],
+              "tip": "Last, see'nin önünde nöbet tutar: did you LAST see?"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6042,6 +6765,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Cüzdanım çalındı.",
               "lang": "tr",
               "answers": [
@@ -6060,6 +6784,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ my passport. I can't find it anywhere.",
               "translation": "Pasaportumu kaybettim. Hiçbir yerde bulamıyorum.",
               "answer": "lost",
@@ -6103,6 +6828,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "When did you last see your bag?",
               "lang": "en",
               "answers": [
@@ -6145,6 +6871,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My phone was ___ on the tram.",
               "translation": "Telefonum tramvayda çalındı.",
               "answer": "stolen",
@@ -6311,6 +7038,28 @@
           "type": "lesson",
           "title": "Tarihi yeri anlatmak",
           "description": "was built in, was designed by, It is said that, dates back to, was converted into",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Edilgen anlatım: was built by",
+              "body": "Tarihi yapılarda yapanı değil yapıyı öne çıkarırsın: **was built in 1450**, **was designed by Sinan**. Yapan kişi **by** ile gelir. Söylentiler için *It is said that…* kalıbı kullanılır.",
+              "examples": [
+                "The palace was built in the fifteenth century. — Saray on beşinci yüzyılda inşa edildi.",
+                "The mosque was designed by a famous architect. — Cami ünlü bir mimar tarafından tasarlandı."
+              ],
+              "tip": "\"Tarafından\" duyduğun yerde BY koy: designed BY."
+            },
+            {
+              "id": "r2",
+              "title": "date back to, converted into",
+              "body": "\"…yüzyıldan kalma\" için **dates back to**: *The walls date back to the fifth century.* Bir yapının başka bir şeye dönüşmesi **was converted into**dır. *into* değişimin yönünü gösterir.",
+              "examples": [
+                "The city walls date back to the fifth century. — Şehir surları beşinci yüzyıldan kalma.",
+                "The church was converted into a mosque. — Kilise camiye dönüştürüldü."
+              ],
+              "tip": "Back TO geçmişe yürür, INTO yeni bir kabın içine girer."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6337,6 +7086,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Saray on beşinci yüzyılda inşa edildi.",
               "lang": "tr",
               "answers": [
@@ -6361,6 +7111,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The mosque was designed ___ a famous architect.",
               "translation": "Cami ünlü bir mimar tarafından tasarlandı.",
               "answer": "by",
@@ -6372,6 +7123,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It is said that the tower was once used as a lighthouse.",
               "answers": [
                 "It is said that the tower was once used as a lighthouse."
@@ -6404,6 +7156,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "The city walls date back to the fifth century.",
               "lang": "en",
               "answers": [
@@ -6447,6 +7200,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The church was converted ___ a mosque in 1453.",
               "translation": "Kilise 1453’te camiye dönüştürüldü.",
               "answer": "into",
@@ -6458,6 +7212,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu yapının bir zamanlar saray olduğu söylenir.",
               "lang": "tr",
               "answers": [
@@ -6483,6 +7238,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "The cistern was built to store water for the city.",
               "translation": "Sarnıç, şehrin suyunu depolamak için inşa edildi."
             }
@@ -6493,6 +7249,28 @@
           "type": "lesson",
           "title": "Grubu yönetmek",
           "description": "gather around, stay together, we're running behind, make sure, head over to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Grubu yönlendirmek",
+              "body": "Rehberlikte kısa emir cümleleri kullanılır: **Please stay together.**, **Make sure you have your ticket.**, **Head over to the main gate.** *head over to* \"-e doğru gidin\" demektir. *please* ekle, sesini sakin tut.",
+              "examples": [
+                "Please stay together. — Lütfen birbirinizden ayrılmayın.",
+                "If anyone gets lost, head over to the main gate. — Kaybolan olursa ana kapıya gidin."
+              ],
+              "tip": "Head over to: başını o yöne çevir ve yürü."
+            },
+            {
+              "id": "r2",
+              "title": "Gecikme: behind schedule",
+              "body": "\"Programın gerisindeyiz\" için **We're running behind schedule.** *late* tek bir an için, *behind schedule* tüm programın kaydığını anlatır. Tersi *ahead of schedule*, tam zamanında *on time*.",
+              "examples": [
+                "We're running a little behind schedule. — Programın biraz gerisindeyiz.",
+                "We're on time today. — Bugün zamanındayız."
+              ],
+              "tip": "Program önde koşan bir tren; biz BEHIND, onun gerisindeyiz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6519,6 +7297,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Lütfen birbirinizden ayrılmayın.",
               "lang": "tr",
               "answers": [
@@ -6537,6 +7316,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We're running a little ___ schedule, so let's keep moving.",
               "translation": "Programın biraz gerisindeyiz, o yüzden ilerlemeye devam edelim.",
               "answer": "behind",
@@ -6548,6 +7328,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Please make sure you have your ticket with you.",
               "answers": [
                 "Please make sure you have your ticket with you."
@@ -6624,6 +7405,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If anyone gets lost, ___ over to the main gate.",
               "translation": "Kaybolan olursa ana kapıya gidin.",
               "answer": "head",
@@ -6654,6 +7436,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Please stay close, as it gets very crowded inside.",
               "translation": "Lütfen yakın durun, çünkü içerisi çok kalabalık oluyor."
             }
@@ -6787,6 +7570,28 @@
           "type": "lesson",
           "title": "Sorular ve zamanlama",
           "description": "That's a great question, I'm not entirely sure, as far as I know, plenty of time, feel free to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Emin değilsen dürüst ol",
+              "body": "Bilmediğin bir soruda uydurma. **I'm not entirely sure, but I'll find out.** güven verir. Kısmen biliyorsan **As far as I know, …** ile başla. Soruyu övmek de zaman kazandırır: *That's a great question.*",
+              "examples": [
+                "As far as I know, the mosaics were covered for a long time. — Bildiğim kadarıyla mozaikler uzun süre örtülüydü.",
+                "I'm not entirely sure, but I'll find out for you. — Tam emin değilim ama sizin için öğreneceğim."
+              ],
+              "tip": "Rehberin gücü her şeyi bilmesi değil, I'll find out diyebilmesidir."
+            },
+            {
+              "id": "r2",
+              "title": "plenty of, feel free to",
+              "body": "**plenty of** \"bolca\"dır ve hem sayılan hem sayılmayanla gelir: *plenty of time, plenty of seats*. *much time* olumlu cümlede yapay durur. **Feel free to…** ise \"çekinmeden …\" diye izin verir.",
+              "examples": [
+                "Don't worry, we've got plenty of time. — Merak etmeyin, bolca vaktimiz var.",
+                "Feel free to take photos. — Rahatça fotoğraf çekebilirsiniz."
+              ],
+              "tip": "Plenty of bir bolluk sepeti: içine saatleri de koltukları da koyabilirsin."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6813,6 +7618,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Çok güzel bir soru.",
               "lang": "tr",
               "answers": [
@@ -6833,6 +7639,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "As far as I ___, the mosaics were covered for a long time.",
               "translation": "Bildiğim kadarıyla mozaikler uzun süre örtülüydü.",
               "answer": "know",
@@ -6844,6 +7651,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I'm not entirely sure, but I'll find out for you.",
               "answers": [
                 "I'm not entirely sure, but I'll find out for you."
@@ -6876,6 +7684,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Feel free to take photos, but no flash, please.",
               "lang": "en",
               "answers": [
@@ -6921,6 +7730,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Don't worry, we've got ___ of time.",
               "translation": "Merak etmeyin, bolca vaktimiz var.",
               "answer": "plenty",
@@ -7106,6 +7916,28 @@
           "type": "lesson",
           "title": "Overbooking ve upgrade",
           "description": "I'm afraid, fully booked, upgrade, at no extra cost, I completely understand",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I'm afraid: kötü haberin yastığı",
+              "body": "Kötü haberi **I'm afraid…** ile başlat; burada \"korkuyorum\" değil, \"maalesef\" anlamındadır. *I'm afraid we're fully booked.* Bu cümle haberi yumuşatır ve özür hazırlığıdır.",
+              "examples": [
+                "I'm afraid we're fully booked tonight. — Korkarım bu gece otelimiz tamamen dolu.",
+                "I'm afraid there has been a mistake. — Korkarım bir hata olmuş."
+              ],
+              "tip": "Burada kimse korkmuyor: I'm afraid, kötü haberin önüne serilen bir yastık."
+            },
+            {
+              "id": "r2",
+              "title": "Empati, sonra teklif",
+              "body": "Dolu otel krizinde önce duyguyu kabul et: **I completely understand your frustration.** Sonra seçeneği **What I can do is…** ile sun. *at no extra cost* teklifin ücretsiz olduğunu açıkça söyler.",
+              "examples": [
+                "I completely understand your frustration. — Hayal kırıklığınızı çok iyi anlıyorum.",
+                "We'd like to offer you an upgrade at no extra cost. — Size ek ücret olmadan üst kategori oda teklif etmek isteriz."
+              ],
+              "tip": "Hayır deme, \"What I can do is…\" de: kapı kapanırken bir pencere aç."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7132,6 +7964,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Korkarım bu gece otelimiz tamamen dolu.",
               "lang": "tr",
               "answers": [
@@ -7154,6 +7987,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We'd like to offer you an upgrade at no extra ___.",
               "translation": "Size ek ücret olmadan bir üst kategori oda teklif etmek isteriz.",
               "answer": "cost",
@@ -7165,6 +7999,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I completely understand your frustration.",
               "answers": [
                 "I completely understand your frustration."
@@ -7197,6 +8032,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "What I can do is book you a room at our sister hotel.",
               "lang": "en",
               "answers": [
@@ -7242,6 +8078,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm ___ there has been a mistake with your booking.",
               "translation": "Korkarım rezervasyonunuzla ilgili bir hata olmuş.",
               "answer": "afraid",
@@ -7272,6 +8109,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "We'll cover the taxi fare to the other hotel.",
               "translation": "Diğer otele taksi ücretini biz karşılayacağız."
             }
@@ -7282,6 +8120,28 @@
           "type": "lesson",
           "title": "Fatura itirazı",
           "description": "There seems to be, I'll look into it, charge, remove it from your bill, deposit",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Yumuşak itiraz: There seems to be",
+              "body": "Faturada hata gören misafir doğrudan suçlamak yerine **There seems to be a mistake** der. *seems to* sonrası fiilin yalın hali gelir: *to be*. Görevli de **I'll look into it** ile sakin cevap verir.",
+              "examples": [
+                "There seems to be a mistake on my bill. — Faturamda bir hata var gibi görünüyor.",
+                "I'll look into it right away. — Hemen ilgileneceğim."
+              ],
+              "tip": "Seems to be: suçlama değil, masaya konan bir soru işareti."
+            },
+            {
+              "id": "r2",
+              "title": "charge = ücret",
+              "body": "Otel dilinde **charge** \"ücret, tahsilat\"tır; telefon şarjı değil. *You were charged twice* \"sizden iki kez ücret alındı\" demektir. Ücreti silmek için *remove the charge from your bill* ya da *take it off your bill*.",
+              "examples": [
+                "You were charged twice for the same dinner. — Aynı akşam yemeği için iki kez ücret alınmış.",
+                "I'll remove this charge from your bill. — Bu ücreti faturanızdan çıkaracağım."
+              ],
+              "tip": "Resepsiyonda charge duyunca prize değil faturaya bak."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7308,6 +8168,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hemen ilgileneceğim.",
               "lang": "tr",
               "answers": [
@@ -7329,6 +8190,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There seems to ___ a mistake on my bill.",
               "translation": "Faturamda bir hata var gibi görünüyor.",
               "answer": "be",
@@ -7340,6 +8202,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I've removed the charge from your bill.",
               "answers": [
                 "I've removed the charge from your bill."
@@ -7372,6 +8235,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "You were charged twice for the same dinner.",
               "lang": "en",
               "answers": [
@@ -7428,6 +8292,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu ücreti faturanızdan çıkaracağım.",
               "lang": "tr",
               "answers": [
@@ -7576,6 +8441,28 @@
           "type": "lesson",
           "title": "Geç check-out ve kibar ret",
           "description": "Unfortunately, The best I can offer, I'd be happy to, in the meantime, complimentary",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kibar ret: Unfortunately… but",
+              "body": "Hayır derken iki parça kullan: önce **Unfortunately, we can't…**, sonra hemen **but** ile seçenek. Kısmi teklif için **The best I can offer is…** kalıbı sınırı nazikçe çizer.",
+              "examples": [
+                "Unfortunately, we can't extend your stay, but we can keep your bags. — Maalesef konaklamanızı uzatamıyoruz ama bagajlarınızı saklayabiliriz.",
+                "The best I can offer is a late check-out until two. — Size en fazla saat ikiye kadar geç çıkış verebilirim."
+              ],
+              "tip": "Ret bir sandviç: Unfortunately ekmek, but sonrası iç harç; boş ekmek verme."
+            },
+            {
+              "id": "r2",
+              "title": "complimentary ve in the meantime",
+              "body": "Otelde **complimentary** \"ücretsiz ikram\" demektir, iltifat (*compliment*) ile karışmasın. **In the meantime** \"bu arada, beklerken\" anlamına gelir. *I'd be happy to…* ise isteği memnuniyetle kabul eder.",
+              "examples": [
+                "In the meantime, you're welcome to use the spa. — Bu arada spayı kullanabilirsiniz.",
+                "I'd be happy to arrange that for you. — Bunu sizin için memnuniyetle ayarlarım."
+              ],
+              "tip": "Complimentary bir hediye kutusu: fiyat etiketi yok."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7602,6 +8489,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Size en fazla saat ikiye kadar geç çıkış verebilirim.",
               "lang": "tr",
               "answers": [
@@ -7628,6 +8516,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "In the ___, you're welcome to use the spa.",
               "translation": "Bu arada spayı kullanabilirsiniz.",
               "answer": "meantime",
@@ -7639,6 +8528,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Unfortunately, we can't extend your stay, but we can keep your bags.",
               "answers": [
                 "Unfortunately, we can't extend your stay, but we can keep your bags."
@@ -7671,6 +8561,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I'd be happy to arrange that for you.",
               "lang": "en",
               "answers": [
@@ -7690,6 +8581,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "ikram (ücretsiz)",
               "answer": "complimentary",
               "choices": [
@@ -7713,6 +8605,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm afraid that's not ___ today, as we're fully booked.",
               "translation": "Korkarım bugün bu mümkün değil, çünkü tamamen doluyuz.",
               "answer": "possible",
