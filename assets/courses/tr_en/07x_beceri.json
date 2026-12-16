@@ -14,6 +14,18 @@
           "type": "lesson",
           "title": "Dinleme: Lehte ve aleyhte",
           "description": "Bir tartışmada iki tarafın gerekçelerini dinleyerek ayır",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tartışmanın iki yüzünü duymak",
+              "body": "Bir tartışmada taraflar belli kalıplarla ayrılır: **On the one hand … on the other hand …** iki yüzü karşılaştırır, **whereas** iki grubu tek cümlede karşı karşıya koyar. Taraf tutmak **be in favour of** (lehinde olmak) ile, tartmak ise **weigh up** (artısını eksisini tartmak) ile anlatılır. Dinlerken bu işaretleri yakalarsan kimin hangi tarafta olduğunu hemen anlarsın.",
+              "examples": [
+                "Most employees were in favour of the change. — Çalışanların çoğu değişikliğin lehindeydi.",
+                "We need to weigh up the pros and cons. — Artıları ve eksileri tartmamız gerekiyor."
+              ],
+              "tip": "in favour OF, against: lehte iki kelime + of, aleyhte tek kelime yeter."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -29,12 +41,14 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "There are strong arguments on both sides of this debate.",
               "translation": "Bu tartışmanın iki tarafında da güçlü argümanlar var.",
               "rate": 0.9
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "On the one hand, it's a great perk; on the other hand, someone has to answer the phones on Fridays.",
               "answers": [
                 "On the one hand, it's a great perk; on the other hand, someone has to answer the phones on Fridays.",
@@ -43,6 +57,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We need to weigh ___ the advantages and disadvantages before we decide.",
               "translation": "Karar vermeden önce avantajları ve dezavantajları tartmamız gerekiyor.",
               "answer": "up",
@@ -62,6 +77,7 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "Supporters say it reduces stress, whereas critics worry about longer working days.",
               "translation": "Destekçiler stresi azalttığını söylüyor, eleştirenler ise daha uzun iş günlerinden endişe ediyor.",
               "rate": 0.85
@@ -78,6 +94,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "According to the survey, most employees were in favour ___ the change.",
               "translation": "Ankete göre çalışanların çoğu değişiklikten yanaydı.",
               "answer": "of",
@@ -89,6 +106,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "lehte ve aleyhte",
@@ -119,6 +137,18 @@
           "type": "lesson",
           "title": "Okuma: Dört günlük hafta",
           "description": "Bir köşe yazısında iki tarafın gerekçelerini ve yazarın görüşünü bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Had + özne + V3: if'siz koşul",
+              "body": "Resmî yazıda üçüncü tip koşul **if** atılıp devrik kurulabilir: *If the agency had introduced* yerine **Had the agency introduced …** Anlam aynıdır: geçmişte olmamış bir şeyi ve sonucunu hayal ederiz. Yardımcı fiil **had** öne geçer, fiil **V3** kalır; sonuç kısmı yine **would/might have + V3** olur.",
+              "examples": [
+                "Had the agency introduced the change without asking, it might have failed. — Ajans değişikliği sormadan getirseydi başarısız olabilirdi.",
+                "Had I known, I would have called you. — Bilseydim seni arardım."
+              ],
+              "tip": "If gider, Had öne geçer: Had I known = If I had known. Sınavda if yoksa paniğe kapılma."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -225,6 +255,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Had the agency ___ the change without asking its staff, it might have failed.",
               "translation": "Ajans değişikliği çalışanlarına sormadan uygulamış olsaydı, başarısız olabilirdi.",
               "answer": "introduced",
@@ -471,15 +502,29 @@
           "type": "lesson",
           "title": "Konuşma: İki tarafı da anlat",
           "description": "Bir konunun artılarını ve eksilerini bir dakikada dengeli anlat",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dengeli konuş, kibarca karşı çık",
+              "body": "İki tarafı dengeli anlatırken önce karşı görüşü kabul et, sonra kendi görüşünü ekle: **I can see why people like the idea, but …**, **I see what you mean, but …**. Sonuca bağlarken **All things considered, …** ya da **So, overall, I'd say …** kullan. *You are wrong* demek yerine bu kalıplar karşındakini kırmadan itiraz etmeni sağlar.",
+              "examples": [
+                "I see what you mean, but it isn't that simple. — Ne demek istediğini anlıyorum ama o kadar basit değil.",
+                "All things considered, I'd support a trial. — Her şey göz önüne alındığında bir denemeyi desteklerim."
+              ],
+              "tip": "Önce 'evet', sonra 'ama': I see what you mean, but… itirazı kibarlaştırır."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "I can see why people like the idea, but it has a downside.",
               "translation": "İnsanların bu fikri neden sevdiğini anlıyorum ama bir dezavantajı var.",
               "rate": 0.9
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "All things considered, I'd support a trial rather than a permanent change.",
               "translation": "Her şey göz önüne alındığında, kalıcı bir değişiklik yerine bir denemeyi desteklerim.",
               "rate": 0.85
@@ -496,16 +541,19 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "On the other hand, businesses like cafés and hospitals need staff every single day.",
               "translation": "Öte yandan kafeler ve hastaneler gibi işletmelerin her gün çalışana ihtiyacı var."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "So, in my view, it works best in offices that measure results rather than hours.",
               "translation": "Bu yüzden bence en iyi, saatleri değil sonuçları ölçen ofislerde işe yarar."
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Toplantıda biri \"A four-day week will kill productivity.\" diyor. Kibarca karşı çıkmak için en uygun cevap hangisi?",
               "answer": "I see what you mean, but…",
               "choices": [
@@ -529,6 +577,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bir dakikalık konuşmanı bitiriyorsun. En uygun ifade hangisi?",
               "answer": "So, overall, I'd say…",
               "choices": [
@@ -552,6 +601,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bence ikisinin de artıları ve eksileri var.",
               "lang": "tr",
               "answers": [
@@ -581,6 +631,18 @@
           "type": "lesson",
           "title": "Yazma: Lehte-aleyhte denemesi",
           "description": "Giriş, iki görüş ve sonuçtan oluşan bir deneme yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Lehte-aleyhte denemesinin iskeleti",
+              "body": "Bu tür denemenin sırası sabittir: **giriş, lehte görüşler, aleyhte görüşler, sonuç**. Paragraflar bağlaçlarla birbirine bağlanır: ekleme için **Moreover**, karşıtlık için **However**, sonuç için **In conclusion**. Kalıplara dikkat: **have an impact on** (üzerinde etkisi olmak) ve en üstünlükte **the** (*the fairest option*) atlanmaz.",
+              "examples": [
+                "A shorter week can reduce stress. However, it may be hard for small businesses. — Daha kısa bir hafta stresi azaltabilir. Ancak küçük işletmeler için zor olabilir.",
+                "It could have a positive impact on employees' health. — Çalışanların sağlığı üzerinde olumlu bir etkisi olabilir."
+              ],
+              "tip": "Etki üstüne olur: impact ON. Türkçedeki 'üzerinde' sana on'u hatırlatsın."
+            }
+          ],
           "exercises": [
             {
               "type": "write",
@@ -603,6 +665,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Üstelik aynı iş dört güne sıkıştırılırsa her iş günü daha uzun ve daha yorucu hâle gelir.",
               "lang": "tr",
               "answers": [
@@ -634,6 +697,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Birçok denemede şirketler, üretimde hiçbir düşüş olmadan daha az hastalık izni bildirdi.",
               "lang": "tr",
               "answers": [
@@ -663,6 +727,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sonuç olarak, dört günlük haftanın ofislerde iyi işleyebileceğine ama herkes için bir çözüm olmadığına inanıyorum.",
               "lang": "tr",
               "answers": [
@@ -697,6 +762,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "A shorter week can reduce stress. ___, it may be difficult for small businesses.",
               "translation": "Daha kısa bir hafta stresi azaltabilir. Ancak küçük işletmeler için zor olabilir.",
               "answer": "However",
@@ -708,6 +774,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "In my opinion, a four-day week is ___ fairest option for office workers.",
               "translation": "Bence dört günlük hafta, ofis çalışanları için en adil seçenek.",
               "answer": "the",
@@ -719,6 +786,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "A four-day week could have a positive impact ___ employees' health.",
               "translation": "Dört günlük hafta, çalışanların sağlığı üzerinde olumlu bir etki yaratabilir.",
               "answer": "on",
@@ -730,6 +798,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bir lehte-aleyhte denemesinin doğru paragraf sırası hangisi?",
               "answer": "Giriş, lehte, aleyhte, sonuç",
               "choices": [
@@ -838,9 +907,22 @@
           "type": "lesson",
           "title": "Dinleme: Konuşmanın işaretleri",
           "description": "Sunum ve podcastlerde ana fikri ve geçişleri haber veren ifadeleri yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Konuşmacının yol işaretleri",
+              "body": "Sunum ve podcastlerde ana fikir ve geçişler kalıplarla haber verilir: **The main point I'd like to make is …**, **That brings me to my second point**, **As I mentioned earlier**, **To sum up**. Bunları duyduğunda not almaya hazırlan, çünkü hemen ardından önemli bilgi gelir. Edatlara dikkat: **draw your attention to**, **go on to + fiil** (sonra … -e geçmek).",
+              "examples": [
+                "I'd like to draw your attention to the figures. — Dikkatinizi rakamlara çekmek istiyorum.",
+                "After the break, she went on to explain why it failed. — Aradan sonra neden başarısız olduğunu açıklamaya geçti."
+              ],
+              "tip": "go on to do = sonra başka işe geçmek; go on doing = aynı işe devam etmek. Bir 'to' her şeyi değiştirir."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The main point I'd like to make today is that most delays are caused by poor planning.",
               "answers": [
                 "The main point I'd like to make today is that most delays are caused by poor planning.",
@@ -849,6 +931,7 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "So, to sum up, there are three lessons we can learn from this.",
               "translation": "Özetlemek gerekirse, bundan çıkarabileceğimiz üç ders var.",
               "rate": 0.9
@@ -863,6 +946,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'd like to draw your attention ___ the figures on this slide.",
               "translation": "Dikkatinizi bu slayttaki rakamlara çekmek istiyorum.",
               "answer": "to",
@@ -874,6 +958,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "That brings me to my second point: it's all about the cost of saying nothing.",
               "answers": [
                 "That brings me to my second point: it's all about the cost of saying nothing.",
@@ -882,12 +967,14 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "As I mentioned earlier, the problem wasn't the software itself.",
               "translation": "Daha önce de belirttiğim gibi, sorun yazılımın kendisi değildi.",
               "rate": 0.9
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "If there's one thing I want you to take away from this talk, it's this.",
               "answers": [
                 "If there's one thing I want you to take away from this talk, it's this.",
@@ -898,6 +985,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "After the break, the speaker went on ___ explain why the project had failed.",
               "translation": "Aradan sonra konuşmacı, projenin neden başarısız olduğunu açıklamaya geçti.",
               "answer": "to",
@@ -909,6 +997,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "ilk olarak",
@@ -939,6 +1028,18 @@
           "type": "lesson",
           "title": "Okuma: Bir konuşmanın notları",
           "description": "Bir konferans konuşmasının yazılı özetinde ana fikri ve yazarın tutumunu bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dolaylı evet/hayır sorusu: whether / if",
+              "body": "Evet/hayır sorusunu aktarırken soru düz cümleye döner ve başına **whether** ya da **if** gelir: *Do her figures come from …?* → *She was asked **whether** her figures came from …* Soru sırası ve **do/does** kaybolur. Not alırken de aynı mantıkla uzun cümleleri kısa ve öz bir ana fikre dönüştür.",
+              "examples": [
+                "The speaker was asked whether her figures came from large studies. — Konuşmacıya rakamlarının büyük çalışmalardan gelip gelmediği soruldu.",
+                "I wonder if he got my message. — Mesajımı alıp almadığını merak ediyorum."
+              ],
+              "tip": "Türkçedeki '-ip -mediği' = whether. Ardından düz cümle gelir, soru sırası değil."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1045,6 +1146,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The speaker was asked ___ her figures came from large studies.",
               "translation": "Konuşmacıya rakamlarının büyük çalışmalardan gelip gelmediği soruldu.",
               "answer": "whether",
@@ -1056,6 +1158,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Aşağıdakilerden hangisi konuşmanın ana fikri için iyi bir not?",
               "answer": "Silence > mistakes: speak early",
               "choices": [
@@ -1319,15 +1422,29 @@
           "type": "lesson",
           "title": "Konuşma: Dinlediğini aktar",
           "description": "Notlarından yararlanarak bir konuşmayı bir arkadaşına özetle",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dinlediğini aktarırken zaman kaydır",
+              "body": "Bir konuşmayı geçmişte aktarırken **argued, explained, said** gibi fiillerden sonra zaman bir adım geriye kayar: *hasn't been tested* → **hadn't been tested**, *saves* → **had saved**. **According to the guest, …** kaynağı gösterir, **What really struck me was …** ise seni en çok etkileyeni öne çıkarır.",
+              "examples": [
+                "The guest explained that the update hadn't been tested. — Konuk, güncellemenin test edilmediğini açıkladı.",
+                "What really struck me was how simple her advice was. — Beni asıl etkileyen, tavsiyesinin ne kadar basit olduğuydu."
+              ],
+              "tip": "Aktarınca zaman bir basamak iner: is → was, has → had. Türkçedeki '-dığını' bunu göstermez, sen göster."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "The speaker argued that silence does more damage than the mistake itself.",
               "translation": "Konuşmacı, sessizliğin hatanın kendisinden daha çok zarar verdiğini savundu.",
               "rate": 0.9
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "What really struck me was how simple her advice was.",
               "translation": "Beni asıl etkileyen, tavsiyesinin ne kadar basit olduğuydu.",
               "rate": 0.95
@@ -1339,21 +1456,25 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "The guest explained that the update hadn't been tested before it went live.",
               "translation": "Konuk, güncellemenin yayına girmeden önce test edilmediğini açıkladı."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "According to the guest, being honest with clients had saved most of the contracts.",
               "translation": "Konuğa göre müşterilere dürüst olmak sözleşmelerin çoğunu kurtarmıştı."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "The main message was that you should admit mistakes quickly and learn from them.",
               "translation": "Ana mesaj, hataları çabuk kabul etmen ve onlardan ders çıkarman gerektiğiydi."
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşın soruyor: \"So what was the podcast about?\" En uygun cevap hangisi?",
               "answer": "Basically, it was about…",
               "choices": [
@@ -1400,6 +1521,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Konuşmacı, müşterilerin sessizliği affetmediğini söyledi.",
               "lang": "tr",
               "answers": [
@@ -1432,6 +1554,18 @@
           "type": "lesson",
           "title": "Yazma: Notlardan özet",
           "description": "Bir podcastten aldığın notlarla kısa bir özet yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Notlardan özet: aktarma fiilleri ve bağlaçlar",
+              "body": "Özette konuşmacının sözlerini **Deniz explained/emphasised/recommended that …** gibi aktarma fiilleriyle verirsin; *said* dışında fiil seçmek özeti canlandırır. Fikirleri **as a result** (sonuç), **Secondly** (sıra) gibi bağlaçlarla birleştir. Kalıplara dikkat: **take responsibility for** (sorumluluk almak), ve belirli bir sayıyı bildiren **The number of** (*The number of deliveries was …*).",
+              "examples": [
+                "In the podcast, Deniz took responsibility for the mistake. — Deniz podcastte hatanın sorumluluğunu üstlendi.",
+                "The number of delayed deliveries was over two thousand. — Geciken teslimatların sayısı iki binin üzerindeydi."
+              ],
+              "tip": "THE number of … IS (sayı tek), A number of … ARE (birçok). Artikel fiili seçer."
+            }
+          ],
           "exercises": [
             {
               "type": "write",
@@ -1454,6 +1588,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Deniz, sorunun nedeninin düzgün test edilmemiş bir yazılım güncellemesi olduğunu açıkladı.",
               "lang": "tr",
               "answers": [
@@ -1486,6 +1621,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İkinci olarak, susmaktansa müşterilere gerçeği hemen söylemek daha iyidir.",
               "lang": "tr",
               "answers": [
@@ -1514,6 +1650,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ana mesaj şuydu: hatalar kaçınılmazdır ama şirketler onları hızla kabul etmeli ve onlardan ders çıkarmalıdır.",
               "lang": "tr",
               "answers": [
@@ -1545,6 +1682,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The update had not been tested; ___, the whole system crashed.",
               "translation": "Güncelleme test edilmemişti; bunun sonucunda bütün sistem çöktü.",
               "answer": "as a result",
@@ -1556,6 +1694,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ number of delayed deliveries was over two thousand.",
               "translation": "Geciken teslimatların sayısı iki binin üzerindeydi.",
               "answer": "The",
@@ -1567,6 +1706,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "In the podcast, Deniz ___ responsibility for the mistake.",
               "translation": "Podcastte Deniz hatanın sorumluluğunu üstlendi.",
               "answer": "took",
@@ -1578,6 +1718,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Özette konuşmacının sözünü aktarmak için hangisi en uygun?",
               "answer": "Deniz explained that…",
               "choices": [
@@ -1601,6 +1742,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "açıklamak",
@@ -1687,9 +1829,22 @@
           "type": "lesson",
           "title": "Dinleme: Öneri ve itiraz",
           "description": "Toplantıda öneri sunan ve itiraz eden ifadeleri dinleyerek ayırt et",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Öneri sunmak ve itirazı yumuşatmak",
+              "body": "Toplantıda öneri **What I'd like to propose is …** ya da **I'd like to put forward a proposal** ile sunulur. İtiraz eden kişi genelde önce kabul eder sonra karşı çıkar: **I take your point, but …**, **With respect, I don't think …** Karar vermek için **come to a decision** kalıbı kullanılır; *make a decision* ile aynı anlamdadır ama **to** edatını unutma.",
+              "examples": [
+                "I'd like to put forward a proposal. — Bir öneri sunmak istiyorum.",
+                "We need to come to a decision by the end of the month. — Ay sonuna kadar bir karara varmamız gerekiyor."
+              ],
+              "tip": "With respect ile başlayan cümle neredeyse her zaman bir 'hayır' taşır. Kulak kabart."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "What I'd like to propose is a three-month pilot in two of our busiest areas.",
               "answers": [
                 "What I'd like to propose is a three-month pilot in two of our busiest areas.",
@@ -1700,12 +1855,14 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "Let me address that concern before we go any further.",
               "translation": "Daha ileri gitmeden önce bu endişeye değineyim.",
               "rate": 0.9
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I take your point, but do you know how much it's going to cost us?",
               "answers": [
                 "I take your point, but do you know how much it's going to cost us?",
@@ -1714,6 +1871,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We need to come ___ a decision by the end of the month.",
               "translation": "Ay sonuna kadar bir karara varmamız gerekiyor.",
               "answer": "to",
@@ -1733,6 +1891,7 @@
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "With respect, I don't think the numbers support that view.",
               "translation": "Saygısızlık etmek istemem ama rakamların bu görüşü desteklediğini sanmıyorum.",
               "rate": 0.85
@@ -1749,6 +1908,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'd like to put ___ a proposal that could save us a lot of money.",
               "translation": "Bize çok para kazandırabilecek bir öneri sunmak istiyorum.",
               "answer": "forward",
@@ -1760,6 +1920,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "öneride bulunmak",
@@ -1790,6 +1951,18 @@
           "type": "lesson",
           "title": "Okuma: İtirazlarla başa çıkmak",
           "description": "Bir makalede itirazları karşılama tavsiyelerini ve yazarın tutumunu bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Seldom / Rarely ile başlayan devrik cümle",
+              "body": "**Seldom, rarely, never, hardly ever** gibi olumsuz anlamlı zarflar vurgu için cümle başına alındığında soru sırası gelir: **Seldom + does/did/has + özne + fiil**. Yani *A proposal seldom survives* → **Seldom does a proposal survive …** Bu yapı resmî yazıda ve makalelerde sık görülür; fiil yalın kalır çünkü zaman yardımcı fiile geçmiştir.",
+              "examples": [
+                "Seldom does a proposal survive a meeting without changes. — Bir öneri nadiren bir toplantıdan değişmeden çıkar.",
+                "Rarely have I seen such a calm presenter. — Bu kadar sakin bir sunucuyu nadiren gördüm."
+              ],
+              "tip": "Olumsuz zarf öne koşarsa yardımcı fiil de peşinden koşar: Seldom DOES, Never HAVE."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1896,6 +2069,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Seldom ___ a proposal survive a meeting without any changes.",
               "translation": "Bir öneri bir toplantıdan nadiren hiç değişmeden çıkar.",
               "answer": "does",
@@ -2142,21 +2316,36 @@
           "type": "lesson",
           "title": "Konuşma: Önerini savun",
           "description": "Toplantıda önerini sun, itirazları sakin ve gerekçeli karşıla",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "suggest / propose that we + yalın fiil",
+              "body": "Öneri sunarken **I'd like to propose/suggest that we + yalın fiil** ya da **I'm suggesting + isim** kullan. Varsayım kurmak için **Suppose we tried …** ve **What if we limited …?** geçmiş zaman biçimi alır ama anlam geleceğe dönüktür; bu, öneriyi daha az dayatıcı yapar. **Why don't we start with …?** ise samimi bir öneridir.",
+              "examples": [
+                "I'd like to propose that we open pick-up points. — Teslim noktaları açmamızı önermek istiyorum.",
+                "What if we limited the risk? — Peki riski sınırlasak?"
+              ],
+              "tip": "suggest you TO go değil: suggest that you go. Öneri fiillerinin ardından 'to' yok."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "I completely understand your concern, and I'd like to answer it directly.",
               "translation": "Endişeni tamamen anlıyorum ve doğrudan yanıt vermek istiyorum.",
               "rate": 0.9
             },
             {
               "type": "shadow",
+              "rule": "r1",
               "text": "Suppose we tried it for three months and then reviewed the results.",
               "translation": "Diyelim ki üç ay denesek ve sonra sonuçları gözden geçirsek.",
               "rate": 0.9
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I'd like to propose that we open pick-up points in local cafés.",
               "translation": "Yerel kafelerde teslim noktaları açmamızı önermek istiyorum."
             },
@@ -2167,16 +2356,19 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I know some of you are worried about the cost, so I'm suggesting a small pilot first.",
               "translation": "Bazılarınızın maliyet konusunda endişeli olduğunu biliyorum, bu yüzden önce küçük bir pilot öneriyorum."
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "If the results aren't good enough after three months, we'll simply stop.",
               "translation": "Üç ay sonra sonuçlar yeterince iyi değilse, dururuz, o kadar."
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Selin: \"It's too risky.\" İtirazı karşılamak için en uygun cevap hangisi?",
               "answer": "What if we limited the risk?",
               "choices": [
@@ -2200,6 +2392,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Yöneticine resmî bir toplantıda öneri sunuyorsun. En uygun başlangıç hangisi?",
               "answer": "I'd like to suggest an idea.",
               "choices": [
@@ -2223,6 +2416,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Neden önce küçük bir pilotla başlamıyoruz?",
               "lang": "tr",
               "answers": [
@@ -2253,6 +2447,18 @@
           "type": "lesson",
           "title": "Yazma: Teklif e-postası",
           "description": "Bir iş ortağına resmî bir teklif e-postası yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Resmî teklif e-postası",
+              "body": "Teklif e-postası sorunu, öneriyi ve sonraki adımı sırayla verir; mantığı **therefore** gibi resmî bağlaçlarla kurulur. Kapanışta **We look forward to + -ing** (to edattır) ve **at your convenience** (size uygun bir zamanda) kullanılır. Tarih ifadelerinde artikel gerekir: **in the second week of March**.",
+              "examples": [
+                "The pilot is short; therefore, the risk is low. — Pilot kısa; bu nedenle risk düşük.",
+                "We look forward to working with you. — Sizinle çalışmayı dört gözle bekliyoruz."
+              ],
+              "tip": "Resmî e-posta = sorun, öneri, sonraki adım. Üç paragraf, tek amaç."
+            }
+          ],
           "exercises": [
             {
               "type": "write",
@@ -2276,6 +2482,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şu anda kolilerimizin neredeyse beşte biri ilk denemede teslim edilemiyor.",
               "lang": "tr",
               "answers": [
@@ -2306,6 +2513,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Pilot sizin için işe yaramazsa, iki hafta önceden haber vererek sona erdirebilirsiniz.",
               "lang": "tr",
               "answers": [
@@ -2336,6 +2544,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ayrıntıları size uygun bir zamanda konuşmaktan memnuniyet duyarım.",
               "lang": "tr",
               "answers": [
@@ -2359,6 +2568,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The pilot is short and cheap; ___, the risk for both of us is low.",
               "translation": "Pilot kısa ve ucuz; bu nedenle ikimiz için de risk düşük.",
               "answer": "therefore",
@@ -2370,6 +2580,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We would like to start the pilot in ___ second week of March.",
               "translation": "Pilotu mart ayının ikinci haftasında başlatmak istiyoruz.",
               "answer": "the",
@@ -2381,6 +2592,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We look forward ___ working with you on this pilot.",
               "translation": "Bu pilotta sizinle çalışmayı dört gözle bekliyoruz.",
               "answer": "to",
@@ -2392,6 +2604,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Resmî bir teklif e-postasını nasıl bitirirsin?",
               "answer": "Best regards, Deniz",
               "choices": [
@@ -2415,6 +2628,7 @@
             },
             {
               "type": "match",
+              "rule": "r1",
               "pairs": [
                 [
                   "teklif",
