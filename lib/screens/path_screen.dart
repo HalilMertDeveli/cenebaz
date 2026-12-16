@@ -16,6 +16,8 @@ import '../data/practice.dart';
 import '../data/progress.dart';
 import '../data/sections.dart';
 import '../data/skip_exam.dart';
+import '../data/test_retry.dart';
+import '../data/unit_boss.dart';
 import '../models/course.dart';
 import '../models/exam.dart';
 import '../nav/tab_navigator.dart';
@@ -29,6 +31,7 @@ import '../ui/hearts.dart';
 import '../ui/tea_art.dart';
 import '../ui/theme_art.dart';
 import '../data/topic_themes.dart';
+import 'boss_screen.dart';
 import 'lesson_screen.dart';
 import 'path_map.dart';
 import 'account_nudge.dart';
@@ -606,6 +609,26 @@ class _PathListState extends ConsumerState<_PathList> {
     await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => screen));
   }
 
+  /// "Ünite Boss'u": the unit's hardest questions against the clock.
+  Future<void> _openBoss(Unit pathUnit) async {
+    _hideCard();
+    final resolved = await _withContent(pathUnit);
+    if (resolved == null || !mounted) return;
+    final unit = resolved.$1;
+    final screen = bossScreenFor(
+      unit,
+      ref.read(progressProvider),
+      ref.read(testRetryStoreProvider),
+      color: Brand.tone(unit.color),
+    );
+    if (screen == null) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(const SnackBar(content: Text('Bu ünitede boss sorusu yok.')));
+      return;
+    }
+    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => screen));
+  }
+
   /// Unit number inside its section ("ÜNİTE 3").
   int _numberOf(Unit unit) {
     for (final s in widget.course.sections) {
@@ -837,6 +860,15 @@ class _PathListState extends ConsumerState<_PathList> {
                             onNode: (n, st) => _showCard(n, unit, st, open[section.id]!),
                             onStart: (n, st) => _open(n, unit, st),
                           ),
+                          if (bossReady(unit, p)) ...[
+                            const SizedBox(height: 8),
+                            UnitBossTile(
+                              key: ValueKey('boss-${unit.id}'),
+                              color: Brand.tone(unit.color),
+                              beaten: bossBeaten(unit, p),
+                              onTap: () => _openBoss(unit),
+                            ),
+                          ],
                           const SizedBox(height: 24),
                         ],
                       ),
