@@ -5,10 +5,13 @@ import '../theme.dart';
 import 'common.dart';
 
 class FillBlankExercise extends StatefulWidget {
-  const FillBlankExercise({super.key, required this.ex, required this.locked, required this.onReady});
+  const FillBlankExercise({super.key, required this.ex, required this.locked, required this.onReady, this.onText});
   final Exercise ex;
   final bool locked;
   final ReadyCallback onReady;
+
+  /// The picked word, for showing the learner's answer under a rule card.
+  final ValueChanged<String>? onText;
 
   @override
   State<FillBlankExercise> createState() => _FillBlankExerciseState();
@@ -58,6 +61,7 @@ class _FillBlankExerciseState extends State<FillBlankExercise> {
                   ? null
                   : () {
                       setState(() => _picked = w);
+                      widget.onText?.call(w);
                       widget.onReady(() => _picked == ex.answer);
                     },
               child: Text(

@@ -286,7 +286,9 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
                     ),
                   ),
                 ],
-                if (widget.quote case final quote?) ...[
+                // With rules, the recap takes the space: the quote card would push it
+                // out of sight on a phone screen.
+                if (widget.quote case final quote? when widget.rules.isEmpty) ...[
                   const SizedBox(height: 16),
                   Flexible(
                     flex: 3,

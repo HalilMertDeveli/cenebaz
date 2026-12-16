@@ -7,10 +7,13 @@ import '../theme.dart';
 import 'common.dart';
 
 class SelectExercise extends ConsumerStatefulWidget {
-  const SelectExercise({super.key, required this.ex, required this.locked, required this.onReady});
+  const SelectExercise({super.key, required this.ex, required this.locked, required this.onReady, this.onText});
   final Exercise ex;
   final bool locked;
   final ReadyCallback onReady;
+
+  /// The picked word, for showing the learner's answer under a rule card.
+  final ValueChanged<String>? onText;
 
   @override
   ConsumerState<SelectExercise> createState() => _SelectExerciseState();
@@ -22,6 +25,7 @@ class _SelectExerciseState extends ConsumerState<SelectExercise> {
   void _pick(Choice c) {
     if (widget.locked) return;
     setState(() => _picked = c.text);
+    widget.onText?.call(c.text);
     ref.read(speechProvider).say(c.text);
     widget.onReady(() => _picked == widget.ex.answer);
   }
