@@ -14,9 +14,32 @@
           "type": "lesson",
           "title": "Dinleme: Harfler ve sayılar",
           "description": "Harf adlarını, telefon numarasını ve thirteen/thirty farkını duy",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "thirteen mi, thirty mi?",
+              "body": "**-teen** ile biten sayılarda vurgu sondadır: *thir-TEEN*. **-ty** ile bitenlerde vurgu baştadır: *THIR-ty*. Sayıyı duyarken son heceye kulak ver.",
+              "examples": [
+                "It's thirteen, not thirty. — On üç, otuz değil.",
+                "My number is forty, not fourteen. — Numaram kırk, on dört değil."
+              ],
+              "tip": "Teen uzun bir iii ile biter (thirteeen), ty kısa keser (THIRty)."
+            },
+            {
+              "id": "r2",
+              "title": "Can I have your ...?",
+              "body": "Birinden bilgi isterken **Can I have your ...?** kalıbı kullanılır. Türkçedeki *... alabilir miyim?* gibidir.",
+              "examples": [
+                "Can I have your phone number? — Telefon numaranı alabilir miyim?",
+                "Can I have your email address? — E-posta adresini alabilir miyim?"
+              ],
+              "tip": "Can I have = alabilir miyim. Your'u atlama: numarayı değil, ONUN numarasını istiyorsun."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Can I have your phone number, please?",
               "answers": [
                 "Can I have your phone number, please?"
@@ -24,6 +47,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It's thirteen, not thirty.",
               "answers": [
                 "It's thirteen, not thirty.",
@@ -65,6 +89,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "My house number is forty, not fourteen.",
               "answers": [
                 "My house number is forty, not fourteen.",
@@ -73,6 +98,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Can I have ___ email address?",
               "translation": "E-posta adresini alabilir miyim?",
               "answer": "your",
@@ -120,6 +146,18 @@
           "type": "lesson",
           "title": "Okuma: Kayıt formu",
           "description": "Kerem'in futbol kampı formunu oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "first name ve surname",
+              "body": "Formlarda **first name** adın, **surname** (ya da *last name*) soyadındır. Telefon satırı **phone number**, kişi bilgisi ise **a student at ...** gibi yazılır.",
+              "examples": [
+                "Surname: Erdem — Soyadı: Erdem",
+                "Kerem is a student at Park School. — Kerem, Park Okulu'nda öğrenci."
+              ],
+              "tip": "Surname'deki sur'u 'soy' diye oku: surname = soyadı. Bir daha karışmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -136,6 +174,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "SUMMER FOOTBALL CAMP: REGISTRATION FORM\nFirst name: Kerem\nSurname: Erdem\nAge: 10\nPhone: 0533 220 4040 (Elif Erdem, sister)\nEmail: elif.erdem@mail.com\nDays: Monday, Wednesday and Friday\nTime: 9 am to 12 pm\nAbout me: I am a student at Park School. I play football every Sunday. I have football boots, but I don't have a ball. My English teacher is Ayla. She is very nice.",
               "question": "Kerem'in soyadı nasıl yazılıyor?",
               "options": [
@@ -213,6 +252,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem is ___ student at Park School.",
               "translation": "Kerem, Park Okulu'nda bir öğrenci.",
               "answer": "a",
@@ -224,6 +264,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Formda 'Surname' satırına ne yazılır?",
               "answer": "Erdem",
               "choices": [
@@ -438,6 +479,18 @@
           "type": "lesson",
           "title": "Konuşma: Kendini tanıt",
           "description": "Spor kulübünün masasında kendini tanıtma turu",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kısa cevap: Yes, I am.",
+              "body": "*Are you ...?* sorusuna sadece *Yes* demek yerine **Yes, I am.** / **No, I'm not.** demek daha doğaldır. *How do you spell ...?* sorulursa harfleri tek tek söylersin: **E-R-D-E-M**.",
+              "examples": [
+                "Are you a student? Yes, I am. — Öğrenci misin? Evet.",
+                "How do you spell your surname? — Soyadın nasıl yazılıyor?"
+              ],
+              "tip": "Soru 'Are you' ile gelir, cevap 'I am' ile döner: topu aynı fiille geri at."
+            }
+          ],
           "exercises": [
             {
               "type": "speak",
@@ -467,6 +520,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Görevli: 'How do you spell your surname?' En uygun cevap hangisi?",
               "answer": "E-R-D-E-M.",
               "choices": [
@@ -490,6 +544,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Görevli: 'Are you a student?' En uygun cevap hangisi?",
               "answer": "Yes, I am.",
               "choices": [
@@ -587,6 +642,28 @@
           "type": "lesson",
           "title": "Yazma: Üyelik formu",
           "description": "Kulüp formuna kendini anlatan dört cümle yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "on Saturdays: her cumartesi",
+              "body": "Her hafta tekrar eden günler için **on + gün + -s**: **on Saturdays**. Gün ve sabah birleşince de **on** kalır: **on Saturday mornings**.",
+              "examples": [
+                "I'm free on Saturday mornings. — Cumartesi sabahları boşum.",
+                "I'd like to swim on Saturdays. — Cumartesileri yüzmek istiyorum."
+              ],
+              "tip": "Cumartesi-leri = Saturday-s: Türkçedeki -leri eki İngilizcede tek bir s olur."
+            },
+            {
+              "id": "r2",
+              "title": "a university: sese bak",
+              "body": "**a/an** seçimi harfe değil **sese** bakar. *university* 'yu' sesiyle başlar, bu yüzden **a university student**. *student* gibi sessizle başlayanlarda da **a** gelir.",
+              "examples": [
+                "I'm a university student. — Üniversite öğrencisiyim.",
+                "My mother is a nurse. — Annem hemşire."
+              ],
+              "tip": "Kulağına sor, gözüne değil: a university, a uniform ama an apple."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
@@ -609,6 +686,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "İstanbul'da bir öğrenciyim.",
               "lang": "tr",
               "answers": [
@@ -646,6 +724,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Cumartesi günleri yüzmek istiyorum.",
               "lang": "tr",
               "answers": [
@@ -677,6 +756,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm ___ university student.",
               "translation": "Ben bir üniversite öğrencisiyim.",
               "answer": "a",
@@ -688,6 +768,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm free ___ Saturday mornings.",
               "translation": "Cumartesi sabahları boşum.",
               "answer": "on",
@@ -818,9 +899,32 @@
           "type": "lesson",
           "title": "Dinleme: Fiyatlar",
           "description": "Fiyatları duy: £3.50, fifteen ve fifty",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "fifteen mi, fifty mi?",
+              "body": "**fif-TEEN** (15) vurguyu sona, **FIF-ty** (50) başa verir. Fiyat söylerken önce pound, sonra kuruş gelir: **three pounds fifty** = £3.50.",
+              "examples": [
+                "It's fifteen, not fifty. — On beş, elli değil.",
+                "It's three pounds fifty. — Üç pound elli."
+              ],
+              "tip": "Fiyat bir sandviç: pound ekmeği önde, kuruş peyniri arkada. £3.50 = three pounds fifty."
+            },
+            {
+              "id": "r2",
+              "title": "some milk, a glass of water",
+              "body": "Süt, su gibi sayılamayan şeylerde **some** (biraz) kullanılır: **some milk**. Tek porsiyon için kabı söylersin: **a glass of water, a cup of tea**.",
+              "examples": [
+                "I'd like some milk in my coffee. — Kahveme biraz süt istiyorum.",
+                "Can I have a glass of water? — Bir bardak su alabilir miyim?"
+              ],
+              "tip": "Kap + of + içecek: a glass OF water. Of'u atlarsan bardak boş kalır."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It's three pounds fifty.",
               "answers": [
                 "It's three pounds fifty.",
@@ -839,6 +943,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "It's fifteen, not fifty.",
               "answers": [
                 "It's fifteen, not fifty.",
@@ -849,6 +954,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'd like ___ milk in my coffee.",
               "translation": "Kahveme biraz süt istiyorum.",
               "answer": "some",
@@ -860,6 +966,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I'd like a cup of tea and an apple.",
               "answers": [
                 "I'd like a cup of tea and an apple.",
@@ -868,6 +975,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Do you want some milk?",
               "answers": [
                 "Do you want some milk?"
@@ -881,6 +989,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Can I have a glass ___ water?",
               "translation": "Bir bardak su alabilir miyim?",
               "answer": "of",
@@ -928,9 +1037,22 @@
           "type": "lesson",
           "title": "Okuma: Menü ve fiyatlar",
           "description": "Londra'daki bir kafenin menüsünü oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "İki kahve = two coffees",
+              "body": "Kafede sipariş verirken içecekler porsiyon olarak sayılır ve **-s** alır: **two coffees, three teas**. Fiyatta *£* işareti **pounds** diye okunur: *£4.00* = **four pounds**.",
+              "examples": [
+                "Two coffees, please. — İki kahve, lütfen.",
+                "The egg sandwich is four pounds. — Yumurtalı sandviç dört pound."
+              ],
+              "tip": "Fincanla gelen kahve sayılır: two coffees. Kahve çekirdeği değil, fincan sayıyorsun."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "THE GREEN CUP CAFÉ, LONDON\nDrinks: tea £2.00, coffee £2.50, hot chocolate £3.00, orange juice £2.80\nFood: cheese sandwich £4.50, egg sandwich £4.00, chocolate cake £3.50, apple £0.80\nToday only: two coffees for £4.00!\nWe open at 8 am and close at 6 pm. We don't have fish or meat. On Sunday, children under ten eat free. There is a small garden next to the café.",
               "question": "How much is a chocolate cake?",
               "options": [
@@ -944,6 +1066,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "THE GREEN CUP CAFÉ, LONDON\nDrinks: tea £2.00, coffee £2.50, hot chocolate £3.00, orange juice £2.80\nFood: cheese sandwich £4.50, egg sandwich £4.00, chocolate cake £3.50, apple £0.80\nToday only: two coffees for £4.00!\nWe open at 8 am and close at 6 pm. We don't have fish or meat. On Sunday, children under ten eat free. There is a small garden next to the café.",
               "question": "Bugün iki kahve kaç para?",
               "options": [
@@ -1021,6 +1144,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Two ___, please.",
               "translation": "İki kahve, lütfen.",
               "answer": "coffees",
@@ -1032,6 +1156,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Menüde 'egg sandwich £4.00' yazıyor. Fiyat ne?",
               "answer": "four pounds",
               "choices": [
@@ -1239,6 +1364,18 @@
           "type": "lesson",
           "title": "Konuşma: Sipariş ver",
           "description": "Garsonla baştan sona bir sipariş turu",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Here you are. That's all.",
+              "body": "Bir şey uzatırken **Here you are.** dersin; kasada para verirken bu kalıp kullanılır. Garson *Is that all?* derse **Yes, that's all, thanks.** diye kapatırsın.",
+              "examples": [
+                "Here you are. — Buyurun.",
+                "Can I have some sugar? — Biraz şeker alabilir miyim?"
+              ],
+              "tip": "Here you are = buyurun: elin uzanırken söylenir, elin boşken değil."
+            }
+          ],
           "exercises": [
             {
               "type": "speak",
@@ -1268,6 +1405,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Garson: 'Is that all?' En uygun cevap hangisi?",
               "answer": "Yes, that's all, thanks.",
               "choices": [
@@ -1291,6 +1429,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Kasiyer: 'That's six pounds fifty.' En uygun cevap hangisi?",
               "answer": "Here you are.",
               "choices": [
@@ -1383,9 +1522,32 @@
           "type": "lesson",
           "title": "Yazma: Alışveriş listesi",
           "description": "Kerem'e markete gitmeden önce kısa bir not yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "some eggs, a bottle of water",
+              "body": "Alışveriş notunda çoğul ve sayılamayan şeyler için **some**: **some bread, some eggs**. Sıvılar kapla sayılır: **two bottles of water**; tek şey için **a/an**: **an apple**.",
+              "examples": [
+                "Please buy some bread. — Lütfen biraz ekmek al.",
+                "Buy three bottles of water. — Üç şişe su al."
+              ],
+              "tip": "Şişe çoğalır, su çoğalmaz: two bottles of water, two waters değil."
+            },
+            {
+              "id": "r2",
+              "title": "Don't buy ...: olumsuz emir",
+              "body": "Birine bir şeyi yapmamasını söylerken fiilin önüne **Don't** koyarsın: **Don't buy cheese.** Türkçedeki *-ma/-me* eki gibidir.",
+              "examples": [
+                "Don't buy cheese, we have some. — Peynir alma, biraz var.",
+                "Don't forget the milk! — Sütü unutma!"
+              ],
+              "tip": "Al-ma = Don't buy: Türkçe olumsuzluğu sona ekler, İngilizce en başa Don't koyar."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem, lütfen marketten biraz ekmek al.",
               "lang": "tr",
               "answers": [
@@ -1408,6 +1570,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Altı elma ve iki şişe su al.",
               "lang": "tr",
               "answers": [
@@ -1429,6 +1592,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Peynir alma, biraz var.",
               "lang": "tr",
               "answers": [
@@ -1471,6 +1635,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We need ___ eggs for the cake.",
               "translation": "Kek için biraz yumurta lazım.",
               "answer": "some",
@@ -1482,6 +1647,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please buy ___ apple for Kerem.",
               "translation": "Lütfen Kerem için bir elma al.",
               "answer": "an",
@@ -1493,6 +1659,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Buy three ___ of water.",
               "translation": "Üç şişe su al.",
               "answer": "bottles",
@@ -1622,9 +1789,32 @@
           "type": "lesson",
           "title": "Dinleme: Sesli mesaj",
           "description": "Sesli mesajda saati ve yeri yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Buluşma: at five, on Monday",
+              "body": "Saat için **at**: **at five**. Gün için **on**: **on Monday**. Yer için genelde **in/at**: **in the park, at the bus stop**.",
+              "examples": [
+                "Let's meet in the park at five. — Saat beşte parkta buluşalım.",
+                "See you on Monday! — Pazartesi görüşürüz!"
+              ],
+              "tip": "Saat iğne ucu (at), gün masa (on), park büyük alan (in)."
+            },
+            {
+              "id": "r2",
+              "title": "want to meet: to + fiil",
+              "body": "**want**tan sonra fiil geliyorsa araya **to** girer: **Do you want to meet?** *Do you want meet* yanlıştır.",
+              "examples": [
+                "Do you want to meet on Sunday? — Pazar buluşmak ister misin?",
+                "What time do you want to meet? — Saat kaçta buluşmak istiyorsun?"
+              ],
+              "tip": "Want ve fiil arasında hep bir to köprüsü var: want TO meet."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Let's meet in the park at five.",
               "answers": [
                 "Let's meet in the park at five.",
@@ -1633,6 +1823,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "What time do you want to meet?",
               "answers": [
                 "What time do you want to meet?"
@@ -1646,6 +1837,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Do you want ___ meet on Sunday?",
               "translation": "Pazar günü buluşmak ister misin?",
               "answer": "to",
@@ -1672,6 +1864,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The film starts at eight fifteen.",
               "answers": [
                 "The film starts at eight fifteen.",
@@ -1680,6 +1873,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "See you ___ Monday!",
               "translation": "Pazartesi görüşürüz!",
               "answer": "on",
@@ -1727,6 +1921,18 @@
           "type": "lesson",
           "title": "Okuma: Arkadaş mesajları",
           "description": "Sam ve Elif'in mesajlaşmasını oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Are you free on Saturday?",
+              "body": "Birini davet etmeden önce **Are you free on ...?** diye sorarsın; *free* burada *boş, müsait* demektir. Saati sormak için **What time do we meet?**",
+              "examples": [
+                "Are you free on Saturday? — Cumartesi boş musun?",
+                "What time do we meet? — Saat kaçta buluşuyoruz?"
+              ],
+              "tip": "Free = bedava ama 'boş' da demek: Are you free? cebini değil takvimini sorar."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1820,6 +2026,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Are you free ___ Saturday?",
               "translation": "Cumartesi müsait misin?",
               "answer": "on",
@@ -1831,6 +2038,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Sam'e buluşma saatini sor. Doğru soru hangisi?",
               "answer": "What time do we meet?",
               "choices": [
@@ -2035,6 +2243,18 @@
           "type": "lesson",
           "title": "Konuşma: Buluşma ayarla",
           "description": "Sam'i telefonda sinemaya davet et, saat ve yer belirle",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kibarca hayır: Sorry, I'm busy.",
+              "body": "Bir teklifi reddederken önce özür dile, sonra nedenini ve yeni öneriyi söyle: **Sorry, I'm busy. Tuesday?** Yer sormak için **Where shall we meet?** ya da **Where do we meet?**",
+              "examples": [
+                "Sorry, I'm busy. How about Tuesday? — Üzgünüm, meşgulüm. Salıya ne dersin?",
+                "See you in the park at five. — Saat beşte parkta görüşürüz."
+              ],
+              "tip": "Hayır sandviçi: Sorry + neden + yeni öneri. Tek başına No kaba kaçar."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -2064,6 +2284,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Sam: 'What time is good for you?' En uygun cevap hangisi?",
               "answer": "At five o'clock.",
               "choices": [
@@ -2087,6 +2308,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşın: 'Let's meet on Monday.' Sen o gün meşgulsün. En uygun cevap hangisi?",
               "answer": "Sorry, I'm busy. Tuesday?",
               "choices": [
@@ -2110,6 +2332,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Nerede buluşalım?",
               "lang": "tr",
               "answers": [
@@ -2129,6 +2352,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Saat beşte parkta görüşürüz.",
               "lang": "tr",
               "answers": [
@@ -2180,6 +2404,28 @@
           "type": "lesson",
           "title": "Yazma: Kısa mesaj",
           "description": "Sam'e pikniği anlatan dört cümlelik bir mesaj yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Let's ...: hadi ... yapalım",
+              "body": "Öneri yaparken **Let's + fiil**: **Let's have a picnic.** Türkçedeki *-elim / -alım* eki gibidir. *Piknik yapmak* da **have a picnic**tir, *make* değil.",
+              "examples": [
+                "Let's have a picnic in the park. — Parkta piknik yapalım.",
+                "Let's meet at half past four. — Dört buçukta buluşalım."
+              ],
+              "tip": "Yapalım = Let's: Türkçe -elim'i sona ekler, İngilizce Let's'i başa koyar."
+            },
+            {
+              "id": "r2",
+              "title": "but: ama",
+              "body": "İki zıt fikri bağlarken **but** kullanılır: *I can't come on Monday, but I'm free on Tuesday.* Önüne genelde virgül gelir.",
+              "examples": [
+                "I can't come on Monday, but I'm free on Tuesday. — Pazartesi gelemem ama salı boşum.",
+                "Kerem wants to come, too. — Kerem de gelmek istiyor."
+              ],
+              "tip": "But bir terazi: bir yanda olmaz, öbür yanda olur."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
@@ -2203,6 +2449,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Saat ikide parkta piknik yapalım.",
               "lang": "tr",
               "answers": [
@@ -2285,6 +2532,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I can't come on Monday, ___ I'm free on Tuesday.",
               "translation": "Pazartesi gelemem ama salı boşum.",
               "answer": "but",

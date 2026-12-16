@@ -29,6 +29,18 @@
           "type": "lesson",
           "title": "Taşındım!",
           "description": "have/has + V3: I have moved, she has found",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have/has + V3: sonucu şimdi",
+              "body": "Geçmişte olmuş ama sonucu **şimdi** önemli olan olaylar için **have/has + V3** kullanılır: **I have moved to İzmir** (şimdi İzmir'deyim). *He, she, it* ile **has**.",
+              "examples": [
+                "She has found a job in the city. — Şehirde bir iş buldu.",
+                "I've found a new flat. — Yeni bir daire buldum."
+              ],
+              "tip": "Present perfect bir köprü: bir ayağı geçmişte, öbürü bugünde."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -55,6 +67,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ moved to İzmir.",
               "translation": "İzmir'e taşındım.",
               "answer": "have",
@@ -66,6 +79,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yeni bir daire buldum.",
               "lang": "tr",
               "answers": [
@@ -88,6 +102,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She ___ found a job in the city.",
               "translation": "Şehirde bir iş buldu.",
               "answer": "has",
@@ -155,6 +170,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem has carried all the boxes.",
               "lang": "en",
               "answers": [
@@ -182,9 +198,22 @@
           "type": "lesson",
           "title": "Komşularla tanışmak",
           "description": "V3 hâlleri: met, seen, bought, made",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "V3: met, seen, bought, made",
+              "body": "Düzensiz fiillerin üçüncü hâli (**V3**) ezberlenir: **meet → met → met, see → saw → seen, buy → bought → bought, make → made → made**. **have** ile hep **V3** kullanılır: *I have seen*, *I have saw* değil.",
+              "examples": [
+                "I have met my new neighbour. — Yeni komşumla tanıştım.",
+                "They have bought new curtains. — Yeni perdeler aldılar."
+              ],
+              "tip": "Saw yalnız yürür, seen have'in koluna girer: I saw / I have seen."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have ___ my new neighbour.",
               "translation": "Yeni komşumla tanıştım.",
               "answer": "met",
@@ -196,6 +225,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "görmek (V3)",
               "answer": "seen",
               "choices": [
@@ -215,6 +245,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Komşum bana bir kek yaptı.",
               "lang": "tr",
               "answers": [
@@ -236,6 +267,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "They have ___ new curtains.",
               "translation": "Yeni perdeler aldılar.",
               "answer": "bought",
@@ -247,6 +279,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Anahtarlarımı kaybettim.",
               "lang": "tr",
               "answers": [
@@ -299,6 +332,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "He has made tea.",
               "choices": [
@@ -434,9 +468,22 @@
           "type": "lesson",
           "title": "Buldun mu, ödedin mi?",
           "description": "Have you…? Has she…? kısa cevaplar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Have you ...? Yes, I have.",
+              "body": "Soru için **Have/Has** başa geçer: **Have you found a flat?** Kısa cevap: **Yes, I have. / No, she hasn't.** Kısa cevapta fiil tekrarlanmaz.",
+              "examples": [
+                "Has she paid the rent? — Kirayı ödedi mi?",
+                "Has Elif paid the bill? No, she hasn't. — Elif faturayı ödedi mi? Hayır."
+              ],
+              "tip": "Soruyu Have açtıysa cevabı have kapatır: Have you...? Yes, I have."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ you found a flat?",
               "translation": "Bir daire buldun mu?",
               "answer": "Have",
@@ -448,6 +495,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Have you met him?\" sorusuna doğru kısa cevap",
               "answer": "Yes, I have.",
               "choices": [
@@ -464,6 +512,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Elif yeni komşularla tanıştı mı?",
               "lang": "tr",
               "answers": [
@@ -484,6 +533,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Has she paid the rent?",
               "lang": "en",
               "answers": [
@@ -501,6 +551,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Has Elif paid the bill? No, she ___.",
               "translation": "Elif faturayı ödedi mi? Hayır, ödemedi.",
               "answer": "hasn't",
@@ -544,6 +595,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem kutuları taşıdı mı?",
               "lang": "tr",
               "answers": [
@@ -572,9 +624,22 @@
           "type": "lesson",
           "title": "Ev ve semt",
           "description": "neighbourhood, landlord, furniture",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "furniture: sayılamaz",
+              "body": "**furniture** (mobilya) sayılamaz: *a furniture* ya da *furnitures* denmez; **some furniture** ya da **a piece of furniture** dersin. Ev sahibi **landlord**, semt **neighbourhood**.",
+              "examples": [
+                "I need some furniture. — Biraz mobilyaya ihtiyacım var.",
+                "The landlord is very kind. — Ev sahibi çok kibar."
+              ],
+              "tip": "Türkçede mobilyalar çoğul olur, İngilizcede furniture tek bir yığın: s takma."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "mobilya",
               "answer": "furniture",
               "choices": [
@@ -598,6 +663,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "semt, mahalle",
               "answer": "neighbourhood",
               "choices": [
@@ -617,6 +683,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I need some ___.",
               "translation": "Biraz mobilyaya ihtiyacım var.",
               "answer": "furniture",
@@ -628,6 +695,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ev sahibi çok kibar.",
               "lang": "tr",
               "answers": [
@@ -766,6 +834,18 @@
           "type": "lesson",
           "title": "Hiç gittin mi?",
           "description": "Have you ever…? / I have never… ; abroad, concert, once",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Have you ever ...? I have never ...",
+              "body": "Hayatın boyunca bir şeyi yapıp yapmadığını sorarken **Have you ever + V3?** kullanılır. Hiç yapmadıysan **I have never + V3**: *I have never ridden a horse.*",
+              "examples": [
+                "Have you ever been to London? — Hiç Londra'ya gittin mi?",
+                "I have never been to a concert. — Hiç konsere gitmedim."
+              ],
+              "tip": "Never zaten 'hiç': I haven't never deme, çift olumsuz İngilizcede çarpışır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -792,6 +872,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Have you ___ been abroad?",
               "translation": "Hiç yurt dışına gittin mi?",
               "answer": "ever",
@@ -803,6 +884,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hiç Londra'ya gittin mi?",
               "lang": "tr",
               "answers": [
@@ -822,6 +904,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I have never ridden a horse.",
               "choices": [
@@ -863,6 +946,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She has never tried Turkish coffee.",
               "lang": "en",
               "answers": [
@@ -889,6 +973,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have tried sushi ___.",
               "translation": "Bir kez suşi denedim.",
               "answer": "once",
@@ -900,6 +985,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hiç konsere gitmedim.",
               "lang": "tr",
               "answers": [
@@ -931,9 +1017,22 @@
           "type": "lesson",
           "title": "Gitti mi, gidip geldi mi?",
           "description": "been to (gidip döndü) ve gone to (hâlâ orada); twice",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "been to mu, gone to mu?",
+              "body": "**has been to** gidip **döndü** demektir: *I have been to Rome twice.* **has gone to** ise gitti ve **hâlâ orada**: *He has gone to the museum* (şu an burada değil).",
+              "examples": [
+                "Kerem isn't here. He has gone to the museum. — Kerem burada değil. Müzeye gitti.",
+                "I have been to Rome twice. — Roma'ya iki kez gittim."
+              ],
+              "tip": "Been = bilet gidiş-dönüş, gone = tek yön. Gone diyorsan kişi hâlâ yolda."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Sam has gone to Paris.\" ne demek?",
               "answer": "Sam Paris'e gitti, şu an orada.",
               "choices": [
@@ -950,6 +1049,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem isn't here. He has ___ to the museum.",
               "translation": "Kerem burada değil. Müzeye gitti.",
               "answer": "gone",
@@ -961,6 +1061,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have ___ to Rome twice.",
               "translation": "Roma'ya iki kez gittim.",
               "answer": "been",
@@ -991,6 +1092,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Babam iki kez yurt dışına gitti.",
               "lang": "tr",
               "answers": [
@@ -1046,6 +1148,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Have you been to the new museum?",
               "lang": "en",
               "answers": [
@@ -1190,9 +1293,22 @@
           "type": "lesson",
           "title": "Ne zaman?",
           "description": "present perfect mi, past simple mı? yesterday, last year, ago",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Zaman söylendiyse past simple",
+              "body": "Belli bir geçmiş zaman (**yesterday, last summer, two days ago**) söylendiyse **past simple** kullanılır: *I went to Rome last summer.* Zaman belirsizse **present perfect**: *I have been to Rome.*",
+              "examples": [
+                "I went to a concert yesterday. — Dün bir konsere gittim.",
+                "When did you go to Rome? — Roma'ya ne zaman gittin?"
+              ],
+              "tip": "Yesterday görünce have'i kapıda bırak: tarih varsa V2."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to Rome last summer.",
               "translation": "Geçen yaz Roma'ya gittim.",
               "answer": "went",
@@ -1204,6 +1320,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru soru hangisi?",
               "answer": "When did you go to Rome?",
               "choices": [
@@ -1220,6 +1337,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Dün bir konsere gittim.",
               "lang": "tr",
               "answers": [
@@ -1240,6 +1358,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I have ridden a camel once.",
               "lang": "en",
               "answers": [
@@ -1259,6 +1378,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She ___ the ferry two days ago.",
               "translation": "İki gün önce vapura bindi.",
               "answer": "took",
@@ -1302,6 +1422,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Have you ever been to a festival?\" \"Yes, I have.\" Doğru devam hangisi?",
               "answer": "I went to one last summer.",
               "choices": [
@@ -1318,6 +1439,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hiç Türk kahvesi denedin mi?",
               "lang": "tr",
               "answers": [
@@ -1347,6 +1469,18 @@
           "type": "lesson",
           "title": "Deneyim kelimeleri",
           "description": "ferry, ride, try, festival, museum",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "ride → rode → ridden",
+              "body": "Bisiklet, at, deve gibi üstüne binilen şeyler için **ride** kullanılır: **ride a bike, ride a camel**. Üç hâli: **ride → rode → ridden**.",
+              "examples": [
+                "I have never ridden a bike. — Hiç bisiklete binmedim.",
+                "Kerem has been to İzmir twice. — Kerem iki kez İzmir'e gitti."
+              ],
+              "tip": "Ata da bisiklete de ride: bacakların iki yanda ise ride."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1373,6 +1507,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "binmek (bisiklet, at)",
               "answer": "ride",
               "choices": [
@@ -1396,6 +1531,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have never ___ a bike.",
               "translation": "Hiç bisiklete binmedim.",
               "answer": "ridden",
@@ -1407,6 +1543,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hiç yurt dışında yaşamadım.",
               "lang": "tr",
               "answers": [
@@ -1458,6 +1595,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We have been to three festivals this summer.",
               "lang": "en",
               "answers": [
@@ -1481,6 +1619,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem has been to İzmir ___.",
               "translation": "Kerem İzmir'e iki kez gitti.",
               "answer": "twice",
@@ -1545,6 +1684,18 @@
           "type": "lesson",
           "title": "Az önce",
           "description": "have just + V3: I have just paid the bill",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have just + V3: az önce",
+              "body": "*Az önce, yeni* yapılmış şeyler için **have/has + just + V3**: **I have just paid the bill.** **just**, **have** ile **V3**'ün arasına girer.",
+              "examples": [
+                "The courier has just arrived. — Kurye az önce geldi.",
+                "Kerem has just tidied his room. — Kerem odasını az önce topladı."
+              ],
+              "tip": "Just sandviçin peyniri: have ile V3 arasında durur. have JUST paid."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1571,6 +1722,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have ___ done the laundry.",
               "translation": "Çamaşırları az önce yıkadım.",
               "answer": "just",
@@ -1582,6 +1734,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kurye az önce geldi.",
               "lang": "tr",
               "answers": [
@@ -1603,6 +1756,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "She has just paid the bill.",
               "choices": [
@@ -1652,6 +1806,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem has just tidied his room.",
               "lang": "en",
               "answers": [
@@ -1671,6 +1826,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have just ___ the bill.",
               "translation": "Faturayı az önce ödedim.",
               "answer": "paid",
@@ -1692,9 +1848,22 @@
           "type": "lesson",
           "title": "Zaten",
           "description": "have already + V3",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have already: zaten",
+              "body": "*Zaten* (beklenenden önce) için **have/has + already + V3**: **I have already paid the rent.** **already** de **have** ile **V3**'ün arasına girer.",
+              "examples": [
+                "Kerem has already washed the dishes. — Kerem bulaşıkları zaten yıkadı.",
+                "I have already booked the tickets. — Biletleri zaten ayırttım."
+              ],
+              "tip": "Already = 'çoktan': sen sormadan iş bitmiş."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "She has already tidied the kitchen.",
               "choices": [
@@ -1711,6 +1880,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Don't worry, I have ___ paid the rent.",
               "translation": "Merak etme, kirayı zaten ödedim.",
               "answer": "already",
@@ -1722,6 +1892,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem bulaşıkları zaten yıkadı.",
               "lang": "tr",
               "answers": [
@@ -1745,6 +1916,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Biletleri zaten ayırttım.",
               "lang": "tr",
               "answers": [
@@ -1824,6 +1996,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I have already tidied my room.",
               "lang": "en",
               "answers": [
@@ -1840,6 +2013,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "They have already ___ the furniture.",
               "translation": "Mobilyaları zaten teslim ettiler.",
               "answer": "delivered",
@@ -1977,9 +2151,22 @@
           "type": "lesson",
           "title": "Henüz",
           "description": "yet: haven't… yet ve Have you… yet?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "yet: henüz (sonda)",
+              "body": "*Henüz* için **yet** kullanılır ve cümlenin **sonuna** gelir. Olumsuzda *henüz ...madı*: **I haven't paid the bill yet.** Soruda *-dı mı?*: **Have you booked the tickets yet?**",
+              "examples": [
+                "The delivery hasn't arrived yet. — Teslimat henüz gelmedi.",
+                "Have you done the laundry yet? No, not yet. — Çamaşırı yıkadın mı? Hayır, henüz değil."
+              ],
+              "tip": "Yet kuyrukta bekler: cümlenin sonunda 'henüz' diye sallanır."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I haven't paid the bill ___.",
               "translation": "Faturayı henüz ödemedim.",
               "answer": "yet",
@@ -1991,6 +2178,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The delivery ___ arrived yet.",
               "translation": "Teslimat henüz gelmedi.",
               "answer": "hasn't",
@@ -2002,6 +2190,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Henüz odamı toplamadım.",
               "lang": "tr",
               "answers": [
@@ -2023,6 +2212,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Biletleri ayırttın mı?",
               "lang": "tr",
               "answers": [
@@ -2044,6 +2234,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Have you done the laundry yet?\" sorusuna olumsuz kısa cevap",
               "answer": "No, not yet.",
               "choices": [
@@ -2092,6 +2283,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I haven't done my errands yet.",
               "lang": "en",
               "answers": [
@@ -2121,9 +2313,22 @@
           "type": "lesson",
           "title": "Yapılacaklar listesi",
           "description": "just, already, yet bir arada",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "just, already, yet",
+              "body": "**just** = az önce, **already** = zaten (ikisi **have** ile **V3** arasına), **yet** = henüz (olumsuz ve soruda, **sona**).",
+              "examples": [
+                "I've already booked a taxi. — Zaten taksi ayırttım.",
+                "Kerem hasn't called yet. — Kerem henüz aramadı."
+              ],
+              "tip": "Just ve already ortada oturur, yet en arkada ayakta bekler."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Az önce\" İngilizcede hangisi?",
               "answer": "just",
               "choices": [
@@ -2143,6 +2348,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem has ___ called. He's on his way.",
               "translation": "Kerem az önce aradı. Yolda.",
               "answer": "just",
@@ -2154,6 +2360,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem henüz aramadı.",
               "lang": "tr",
               "answers": [
@@ -2207,6 +2414,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru soru hangisi?",
               "answer": "Has the courier arrived yet?",
               "choices": [
@@ -2223,6 +2431,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "My mother has just tidied the kitchen.",
               "lang": "en",
               "answers": [
@@ -2242,6 +2451,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've ___ booked a taxi, so we can leave at eight.",
               "translation": "Zaten bir taksi ayarladım, sekizde çıkabiliriz.",
               "answer": "already",
@@ -2311,6 +2521,18 @@
           "type": "lesson",
           "title": "Yapmam gerekiyor",
           "description": "have to / has to + fiil",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have to / has to: zorunda",
+              "body": "Bir kuraldan ya da durumdan gelen zorunluluk için **have to + yalın fiil**: **I have to wear a badge.** *He, she, it* ile **has to**: *Elif has to start at nine.*",
+              "examples": [
+                "I have to go to a meeting today. — Bugün bir toplantıya gitmem gerekiyor.",
+                "Deniz has to leave early today. — Deniz bugün erken çıkmak zorunda."
+              ],
+              "tip": "Have to 'hafta', has to 'hasta' diye okunur. Ama zorunda olan sensin, hasta değil!"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2337,6 +2559,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ to wear a badge at work.",
               "translation": "İşte yaka kartı takmam gerekiyor.",
               "answer": "have",
@@ -2348,6 +2571,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif ___ to start at nine.",
               "translation": "Elif'in dokuzda başlaması gerekiyor.",
               "answer": "has",
@@ -2359,6 +2583,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bugün bir toplantıya gitmem gerekiyor.",
               "lang": "tr",
               "answers": [
@@ -2384,6 +2609,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Müdür bu görevi bitirmek zorunda.",
               "lang": "tr",
               "answers": [
@@ -2437,6 +2663,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "Deniz has to leave early today.",
               "choices": [
@@ -2453,6 +2680,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We have to finish the task by Friday.",
               "lang": "en",
               "answers": [
@@ -2483,9 +2711,22 @@
           "type": "lesson",
           "title": "Gerek yok",
           "description": "don't have to / doesn't have to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "don't have to: gerek yok",
+              "body": "**don't / doesn't have to** *yasak* değil, *gerek yok, zorunda değilsin* demektir: **You don't have to wear a suit.** (İstersen giyersin.)",
+              "examples": [
+                "Mia doesn't have to come to the meeting. — Mia'nın toplantıya gelmesi gerekmiyor.",
+                "We don't have to work on Saturday. — Cumartesi çalışmak zorunda değiliz."
+              ],
+              "tip": "Don't have to = serbestsin, rahatla. Yasak değil, sadece zorunlu değil."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ have to wear a suit here.",
               "translation": "Burada takım elbise giymek zorunda değilsin.",
               "answer": "don't",
@@ -2497,6 +2738,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia ___ have to come to the meeting.",
               "translation": "Mia'nın toplantıya gelmesi gerekmiyor.",
               "answer": "doesn't",
@@ -2508,6 +2750,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Cumartesi çalışmak zorunda değiliz.",
               "lang": "tr",
               "answers": [
@@ -2530,6 +2773,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem'in erken kalkması gerekmiyor.",
               "lang": "tr",
               "answers": [
@@ -2551,6 +2795,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Do I have to bring my laptop?\" sorusuna olumsuz kısa cevap",
               "answer": "No, you don't.",
               "choices": [
@@ -2599,6 +2844,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Selin doesn't have to check every task.",
               "lang": "en",
               "answers": [
@@ -2619,6 +2865,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Zorunda değilsin\" İngilizcede hangisi?",
               "answer": "You don't have to.",
               "choices": [
@@ -2761,9 +3008,22 @@
           "type": "lesson",
           "title": "Gerekiyor mu?",
           "description": "Do I have to…? Does she have to…? kısa cevaplar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Do I have to ...?",
+              "body": "**have to** ile soru **do/does** ile kurulur: **Do I have to wear a badge? Does she have to work late?** Kısa cevap: **Yes, she does. / No, you don't.**",
+              "examples": [
+                "Does Mia have to learn Turkish? — Mia'nın Türkçe öğrenmesi gerekiyor mu?",
+                "What do I have to do first? — Önce ne yapmam gerekiyor?"
+              ],
+              "tip": "Have to normal bir fiil gibi davranır: Have I to...? deme, Do I have to...? de."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ I have to wear a badge?",
               "translation": "Yaka kartı takmam gerekiyor mu?",
               "answer": "Do",
@@ -2775,6 +3035,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ Deniz have to work late?",
               "translation": "Deniz'in geç saate kadar çalışması gerekiyor mu?",
               "answer": "Does",
@@ -2786,6 +3047,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Toplantıya gitmem gerekiyor mu?",
               "lang": "tr",
               "answers": [
@@ -2810,6 +3072,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia'nın Türkçe öğrenmesi gerekiyor mu?",
               "lang": "tr",
               "answers": [
@@ -2829,6 +3092,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Does she have to work on Sunday?\" sorusuna olumlu kısa cevap",
               "answer": "Yes, she does.",
               "choices": [
@@ -2877,6 +3141,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "What time do you have to be at the office?",
               "lang": "en",
               "answers": [
@@ -2902,6 +3167,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru soru hangisi?",
               "answer": "What do I have to do first?",
               "choices": [
@@ -2923,6 +3189,18 @@
           "type": "lesson",
           "title": "Ofis hayatı",
           "description": "badge, department, schedule, task, colleague",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have a meeting, a lot of work",
+              "body": "Ofiste **have** çok çalışır: **have a meeting** (toplantısı olmak), **have a lot of work** (çok işi olmak). *İş* (work) sayılamaz: *a lot of work*, *many works* değil.",
+              "examples": [
+                "My manager has a meeting every Monday. — Müdürümün her pazartesi toplantısı var.",
+                "I have a lot of work today. — Bugün çok işim var."
+              ],
+              "tip": "Work sayılmaz ama task sayılır: a lot of work = many tasks."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2998,6 +3276,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bugün çok işim var.",
               "lang": "tr",
               "answers": [
@@ -3052,6 +3331,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The design department has a meeting at two.",
               "lang": "en",
               "answers": [
@@ -3078,6 +3358,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My manager ___ a meeting every Monday.",
               "translation": "Müdürümün her pazartesi toplantısı var.",
               "answer": "has",
@@ -3142,6 +3423,18 @@
           "type": "lesson",
           "title": "Kurallar",
           "description": "must / mustn't + fiil",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "must / mustn't: kural ve yasak",
+              "body": "Kurallar için **must + yalın fiil**: **You must wear a helmet.** **mustn't** ise **yasak**tır: **You mustn't park here.** Arkasına *to* gelmez.",
+              "examples": [
+                "You must be quiet in the library. — Kütüphanede sessiz olmalısınız.",
+                "You mustn't smoke here. — Burada sigara içmemelisin."
+              ],
+              "tip": "Mustn't = kırmızı ışık. Geçersen ceza var!"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3168,6 +3461,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ wear a helmet on a bike.",
               "translation": "Bisiklette kask takmalısın.",
               "answer": "must",
@@ -3179,6 +3473,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ park here. It isn't allowed.",
               "translation": "Buraya park etmemelisin. İzin verilmiyor.",
               "answer": "mustn't",
@@ -3190,6 +3485,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kütüphanede sessiz olmalısınız.",
               "lang": "tr",
               "answers": [
@@ -3211,6 +3507,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Burada sigara içmemelisin.",
               "lang": "tr",
               "answers": [
@@ -3266,6 +3563,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Tabelada \"No dogs\" yazıyor. Doğru cümle hangisi?",
               "answer": "You mustn't bring dogs here.",
               "choices": [
@@ -3282,6 +3580,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "You must pay a fine.",
               "lang": "en",
               "answers": [
@@ -3309,9 +3608,22 @@
           "type": "lesson",
           "title": "Tavsiyeler",
           "description": "should / shouldn't; advice sayılamaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "should + advice (sayılamaz)",
+              "body": "Tavsiye için **should / shouldn't + yalın fiil**: **You should drink more water.** **advice** sayılamaz: *an advice* ya da *advices* yok; **some advice** ya da **a piece of advice** de.",
+              "examples": [
+                "You shouldn't eat so much sugar. — Bu kadar çok şeker yememelisin.",
+                "Let me give you some advice. — Sana bir tavsiye vereyim."
+              ],
+              "tip": "Advice (isim) c ile, advise (fiil) s ile: isim sayılmaz, an advice deme."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "tavsiye, öğüt",
               "answer": "advice",
               "choices": [
@@ -3335,6 +3647,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ drink more water.",
               "translation": "Daha çok su içmelisin.",
               "answer": "should",
@@ -3346,6 +3659,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ eat so much sugar.",
               "translation": "Bu kadar çok şeker yememelisin.",
               "answer": "shouldn't",
@@ -3357,6 +3671,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bence bir doktora gitmelisin.",
               "lang": "tr",
               "answers": [
@@ -3381,6 +3696,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sana bir tavsiye vereyim.",
               "lang": "tr",
               "answers": [
@@ -3400,6 +3716,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşın çok yorgun. Hangi tavsiye uygun?",
               "answer": "You should go to bed early.",
               "choices": [
@@ -3448,6 +3765,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Deniz says I should buy a helmet.",
               "lang": "en",
               "answers": [
@@ -3600,9 +3918,22 @@
           "type": "lesson",
           "title": "mustn't mı, don't have to mu?",
           "description": "yasak ile gereksiz arasındaki fark",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "mustn't ≠ don't have to",
+              "body": "**mustn't** = yasak, yaparsan sorun olur. **don't have to** = gerek yok, istersen yaparsın. Türkçede ikisi de *-memelisin* gibi duyulabilir, ama anlamları zıttır.",
+              "examples": [
+                "You mustn't touch that. It's very hot! — Ona dokunmamalısın. Çok sıcak!",
+                "You don't have to come tomorrow. It's a holiday. — Yarın gelmek zorunda değilsin. Tatil."
+              ],
+              "tip": "Mustn't = kapı kilitli. Don't have to = kapı açık ama girmek zorunda değilsin."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"You mustn't park here.\" ne demek?",
               "answer": "Buraya park etmemelisin, yasak.",
               "choices": [
@@ -3619,6 +3950,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Kartla ödemek zorunda değilsin, nakit de olur.\" İngilizcesi hangisi?",
               "answer": "You don't have to pay by card.",
               "choices": [
@@ -3635,6 +3967,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ come tomorrow. It's a holiday.",
               "translation": "Yarın gelmek zorunda değilsin. Tatil.",
               "answer": "don't have to",
@@ -3646,6 +3979,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ touch that. It's very hot!",
               "translation": "Ona dokunmamalısın. Çok sıcak!",
               "answer": "mustn't",
@@ -3657,6 +3991,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Erken gelmek zorunda değilsin.",
               "lang": "tr",
               "answers": [
@@ -3677,6 +4012,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Müzede fotoğraf çekmemelisiniz.",
               "lang": "tr",
               "answers": [
@@ -3736,6 +4072,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Visitors don't have to pay on Sundays.",
               "lang": "en",
               "answers": [
@@ -3768,6 +4105,18 @@
           "type": "lesson",
           "title": "Ofis kuralları",
           "description": "recycle, quiet, allowed, sign",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "be allowed to: izinli",
+              "body": "*İzin var / yasak* için **be allowed to**: **You aren't allowed to eat here.** Kısa hâli: **Food isn't allowed.** Soru: **Should I recycle these bottles?**",
+              "examples": [
+                "Food isn't allowed in the meeting room. — Toplantı odasında yemek yasak.",
+                "You aren't allowed to eat here. — Burada yemek yemek yasak."
+              ],
+              "tip": "Allowed = izin kâğıdı. Not allowed = kâğıt yırtıldı."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3794,6 +4143,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Food isn't ___ in the meeting room.",
               "translation": "Toplantı odasına yiyecek sokmak yasak.",
               "answer": "allowed",
@@ -3805,6 +4155,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ recycle paper and plastic.",
               "translation": "Kâğıt ve plastiği geri dönüştürmeliyiz.",
               "answer": "should",
@@ -3816,6 +4167,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ofiste sessiz olmalıyız.",
               "lang": "tr",
               "answers": [
@@ -3837,6 +4189,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Burada yemek yemek yasak.",
               "lang": "tr",
               "answers": [
@@ -3860,6 +4213,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru soru hangisi?",
               "answer": "Should I recycle these bottles?",
               "choices": [
@@ -3986,6 +4340,18 @@
           "type": "lesson",
           "title": "Fazla pahalı!",
           "description": "too + sıfat; too … to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "too + sıfat: fazla",
+              "body": "**too** *gereğinden fazla* demektir ve olumsuz bir sonuç taşır: **too expensive for me** (alamam). **too ... to + fiil**: **too hot to drink** (içilemeyecek kadar sıcak).",
+              "examples": [
+                "This flat is too expensive for me. — Bu daire benim için fazla pahalı.",
+                "This coffee is too hot to drink. — Bu kahve içilemeyecek kadar sıcak."
+              ],
+              "tip": "Too = taşma çizgisi. Bardak too full ise su dökülür."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4012,6 +4378,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This flat is ___ expensive for me.",
               "translation": "Bu daire benim için fazla pahalı.",
               "answer": "too",
@@ -4023,6 +4390,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu kafe fazla kalabalık.",
               "lang": "tr",
               "answers": [
@@ -4043,6 +4411,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The music is too loud.",
               "lang": "en",
               "answers": [
@@ -4094,6 +4463,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "It's too hot to sleep.",
               "choices": [
@@ -4110,6 +4480,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This coffee is too hot ___ drink.",
               "translation": "Bu kahve içmek için fazla sıcak.",
               "answer": "to",
@@ -4131,9 +4502,22 @@
           "type": "lesson",
           "title": "Yeterince",
           "description": "sıfat + enough, not + sıfat + enough",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "sıfat + enough: yeterince",
+              "body": "**enough** sıfattan **sonra** gelir: **big enough, close enough**. *enough big* yanlıştır. Olumsuz: **isn't big enough** (yeterince büyük değil).",
+              "examples": [
+                "The kitchen isn't big enough. — Mutfak yeterince büyük değil.",
+                "Is the flat close enough to the sea? — Daire denize yeterince yakın mı?"
+              ],
+              "tip": "Enough sıfatın arkasından yetişir: big enough. Önden giderse tökezler."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "The kitchen isn't big enough.",
               "choices": [
@@ -4150,6 +4534,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The flat is bright ___ for a home office.",
               "translation": "Daire, ev ofisi için yeterince aydınlık.",
               "answer": "enough",
@@ -4161,6 +4546,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Maaşım yeterince yüksek değil.",
               "lang": "tr",
               "answers": [
@@ -4179,6 +4565,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Is the flat close enough to the sea?",
               "lang": "en",
               "answers": [
@@ -4248,6 +4635,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This bag isn't strong ___ for all these books.",
               "translation": "Bu çanta bütün bu kitaplar için yeterince sağlam değil.",
               "answer": "enough",
@@ -4392,9 +4780,22 @@
           "type": "lesson",
           "title": "Çok fazla, yeterince",
           "description": "too much / too many, enough + isim",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "too much, too many, enough + isim",
+              "body": "İsimle *çok fazla* derken sayılamayanla **too much** (*too much traffic*), sayılabilenle **too many** (*too many people*). İsimle **enough** isimden **önce** gelir: **enough money**.",
+              "examples": [
+                "There are too many people on the bus. — Otobüste çok fazla insan var.",
+                "We don't have enough time. — Yeterince zamanımız yok."
+              ],
+              "tip": "Too much trafik bir yığın, too many araba tek tek sayılır: aynı sıkışıklık, iki kelime."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There are too ___ people on the bus.",
               "translation": "Otobüste çok fazla insan var.",
               "answer": "many",
@@ -4406,6 +4807,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I don't have enough ___ for a new sofa.",
               "translation": "Yeni bir kanepe için yeterince param yok.",
               "answer": "money",
@@ -4417,6 +4819,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "We don't have enough chairs.",
               "choices": [
@@ -4433,6 +4836,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Çok fazla trafik var.",
               "lang": "tr",
               "answers": [
@@ -4451,6 +4855,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yeterince zamanımız yok.",
               "lang": "tr",
               "answers": [
@@ -4502,6 +4907,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I drink too much coffee.",
               "lang": "en",
               "answers": [
@@ -4530,6 +4936,18 @@
           "type": "lesson",
           "title": "Ev mi, iş mi?",
           "description": "spacious, distance, salary, affordable, crowded",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ev seçerken: too noisy, spacious enough",
+              "body": "Bir evi değerlendirirken **too** ile sorunu (*too noisy, too far*), **enough** ile yeterliliği (*spacious enough*) anlatırsın. **affordable** *uygun fiyatlı*, **crowded** *kalabalık* demektir.",
+              "examples": [
+                "The flat is nice, but it's too noisy. — Daire güzel ama fazla gürültülü.",
+                "This flat is affordable and spacious enough. — Bu daire uygun fiyatlı ve yeterince ferah."
+              ],
+              "tip": "Afford = gücü yetmek: affordable ise 'cebinin yettiği'."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4571,6 +4989,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The office is too ___ from my flat.",
               "translation": "Ofis daireme fazla uzak.",
               "answer": "far",
@@ -4582,6 +5001,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The flat is nice, but it's too ___.",
               "translation": "Daire güzel ama fazla gürültülü.",
               "answer": "noisy",
@@ -4593,6 +5013,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu daire uygun fiyatlı ve yeterince ferah.",
               "lang": "tr",
               "answers": [
@@ -4613,6 +5034,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The metro is too crowded in the morning.",
               "lang": "en",
               "answers": [
@@ -4722,6 +5144,18 @@
           "type": "lesson",
           "title": "Eğer…, o zaman…",
           "description": "If + present, will: If it rains, I'll take the bus",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "If + present, will",
+              "body": "Gerçek bir olasılık için **If + geniş zaman, will + fiil**: **If it rains, I'll take the bus.** *If* olan tarafta **will** kullanılmaz: *If it will rain* yanlıştır.",
+              "examples": [
+                "If we leave now, we will catch the bus. — Şimdi çıkarsak otobüse yetişiriz.",
+                "If it rains, I'll stay at home. — Yağmur yağarsa evde kalacağım."
+              ],
+              "tip": "If tarafı şimdiki zamanda kalır, will sonuç tarafında bekler: if it rainS, I'LL..."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4748,6 +5182,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If we leave now, we ___ catch the bus.",
               "translation": "Şimdi çıkarsak otobüse yetişiriz.",
               "answer": "will",
@@ -4759,6 +5194,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yağmur yağarsa evde kalacağım.",
               "lang": "tr",
               "answers": [
@@ -4787,6 +5223,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If it ___ tomorrow, we will cancel the picnic.",
               "translation": "Yarın yağmur yağarsa pikniği iptal edeceğiz.",
               "answer": "rains",
@@ -4831,6 +5268,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If you miss the bus, I will drive you.",
               "lang": "en",
               "answers": [
@@ -4852,6 +5290,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Geç kalırsa toplantıyı kaçıracak.",
               "lang": "tr",
               "answers": [
@@ -4885,6 +5324,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "If you are late, you will miss the train.",
               "choices": [
@@ -4911,6 +5351,18 @@
           "type": "lesson",
           "title": "Trafik ve hava durumu",
           "description": "traffic, rush hour, forecast, on time, cancel",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "If the train arrives on time ...",
+              "body": "**if** cümlesinde **he/she/it** ile fiil **-s** alır: **If the train arrives on time, I will call you.** *Hava tahmini* **forecast**, *yoğun saat* **rush hour**dur.",
+              "examples": [
+                "The forecast says it will rain tomorrow. — Hava tahmini yarın yağmur yağacağını söylüyor.",
+                "If the weather is bad, they will cancel the concert. — Hava kötü olursa konseri iptal edecekler."
+              ],
+              "tip": "Fore-cast = önceden (fore) atış (cast): hava durumu geleceğe atılmış bir tahmin."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4960,6 +5412,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The ___ says it will rain tomorrow.",
               "translation": "Hava durumu yarın yağmur yağacağını söylüyor.",
               "answer": "forecast",
@@ -4971,6 +5424,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If the train ___ on time, I will call you.",
               "translation": "Tren zamanında gelirse seni arayacağım.",
               "answer": "arrives",
@@ -5008,6 +5462,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If the weather is bad, they will cancel the concert.",
               "lang": "en",
               "answers": [
@@ -5062,6 +5517,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "If I miss the bus, I will walk.",
               "choices": [
@@ -5204,9 +5660,22 @@
           "type": "lesson",
           "title": "Yoksa…: unless",
           "description": "unless = if … not",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "unless = if ... not",
+              "body": "**unless** *-mezse, -madıkça* demektir ve kendi içinde olumsuzluk taşır: **Unless you hurry** = *If you don't hurry*. **unless**ten sonra tekrar *not* kullanma.",
+              "examples": [
+                "I'll walk to work unless it rains. — Yağmur yağmazsa işe yürüyerek giderim.",
+                "Unless you hurry, you'll miss the train. — Acele etmezsen treni kaçıracaksın."
+              ],
+              "tip": "Unless içinde gizli bir not var: unless it doesn't rain deme, not iki kere olur."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'll walk to work ___ it rains.",
               "translation": "Yağmur yağmazsa işe yürüyerek gideceğim.",
               "answer": "unless",
@@ -5218,6 +5687,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Unless you hurry\" ne demek?",
               "answer": "Acele etmezsen",
               "choices": [
@@ -5234,6 +5704,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Acele etmezsen treni kaçıracaksın.",
               "lang": "tr",
               "answers": [
@@ -5262,6 +5733,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We'll go to the beach unless it ___ cold.",
               "translation": "Hava soğuk olmazsa sahile gideceğiz.",
               "answer": "is",
@@ -5306,6 +5778,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Unless the bus comes soon, we will be late.",
               "lang": "en",
               "answers": [
@@ -5326,6 +5799,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "Unless it rains, we'll eat outside.",
               "choices": [
@@ -5352,6 +5826,18 @@
           "type": "lesson",
           "title": "Ne olur ne olmaz",
           "description": "Plan B: If… I'll / I won't",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Plan B: If she misses ..., she will ...",
+              "body": "Yedek plan kurarken **If + present, will**: **If she misses the bus, she will take a taxi.** *he/she* ile **if** cümlesindeki fiil **-s / -es** alır: **misses**.",
+              "examples": [
+                "If I'm late, I will call you. — Geç kalırsam seni ararım.",
+                "If they cancel the meeting, I'll text you. — Toplantıyı iptal ederlerse sana mesaj atarım."
+              ],
+              "tip": "-ırsa/-erse = if + present: kaçırırsa = if she misses."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5378,6 +5864,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I'm late, I ___ call you.",
               "translation": "Geç kalırsam seni ararım.",
               "answer": "will",
@@ -5389,6 +5876,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If she ___ the bus, she will take a taxi.",
               "translation": "Otobüsü kaçırırsa taksiye binecek.",
               "answer": "misses",
@@ -5400,6 +5888,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hava güzel olursa yürüyeceğiz.",
               "lang": "tr",
               "answers": [
@@ -5428,6 +5917,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Toplantıyı iptal ederlerse sana mesaj atarım.",
               "lang": "tr",
               "answers": [
@@ -5494,6 +5984,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"If I miss the ferry\" ne demek?",
               "answer": "Vapuru kaçırırsam",
               "choices": [
@@ -5568,9 +6059,22 @@
           "type": "lesson",
           "title": "-ing seven fiiller",
           "description": "enjoy, finish, avoid, mind + -ing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "enjoy, finish, avoid, mind + -ing",
+              "body": "Bu fiillerden sonra ikinci fiil **-ing** alır: **I enjoy cycling. She finished writing.** *to* ile kullanılmazlar: *enjoy to cycle* yanlış.",
+              "examples": [
+                "I avoid driving at rush hour. — Yoğun saatte araba kullanmaktan kaçınırım.",
+                "I don't mind working late. — Geç saate kadar çalışmayı sorun etmem."
+              ],
+              "tip": "Hafıza cümlesi: Enjoy-Finish-Avoid-Mind, hepsi -ING'i sever. Baş harfleri: EFAM."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I enjoy cycling.",
               "choices": [
@@ -5587,6 +6091,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She finished ___ the report.",
               "translation": "Raporu yazmayı bitirdi.",
               "answer": "writing",
@@ -5598,6 +6103,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I avoid ___ at rush hour.",
               "translation": "Yoğun saatte araba kullanmaktan kaçınırım.",
               "answer": "driving",
@@ -5609,6 +6115,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Deniz bisiklete binmeyi çok seviyor.",
               "lang": "tr",
               "answers": [
@@ -5665,6 +6172,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I don't mind working late.",
               "lang": "en",
               "answers": [
@@ -5687,6 +6195,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "mind fiilinden sonra hangi yapı gelir?",
               "answer": "-ing",
               "choices": [
@@ -5713,9 +6222,22 @@
           "type": "lesson",
           "title": "to alan fiiller",
           "description": "want, decide, plan, hope, need + to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "want, decide, hope, need + to",
+              "body": "Bu fiillerden sonra ikinci fiil **to + yalın fiil** olur: **Mia wants to learn Turkish. We decided to take the ferry.** Gelecek ya da hedef anlatan fiiller genelde **to** ister.",
+              "examples": [
+                "We hope to see you in London soon. — Seni yakında Londra'da görmeyi umuyoruz.",
+                "I decided to buy a bike. — Bisiklet almaya karar verdim."
+              ],
+              "tip": "To ileriyi gösteren bir ok: want, hope, plan, decide hep ileriye bakar."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "karar vermek",
               "answer": "decide",
               "choices": [
@@ -5739,6 +6261,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia wants ___ Turkish.",
               "translation": "Mia Türkçe öğrenmek istiyor.",
               "answer": "to learn",
@@ -5750,6 +6273,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We hope ___ you in London soon.",
               "translation": "Seni yakında Londra'da görmeyi umuyoruz.",
               "answer": "to see",
@@ -5761,6 +6285,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bisiklet almaya karar verdim.",
               "lang": "tr",
               "answers": [
@@ -5784,6 +6309,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Daha erken kalkmam gerekiyor.",
               "lang": "tr",
               "answers": [
@@ -5839,6 +6365,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Elif hopes to finish the design today.",
               "lang": "en",
               "answers": [
@@ -5858,6 +6385,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "We decided to take the ferry.",
               "choices": [
@@ -6000,9 +6528,22 @@
           "type": "lesson",
           "title": "-ing özne olunca",
           "description": "Cycling is fun. Swimming is healthy.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Cycling is fun: -ing özne",
+              "body": "Bir eylemi cümlenin **öznesi** yaparken **-ing** kullanılır: **Swimming is healthy. Learning a language takes time.** Fiil tekil olur: **is, takes**.",
+              "examples": [
+                "Cycling is good for you. — Bisiklet sürmek sana iyi gelir.",
+                "Getting up early is hard. — Erken kalkmak zor."
+              ],
+              "tip": "Türkçe -mak/-mek = İngilizce -ing (başta): yüz-mek = swimm-ing."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "Cycling is good for you.",
               "choices": [
@@ -6019,6 +6560,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ in the sea is my favourite thing in summer.",
               "translation": "Denizde yüzmek yazın en sevdiğim şey.",
               "answer": "Swimming",
@@ -6030,6 +6572,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Erken kalkmak zor.",
               "lang": "tr",
               "answers": [
@@ -6053,6 +6596,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Working overtime every day is not healthy.",
               "lang": "en",
               "answers": [
@@ -6106,6 +6650,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ a new language takes time.",
               "translation": "Yeni bir dil öğrenmek zaman alır.",
               "answer": "Learning",
@@ -6117,6 +6662,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"Walking is healthy.\" cümlesinin öznesi hangisi?",
               "answer": "Walking",
               "choices": [
@@ -6143,9 +6689,22 @@
           "type": "lesson",
           "title": "Alışkanlıklar ve planlar",
           "description": "-ing mi, to mu? Karışık tekrar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "-ing mi, to mu?",
+              "body": "**enjoy, finish, avoid, mind** + **-ing**; **want, decide, plan, hope, need** + **to**. *Do you mind + -ing?* kibar bir ricadır: *Do you mind closing the window?* (Pencereyi kapatır mısın?)",
+              "examples": [
+                "We're planning to go to Çeşme. — Çeşme'ye gitmeyi planlıyoruz.",
+                "He finished reading his emails. — E-postalarını okumayı bitirdi."
+              ],
+              "tip": "Bitmiş ya da süren işler -ing (finish, enjoy); gelecek hedefler to (plan, hope)."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We're planning ___ to Çeşme next month.",
               "translation": "Gelecek ay Çeşme'ye gitmeyi planlıyoruz.",
               "answer": "to go",
@@ -6157,6 +6716,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Do you mind ___ the window?",
               "translation": "Pencereyi kapatmanın bir sakıncası var mı?",
               "answer": "closing",
@@ -6191,6 +6751,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Fazla mesai yapmaktan kaçınıyorum.",
               "lang": "tr",
               "answers": [
@@ -6209,6 +6770,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We decided to have lunch by the sea.",
               "lang": "en",
               "answers": [
@@ -6261,6 +6823,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "I hope to see you soon.",
               "choices": [
@@ -6277,6 +6840,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He finished ___ his emails before lunch.",
               "translation": "Öğle yemeğinden önce e-postalarını okumayı bitirdi.",
               "answer": "reading",
@@ -6346,6 +6910,18 @@
           "type": "lesson",
           "title": "who: insanlar için",
           "description": "the woman who works at reception",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "who: insanlar için",
+              "body": "Bir insanı tanımlarken **who** ile cümle eklenir: **the woman who works at reception**. Türkçede bu yapı *-an/-en* sıfatıyla önde durur: *resepsiyonda çalışan kadın*.",
+              "examples": [
+                "The man who lives next door is a doctor. — Yan dairede oturan adam doktor.",
+                "Selin is the woman who started Martı Apps. — Selin, Martı Apps'i kuran kadın."
+              ],
+              "tip": "Türkçe 'çalışan kadın' sıfatı öne koyar, İngilizce kadını öne koyar: the woman WHO works."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6372,6 +6948,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Selin is the woman ___ started Martı Apps.",
               "translation": "Selin, Martı Apps'i kuran kadın.",
               "answer": "who",
@@ -6383,6 +6960,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "A receptionist is a person who ___ visitors.",
               "translation": "Resepsiyonist, ziyaretçileri karşılayan kişidir.",
               "answer": "welcomes",
@@ -6394,6 +6972,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia, Manchester'dan gelen yazılımcı.",
               "lang": "tr",
               "answers": [
@@ -6420,6 +6999,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The man who lives next door is a doctor.",
               "lang": "en",
               "answers": [
@@ -6473,6 +7053,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "She's the customer who called yesterday.",
               "choices": [
@@ -6499,9 +7080,22 @@
           "type": "lesson",
           "title": "which ve that: şeyler için",
           "description": "the app which…, the tram that…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "which / that: şeyler için",
+              "body": "Eşya ve hayvanları tanımlarken **which** ya da **that**: **the tram which goes to Karşıyaka**. **that** insanlar için de olabilir; **which** insanlar için kullanılmaz.",
+              "examples": [
+                "I like apps that are easy to use. — Kullanımı kolay uygulamaları severim.",
+                "The phone that I bought is broken. — Aldığım telefon bozuk."
+              ],
+              "tip": "Which şeylerin, who insanların; that ise herkesin joker kartı."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This is the tram ___ goes to Karşıyaka.",
               "translation": "Bu, Karşıyaka'ya giden tramvay.",
               "answer": "which",
@@ -6513,6 +7107,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I like apps ___ are easy to use.",
               "translation": "Kullanımı kolay olan uygulamaları severim.",
               "answer": "that",
@@ -6547,6 +7142,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu, Elif'in tasarladığı uygulama.",
               "lang": "tr",
               "answers": [
@@ -6572,6 +7168,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The building which is next to the park is new.",
               "lang": "en",
               "answers": [
@@ -6624,6 +7221,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "The phone that I bought is broken.",
               "choices": [
@@ -6766,6 +7364,18 @@
           "type": "lesson",
           "title": "İş yerinde kim kimdir?",
           "description": "who ve that ile meslek tanımları",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "someone who ...: meslek tanımı",
+              "body": "Bir mesleği tanımlarken **a person / someone who + fiil(-s)**: **A designer is someone who makes apps look nice.** *who*dan sonraki fiil tekil kişiye göre **-s** alır.",
+              "examples": [
+                "I have a friend who works at a bank. — Bankada çalışan bir arkadaşım var.",
+                "The man who owns the shop is very friendly. — Dükkânın sahibi olan adam çok cana yakın."
+              ],
+              "tip": "Who'dan sonra fiil, önceki kişiye göre çekilir: a person who workS."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -6792,6 +7402,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "A designer is someone ___ makes apps look nice.",
               "translation": "Tasarımcı, uygulamaların güzel görünmesini sağlayan kişidir.",
               "answer": "who",
@@ -6803,6 +7414,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Müşterilerle konuşan kişi Selin.",
               "lang": "tr",
               "answers": [
@@ -6833,6 +7445,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I have a friend who works at a bank.",
               "lang": "en",
               "answers": [
@@ -6884,6 +7497,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The man who ___ the shop is very friendly.",
               "translation": "Dükkânın sahibi olan adam çok cana yakın.",
               "answer": "owns",
@@ -6895,6 +7509,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi \"who\" ile tamamlanır?",
               "answer": "The girl ___ sings in the band.",
               "choices": [
@@ -6921,9 +7536,22 @@
           "type": "lesson",
           "title": "Hangisi? Şu!",
           "description": "who, which, that karışık tekrar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "the cake that Mia made",
+              "body": "**who/which/that** nesneyi tanımlarken arkasında yeni bir özne ve fiil gelir: **the umbrella that you gave me**. Bu durumda **that** düşebilir: *the shoes I bought*.",
+              "examples": [
+                "Where's the cake that Mia made? — Mia'nın yaptığı kek nerede?",
+                "The shoes I bought yesterday are very comfortable. — Dün aldığım ayakkabılar çok rahat."
+              ],
+              "tip": "Arkasında yeni bir özne varsa that sessizce çıkabilir: the shoes (that) I bought."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've lost the umbrella ___ you gave me.",
               "translation": "Bana verdiğin şemsiyeyi kaybettim.",
               "answer": "that",
@@ -6935,6 +7563,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Where's the cake that Mia ___?",
               "translation": "Mia'nın yaptığı kek nerede?",
               "answer": "made",
@@ -6946,6 +7575,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "The man who lives upstairs is noisy.",
               "choices": [
@@ -6962,6 +7592,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Dün aldığım ayakkabılar çok rahat.",
               "lang": "tr",
               "answers": [
@@ -6986,6 +7617,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The customer who called this morning wants a new app.",
               "lang": "en",
               "answers": [
@@ -7040,6 +7672,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "\"the woman who owns the café\" ne demek?",
               "answer": "kafenin sahibi olan kadın",
               "choices": [
@@ -7114,6 +7747,18 @@
           "type": "lesson",
           "title": "Resmî bir başlangıç",
           "description": "Dear…, I'm writing to…, Thank you for…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dear ..., I'm writing to ...",
+              "body": "Resmî e-posta **Dear + unvan + soyad** ile başlar: **Dear Mr Brooks**. Amacını **I'm writing to + fiil** ile söylersin; teşekkür için **Thank you for + isim**. Bitiş: **Best regards**.",
+              "examples": [
+                "I'm writing to ask about the deadline. — Teslim tarihi hakkında sormak için yazıyorum.",
+                "Thank you for your quick reply. — Hızlı cevabınız için teşekkür ederim."
+              ],
+              "tip": "Resmî e-posta kravatlı: Dear ile girer, Best regards ile çıkar."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7140,6 +7785,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ Mr Brooks, I hope you are well.",
               "translation": "Sayın Bay Brooks, umarım iyisinizdir.",
               "answer": "Dear",
@@ -7151,6 +7797,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm writing ___ ask about the meeting.",
               "translation": "Toplantı hakkında sormak için yazıyorum.",
               "answer": "to",
@@ -7162,6 +7809,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Teslim tarihi hakkında sormak için yazıyorum.",
               "lang": "tr",
               "answers": [
@@ -7183,6 +7831,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Thank you for your quick reply.",
               "lang": "en",
               "answers": [
@@ -7236,6 +7885,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "E-postayı nasıl bitirirsin?",
               "answer": "Best regards, Elif",
               "choices": [
@@ -7252,6 +7902,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Thank you ___ your email.",
               "translation": "E-postanız için teşekkür ederim.",
               "answer": "for",
@@ -7273,6 +7924,18 @@
           "type": "lesson",
           "title": "Kibarca rica etmek",
           "description": "Could you…?, request, confirm, forward",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Could you ...? kibar rica",
+              "body": "İş yazışmasında rica için **Could you + yalın fiil**: **Could you send me the invoice?** *Can you* de olur ama **Could you** daha kibardır. Sonuna **please** eklenebilir.",
+              "examples": [
+                "Could you confirm the meeting time? — Toplantı saatini onaylayabilir misiniz?",
+                "Could you forward this email to Selin? — Bu e-postayı Selin'e iletebilir misiniz?"
+              ],
+              "tip": "Can = el sıkışma, could = el sıkışma + gülümseme: e-postada could seç."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7299,6 +7962,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could you ___ me the invoice?",
               "translation": "Bana faturayı gönderebilir misiniz?",
               "answer": "send",
@@ -7310,6 +7974,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Toplantı saatini onaylayabilir misiniz?",
               "lang": "tr",
               "answers": [
@@ -7332,6 +7997,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Could you forward this email to Selin?",
               "lang": "en",
               "answers": [
@@ -7395,6 +8061,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi daha kibar?",
               "answer": "Could you send me the file, please?",
               "choices": [
@@ -7411,6 +8078,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "Could you check the design?",
               "choices": [
@@ -7553,9 +8221,22 @@
           "type": "lesson",
           "title": "Ekte gönderiyorum",
           "description": "I've attached…, present perfect tekrarı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I've attached ...: ekte",
+              "body": "E-postada *ekte gönderiyorum* için **I've attached ...** ya da **Please find ... attached** denir. Durum bildirirken present perfect: **I have already sent**, **He hasn't replied yet**.",
+              "examples": [
+                "I've attached the invoice to this email. — Faturayı bu e-postaya ekledim.",
+                "I haven't received the invoice yet. — Faturayı henüz almadım."
+              ],
+              "tip": "Attach = iliştirmek: dosyayı e-postaya bir ataşla tutturuyorsun."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've ___ the invoice to this email.",
               "translation": "Faturayı bu e-postaya ekledim.",
               "answer": "attached",
@@ -7567,6 +8248,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ already sent the report.",
               "translation": "Raporu zaten gönderdim.",
               "answer": "have",
@@ -7578,6 +8260,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yeni tasarımları ekte gönderiyorum.",
               "lang": "tr",
               "answers": [
@@ -7601,6 +8284,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Henüz cevap vermedi.",
               "lang": "tr",
               "answers": [
@@ -7655,6 +8339,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I haven't received the invoice yet.",
               "lang": "en",
               "answers": [
@@ -7705,6 +8390,18 @@
           "type": "lesson",
           "title": "E-postayı bitirmek",
           "description": "Let me know, I look forward to…, Best regards",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I look forward to + -ing",
+              "body": "**I look forward to** kalıbındaki **to** bir edattır, bu yüzden arkasından **-ing** gelir: **I look forward to hearing from you.** *to hear* yanlıştır. Kapanış: **Please let me know if ...**",
+              "examples": [
+                "I look forward to meeting you. — Sizinle tanışmayı dört gözle bekliyorum.",
+                "Please let me know if you have any questions. — Sorunuz olursa lütfen bana bildirin."
+              ],
+              "tip": "Look forward TO + -ing: bu to bir kapı değil, bir duvar; fiil -ing ile tırmanır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7731,6 +8428,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I look forward to ___ from you.",
               "translation": "Sizden haber bekliyorum.",
               "answer": "hearing",
@@ -7742,6 +8440,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please let me ___ if you have any questions.",
               "translation": "Sorunuz olursa lütfen bana bildirin.",
               "answer": "know",
@@ -7775,6 +8474,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I look forward to meeting you.",
               "lang": "en",
               "answers": [
@@ -7827,6 +8527,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi resmî bir e-postaya uygun?",
               "answer": "I'm writing to ask about the invoice.",
               "choices": [
@@ -7901,6 +8602,18 @@
           "type": "lesson",
           "title": "Görüşebilir miyim?",
           "description": "Could I speak to…?, I'll put you through, extension",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Could I speak to ...? This is ...",
+              "body": "Telefonda birini isterken **Could I speak to ..., please?** dersin. Kendini tanıtırken **This is Elif**, *I am Elif* değil. Bağlarken: **I'll put you through.**",
+              "examples": [
+                "Hello, this is Elif. — Merhaba, ben Elif.",
+                "Hold on, please. I'll put you through. — Hatta kalın lütfen. Sizi bağlıyorum."
+              ],
+              "tip": "Telefonda ben = this: karşı taraf seni görmüyor, sesini 'bu' diye sunarsın."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -7927,6 +8640,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could I ___ to Mr Brooks, please?",
               "translation": "Bay Brooks ile görüşebilir miyim lütfen?",
               "answer": "speak",
@@ -7938,6 +8652,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Hold ___, please. I'll put you through.",
               "translation": "Bir saniye bekleyin lütfen. Sizi bağlıyorum.",
               "answer": "on",
@@ -7949,6 +8664,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kim arıyor?",
               "lang": "tr",
               "answers": [
@@ -7968,6 +8684,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sizi Bay Brooks'a bağlıyorum.",
               "lang": "tr",
               "answers": [
@@ -7999,6 +8716,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Telefonda kendini nasıl tanıtırsın?",
               "answer": "Hello, this is Elif.",
               "choices": [
@@ -8070,6 +8788,18 @@
           "type": "lesson",
           "title": "Hat meşgul",
           "description": "busy, hold on, call back, leave a message",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "leave a message, call back",
+              "body": "*Mesaj bırakmak* **leave a message**, *geri aramak* **call back**: **She will call you back.** Zamir araya girer: *call you back*. Hat meşgulse **The line is busy.**",
+              "examples": [
+                "Can I leave a message? — Mesaj bırakabilir miyim?",
+                "Could I call you back later? — Sizi daha sonra arayabilir miyim?"
+              ],
+              "tip": "Back arkada kalır, kişi araya girer: call YOU back, call back you değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -8092,6 +8822,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Can I ___ a message?",
               "translation": "Mesaj bırakabilir miyim?",
               "answer": "leave",
@@ -8103,6 +8834,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm sorry, the line is ___.",
               "translation": "Üzgünüm, hat meşgul.",
               "answer": "busy",
@@ -8114,6 +8846,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sizi daha sonra arayabilir miyim?",
               "lang": "tr",
               "answers": [
@@ -8136,6 +8869,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She will call you back in ten minutes.",
               "lang": "en",
               "answers": [
@@ -8341,9 +9075,22 @@
           "type": "lesson",
           "title": "Ben hallederim",
           "description": "will ile teklif: I'll call him, I'll take a message",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I'll ...: telefonda teklif",
+              "body": "Telefonda anında yardım teklif ederken **I'll** kullanılır: **I'll take a message. I'll tell her you called.** Telefon çalınca: **I'll answer it!**",
+              "examples": [
+                "Don't worry, I will tell her you called. — Merak etmeyin, aradığınızı ona söylerim.",
+                "I'll call you back after the meeting. — Toplantıdan sonra seni geri ararım."
+              ],
+              "tip": "Telefon çaldı, karar anlık: I'll get it! Plan yok, refleks var."
+            }
+          ],
           "exercises": [
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Don't worry, I ___ tell her you called.",
               "translation": "Merak etme, aradığını ona söylerim.",
               "answer": "will",
@@ -8355,6 +9102,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Telefon çalıyor. Ne dersin?",
               "answer": "I'll answer it!",
               "choices": [
@@ -8371,6 +9119,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ona mesajınızı iletirim.",
               "lang": "tr",
               "answers": [
@@ -8395,6 +9144,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I'll call you back after the meeting.",
               "lang": "en",
               "answers": [
@@ -8487,9 +9237,22 @@
           "type": "lesson",
           "title": "Telefon görgüsü",
           "description": "kibar telefon kalıpları, isim kodlamak",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I'm calling about ...",
+              "body": "Arama sebebini söylerken **I'm calling about + konu**: **I'm calling about the invoice.** İsmi kodlamak için **Could you spell your name?** Kapatmak **hang up**.",
+              "examples": [
+                "I'm calling about the invoice. — Fatura hakkında arıyorum.",
+                "Could you spell your name, please? — Adınızı kodlar mısınız lütfen?"
+              ],
+              "tip": "Spell = harf harf söylemek: telefonda E-L-İ-F diye heceleyince hata kalmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Telefonda \"Bir dakika lütfen\" nasıl denir?",
               "answer": "Just a moment, please.",
               "choices": [
@@ -8506,6 +9269,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could you ___ your name, please?",
               "translation": "Adınızı harf harf söyler misiniz?",
               "answer": "spell",
@@ -8517,6 +9281,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm calling ___ the invoice. There's a mistake in it.",
               "translation": "Fatura hakkında arıyorum. İçinde bir hata var.",
               "answer": "about",
@@ -8551,6 +9316,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sorry, I can't hear you. Could you speak up?",
               "lang": "en",
               "answers": [
@@ -8683,6 +9449,18 @@
           "type": "lesson",
           "title": "Postanede",
           "description": "parcel, queue, form, sign; have to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "fill in a form, sign here",
+              "body": "Postanede **fill in a form** (form doldurmak), **sign** (imzalamak), **send a parcel** (koli göndermek) kalıplarını duyarsın. Zorunluluk için **have to**: *You have to fill in this form.*",
+              "examples": [
+                "You have to fill in this form. — Bu formu doldurmanız gerekiyor.",
+                "Please sign here. — Lütfen buraya imza atın."
+              ],
+              "tip": "Form doldurulur: fill IN. Boşlukların içine yazıyorsun, in de o yüzden."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -8709,6 +9487,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ fill in this form.",
               "translation": "Bu formu doldurmanız gerekiyor.",
               "answer": "have to",
@@ -8720,6 +9499,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please ___ here.",
               "translation": "Lütfen buraya imza atın.",
               "answer": "sign",
@@ -8731,6 +9511,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem'e bir koli göndermek istiyorum.",
               "lang": "tr",
               "answers": [
@@ -8757,6 +9538,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Uzun bir kuyruk var. Beklemek zorundayız.",
               "lang": "tr",
               "answers": [
@@ -8847,6 +9629,18 @@
           "type": "lesson",
           "title": "Eczanede",
           "description": "pharmacy, appointment, medicine; too ve enough tekrarı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "make an appointment",
+              "body": "*Randevu almak* **make an appointment** ya da **book an appointment**dır, *take* değil. Uyarıda **too + sıfat**: *This medicine is too strong for children.*",
+              "examples": [
+                "I need to make an appointment with the doctor. — Doktordan randevu almam gerekiyor.",
+                "This medicine is too strong for children. — Bu ilaç çocuklar için fazla güçlü."
+              ],
+              "tip": "Randevu alınmaz, yapılır: make an appointment. Take ise ilacı alırken."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -8873,6 +9667,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This medicine is ___ strong for children.",
               "translation": "Bu ilaç çocuklar için fazla güçlü.",
               "answer": "too",
@@ -8895,6 +9690,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Doktordan randevu almam gerekiyor.",
               "lang": "tr",
               "answers": [
@@ -8974,6 +9770,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Doğru cümle hangisi?",
               "answer": "The pharmacy doesn't open early enough.",
               "choices": [
@@ -9116,6 +9913,18 @@
           "type": "lesson",
           "title": "Bankada",
           "description": "queue, form, ID card; present perfect ve relative clauses tekrarı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I've left my ID at home!",
+              "body": "Bir şeyi bir yerde unuttuysan İngilizcede genelde **leave** kullanılır: **I've left my ID card at home.** Yer söylemiyorsan **forget** yeter: *I forgot my ID.*",
+              "examples": [
+                "I've left my ID card at home! — Kimlik kartımı evde unuttum!",
+                "I have never filled in this form before. — Bu formu daha önce hiç doldurmadım."
+              ],
+              "tip": "Yer söylüyorsan leave: left it at home. Yer yoksa forget: I forgot it."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -9138,6 +9947,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've ___ my ID card at home!",
               "translation": "Kimlik kartımı evde unuttum!",
               "answer": "left",
@@ -9160,6 +9970,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu formu daha önce hiç doldurmadım.",
               "lang": "tr",
               "answers": [

@@ -14,6 +14,18 @@
           "type": "lesson",
           "title": "Dinleme: Mia'nın günü",
           "description": "Bir öğrencinin gününü dinle ve yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "She doesn't have breakfast",
+              "body": "**he/she/it** olumsuzunda **doesn't + yalın fiil**: *She doesn't have breakfast*, *hasn't* değil. Soruda **do/does** başa gelir: **What time do your lessons start?**",
+              "examples": [
+                "Mia doesn't have breakfast at home. — Mia evde kahvaltı yapmaz.",
+                "What time do your lessons start? — Derslerin saat kaçta başlar?"
+              ],
+              "tip": "Has ile doesn't buluşunca has have'e döner: she doesn't HAVE."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -23,6 +35,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "She doesn't have breakfast at home.",
               "answers": [
                 "She doesn't have breakfast at home.",
@@ -38,6 +51,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia ___ breakfast at home.",
               "translation": "Mia evde kahvaltı yapmaz.",
               "answer": "doesn't have",
@@ -49,6 +63,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Do you walk to school, Mia?",
               "answers": [
                 "Do you walk to school, Mia?"
@@ -63,6 +78,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What time ___ your lessons start?",
               "translation": "Derslerin kaçta başlar?",
               "answer": "do",
@@ -118,6 +134,18 @@
           "type": "lesson",
           "title": "Okuma: Elif'in blogu",
           "description": "Kısa bir blog yazısında Elif'in gününü oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sıklık zarfı fiilden önce",
+              "body": "**always, usually, sometimes** gibi sıklık zarfları normal fiilin **önüne** gelir: **I always walk to school.** *He/she* ile fiil yine **-s** alır: *She sometimes reads.*",
+              "examples": [
+                "Elif sometimes reads a book in bed. — Elif bazen yatakta kitap okur.",
+                "I always walk to school. — Her zaman okula yürürüm."
+              ],
+              "tip": "Sıklık zarfı fiilin önünde nöbet tutar: always WALK, walk always değil."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -211,6 +239,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif ___ a book in bed.",
               "translation": "Elif yatakta bazen kitap okur.",
               "answer": "sometimes reads",
@@ -222,6 +251,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Hangisi doğru bir cümle?",
               "answer": "I always walk to school.",
               "choices": [
@@ -418,6 +448,18 @@
           "type": "lesson",
           "title": "Konuşma: Gününü anlat",
           "description": "Sam'e gününü 30 saniyede anlat",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Gününü anlatmak: get up late at the weekend",
+              "body": "Kendi gününü anlatırken geniş zaman kullanılır; *he/she* ile **-s**: *My brother gets up late.* Olumsuzda **doesn't**: *My mother doesn't drink coffee.*",
+              "examples": [
+                "My brother gets up late at the weekend. — Kardeşim hafta sonu geç kalkar.",
+                "Does your brother walk to school? Yes, he does. — Kardeşin okula yürür mü? Evet."
+              ],
+              "tip": "Rutin = geniş zaman. Dün değil, yarın değil, 'her zaman böyle' ise present simple."
+            }
+          ],
           "exercises": [
             {
               "type": "speak",
@@ -447,6 +489,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Sam: 'What time do you get up?' En uygun cevap hangisi?",
               "answer": "At seven o'clock.",
               "choices": [
@@ -470,6 +513,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Sam: 'Does your brother walk to school?' En uygun cevap hangisi?",
               "answer": "Yes, he does.",
               "choices": [
@@ -493,6 +537,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kardeşim hafta sonu geç kalkar.",
               "lang": "tr",
               "answers": [
@@ -516,6 +561,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Annem sabahları kahve içmez.",
               "lang": "tr",
               "answers": [
@@ -571,9 +617,22 @@
           "type": "lesson",
           "title": "Yazma: Annemin günü",
           "description": "Bir aile üyenin günü hakkında 5 cümlelik paragraf yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "first, then: sıra bildirmek",
+              "body": "Olayları sıralarken **First**, ardından **then** kullanılır: *First she has a shower, then she gets dressed.* Paragrafta *he/she* ile fiillere **-s** eklemeyi unutma.",
+              "examples": [
+                "First she has a shower, then she gets dressed. — Önce duş alır, sonra giyinir.",
+                "She goes to bed at ten o'clock. — Saat onda yatar."
+              ],
+              "tip": "First bir ilk adım, then bir köprü: önce şu, SONRA bu."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Annem her gün altıda kalkar.",
               "lang": "tr",
               "answers": [
@@ -597,6 +656,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kahvaltıdan önce her zaman bir fincan çay içer.",
               "lang": "tr",
               "answers": [
@@ -619,6 +679,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hastanede çalışır ve dörtte eve gelir.",
               "lang": "tr",
               "answers": [
@@ -645,6 +706,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Akşamları genellikle kitap okur.",
               "lang": "tr",
               "answers": [
@@ -668,6 +730,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "First she has a shower, ___ she gets dressed.",
               "translation": "Önce duş alır, sonra giyinir.",
               "answer": "then",
@@ -690,6 +753,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She goes to bed ___ ten o'clock.",
               "translation": "Saat onda yatar.",
               "answer": "at",
@@ -815,6 +879,18 @@
           "type": "lesson",
           "title": "Dinleme: Sağdan ikinci sokak",
           "description": "Yol tariflerini dinle ve yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "the way to, next to",
+              "body": "Yol sorarken **the way to + yer**: **Can you tell me the way to the station?** *Yanında* demek **next to**dur; iki kelimede de **to**yu unutma.",
+              "examples": [
+                "Can you tell me the way to the station? — İstasyonun yolunu söyleyebilir misiniz?",
+                "The café is next to the cinema. — Kafe sinemanın yanında."
+              ],
+              "tip": "Yol bir oktur, hedefe to ile varır: the way TO the station."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -840,6 +916,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Can you tell me the way ___ the station?",
               "translation": "Bana istasyonun yolunu söyler misiniz?",
               "answer": "to",
@@ -864,6 +941,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The bus stop is next ___ the school.",
               "translation": "Otobüs durağı okulun yanında.",
               "answer": "to",
@@ -875,6 +953,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "The café is next to the cinema.",
               "answers": [
                 "The café is next to the cinema.",
@@ -919,6 +998,18 @@
           "type": "lesson",
           "title": "Okuma: Tabelalar",
           "description": "Şehir merkezi panosunu ve park kurallarını oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tabela dili: Don't ...",
+              "body": "Tabelalar kısa emirlerle konuşur: **Don't park here! Don't feed the birds.** Kapalı günler **on Mondays** gibi *on + gün + s* ile yazılır.",
+              "examples": [
+                "Don't cross the road here! — Yolu buradan geçme!",
+                "The museum is closed on Mondays. — Müze pazartesileri kapalı."
+              ],
+              "tip": "Tabelada Don't gördün mü dur: o yasak listesi."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -935,6 +1026,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "TOWN CENTRE\nLibrary: Go straight on. It's opposite the park.\nSwimming pool: Turn right at the bakery. Open 8 am to 8 pm.\nTrain station: Take the second left. It's next to the bus stop.\nHospital: Turn left at the school. Don't park here!\nMuseum: Go straight on and cross the bridge. Closed on Mondays.\nPARK RULES\nDon't feed the birds.\nBikes: please walk.\nNo dogs on the grass.\nPlease put your rubbish in the bin.",
               "question": "Müze hangi gün kapalı?",
               "options": [
@@ -961,6 +1053,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "TOWN CENTRE\nLibrary: Go straight on. It's opposite the park.\nSwimming pool: Turn right at the bakery. Open 8 am to 8 pm.\nTrain station: Take the second left. It's next to the bus stop.\nHospital: Turn left at the school. Don't park here!\nMuseum: Go straight on and cross the bridge. Closed on Mondays.\nPARK RULES\nDon't feed the birds.\nBikes: please walk.\nNo dogs on the grass.\nPlease put your rubbish in the bin.",
               "question": "Parkta ne yapmamalısın?",
               "options": [
@@ -1012,6 +1105,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Tabela: 'Don't park here!' Ne demek?",
               "answer": "Buraya park etme!",
               "choices": [
@@ -1031,6 +1125,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ cross the road here!",
               "translation": "Burada karşıdan karşıya geçme!",
               "answer": "Don't",
@@ -1219,6 +1314,18 @@
           "type": "lesson",
           "title": "Konuşma: Yol sorma",
           "description": "Sokakta birine eczanenin yolunu sor",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Excuse me, where is ...?",
+              "body": "Yabancı birine soru sormadan önce **Excuse me** dersin, sonra **Where is ...?** Cevapta **It's next to / opposite ...** kalıpları kullanılır.",
+              "examples": [
+                "Excuse me, where is the museum? — Affedersiniz, müze nerede?",
+                "It's next to the school, opposite the bank. — Okulun yanında, bankanın karşısında."
+              ],
+              "tip": "Excuse me kapıyı çalar, sorun ondan sonra içeri girer."
+            }
+          ],
           "exercises": [
             {
               "type": "speak",
@@ -1248,6 +1355,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Biri soruyor: 'Where's the station?' En uygun cevap hangisi?",
               "answer": "Go straight on. It's on the left.",
               "choices": [
@@ -1294,6 +1402,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Affedersiniz, müze nerede?",
               "lang": "tr",
               "answers": [
@@ -1313,6 +1422,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Okulun yanında, bankanın karşısında.",
               "lang": "tr",
               "answers": [
@@ -1366,9 +1476,22 @@
           "type": "lesson",
           "title": "Yazma: Sinemaya nasıl gelinir?",
           "description": "Arkadaşına bir yerin yolunu tarif eden mesaj yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "get off the bus at ...",
+              "body": "Otobüsten inmek **get off the bus**, binmek **get on the bus**tır. Durağı söylerken **at** gelir: **Get off at the library.** Tarif adımlarını **Then** ile bağla.",
+              "examples": [
+                "Get off the bus at the library. — Otobüsten kütüphanede in.",
+                "Go straight on. Then, turn left at the school. — Düz git. Sonra okulda sola dön."
+              ],
+              "tip": "On = bin (otobüsün üstüne çık), off = in (otobüsten düş)."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Otobüsten kütüphanede in.",
               "lang": "tr",
               "answers": [
@@ -1388,6 +1511,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sola dön ve fırına kadar yürü.",
               "lang": "tr",
               "answers": [
@@ -1448,6 +1572,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Go straight on. ___, turn left at the school.",
               "translation": "Düz git. Sonra okulda sola dön.",
               "answer": "Then",
@@ -1595,9 +1720,22 @@
           "type": "lesson",
           "title": "Dinleme: Telefonda davet",
           "description": "Telefondaki daveti dinle; gün ve saati yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Would you like to come?",
+              "body": "Kibar davet: **Would you like to + fiil?** Kabul: **I'd love to!** Ret: **Sorry, I can't.** *can*dan sonra yalın fiil gelir: *I can come at five.*",
+              "examples": [
+                "Would you like to come to my party? — Partime gelmek ister misin?",
+                "I'd love to, thanks! — Çok isterim, teşekkürler!"
+              ],
+              "tip": "Davet would like TO ile gelir, cevap I'd love TO ile döner: to'lar el sıkışır."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Would you like to come to my party?",
               "answers": [
                 "Would you like to come to my party?"
@@ -1615,6 +1753,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Would you like ___ come?",
               "translation": "Gelmek ister misin?",
               "answer": "to",
@@ -1626,6 +1765,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I'd love to, thanks!",
               "answers": [
                 "I'd love to, thanks!",
@@ -1634,6 +1774,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Sorry, I can't. I have a piano lesson.",
               "answers": [
                 "Sorry, I can't. I have a piano lesson.",
@@ -1649,6 +1790,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I can ___ at five.",
               "translation": "Beşte gelebilirim.",
               "answer": "come",
@@ -1702,9 +1844,22 @@
           "type": "lesson",
           "title": "Okuma: Davetiye",
           "description": "Deniz'in doğum günü davetiyesini oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "reply by Thursday: by = en geç",
+              "body": "Davetiyede **by + gün** *en geç o güne kadar* demektir: **Please reply by Thursday.** Parti **on Saturday**, saat **at 7 pm** gibi yazılır.",
+              "examples": [
+                "Please reply by Thursday. — Lütfen perşembeye kadar cevap ver.",
+                "The party is on Saturday. — Parti cumartesi."
+              ],
+              "tip": "By bir son teslim tarihi: by Thursday = perşembe gece yarısından önce."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "You're invited!\nCome to Deniz's birthday party!\nDay: Saturday, the third of May\nTime: 3:30 pm to 7 pm\nPlace: Deniz's flat, 8 Okul Street. It's near the school, opposite the sports centre.\nWe can play board games and eat cake. There's a small garden, so bring your football!\nPlease don't bring a present. Bring a song for the karaoke!\nPlease reply by Thursday.",
               "question": "Parti hangi gün?",
               "options": [
@@ -1718,6 +1873,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "You're invited!\nCome to Deniz's birthday party!\nDay: Saturday, the third of May\nTime: 3:30 pm to 7 pm\nPlace: Deniz's flat, 8 Okul Street. It's near the school, opposite the sports centre.\nWe can play board games and eat cake. There's a small garden, so bring your football!\nPlease don't bring a present. Bring a song for the karaoke!\nPlease reply by Thursday.",
               "question": "Parti kaçta biter?",
               "options": [
@@ -1757,6 +1913,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "You're invited!\nCome to Deniz's birthday party!\nDay: Saturday, the third of May\nTime: 3:30 pm to 7 pm\nPlace: Deniz's flat, 8 Okul Street. It's near the school, opposite the sports centre.\nWe can play board games and eat cake. There's a small garden, so bring your football!\nPlease don't bring a present. Bring a song for the karaoke!\nPlease reply by Thursday.",
               "question": "Davete ne zamana kadar cevap vermelisin?",
               "options": [
@@ -1795,6 +1952,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Davetiyede 'Please reply by Thursday.' yazıyor. Ne yapmalısın?",
               "answer": "Perşembeye kadar cevap ver.",
               "choices": [
@@ -2002,6 +2160,18 @@
           "type": "lesson",
           "title": "Konuşma: Kabul et ya da reddet",
           "description": "Deniz'in davetine cevap ver ve başka bir gün öner",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kabul ve ret",
+              "body": "Kibarca reddederken **I'm sorry, I can't. I'm busy.** dersin. Kabul ederken **I'd love to!** ya da **Let's go!** Davet: **Would you like to come ...?**",
+              "examples": [
+                "I'm sorry, I can't. I'm busy. — Üzgünüm, gelemem. Meşgulüm.",
+                "Thanks, but I can't come on Sunday. — Teşekkürler ama pazar gelemem."
+              ],
+              "tip": "Yumuşak hayır: önce sorry, sonra can't. Tek kelimelik No kapıyı çarpar."
+            }
+          ],
           "exercises": [
             {
               "type": "speak",
@@ -2031,6 +2201,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Deniz: 'Would you like to play chess on Sunday?' Kibarca reddetmek için en uygun cevap hangisi?",
               "answer": "I'm sorry, I can't. I'm busy.",
               "choices": [
@@ -2054,6 +2225,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşın: 'Let's go to the park after school!' Katıldığını nasıl söylersin?",
               "answer": "I agree. Let's go!",
               "choices": [
@@ -2073,6 +2245,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Cumartesi bizimle yüzmeye gelmek ister misin?",
               "lang": "tr",
               "answers": [
@@ -2096,6 +2269,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Teşekkürler ama pazar günü gelemem.",
               "lang": "tr",
               "answers": [
@@ -2148,6 +2322,18 @@
           "type": "lesson",
           "title": "Yazma: Davet mesajı",
           "description": "Arkadaşını pikniğe çağıran kısa bir mesaj yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Let me know: haber ver",
+              "body": "Davet mesajında cevap beklerken **Let me know by Friday!** dersin. *Getir* **bring**dir: *Please bring some fruit.* Seçenek sunmak için **but**: *I can't come on Saturday, but I'm free on Sunday.*",
+              "examples": [
+                "Let me know by Friday! — Cumaya kadar bana haber ver!",
+                "Please bring some fruit. — Lütfen biraz meyve getir."
+              ],
+              "tip": "Bring yanına gelir, take uzağa gider: partime meyve BRING."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
@@ -2202,6 +2388,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Lütfen biraz meyve getir.",
               "lang": "tr",
               "answers": [
@@ -2219,6 +2406,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Cumaya kadar bana haber ver!",
               "lang": "tr",
               "answers": [
@@ -2236,6 +2424,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I can't come on Saturday, ___ I'm free on Sunday.",
               "translation": "Cumartesi gelemem ama pazar boşum.",
               "answer": "but",
@@ -2258,6 +2447,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You can ___ your sister, too.",
               "translation": "Kız kardeşini de getirebilirsin.",
               "answer": "bring",
