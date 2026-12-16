@@ -89,6 +89,10 @@ class _BossScreenState extends ConsumerState<BossScreen> {
   int? _wonXp;
   bool _firstWin = false;
 
+  /// Already beaten before this round: a rematch gives no XP.
+  late final bool _beaten = ref.read(progressProvider).isDone(bossNodeId(widget.unitId));
+  static const _prize = '$bossPassCorrect doğru yaparsan ünite rozeti ve +$bossXp XP senin. ';
+
   late final int _seconds = context.isKid ? bossSecondsKid : bossSeconds;
 
   LessonItem get _current => widget.items[_pos];
@@ -271,7 +275,7 @@ class _BossScreenState extends ConsumerState<BossScreen> {
       const SizedBox(height: 10),
       Text(
         '${widget.items.length} zor soru, her biri $_seconds saniye. '
-        '$bossPassCorrect doğru yaparsan ünite rozeti ve +$bossXp XP senin. '
+        '${_beaten ? 'Rozet zaten senin; bu rövanş XP vermez. ' : _prize}'
         'Kaybedersen hiçbir şey eksilmez.',
         textAlign: TextAlign.center,
         style: TextStyle(color: Brand.muted, fontSize: 15, height: 1.4),
