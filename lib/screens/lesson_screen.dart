@@ -832,7 +832,13 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     // Key by position so a re-queued exercise starts fresh.
     final key = ValueKey('$_pos-${ex.type}');
     return switch (ex.type) {
-      ExerciseType.select => SelectExercise(key: key, ex: ex, locked: locked, onReady: onReady, onText: onText),
+      ExerciseType.select => SelectExercise(
+        key: key,
+        ex: ex,
+        locked: locked,
+        onReady: onReady,
+        onText: onText,
+      ),
       ExerciseType.translate => TranslateExercise(
         key: key,
         ex: ex,

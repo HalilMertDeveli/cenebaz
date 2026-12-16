@@ -5,7 +5,13 @@ import '../theme.dart';
 import 'common.dart';
 
 class FillBlankExercise extends StatefulWidget {
-  const FillBlankExercise({super.key, required this.ex, required this.locked, required this.onReady, this.onText});
+  const FillBlankExercise({
+    super.key,
+    required this.ex,
+    required this.locked,
+    required this.onReady,
+    this.onText,
+  });
   final Exercise ex;
   final bool locked;
   final ReadyCallback onReady;

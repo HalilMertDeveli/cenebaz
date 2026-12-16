@@ -7,7 +7,13 @@ import '../theme.dart';
 import 'common.dart';
 
 class SelectExercise extends ConsumerStatefulWidget {
-  const SelectExercise({super.key, required this.ex, required this.locked, required this.onReady, this.onText});
+  const SelectExercise({
+    super.key,
+    required this.ex,
+    required this.locked,
+    required this.onReady,
+    this.onText,
+  });
   final Exercise ex;
   final bool locked;
   final ReadyCallback onReady;

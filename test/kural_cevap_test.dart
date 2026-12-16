@@ -14,11 +14,13 @@ void main() {
       'choices': ['morning', 'thanks', 'hello'],
     });
     String? picked;
-    await tester.pumpWidget(MaterialApp(
-      home: Scaffold(
-        body: FillBlankExercise(ex: ex, locked: false, onReady: (_) {}, onText: (t) => picked = t),
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: FillBlankExercise(ex: ex, locked: false, onReady: (_) {}, onText: (t) => picked = t),
+        ),
       ),
-    ));
+    );
     await tester.tap(find.text('hello'));
     await tester.pump();
     expect(picked, 'hello');

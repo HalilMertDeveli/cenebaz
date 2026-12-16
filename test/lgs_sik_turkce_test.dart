@@ -47,7 +47,8 @@ class _GlossBundle extends CachingAssetBundle {
 
 void main() {
   test('the LGS file explains every option of every LGS path choice question', () {
-    final file = jsonDecode(File('assets/option_glosses/lgs.json').readAsStringSync()) as Map<String, dynamic>;
+    final file =
+        jsonDecode(File('assets/option_glosses/lgs.json').readAsStringSync()) as Map<String, dynamic>;
     final glosses = OptionGlosses(file['items'] as Map<String, dynamic>);
     final questions = _lgsChoices();
     expect(questions.length, greaterThanOrEqualTo(400));
