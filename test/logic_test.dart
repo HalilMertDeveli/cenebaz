@@ -125,7 +125,7 @@ void main() {
                 expect(ex.minWords, greaterThan(0), reason: where);
               case ExerciseType.choice:
                 expect(ex.question, isNotEmpty, reason: where);
-                expect(ex.options.length, inInclusiveRange(4, 5), reason: where);
+                expect(ex.options.length, inInclusiveRange(ex.rule == null ? 4 : 3, 5), reason: where);
                 expect(ex.answerIndex, inInclusiveRange(0, ex.options.length - 1), reason: where);
                 expect(ex.explanation?.trim(), isNotEmpty, reason: where);
             }

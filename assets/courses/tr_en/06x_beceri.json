@@ -14,6 +14,26 @@
           "type": "lesson",
           "title": "Dinleme: Film sohbeti",
           "description": "Bir film ve kitap sohbetinde görüşleri ve gerekçeleri yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "based on = …e dayanan",
+              "body": "Bir film ya da kitabın kaynağını söylerken **be based on** kullanılır: *The story is based on a true event.* Edat her zaman **on**'dur; *based in* bir şirketin merkezinin nerede olduğunu anlatır.",
+              "examples": [
+                "The story is based on a true event from the 1970s. — Hikâye 1970'lerden gerçek bir olaya dayanıyor."
+              ],
+              "tip": "Hikâye gerçeğin üstüne kurulur: based on. based in = merkezi orada."
+            },
+            {
+              "id": "r2",
+              "title": "the kind of film I watch",
+              "body": "\"…tarzı film\" **the kind of + isim** ile söylenir: *It's not the kind of film I usually watch.* **of** atlanmaz ve arkasındaki isme genellikle a/an gelmez.",
+              "examples": [
+                "It's not the kind of film I usually watch, but I enjoyed it. — Genelde izlediğim türden bir film değil ama beğendim."
+              ],
+              "tip": "kind of + isim: the kind of film. kind of a film demeye gerek yok."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -49,6 +69,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "It's not the kind ___ film I usually watch, but I enjoyed it.",
               "translation": "Genelde izlediğim türden bir film değil ama beğendim.",
               "answer": "of",
@@ -75,6 +96,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The story is based ___ a true event from the 1970s.",
               "translation": "Hikâye 1970'lerden gerçek bir olaya dayanıyor.",
               "answer": "on",
@@ -116,6 +138,27 @@
           "type": "lesson",
           "title": "Okuma: İki eleştirmen, bir film",
           "description": "Son Ağ hakkındaki iki yorumu karşılaştır",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tutum sorusu: admire ≠ enjoy",
+              "body": "Eleştirmenin **tutumunu** soran sorularda yazarın kelime seçimine bak. *admired it more than she enjoyed it* \"saygı duydu ama keyif almadı\" demektir. Doğru şık çoğu zaman böyle **karışık** bir tutumu yansıtır; tamamen olumlu ya da tamamen olumsuz şıklar tuzaktır.",
+              "examples": [
+                "Mia admired the film more than she enjoyed it. — Mia filme keyif aldığından çok hayranlık duydu.",
+                "She respected it but didn't really enjoy it. — Filme saygı duydu ama pek keyif almadı."
+              ],
+              "tip": "Eleştirmen hem övüp hem yeriyorsa doğru şık da ikisini birden söyler."
+            },
+            {
+              "id": "r2",
+              "title": "Gönderim sorusu: this one neyi anlatıyor?",
+              "body": "**this one, it, they** gibi kelimeler genellikle **hemen önceki cümlede** geçen isme döner. Cevabı bulmak için o ismi zamirin yerine koyup cümlenin anlamlı kalıp kalmadığını kontrol et.",
+              "examples": [
+                "Many films are slow, but this one is worth it. — Birçok film yavaş ama bu buna değer."
+              ],
+              "tip": "Zamiri ismin yerine koy, cümle hâlâ anlamlıysa doğru cevabı buldun."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -132,6 +175,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Two views on Son Ağ (The Last Net)\n\nMia, City Weekly: three stars\nSon Ağ tells the story of Yusuf, an old fisherman who hasn't spoken to his son for forty years. The film looks wonderful. The Black Sea, which is almost a character itself, has never been filmed so beautifully. However, the plot moves so slowly that I checked my watch twice. My biggest problem is the ending. After four decades of silence, father and son make up in a single scene. Although the actors do their best, I simply didn't believe it. Despite its beauty, this is a film that I admired more than I enjoyed.\n\nCan Aydın, film blogger: five stars\nI had read several cautious reviews before I went, so I wasn't expecting much. I was wrong. Son Ağ is the most moving Turkish film I've seen this year. Yes, it's slow, but the slowness is the point: we feel the weight of every year that Yusuf has lost. Mehmet Arı, who plays Yusuf, hardly speaks, yet his face tells us everything. Some critics say the ending is too sudden. I disagree. The silence had lasted forty years because both men were proud, and pride can disappear in a moment. If you're looking for action, choose another film. If you want a story that stays with you, don't miss this one.",
               "question": "Mia'nın filme genel tutumu nedir?",
               "options": [
@@ -171,6 +215,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Two views on Son Ağ (The Last Net)\n\nMia, City Weekly: three stars\nSon Ağ tells the story of Yusuf, an old fisherman who hasn't spoken to his son for forty years. The film looks wonderful. The Black Sea, which is almost a character itself, has never been filmed so beautifully. However, the plot moves so slowly that I checked my watch twice. My biggest problem is the ending. After four decades of silence, father and son make up in a single scene. Although the actors do their best, I simply didn't believe it. Despite its beauty, this is a film that I admired more than I enjoyed.\n\nCan Aydın, film blogger: five stars\nI had read several cautious reviews before I went, so I wasn't expecting much. I was wrong. Son Ağ is the most moving Turkish film I've seen this year. Yes, it's slow, but the slowness is the point: we feel the weight of every year that Yusuf has lost. Mehmet Arı, who plays Yusuf, hardly speaks, yet his face tells us everything. Some critics say the ending is too sudden. I disagree. The silence had lasted forty years because both men were proud, and pride can disappear in a moment. If you're looking for action, choose another film. If you want a story that stays with you, don't miss this one.",
               "question": "İki yazar en çok hangi konuda ayrılıyor?",
               "options": [
@@ -184,6 +229,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Two views on Son Ağ (The Last Net)\n\nMia, City Weekly: three stars\nSon Ağ tells the story of Yusuf, an old fisherman who hasn't spoken to his son for forty years. The film looks wonderful. The Black Sea, which is almost a character itself, has never been filmed so beautifully. However, the plot moves so slowly that I checked my watch twice. My biggest problem is the ending. After four decades of silence, father and son make up in a single scene. Although the actors do their best, I simply didn't believe it. Despite its beauty, this is a film that I admired more than I enjoyed.\n\nCan Aydın, film blogger: five stars\nI had read several cautious reviews before I went, so I wasn't expecting much. I was wrong. Son Ağ is the most moving Turkish film I've seen this year. Yes, it's slow, but the slowness is the point: we feel the weight of every year that Yusuf has lost. Mehmet Arı, who plays Yusuf, hardly speaks, yet his face tells us everything. Some critics say the ending is too sudden. I disagree. The silence had lasted forty years because both men were proud, and pride can disappear in a moment. If you're looking for action, choose another film. If you want a story that stays with you, don't miss this one.",
               "question": "Can'in son cümlesindeki \"this one\" neyi anlatıyor?",
               "options": [
@@ -222,6 +268,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Mia admired the film ___ than she enjoyed it.",
               "translation": "Mia filme keyif aldığından çok hayran kaldı.",
               "answer": "more",
@@ -442,6 +489,27 @@
           "type": "lesson",
           "title": "Konuşma: Bir filmi tavsiye et",
           "description": "Bir dakikada bir filmi anlat, görüşünü söyle ve tavsiye et",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dengeli görüş: Yes, although …",
+              "body": "Bir şeyi beğendin ama bir kusuru varsa **Yes, although + kusur** diye cevap verirsin: *Yes, although the ending was weak.* Kişisel ve dürüst bir karşılaştırmayı **To be honest, …** ile açarsın.",
+              "examples": [
+                "Yes, although the ending was weak. — Evet, gerçi sonu zayıftı.",
+                "To be honest, I liked the book more than the film. — Açıkçası kitabı filmden daha çok sevdim."
+              ],
+              "tip": "Hem övgü hem kusur: Yes, although… Tek cümlede dengeli eleştiri."
+            },
+            {
+              "id": "r2",
+              "title": "It wasn't for me = bana göre değildi",
+              "body": "Arkadaşının sevdiği bir şeyi beğenmediysen **I see why, but it wasn't for me** demek kibardır. Filmi yermezsin, sadece kendi zevkine uymadığını söylersin.",
+              "examples": [
+                "I see why you liked it, but it wasn't for me. — Neden sevdiğini anlıyorum ama bana göre değildi."
+              ],
+              "tip": "Kötüydü deme, bana göre değildi de: it wasn't for me."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -477,6 +545,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Arkadaşın soruyor: \"Was the book any good?\" Kitabı beğendin ama sonunu sevmedin. En uygun cevap hangisi?",
               "answer": "Yes, although the ending was weak.",
               "choices": [
@@ -500,6 +569,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Arkadaşın filmi çok sevmiş, sen sevmedin. Kibarca katılmadığını söylemek için en uygun cevap hangisi?",
               "answer": "I see why, but it wasn't for me.",
               "choices": [
@@ -523,6 +593,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Açıkçası kitabı filmden daha çok sevdim.",
               "lang": "tr",
               "answers": [
@@ -553,9 +624,31 @@
           "type": "lesson",
           "title": "Yazma: 150 kelimelik yorum",
           "description": "Bir kitap ya da film için özet, görüş ve tavsiyeden oluşan bir yorum yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Yorum yazısı: özet, görüş, tavsiye",
+              "body": "İyi bir yorum üç paragraftan oluşur: **özet** (*It tells the story of …*), **görüş** (*In my opinion, the best thing is …*) ve **tavsiye** (*I would recommend …*). Olay örgüsü **present simple** ile anlatılır: *She finds a box of letters.*",
+              "examples": [
+                "She finds a box of letters that her mother had hidden. — Annesinin sakladığı bir kutu mektup buluyor.",
+                "In my opinion, the best thing about the book is the writing. — Bence kitabın en iyi yanı anlatımı."
+              ],
+              "tip": "Konu şimdiki zamanda anlatılır: she finds, he discovers. Geçmiş değil."
+            },
+            {
+              "id": "r2",
+              "title": "worth + -ing = …meye değer",
+              "body": "Bir şeyin yapılmaya değdiğini söylerken **worth + -ing** kullanılır: *It's definitely worth reading.* *worth to read* yanlıştır.",
+              "examples": [
+                "It's definitely worth reading if you like crime novels. — Polisiye seviyorsan kesinlikle okumaya değer."
+              ],
+              "tip": "worth arkasına -ing ister: worth reading, worth seeing."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bence kitabın en iyi yanı anlatımı.",
               "lang": "tr",
               "answers": [
@@ -583,6 +676,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Annesinin sakladığı bir kutu mektup buluyor.",
               "lang": "tr",
               "answers": [
@@ -659,6 +753,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "It's definitely worth ___ if you like crime novels.",
               "translation": "Polisiye romanları seviyorsan kesinlikle okumaya değer.",
               "answer": "reading",
@@ -670,6 +765,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bir kitap yorumunda paragraflar en uygun hangi sırayla gelir?",
               "answer": "Özet → Görüş → Tavsiye",
               "choices": [
@@ -791,6 +887,27 @@
           "type": "lesson",
           "title": "Dinleme: Fikir ve gerekçe",
           "description": "Bir tartışmada görüşleri, gerekçeleri ve itirazları duy",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "agree with someone",
+              "body": "Birine katıldığını söylerken **agree with + kişi** kullanılır: *I completely agree with you.* Konu için **about** gelir: *agree with you about the noise.* Katılmadığını kibarca söylemek için **I'm afraid I don't agree** dersin.",
+              "examples": [
+                "I completely agree with you about the noise. — Gürültü konusunda sana tamamen katılıyorum.",
+                "I'm afraid I don't agree with you on this one. — Maalesef bu konuda sana katılmıyorum."
+              ],
+              "tip": "Kişiye katıl: agree with. Konuya katıl: agree about/on."
+            },
+            {
+              "id": "r2",
+              "title": "It depends on = …e bağlı",
+              "body": "Kesin bir cevap vermek yerine \"duruma bağlı\" demek için **It depends on + isim** kullanılır: *It depends on the time of day.* Türkçedeki \"-e\" ekine bakıp *depends to* deme.",
+              "examples": [
+                "It depends on the time of day. — Günün saatine bağlı."
+              ],
+              "tip": "Bağlı olmak on ile kurulur: depends on. Kısa cevap: It depends."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -825,6 +942,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I completely agree ___ you about the noise.",
               "translation": "Gürültü konusunda sana tamamen katılıyorum.",
               "answer": "with",
@@ -850,6 +968,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "It depends ___ the time of day.",
               "translation": "Günün saatine bağlı.",
               "answer": "on",
@@ -891,6 +1010,26 @@
           "type": "lesson",
           "title": "Okuma: Forum zinciri",
           "description": "Kafede dizüstü bilgisayar tartışmasında kimin ne düşündüğünü bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Forumda 'it' neyi gösterir?",
+              "body": "Forum zincirlerinde **it, this, that** gibi kelimeler genellikle bir önceki mesajdaki **öneriyi** ya da **fikri** gösterir. Soruda zamir sorulduysa, zamirin geçtiği mesajdan geriye doğru giderek en yakın uygun ismi bul.",
+              "examples": [
+                "Let's try Sam's idea. If it doesn't work, we can talk again. — Sam'in fikrini deneyelim. İşe yaramazsa tekrar konuşuruz."
+              ],
+              "tip": "it geriye bakar: en yakın uygun fikir ya da öneri cevaptır."
+            },
+            {
+              "id": "r2",
+              "title": "Yazıda kibar itiraz",
+              "body": "Forumda katılmadığını söylerken **Sorry, but I can't agree.** ya da **I see your point, but …** gibi yumuşatıcılarla başlarsın. Büyük harfle yazmak ya da *You're wrong* demek yazıda kaba durur.",
+              "examples": [
+                "Sorry, but I can't agree. — Kusura bakma ama katılamıyorum."
+              ],
+              "tip": "Yazıda ses tonu yoktur: Sorry, but… ile tonu kelimelerle ver."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -959,6 +1098,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Kadıköy Neighbours Forum > Food and drink\nLaptops in cafés: yes or no?\n\nElifCafe: I'm opening a second café in Moda soon, and I need your honest opinions. At weekends, should I ban laptops? Last Saturday, every table was taken by people who had been there since the morning, and families who came for breakfast had to leave.\n\nKeremCodes: Please don't! I'm a software engineer, and some of my best ideas came to me in cafés. Besides, people with laptops are regular customers. They come back every week.\n\nModaMum: Sorry, Kerem, but I can't agree. One coffee in four hours isn't being a regular, it's renting a desk. I'd love a café where I can actually talk to my friends without whispering.\n\nSamInIstanbul: I see both sides. As a teacher, I often mark homework in cafés, so I'd be sad if laptops disappeared completely. However, Elif has a point. What about a compromise? Laptops are welcome on weekdays, but at weekends the big tables are for groups.\n\nKeremCodes: That's fair enough, I suppose. Although I still think a ban sends the wrong message, a weekend rule sounds reasonable.\n\nModaMum: Sam's idea is good, but who will check it? The staff are already so busy that they can hardly take orders.\n\nElifCafe: Thanks, everyone! I've decided to try Sam's idea for a month. If it doesn't work, I'll think again. And Kerem, you're still welcome on Tuesdays!",
               "question": "Elif'in son mesajındaki \"If it doesn't work\" ifadesinde \"it\" neyi anlatıyor?",
               "options": [
@@ -1008,6 +1148,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Forumda birine kibarca katılmadığını söylemek istiyorsun. Hangisi en uygun?",
               "answer": "Sorry, but I can't agree.",
               "choices": [
@@ -1229,6 +1370,27 @@
           "type": "lesson",
           "title": "Konuşma: Görüş turu",
           "description": "Evden çalışma hakkında görüşünü gerekçesiyle söyle ve karşı görüşe yanıt ver",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I take your point, but …",
+              "body": "Toplantıda itiraz ederken önce karşı tarafın görüşünü kabul edersin: **I take your point, but …** ya da **You might be right, but I see it differently.** Böylece karşındakini kırmadan kendi görüşünü savunursun.",
+              "examples": [
+                "You might be right, but I see it differently. — Haklı olabilirsin ama ben farklı düşünüyorum.",
+                "Although I understand your point, I still see it differently. — Ne demek istediğini anlasam da hâlâ farklı düşünüyorum."
+              ],
+              "tip": "Kabul + but + itiraz: profesyonel tartışmanın formülü."
+            },
+            {
+              "id": "r2",
+              "title": "Kararsızsan: I can see both sides",
+              "body": "Bir konuda kararsızsan **I can see both sides, really.** ya da **It's hard to say.** dersin. *I don't know* tek başına ilgisiz gibi durur.",
+              "examples": [
+                "I can see both sides, really. — Açıkçası iki tarafı da anlıyorum."
+              ],
+              "tip": "I don't know yerine: I can see both sides. Kararsız ama düşünceli."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -1264,6 +1426,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Toplantıda biri fikrine itiraz etti. Saygılı bir şekilde cevap vermek için hangisi en uygun?",
               "answer": "I take your point, but…",
               "choices": [
@@ -1287,6 +1450,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Arkadaşın fikrini soruyor ama sen kararsızsın. En uygun cevap hangisi?",
               "answer": "I can see both sides, really.",
               "choices": [
@@ -1310,6 +1474,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Haklı olabilirsin ama ben farklı düşünüyorum.",
               "lang": "tr",
               "answers": [
@@ -1340,9 +1505,31 @@
           "type": "lesson",
           "title": "Yazma: Foruma yanıt",
           "description": "Bir forum tartışmasına görüş, gerekçe ve karşı görüşe yanıt içeren 100 kelimelik bir mesaj yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "in favour of = …den yana",
+              "body": "Bir fikri desteklediğini söylerken **I'm in favour of + isim/-ing** kullanılır: *I'm in favour of a weekend rule.* Karşıysan **I'm against + isim/-ing** dersin.",
+              "examples": [
+                "I'm in favour of a weekend rule. — Hafta sonu kuralından yanayım."
+              ],
+              "tip": "Destek: in favour of. Karşı: against. Arkası isim ya da -ing."
+            },
+            {
+              "id": "r2",
+              "title": "Forum yanıtının iskeleti",
+              "body": "Yanıta **Thanks for starting this thread.** ile başlarsın. Ardından görüşünü verirsin (*In my opinion, …*). Karşı görüşü kabul edip itiraz edersin (*Although I understand your worry, I still think …*) ve bir çözüm önerirsin (*Why not try …?*).",
+              "examples": [
+                "Thanks for starting this thread. — Bu konuyu açtığın için teşekkürler.",
+                "Although I understand your worry, I still think a ban is unfair. — Endişeni anlasam da yine de yasağın haksız olduğunu düşünüyorum."
+              ],
+              "tip": "Teşekkür, görüş, kabul + itiraz, öneri: dört adımda forum yanıtı."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bence hafta sonu kuralı iyi bir fikir ama tamamen yasaklamak bir hata olur.",
               "lang": "tr",
               "answers": [
@@ -1426,6 +1613,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "___ I understand your worry, I still think a ban is unfair.",
               "translation": "Endişeni anlasam da hâlâ yasağın haksız olduğunu düşünüyorum.",
               "answer": "Although",
@@ -1448,6 +1636,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm ___ favour of a weekend rule.",
               "translation": "Hafta sonu kuralından yanayım.",
               "answer": "in",
@@ -1459,6 +1648,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Bir forum mesajına yanıt verirken en uygun açılış hangisi?",
               "answer": "Thanks for starting this thread.",
               "choices": [
@@ -1584,6 +1774,26 @@
           "type": "lesson",
           "title": "Dinleme: Hayatımı değiştiren gün",
           "description": "İnsanların dönüm noktası hikâyelerinde olayların sırasını ve pişmanlıkları duy",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Fikrini değiştirmek = change your mind",
+              "body": "\"Fikrimi değiştirdim\" **I changed my mind** ile söylenir; *I changed my idea* doğal değildir. Önceki bir ana kadar olmuşsa past perfect kullanılır: *By the time I turned thirty, I had changed my mind.*",
+              "examples": [
+                "By the time I turned thirty, I had changed my mind about my career. — Otuz yaşıma geldiğimde kariyerim hakkında fikrimi değiştirmiştim."
+              ],
+              "tip": "Fikir değil akıl değişir: change your mind."
+            },
+            {
+              "id": "r2",
+              "title": "turned out to be = …çıktı",
+              "body": "Başta öyle görünmeyen bir şeyin sonradan nasıl olduğunu anlatırken **turned out to be** kullanılır: *It turned out to be the best year of my life.* **out** atlanmaz.",
+              "examples": [
+                "It turned out to be the best year of my life. — Hayatımın en güzel yılı çıktı."
+              ],
+              "tip": "Sonradan ortaya çıktı = turned out to be. Dönüm noktası hikâyelerinin fiili."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -1618,6 +1828,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "By the time I turned thirty, I had ___ my mind about my career.",
               "translation": "Otuz yaşıma geldiğimde kariyerim hakkındaki fikrimi değiştirmiştim.",
               "answer": "changed",
@@ -1642,6 +1853,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "It turned ___ to be the best year of my life.",
               "translation": "Hayatımın en iyi yılı olduğu ortaya çıktı.",
               "answer": "out",
@@ -1683,6 +1895,18 @@
           "type": "lesson",
           "title": "Okuma: Bir blog yazısı",
           "description": "Ayşe'nin öğretmenlikten pastacılığa geçiş hikâyesini oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Pişmanlık: I wish I had + V3",
+              "body": "Geçmişte yapmadığın bir şey için pişmanlık **I wish I had + V3** ile söylenir: *I wish I had started baking earlier.* *I wish I started* şimdiki bir dilek gibi okunur, *I wish I would have* ise yanlıştır.",
+              "examples": [
+                "I wish I had started baking when I was younger. — Keşke daha gençken pasta yapmaya başlasaydım.",
+                "I wish I had studied more. — Keşke daha çok çalışsaydım."
+              ],
+              "tip": "Geçmiş pişmanlık = had + V3. would have wish'ten sonra gelmez."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1789,6 +2013,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ started baking when I was younger.",
               "translation": "Keşke pasta yapmaya daha gençken başlasaydım.",
               "answer": "had",
@@ -1800,6 +2025,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Geçmişteki bir şeyden pişmanlık duyduğunu söylemek istiyorsun. Hangisi doğru?",
               "answer": "I wish I had studied more.",
               "choices": [
@@ -2028,6 +2254,27 @@
           "type": "lesson",
           "title": "Konuşma: İki dakikalık sunum",
           "description": "Hayatındaki bir dönüm noktasını önce, o an ve bugün diye sırayla sun",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sunum kalıpları",
+              "body": "Sunuma **Today I'd like to talk about …** ile başlarsın, **Thank you for listening.** ile bitirirsin. Ne diyeceğini unutursan sessiz kalmak yerine **Let me think for a second.** diyerek doğal bir şekilde zaman kazanırsın.",
+              "examples": [
+                "Today I'd like to talk about a turning point in my life. — Bugün hayatımdaki bir dönüm noktasından bahsetmek istiyorum.",
+                "Let me think for a second. — Bir saniye düşüneyim."
+              ],
+              "tip": "Aç: I'd like to talk about. Takıl: Let me think. Kapat: Thank you for listening."
+            },
+            {
+              "id": "r2",
+              "title": "Keşke … olsaydım = I wish I had been",
+              "body": "Geçmişteki bir hâlin farklı olmasını dilerken **I wish I had been + sıfat** kullanılır: *I wish I had been braver that summer.* **that summer** gibi geçmiş zaman ifadesi varsa *I wish I were* olmaz.",
+              "examples": [
+                "I wish I had been braver that summer. — Keşke o yaz daha cesur olsaydım."
+              ],
+              "tip": "Şimdi için were, o yaz için had been."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -2063,6 +2310,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Sunumunu bitiriyorsun. En uygun kapanış cümlesi hangisi?",
               "answer": "Thank you for listening.",
               "choices": [
@@ -2086,6 +2334,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Sunum sırasında ne diyeceğini unuttun. Doğal bir şekilde zaman kazanmak için ne dersin?",
               "answer": "Let me think for a second.",
               "choices": [
@@ -2109,6 +2358,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Keşke o yaz daha cesur olsaydım.",
               "lang": "tr",
               "answers": [
@@ -2138,6 +2388,26 @@
           "type": "lesson",
           "title": "Yazma: Dönüm noktası blog yazısı",
           "description": "Hayatını değiştiren bir anı anlatan 150 kelimelik bir blog yazısı yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Başıma geldi = happened to me",
+              "body": "\"Başıma gelen en şanslı şey\" **the luckiest thing that has ever happened to me** ile söylenir. **happen** nesne almaz; kişi **to** ile bağlanır: *happened to me*, *happened me* değil.",
+              "examples": [
+                "It was the luckiest thing that has ever happened to me. — Başıma gelen en şanslı şeydi."
+              ],
+              "tip": "Olaylar sana olur: happen to me."
+            },
+            {
+              "id": "r2",
+              "title": "the most … I had ever made",
+              "body": "Geçmişte anlattığın bir ana kadarki en uç deneyim **the most + sıfat + I had ever + V3** ile söylenir: *the most frightening decision I had ever made.* Bugüne kadarsa **I have ever** kullanılır.",
+              "examples": [
+                "It was the most frightening decision I had ever made. — Bu, o güne kadar verdiğim en korkutucu karardı."
+              ],
+              "tip": "O güne kadar = had ever. Bugüne kadar = have ever."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
@@ -2172,6 +2442,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu, o güne kadar verdiğim en korkutucu karardı.",
               "lang": "tr",
               "answers": [
@@ -2245,6 +2516,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It was the luckiest thing that has ever happened ___ me.",
               "translation": "Başıma gelen en şanslı şeydi.",
               "answer": "to",

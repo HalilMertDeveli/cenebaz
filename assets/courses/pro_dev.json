@@ -17,6 +17,28 @@
           "type": "lesson",
           "title": "Dün ne yaptım?",
           "description": "yesterday I, I fixed, I finished, I worked on",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Stand-up'ta dün: geçmiş zaman",
+              "body": "Stand-up'ta dünü anlatırken fiil **geçmiş zamana** geçer: *I fixed, I finished, I worked on*. Türkçedeki \"-dım\" ekinin karşılığı çoğunlukla **-ed**'dir; *write → wrote* gibi düzensizleri ayrıca ezberle. *Yesterday I fix* demek, dinleyene işin hâlâ sürdüğünü düşündürür.",
+              "examples": [
+                "Yesterday I fixed the login bug. — Dün giriş hatasını düzelttim.",
+                "I wrote the tests for the payment page. — Ödeme sayfasının testlerini yazdım."
+              ],
+              "tip": "Yesterday kapıyı açtıysa fiil de geçmişe girer: fix → fixed, write → wrote."
+            },
+            {
+              "id": "r2",
+              "title": "work on: üzerinde çalışmak",
+              "body": "\"Bir şey üzerinde çalışmak\" İngilizcede *work on* ile söylenir; *on* düşerse cümle eksik kalır. Bitirdiysen *finished*, sadece uğraştıysan *worked on* de; ikisi aynı şey değildir. Ekip *worked on* duyunca işin henüz bitmeyebileceğini anlar.",
+              "examples": [
+                "I worked on the dashboard all day. — Bütün gün panel üzerinde çalıştım.",
+                "I finished the new sign-up form. — Yeni kayıt formunu bitirdim."
+              ],
+              "tip": "worked on = uğraştım, finished = bitirdim. Stand-up'ta yanlışını seçersen ekip seni bitmiş sanır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -43,6 +65,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Dün giriş hatasını düzelttim.",
               "lang": "tr",
               "answers": [
@@ -63,6 +86,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Yesterday I ___ the tests for the payment page.",
               "translation": "Dün ödeme sayfasının testlerini yazdım.",
               "answer": "wrote",
@@ -74,6 +98,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Yesterday I worked on the search page.",
               "answers": [
                 "Yesterday I worked on the search page."
@@ -106,6 +131,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I finished the new sign-up form.",
               "lang": "en",
               "answers": [
@@ -147,6 +173,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ on the dashboard all day yesterday.",
               "translation": "Dün bütün gün panel üzerinde çalıştım.",
               "answer": "worked",
@@ -158,6 +185,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Yesterday I fixed two small bugs.",
               "translation": "Dün iki küçük hata düzelttim."
             }
@@ -168,6 +196,27 @@
           "type": "lesson",
           "title": "Bugün ne yapacağım?",
           "description": "today I'm going to, I'm working on, I'm still",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Bugünün planı: I'm going to",
+              "body": "Bugün yapacağın işi anlatırken en doğal kalıp **I'm going to + fiil**dir: *I'm going to review Zeynep's code.* *going*'den sonra **to** gelir ve fiil yalın kalır. Toplantı içinde karar verdiğin bir iş içinse *I'll* da olur.",
+              "examples": [
+                "Today I'm going to test the new feature. — Bugün yeni özelliği test edeceğim.",
+                "I'm going to finish the settings page. — Ayarlar sayfasını bitireceğim."
+              ],
+              "tip": "going TO + yalın fiil: to'yu atlarsan plan yarım kalır."
+            },
+            {
+              "id": "r2",
+              "title": "Hâlâ sürüyor: I'm still working on",
+              "body": "Dünden kalan, hâlâ devam eden bir iş için **I'm still + -ing** kullan: *I'm still working on the API.* *still* fiilden önce durur; *-ing* düşerse cümle bozulur. Bu kalıp ekibe \"bitmedi, sürüyor\" mesajını kısaca verir.",
+              "examples": [
+                "I'm still working on the checkout bug. — Hâlâ ödeme hatası üzerinde çalışıyorum."
+              ],
+              "tip": "still = hâlâ; arkasından -ing gelir, iş hâlâ masanda demektir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -194,6 +243,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bugün profil sayfası üzerinde çalışacağım.",
               "lang": "tr",
               "answers": [
@@ -222,6 +272,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Today I'm going ___ review Zeynep's code.",
               "translation": "Bugün Zeynep'in kodunu inceleyeceğim.",
               "answer": "to",
@@ -233,6 +284,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Today I'm going to test the new feature.",
               "answers": [
                 "Today I'm going to test the new feature."
@@ -265,6 +317,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I'm still working on the API.",
               "lang": "en",
               "answers": [
@@ -284,6 +337,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm still ___ on the checkout bug.",
               "translation": "Hâlâ ödeme hatası üzerinde çalışıyorum.",
               "answer": "working",
@@ -318,6 +372,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Today I'm going to finish the settings page.",
               "translation": "Bugün ayarlar sayfasını bitireceğim."
             }
@@ -444,6 +499,28 @@
           "type": "lesson",
           "title": "Engelim var",
           "description": "I'm blocked by, I'm waiting for, I need help with, no blockers",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "blocked by, waiting for",
+              "body": "Seni durduran şeyi söylerken **blocked by** dersin: *I'm blocked by the API.* Birini ya da bir şeyi bekliyorsan **waiting for** kullanılır. Türkçedeki \"yüzünden\" seni *from* ya da *with*'e çekebilir; burada edat **by**'dır.",
+              "examples": [
+                "I'm blocked by a problem with the database. — Veritabanındaki bir sorun yüzünden ilerleyemiyorum.",
+                "I'm waiting for the design team. — Tasarım ekibini bekliyorum."
+              ],
+              "tip": "Engel kimdeyse by'ın arkasına onu koy: blocked BY the API."
+            },
+            {
+              "id": "r2",
+              "title": "Engel yok: no / any",
+              "body": "Engelin yoksa kısaca **No blockers** de. Tam cümlede olumsuz fiilden sonra **any** gelir: *I don't have any blockers.* *I don't have no blockers* çift olumsuzdur ve yanlıştır.",
+              "examples": [
+                "No blockers today. — Bugün engel yok.",
+                "I don't have any blockers. — Herhangi bir engelim yok."
+              ],
+              "tip": "Ya no ya don't ... any; ikisi birden olmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -470,6 +547,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Tasarım ekibini bekliyorum.",
               "lang": "tr",
               "answers": [
@@ -491,6 +569,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm blocked ___ a problem with the database.",
               "translation": "Veritabanındaki bir sorun yüzünden ilerleyemiyorum.",
               "answer": "by",
@@ -502,6 +581,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "No blockers today. Everything is fine.",
               "answers": [
                 "No blockers today. Everything is fine."
@@ -555,6 +635,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I don't have ___ blockers.",
               "translation": "Herhangi bir engelim yok.",
               "answer": "any",
@@ -589,6 +670,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "I'm blocked by the API. Can someone help me?",
               "translation": "API yüzünden ilerleyemiyorum. Biri bana yardım edebilir mi?"
             }
@@ -703,6 +785,28 @@
           "type": "lesson",
           "title": "Ne oluyor?",
           "description": "it crashes when, it doesn't work, error message",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Hatayı anlat: it crashes when",
+              "body": "Bug raporunda olan şey **geniş zamanla** yazılır, çünkü her seferinde tekrar eder: *The app crashes when I tap save.* Özne *the app* ya da *it* olduğu için fiil **-s** alır. *when* sonrası tetikleyen adımı söyler.",
+              "examples": [
+                "The app crashes when I upload a photo. — Fotoğraf yüklediğimde uygulama çöküyor.",
+                "It crashes when I open the camera. — Kamerayı açtığımda çöküyor."
+              ],
+              "tip": "It ve the app tekildir: crashes'in -s'si hatanın imzası gibi hep orada."
+            },
+            {
+              "id": "r2",
+              "title": "doesn't work: -s'yi doesn't taşır",
+              "body": "\"Çalışmıyor\" demek için **doesn't work** kullanılır. Olumsuzda -s, *doesn't*'a geçer; fiil yalın kalır: *doesn't works* yanlıştır. Aynı kalıp *doesn't load, doesn't save* için de geçerli.",
+              "examples": [
+                "The search button doesn't work. — Arama düğmesi çalışmıyor.",
+                "The page doesn't load on my phone. — Sayfa telefonumda açılmıyor."
+              ],
+              "tip": "Tek -s yeter: doesn't aldıysa fiile bir daha -s takma."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -729,6 +833,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Fotoğraf yüklediğimde uygulama çöküyor.",
               "lang": "tr",
               "answers": [
@@ -752,6 +857,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The app ___ when I tap the save button.",
               "translation": "Kaydet düğmesine dokunduğumda uygulama çöküyor.",
               "answer": "crashes",
@@ -763,6 +869,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "The page doesn't load on my phone.",
               "answers": [
                 "The page doesn't load on my phone."
@@ -813,6 +920,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The search button doesn't ___.",
               "translation": "Arama düğmesi çalışmıyor.",
               "answer": "work",
@@ -847,6 +955,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "It crashes when I open the camera.",
               "translation": "Kamerayı açtığımda çöküyor."
             }
@@ -857,6 +966,28 @@
           "type": "lesson",
           "title": "Adım adım",
           "description": "steps to reproduce, first, then, tap, go to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Adımlar emir kipiyle yazılır",
+              "body": "*Steps to reproduce* bölümü kısa **emir cümleleriyle** yazılır: *Open the app. Tap the profile icon.* Özne yoktur, fiil başta ve yalındır. Sırayı **First, Then, Finally** ile göster; *Before* ya da *Since* bir adımı başlatmaz.",
+              "examples": [
+                "First, open the app. — Önce uygulamayı aç.",
+                "Then tap the blue button. — Sonra mavi düğmeye dokun."
+              ],
+              "tip": "Bug adımı = yemek tarifi: önce fiil, sonra ne yapılacağı."
+            },
+            {
+              "id": "r2",
+              "title": "go to, scroll down to",
+              "body": "Bir yere ya da bir noktaya hareket varsa edat **to** olur: *Go to the settings page, scroll down to the bottom.* Türkçedeki \"-e\" yönelme eki burada *to*'ya karşılık gelir. *at* ya da *on* hareket değil, durulan yeri anlatır.",
+              "examples": [
+                "Go to the settings page. — Ayarlar sayfasına git.",
+                "Scroll down to the bottom of the page. — Sayfanın en altına kaydır."
+              ],
+              "tip": "Türkçede -e/-a yönü varsa İngilizcede to vardır: sayfaya → to the page."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -883,6 +1014,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Önce uygulamayı aç.",
               "lang": "tr",
               "answers": [
@@ -901,6 +1033,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ tap the profile icon.",
               "translation": "Sonra profil simgesine dokun.",
               "answer": "Then",
@@ -912,6 +1045,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Steps to reproduce: open the app and log in.",
               "answers": [
                 "Steps to reproduce: open the app and log in."
@@ -944,6 +1078,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Go to the settings page.",
               "lang": "en",
               "answers": [
@@ -961,6 +1096,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Scroll down ___ the bottom of the page.",
               "translation": "Sayfanın en altına kaydır.",
               "answer": "to",
@@ -995,6 +1131,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Then tap the blue button.",
               "translation": "Sonra mavi düğmeye dokun."
             }
@@ -1121,6 +1258,28 @@
           "type": "lesson",
           "title": "Beklenen ve gerçekleşen",
           "description": "expected result, actual result, screenshot, device, version",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Expected result / Actual result",
+              "body": "İyi bir bug raporu iki satırı ayırır: **Expected result** (olması gereken) ve **Actual result** (gerçekte olan). İkisi de geniş zamanla yazılır: *the user sees the home page*. Bu karşılaştırma okuyana hatayı tek bakışta gösterir.",
+              "examples": [
+                "Expected result: the photo is saved. — Beklenen sonuç: fotoğraf kaydedilir.",
+                "Actual result: the screen goes white. — Gerçekleşen sonuç: ekran beyaza dönüyor."
+              ],
+              "tip": "Expected = olmalıydı, Actual = oldu. Arada kalan fark, bug'ın ta kendisi."
+            },
+            {
+              "id": "r2",
+              "title": "on a device",
+              "body": "Cihaz ya da sürüm belirtirken edat **on** olur: *on two devices, on older phones, on Android 14*. Türkçe \"cihazda\"daki \"-da\" eki seni *in* ya da *at*'a çekebilir, ama ekran ve cihaz için doğal olan *on*'dur.",
+              "examples": [
+                "I tested it on two different devices. — İki farklı cihazda test ettim.",
+                "This only happens on older phones. — Bu sadece eski telefonlarda oluyor."
+              ],
+              "tip": "Uygulama cihazın üstünde koşar: on my phone, on Chrome, on iOS."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1166,6 +1325,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Expected result: the user ___ the home page.",
               "translation": "Beklenen sonuç: kullanıcı ana sayfayı görür.",
               "answer": "sees",
@@ -1177,6 +1337,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Actual result: the screen goes white.",
               "answers": [
                 "Actual result: the screen goes white."
@@ -1209,6 +1370,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "This only happens on older phones.",
               "lang": "en",
               "answers": [
@@ -1229,6 +1391,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I tested it ___ two different devices.",
               "translation": "İki farklı cihazda test ettim.",
               "answer": "on",
@@ -1263,6 +1426,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Expected result: the photo is saved.",
               "translation": "Beklenen sonuç: fotoğraf kaydedilir."
             }
@@ -1377,9 +1541,31 @@
           "type": "lesson",
           "title": "Kısa ve kibar rica",
           "description": "could you take a look, when you have a moment, would you mind",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Yumuşak rica: could you, would you mind",
+              "body": "Ekip arkadaşından bir şey isterken **Could you ...?** ya da **Would you mind + -ing?** kullan. *Would you mind*'dan sonra fiil **-ing** alır: *Would you mind sending me the link?* *Send me the link.* Türkçede normal gelse de İngilizcede emir gibi sert durur.",
+              "examples": [
+                "Would you mind checking the test results? — Test sonuçlarına bakar mısın?",
+                "Could you review this today? — Bunu bugün inceleyebilir misin?"
+              ],
+              "tip": "mind'ın arkası hep -ing: would you mind sending, checking, looking."
+            },
+            {
+              "id": "r2",
+              "title": "take a look at",
+              "body": "\"Bir göz atmak\" **take a look at** ile söylenir; edat her zaman **at**'tır. *when you have a moment* ya da *no rush* eklemek, ricayı baskısız hâle getirir.",
+              "examples": [
+                "Could you take a look at my code when you have a moment? — Vaktin olduğunda koduma bir göz atabilir misin?"
+              ],
+              "tip": "Göz atarken hedefe bakarsın: look AT, asla look to."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "göz atmak",
               "answer": "take a look",
               "choices": [
@@ -1403,6 +1589,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Vaktin olduğunda koduma bir göz atabilir misin?",
               "lang": "tr",
               "answers": [
@@ -1433,6 +1620,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Could you take a look ___ this when you have a moment?",
               "translation": "Vaktin olduğunda buna bir göz atabilir misin?",
               "answer": "at",
@@ -1444,6 +1632,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Would you mind checking the test results?",
               "answers": [
                 "Would you mind checking the test results?"
@@ -1476,6 +1665,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Would you mind checking this before lunch?",
               "lang": "en",
               "answers": [
@@ -1499,6 +1689,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Would you mind ___ me the link?",
               "translation": "Bana linki gönderir misin?",
               "answer": "sending",
@@ -1533,6 +1724,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "No rush, but could you review this today?",
               "translation": "Acelesi yok ama bunu bugün inceleyebilir misin?"
             }
@@ -1543,9 +1735,31 @@
           "type": "lesson",
           "title": "Haber verme ve takip",
           "description": "just a heads-up, following up on, any update on, keep you posted",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Just a heads-up: önden haber",
+              "body": "Birini önceden uyarmak ya da bilgilendirmek için **Just a heads-up** ile başla. Tonu dostanedir; resmî *Please be informed that* yerine iş yazışmalarında çok daha doğal durur. Arkasından iki nokta ya da virgülle haberi ver.",
+              "examples": [
+                "Just a heads-up: the server will be down tonight. — Haberin olsun: sunucu bu gece kapalı olacak."
+              ],
+              "tip": "Heads-up = kafanı kaldır, bir şey geliyor."
+            },
+            {
+              "id": "r2",
+              "title": "follow up on, any update on",
+              "body": "Cevapsız kalan bir konuyu hatırlatırken **I'm following up on ...**, durum sorarken **Any update on ...?** kullan. İkisinde de edat **on**'dur. Bilgi vereceğini söylemek için *I'll keep you posted* de.",
+              "examples": [
+                "I'm following up on my email from yesterday. — Dünkü e-postamla ilgili tekrar yazıyorum.",
+                "Any update on the release? — Sürümle ilgili bir gelişme var mı?"
+              ],
+              "tip": "Takip ettiğin konu masanın üstünde durur: follow up ON, update ON."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "(bir konuyu) takip etmek",
               "answer": "follow up",
               "choices": [
@@ -1569,6 +1783,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Dünkü e-postamla ilgili tekrar yazıyorum.",
               "lang": "tr",
               "answers": [
@@ -1593,6 +1808,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Just a ___: the server will be down tonight.",
               "translation": "Haberin olsun: sunucu bu gece kapalı olacak.",
               "answer": "heads-up",
@@ -1604,6 +1820,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Just a heads-up, I'm out of the office on Friday.",
               "answers": [
                 "Just a heads-up, I'm out of the office on Friday."
@@ -1636,6 +1853,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Any update on the release?",
               "lang": "en",
               "answers": [
@@ -1657,6 +1875,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm following up ___ the bug I reported last week.",
               "translation": "Geçen hafta bildirdiğim hatayla ilgili tekrar yazıyorum.",
               "answer": "on",
@@ -1691,6 +1910,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Thanks for the update. I'll keep you posted.",
               "translation": "Bilgi için teşekkürler. Seni haberdar edeceğim."
             }
@@ -1817,6 +2037,28 @@
           "type": "lesson",
           "title": "Gecikme bildirme",
           "description": "I'm afraid, behind schedule, sorry for the delay, push the deadline",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "by Friday, until Friday değil",
+              "body": "Bir işin **en geç** ne zaman biteceğini söylerken **by** kullanılır: *ready by Friday*. *until* ise bir durumun o ana kadar **sürdüğünü** anlatır. Türkçedeki \"cumaya kadar\" ikisine de benzediği için Türk ekiplerde *until Friday* hatası çok yaygındır.",
+              "examples": [
+                "I'm afraid this feature won't be ready by Friday. — Korkarım bu özellik cumaya kadar hazır olmayacak.",
+                "I'll send it by tomorrow morning. — En geç yarın sabah gönderirim."
+              ],
+              "tip": "Teslim tarihi = by. until, beklemenin süresidir: I'll wait until Friday."
+            },
+            {
+              "id": "r2",
+              "title": "Gecikmeyi kibarca söyle",
+              "body": "Kötü haberi **I'm afraid** ile yumuşat, takvimin gerisindeysen **behind schedule** de. Özrü kısa tut: **Sorry for the delay.** Tarihi ileri almak için *push the deadline to Monday* denir.",
+              "examples": [
+                "We're a bit behind schedule this week. — Bu hafta takvimin biraz gerisindeyiz.",
+                "Can we push the deadline to Monday? — Son tarihi pazartesiye erteleyebilir miyiz?"
+              ],
+              "tip": "I'm afraid burada korku değil, yumuşak bir yastık: kötü haberin önüne koy."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1843,6 +2085,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Korkarım bu özellik cumaya kadar hazır olmayacak.",
               "lang": "tr",
               "answers": [
@@ -1868,6 +2111,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We're a bit ___ schedule this week.",
               "translation": "Bu hafta takvimin biraz gerisindeyiz.",
               "answer": "behind",
@@ -1879,6 +2123,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "Sorry for the delay. I'll send it by tomorrow morning.",
               "answers": [
                 "Sorry for the delay. I'll send it by tomorrow morning."
@@ -1911,6 +2156,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Sorry for the late reply.",
               "lang": "en",
               "answers": [
@@ -1933,6 +2179,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Can we push the deadline ___ Monday?",
               "translation": "Son tarihi pazartesiye erteleyebilir miyiz?",
               "answer": "to",
@@ -2104,6 +2351,27 @@
           "type": "lesson",
           "title": "Pull request açıklaması",
           "description": "this pull request adds, fixes, updates, removes",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "PR açıklaması: adds, fixes, removes",
+              "body": "Pull request açıklaması **geniş zamanla** yazılır ve özne *This pull request* ya da *This change* olduğu için fiil **-s** alır: *adds, fixes, updates, removes*. Her cümle tek bir değişikliği anlatırsa inceleyen kişi hızla okur.",
+              "examples": [
+                "This pull request adds a new search filter. — Bu pull request yeni bir arama filtresi ekliyor.",
+                "This change removes some old code. — Bu değişiklik bazı eski kodları kaldırıyor."
+              ],
+              "tip": "PR kendisi konuşur: This PR fixes... Fiilin sonundaki -s'yi unutma."
+            },
+            {
+              "id": "r2",
+              "title": "Amaç için to",
+              "body": "Bir değişikliği **neden** yaptığını söylerken **to + fiil** kullan: *I renamed the function to make it clearer.* Türkçedeki \"-mek için\" karşılığı budur; *for make* yanlıştır.",
+              "examples": [
+                "I renamed the function to make it clearer. — Daha anlaşılır olsun diye fonksiyonun adını değiştirdim."
+              ],
+              "tip": "-mek için = to: to make, to fix, to test. for'un arkasına fiil koyma."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2130,6 +2398,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu pull request yeni bir arama filtresi ekliyor.",
               "lang": "tr",
               "answers": [
@@ -2151,6 +2420,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This pull request ___ the crash on the login screen.",
               "translation": "Bu pull request giriş ekranındaki çökmeyi düzeltiyor.",
               "answer": "fixes",
@@ -2162,6 +2432,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "This change removes some old code that we don't use.",
               "answers": [
                 "This change removes some old code that we don't use."
@@ -2194,6 +2465,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "It also updates the tests.",
               "lang": "en",
               "answers": [
@@ -2212,6 +2484,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I renamed the function ___ make it clearer.",
               "translation": "Daha anlaşılır olsun diye fonksiyonun adını değiştirdim.",
               "answer": "to",
@@ -2246,6 +2519,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "This pull request fixes two bugs and updates the documentation.",
               "translation": "Bu pull request iki hatayı düzeltiyor ve dokümantasyonu güncelliyor."
             }
@@ -2256,6 +2530,27 @@
           "type": "lesson",
           "title": "Nazik öneri",
           "description": "could we, what do you think about, nit, maybe we should",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Review yorumu: emir değil, öneri",
+              "body": "Code review'da *Change this.* gibi emirler sert durur. Bunun yerine **Could we ...?**, **What do you think about + -ing?** ya da **Maybe we should ...** kullan. *we* demek, sorunu ortak bir iş gibi gösterir ve yazarı savunmaya geçirmez.",
+              "examples": [
+                "Could we use a clearer variable name here? — Burada daha açık bir değişken adı kullanabilir miyiz?",
+                "What do you think about moving this into a separate function? — Bunu ayrı bir fonksiyona taşımaya ne dersin?"
+              ],
+              "tip": "Yorumda 'you' yerine 'we' de: hata kişinin değil kodun olur."
+            },
+            {
+              "id": "r2",
+              "title": "nit: küçük, engellemeyen not",
+              "body": "**nit** (nitpick) önemsiz, birleştirmeyi engellemeyen küçük bir düzeltmeyi işaretler: boşluk, yazım, isimlendirme. Yorumun başına *nit:* koymak, yazara \"istersen düzelt\" demektir. Önce iyi bir şey söylemek (*Nice work!*) tonu yumuşatır.",
+              "examples": [
+                "Small nit: there's an extra space on line twelve. — Ufak bir not: on ikinci satırda fazladan bir boşluk var."
+              ],
+              "tip": "nit = bit kadar dert: düzeltilse iyi olur ama PR'ı durdurmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2282,6 +2577,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Burada daha açık bir değişken adı kullanabilir miyiz?",
               "lang": "tr",
               "answers": [
@@ -2305,6 +2601,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What do you think ___ moving this into a separate function?",
               "translation": "Bunu ayrı bir fonksiyona taşımaya ne dersin?",
               "answer": "about",
@@ -2316,6 +2613,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Small nit: there's an extra space on line twelve.",
               "answers": [
                 "Small nit: there's an extra space on line twelve."
@@ -2348,6 +2646,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Maybe we should add a comment here.",
               "lang": "en",
               "answers": [
@@ -2368,6 +2667,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could we ___ this loop a bit simpler?",
               "translation": "Bu döngüyü biraz daha basit yapabilir miyiz?",
               "answer": "make",
@@ -2402,6 +2702,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Nice work! Just one small suggestion.",
               "translation": "Güzel iş! Sadece küçük bir önerim var."
             }
@@ -2528,6 +2829,27 @@
           "type": "lesson",
           "title": "Onay ve değişiklik isteme",
           "description": "looks good to me, approve, request changes, address comments",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "LGTM ve request changes",
+              "body": "Kodu onaylarken **Looks good to me** (kısaca *LGTM*) yazılır. Düzeltme istiyorsan **request changes** denir; yorumların engelleyici değilse *nothing blocking* diye belirt. Böylece yazar hangi yorumun zorunlu olduğunu bilir.",
+              "examples": [
+                "Looks good to me, you can merge it. — Bence iyi görünüyor, birleştirebilirsin.",
+                "I left a few comments, but nothing blocking. — Birkaç yorum bıraktım ama hiçbiri engelleyici değil."
+              ],
+              "tip": "LGTM = yeşil ışık, request changes = kırmızı ışık, nothing blocking = sarı."
+            },
+            {
+              "id": "r2",
+              "title": "address comments: yorumları ele almak",
+              "body": "Yorumlara göre düzeltme yaptığını söylerken **I've addressed your comments** de. *address* burada \"adres\" değil, \"ele almak, çözmek\" demektir. *I've said your comments* gibi Türkçeden çeviri kurulumlar anlamsızdır.",
+              "examples": [
+                "Thanks for the review! I've addressed all your comments. — İnceleme için teşekkürler! Bütün yorumlarını ele aldım."
+              ],
+              "tip": "address = sorunun adresine gidip çözmek."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2554,6 +2876,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bence iyi görünüyor, birleştirebilirsin.",
               "lang": "tr",
               "answers": [
@@ -2577,6 +2900,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I left a few comments, but nothing ___.",
               "translation": "Birkaç yorum bıraktım ama hiçbiri engelleyici değil.",
               "answer": "blocking",
@@ -2620,6 +2944,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I requested a few changes.",
               "lang": "en",
               "answers": [
@@ -2637,6 +2962,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Thanks for the review! I've ___ all your comments.",
               "translation": "İnceleme için teşekkürler! Bütün yorumlarını ele aldım.",
               "answer": "addressed",
@@ -2808,6 +3134,27 @@
           "type": "lesson",
           "title": "Kurulum adımları",
           "description": "install, run the command, make sure, before you start",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "make sure: emin ol",
+              "body": "Kurulum belgelerinde **Make sure (that) ...** kalıbı çok sık geçer ve bir ön koşulu kontrol etmeni ister. Her zaman **make sure** olur; *make right* ya da *be sure* belge dilinde aynı işi görmez. Arkasından tam bir cümle gelir.",
+              "examples": [
+                "Make sure the server is running. — Sunucunun çalıştığından emin ol.",
+                "Make sure Git is installed before you start. — Başlamadan önce Git'in kurulu olduğundan emin ol."
+              ],
+              "tip": "Make sure gördüğünde dur, kontrol et, sonra devam et."
+            },
+            {
+              "id": "r2",
+              "title": "Komutun amacı: to + fiil",
+              "body": "Belgeler bir komutun **ne işe yaradığını** **to + fiil** ile anlatır: *Run this command to install the dependencies.* Türkçedeki \"kurmak için\" kalıbının karşılığıdır.",
+              "examples": [
+                "Run the following command to install the dependencies. — Bağımlılıkları kurmak için şu komutu çalıştır."
+              ],
+              "tip": "Komut + to = komut + için: run X to install, to build, to test."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2834,6 +3181,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Başlamadan önce Git’in kurulu olduğundan emin ol.",
               "lang": "tr",
               "answers": [
@@ -2858,6 +3206,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Run the following command ___ install the dependencies.",
               "translation": "Bağımlılıkları kurmak için şu komutu çalıştır.",
               "answer": "to",
@@ -2901,6 +3250,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Make sure you have the latest version.",
               "lang": "en",
               "answers": [
@@ -2924,6 +3274,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Make ___ the server is running.",
               "translation": "Sunucunun çalıştığından emin ol.",
               "answer": "sure",
@@ -2968,9 +3319,31 @@
           "type": "lesson",
           "title": "Zorunlu mu, isteğe bağlı mı?",
           "description": "required, optional, default, returns, deprecated",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "required, optional, default",
+              "body": "API belgelerinde parametreler üç etiketle gelir: **required** (zorunlu), **optional** (isteğe bağlı) ve **default** (sen vermezsen kullanılan değer). *deprecated* ise artık kullanılmaması gereken, yakında kalkacak bir şeyi gösterir.",
+              "examples": [
+                "This field is required, but the second one is optional. — Bu alan zorunlu ama ikincisi isteğe bağlı.",
+                "The default value is ten. — Varsayılan değer on."
+              ],
+              "tip": "deprecated görünce örümcek ağı düşün: hâlâ duruyor ama dokunma."
+            },
+            {
+              "id": "r2",
+              "title": "The function returns ...",
+              "body": "Belgeler bir fonksiyonun ne döndürdüğünü **geniş zamanla** anlatır: *The function returns a list.* Özne tekil olduğu için fiil **-s** alır. Aynı tarz *accepts, throws, takes* için de geçerlidir.",
+              "examples": [
+                "The function returns a list of users. — Fonksiyon bir kullanıcı listesi döndürür."
+              ],
+              "tip": "Belge hep şimdiki gerçekten söz eder: returns, accepts, throws."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "zorunlu",
               "answer": "required",
               "choices": [
@@ -2994,6 +3367,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu parametre isteğe bağlı.",
               "lang": "tr",
               "answers": [
@@ -3012,6 +3386,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The function ___ a list of users.",
               "translation": "Fonksiyon bir kullanıcı listesi döndürür.",
               "answer": "returns",
@@ -3023,6 +3398,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "This method is deprecated. Use the new one instead.",
               "answers": [
                 "This method is deprecated. Use the new one instead."
@@ -3055,6 +3431,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The default value is ten.",
               "lang": "en",
               "answers": [
@@ -3073,6 +3450,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If the timeout is not set, the ___ value is used.",
               "translation": "Zaman aşımı ayarlanmazsa varsayılan değer kullanılır.",
               "answer": "default",
@@ -3107,6 +3485,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "This field is required, but the second one is optional.",
               "translation": "Bu alan zorunlu ama ikincisi isteğe bağlı."
             }
@@ -3240,6 +3619,28 @@
           "type": "lesson",
           "title": "Edilgen ve uyarılar",
           "description": "is called, must be set, is not supported, cannot be undone, warning",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Belgelerde edilgen: is called, must be set",
+              "body": "Belgelerde işi kimin yaptığı önemli değildir, bu yüzden **edilgen** kullanılır: *is called, is stored, must be set*. Yapı **be + üçüncü hâl**dir. Türkçedeki \"-ılır, -ılmalıdır\" eklerinin karşılığıdır.",
+              "examples": [
+                "This function is called when the page loads. — Bu fonksiyon sayfa yüklendiğinde çağrılır.",
+                "The API key must be set. — API anahtarı ayarlanmalıdır."
+              ],
+              "tip": "Türkçede -ıl- eki varsa İngilizcede be + V3 vardır: çağrılır = is called."
+            },
+            {
+              "id": "r2",
+              "title": "Uyarı dili: cannot be undone",
+              "body": "Uyarılarda yasak ya da imkânsızlık **cannot** ile verilir: *This action cannot be undone.* *isn't be undone* ya da *doesn't be* gibi karışımlar yanlıştır. *not supported* da bir özelliğin bir ortamda çalışmadığını bildirir.",
+              "examples": [
+                "Warning: this action cannot be undone. — Uyarı: bu işlem geri alınamaz.",
+                "This feature is not supported on older browsers. — Bu özellik eski tarayıcılarda desteklenmez."
+              ],
+              "tip": "cannot be undone gördüysen geri tuşu yok demektir; iki kez düşün."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3266,6 +3667,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "API anahtarı ayarlanmalıdır.",
               "lang": "tr",
               "answers": [
@@ -3286,6 +3688,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This function is ___ when the page loads.",
               "translation": "Bu fonksiyon sayfa yüklendiğinde çağrılır.",
               "answer": "called",
@@ -3297,6 +3700,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "This feature is not supported on older browsers.",
               "answers": [
                 "This feature is not supported on older browsers."
@@ -3329,6 +3733,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "User data is never stored on the device.",
               "lang": "en",
               "answers": [
@@ -3349,6 +3754,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Warning: this action ___ be undone.",
               "translation": "Uyarı: bu işlem geri alınamaz.",
               "answer": "cannot",
@@ -3383,6 +3789,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Note: the token must be renewed every thirty days.",
               "translation": "Not: token her otuz günde bir yenilenmelidir."
             }
@@ -3520,6 +3927,28 @@
           "type": "lesson",
           "title": "Görüş ve gerekçe",
           "description": "in my opinion, the main reason is, based on, I'd suggest",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Gerekçe göster: based on, the main reason is that",
+              "body": "Görüşünü savunurken onu **kanıta** bağla: **Based on the data, ...** Burada edat her zaman **on**'dur. Sebebi açıklarken **The main reason is that ...** kalıbında *that* bir cümle başlatır; *what* ya da *which* olmaz.",
+              "examples": [
+                "Based on the data, most users never open this screen. — Verilere bakılırsa çoğu kullanıcı bu ekranı hiç açmıyor.",
+                "The main reason is that our users are on slow connections. — Asıl sebep, kullanıcılarımızın yavaş bağlantı kullanması."
+              ],
+              "tip": "Fikir bir temelin üstüne kurulur: based ON. Türkçedeki 'verilere göre'yi from'a çevirme."
+            },
+            {
+              "id": "r2",
+              "title": "I'd suggest: kibar öneri",
+              "body": "**I'd suggest we ...** önerini dayatmadan masaya koyar ve *You must ...*'tan çok daha yumuşaktır. *In my opinion* ya da *I think* ile başlamak, bunun bir görüş olduğunu açıkça gösterir.",
+              "examples": [
+                "I'd suggest we start with a small test. — Küçük bir testle başlamamızı öneririm.",
+                "In my opinion, we should fix the performance issue first. — Bence önce performans sorununu çözmeliyiz."
+              ],
+              "tip": "I'd suggest = 'naçizane önerim': kapıyı açık bırakır, kimse köşeye sıkışmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3546,6 +3975,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bence önce performans sorununu çözmeliyiz.",
               "lang": "tr",
               "answers": [
@@ -3573,6 +4003,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The main reason is ___ our users are on slow connections.",
               "translation": "Asıl sebep, kullanıcılarımızın yavaş bağlantı kullanması.",
               "answer": "that",
@@ -3584,6 +4015,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "From my experience, this kind of change takes at least two weeks.",
               "answers": [
                 "From my experience, this kind of change takes at least two weeks."
@@ -3616,6 +4048,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I'd suggest we start with a small test.",
               "lang": "en",
               "answers": [
@@ -3636,6 +4069,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Based ___ the data, most users never open this screen.",
               "translation": "Verilere bakılırsa çoğu kullanıcı bu ekranı hiç açmıyor.",
               "answer": "on",
@@ -3680,6 +4114,28 @@
           "type": "lesson",
           "title": "Kibarca itiraz",
           "description": "I see your point, but; to be honest; I'm not sure that's; I'd push back on",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Önce kabul et, sonra but",
+              "body": "Kibar itirazın formülü önce karşı tarafı onaylamak, sonra **but** ile kendi görüşünü söylemektir: **I see your point, but ...** *despite* ya da *during* iki cümleyi bu şekilde bağlayamaz. *That's a fair point, but ...* de aynı işi görür.",
+              "examples": [
+                "I see your point, but I think we need more data. — Ne demek istediğini anlıyorum ama bence daha fazla veriye ihtiyacımız var.",
+                "That's a fair point, but have we considered the cost? — Haklı bir nokta ama maliyeti düşündük mü?"
+              ],
+              "tip": "Önce bal, sonra but: karşındakini önce duy, sonra itiraz et."
+            },
+            {
+              "id": "r2",
+              "title": "Yumuşatıcılar: to be honest, I'm not sure",
+              "body": "Doğrudan *You are wrong* demek yerine **I'm not sure that's the best way forward** ya da **To be honest, I have some concerns** de. **I'd push back on that** de \"buna itiraz ederim\" demenin profesyonel yoludur.",
+              "examples": [
+                "To be honest, I have some concerns about the timeline. — Açıkçası zaman çizelgesiyle ilgili bazı endişelerim var.",
+                "I'd push back a little on that. — Buna biraz itiraz ederim."
+              ],
+              "tip": "Wrong demek kapıyı çarpar; I'm not sure kapıyı aralık bırakır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3706,6 +4162,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ne demek istediğini anlıyorum ama bu çok riskli olabilir.",
               "lang": "tr",
               "answers": [
@@ -3733,6 +4190,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'm not sure that's the best ___ forward.",
               "translation": "Bunun ilerlemek için en iyi yol olduğundan emin değilim.",
               "answer": "way",
@@ -3744,6 +4202,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "To be honest, I have some concerns about the timeline.",
               "answers": [
                 "To be honest, I have some concerns about the timeline."
@@ -3776,6 +4235,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I'd push back a little on that.",
               "lang": "en",
               "answers": [
@@ -3795,6 +4255,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I see your point, ___ I think we need more data.",
               "translation": "Ne demek istediğini anlıyorum ama bence daha fazla veriye ihtiyacımız var.",
               "answer": "but",
@@ -3829,6 +4290,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "That's a fair point, but have we considered the cost?",
               "translation": "Haklı bir nokta ama maliyeti düşündük mü?"
             }
@@ -3962,6 +4424,27 @@
           "type": "lesson",
           "title": "Trade-off ve uzlaşma",
           "description": "the trade-off is, what if we, let's agree to, meet halfway",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "trade-off between A and B",
+              "body": "İki iyi şey arasında birinden vazgeçmek gerekiyorsa **trade-off** denir: *a trade-off between speed and quality*. İki şey arasında olduğu için edat **between**'dir. *with* ya da *among* bu kalıpta kullanılmaz.",
+              "examples": [
+                "There's always a trade-off between speed and quality. — Hız ile kalite arasında her zaman bir denge kurmak gerekir."
+              ],
+              "tip": "Terazinin iki kefesi = between. Kefe sayısı ikiyse among'e gerek yok."
+            },
+            {
+              "id": "r2",
+              "title": "Uzlaşma: what if we, let's agree to",
+              "body": "Ortak bir yol önerirken **What if we ...?** ya da **Can we meet halfway?** kullan. Kararı kapatırken **Let's agree to ...** denir; *agree*'den sonra fiil gelirse **to** gerekir. *Let's agree to disagree* \"anlaşamadığımızda anlaşalım\" demektir.",
+              "examples": [
+                "What if we release a smaller version first? — Peki ya önce daha küçük bir sürüm yayınlasak?",
+                "Let's agree to try it for two weeks. — İki hafta denemekte anlaşalım."
+              ],
+              "tip": "agree TO + fiil, agree WITH + kişi: with someone, to something."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3988,6 +4471,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Peki ya önce daha küçük bir sürüm yayınlasak?",
               "lang": "tr",
               "answers": [
@@ -4011,6 +4495,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There's always a trade-off ___ speed and quality.",
               "translation": "Hız ile kalite arasında her zaman bir denge kurmak gerekir.",
               "answer": "between",
@@ -4022,6 +4507,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Let's agree to try it for two weeks and then review the results.",
               "answers": [
                 "Let's agree to try it for two weeks and then review the results."
@@ -4054,6 +4540,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Can we meet halfway on this?",
               "lang": "en",
               "answers": [
@@ -4075,6 +4562,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Let's agree ___ disagree and move on.",
               "translation": "Bu konuda anlaşamadığımızı kabul edip devam edelim.",
               "answer": "to",
@@ -4109,6 +4597,7 @@
             },
             {
               "type": "speak",
+              "rule": "r2",
               "text": "Fair enough. Let's go with your idea and see how it works.",
               "translation": "Makul. Senin fikrinle devam edelim ve nasıl işlediğine bakalım."
             }
@@ -4260,9 +4749,32 @@
           "type": "lesson",
           "title": "Netleştirici soru",
           "description": "just to clarify, can I assume, what should happen if, constraints",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kodlamadan önce netleştir",
+              "body": "Teknik mülakatta hemen kod yazmak yerine soruyu netleştirmek artı puandır. **Just to clarify, ...?** ve **Can I assume (that) ...?** kalıplarıyla varsayımlarını açıkça söyle. *assume* \"varsaymak\"tır; *wonder* ya da *depend* aynı işi görmez.",
+              "examples": [
+                "Just to clarify, is the input always sorted? — Netleştirmek için soruyorum: girdi her zaman sıralı mı?",
+                "Can I assume that the list is not empty? — Listenin boş olmadığını varsayabilir miyim?"
+              ],
+              "tip": "Mülakatçı soru bekler: önce clarify, sonra code."
+            },
+            {
+              "id": "r2",
+              "title": "Uç durumlar: what should happen if",
+              "body": "Uç durumları (edge cases) sormak için **What should happen if ...?** kalıbı idealdir. *should*'dan sonra fiil hep **yalın** kalır: *should return*, asla *should returns*. Kısıtlar için *Are there any constraints on ...?* sorusunu da ekle.",
+              "examples": [
+                "What should happen if the input is empty? — Girdi boşsa ne olmalı?",
+                "Should the function return null or throw an error? — Fonksiyon null mı döndürmeli yoksa hata mı fırlatmalı?"
+              ],
+              "tip": "should, can, must, will: bu kardeşlerden sonra fiile ek takılmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "uç durum",
               "answer": "edge case",
               "choices": [
@@ -4286,6 +4798,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Netleştirmek için soruyorum: girdi her zaman sıralı mı?",
               "lang": "tr",
               "answers": [
@@ -4309,6 +4822,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Can I ___ that the list is not empty?",
               "translation": "Listenin boş olmadığını varsayabilir miyim?",
               "answer": "assume",
@@ -4320,6 +4834,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "What should happen if the input is empty?",
               "answers": [
                 "What should happen if the input is empty?"
@@ -4352,6 +4867,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Are there any constraints on memory?",
               "lang": "en",
               "answers": [
@@ -4375,6 +4891,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Should the function ___ null or throw an error?",
               "translation": "Fonksiyon null mı döndürmeli yoksa hata mı fırlatmalı?",
               "answer": "return",
@@ -4409,6 +4926,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "Before I start coding, can I ask a few questions?",
               "translation": "Kodlamaya başlamadan önce birkaç soru sorabilir miyim?"
             }
@@ -4419,6 +4937,27 @@
           "type": "lesson",
           "title": "Sesli düşünme",
           "description": "let me think out loud, one approach would be, my first idea is, I'd loop through",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sesli düşün: one approach would be",
+              "body": "Mülakatta sessiz kalmak yerine **Let me think out loud** de ve fikirlerini paylaş. Bir seçeneği kesin karar vermeden sunarken **One approach would be to ...** kalıbı kullanılır; *would* ihtimal bildirir ve seni bağlamaz.",
+              "examples": [
+                "One approach would be to sort the array first. — Bir yaklaşım, önce diziyi sıralamak olabilir.",
+                "My first idea is to use a hash map. — İlk fikrim bir hash map kullanmak."
+              ],
+              "tip": "Sessizlik mülakatın düşmanı: düşünürken bile konuş, would ile yumuşat."
+            },
+            {
+              "id": "r2",
+              "title": "loop through: baştan sona dolaşmak",
+              "body": "Bir listeyi ya da diziyi elemanları tek tek gezerek dolaşmak **loop through** ile söylenir; *across* ya da *between* olmaz. *iterate over* da aynı anlama gelir.",
+              "examples": [
+                "I'd loop through the list and check each item. — Listeyi baştan sona dolaşıp her öğeyi kontrol ederdim."
+              ],
+              "tip": "Tünelden geçer gibi: loop THROUGH the list, bir uçtan girip diğerinden çık."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4445,6 +4984,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sesli düşüneyim.",
               "lang": "tr",
               "answers": [
@@ -4464,6 +5004,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "One approach ___ be to sort the array first.",
               "translation": "Bir yaklaşım, önce diziyi sıralamak olabilir.",
               "answer": "would",
@@ -4475,6 +5016,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "My first idea is to use a hash map to count the words.",
               "answers": [
                 "My first idea is to use a hash map to count the words."
@@ -4507,6 +5049,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Let me start with a simple solution and then improve it.",
               "lang": "en",
               "answers": [
@@ -4529,6 +5072,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'd loop ___ the list and check each item.",
               "translation": "Listeyi döngüyle baştan sona dolaşıp her öğeyi kontrol ederdim.",
               "answer": "through",
@@ -4563,6 +5107,7 @@
             },
             {
               "type": "speak",
+              "rule": "r1",
               "text": "This works, but I think we can do better.",
               "translation": "Bu çalışıyor ama bence daha iyisini yapabiliriz."
             }
@@ -4696,6 +5241,27 @@
           "type": "lesson",
           "title": "Karmaşıklık ve dürüstlük",
           "description": "it runs in linear time, the trade-off is, I'm not a hundred percent sure, I haven't used",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Karşılaştırma: much faster",
+              "body": "İki çözümü kıyaslarken **-er** ya da **more** kullan: *faster, more efficient*. Farkı vurgulamak için önüne **much** koy: *much faster*. *much fast* yanlıştır; *much* karşılaştırma sıfatıyla birlikte çalışır.",
+              "examples": [
+                "This solution uses more memory, but it's much faster. — Bu çözüm daha fazla bellek kullanıyor ama çok daha hızlı."
+              ],
+              "tip": "much + faster = çok daha hızlı. much'ı gördüysen sıfatın sonunda -er arayın."
+            },
+            {
+              "id": "r2",
+              "title": "Bilmediğini dürüstçe söyle",
+              "body": "Emin olmadığında uydurmak yerine **I'm not a hundred percent sure, but ...** de. Hiç kullanmadığın bir şey için **I haven't used ... before** kalıbı dürüst ve profesyoneldir. Arkasından nasıl öğreneceğini anlatırsan mülakatçı bunu artı olarak görür.",
+              "examples": [
+                "I'm not a hundred percent sure, but I think this runs in linear time. — Tam emin değilim ama bence bu doğrusal zamanda çalışır.",
+                "I haven't used that library before, but I'd be happy to learn it. — O kütüphaneyi daha önce kullanmadım ama öğrenmekten memnun olurum."
+              ],
+              "tip": "Bilmemek eksi değil, uydurmak eksi: I'm not sure, but here's how I'd find out."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4722,6 +5288,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Tam emin değilim ama bence bu doğrusal zamanda çalışır.",
               "lang": "tr",
               "answers": [
@@ -4753,6 +5320,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This solution uses more memory, but it's much ___.",
               "translation": "Bu çözüm daha fazla bellek kullanıyor ama çok daha hızlı.",
               "answer": "faster",
@@ -4764,6 +5332,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "I haven't used that library before, but I'd be happy to learn it.",
               "answers": [
                 "I haven't used that library before, but I'd be happy to learn it."
@@ -4796,6 +5365,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Honestly, I don't know the answer, but here's how I'd find out.",
               "lang": "en",
               "answers": [

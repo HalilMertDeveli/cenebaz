@@ -29,6 +29,28 @@
           "type": "lesson",
           "title": "Fen: Arılar ve yanardağlar",
           "description": "Metin 1: Bal arıları yiyeceğin yerini dansla nasıl anlatır? Metin 2: Bilim insanları yanardağları nasıl izler? ys5 kelimeleri: waste, gather, enable, observe, scientist, researcher, device, demonstrate ve 29 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Önce soru kökünü oku",
+              "body": "Metne geçmeden **soru kökünü** oku ve türünü belirle. *What is the main idea* ya da *mainly about* metnin geneline, *refers to* yakındaki bir isme, *It can be inferred* ise metinde açıkça yazmayan ama ondan çıkan bir bilgiye bakar. Türü bilen okuyucu nereye bakacağını da bilir.",
+              "examples": [
+                "The passage is mainly about ----. — Parça esas olarak ---- hakkındadır.",
+                "The word 'it' in paragraph 2 refers to ----. — 2. paragraftaki 'it' sözcüğü ---- gösterir."
+              ],
+              "tip": "Soru kökü bir yol tabelası: mainly about → bütün metin, refers to → yakın isim, inferred → satır arası."
+            },
+            {
+              "id": "r2",
+              "title": "Ayrıntıda anahtar kelimeyi ara",
+              "body": "*According to the passage* ile başlayan soru bir **ayrıntı** sorusudur. Kökteki **anahtar kelimeyi** seç, metinde onu ya da eş anlamlısını bul. O cümleyi ve bir önceki cümleyi dikkatle oku; cevap çoğu zaman oradadır.",
+              "examples": [
+                "According to the passage, the colour of the shell ----. — Parçaya göre kabuğun rengi ----. (Anahtar kelime: colour)",
+                "The colour of the shell depends on the food the animal eats. — Kabuğun rengi hayvanın yediği besine bağlıdır."
+              ],
+              "tip": "\"According to\" = bulmaca değil hazine avı: anahtar kelimeyi bul, o cümle ve bir öncesi hazineyi saklar."
+            }
+          ],
           "reading": {
             "field": "fen",
             "words": 365,
@@ -76,6 +98,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Honeybees live in large groups, and they depend on each other to find food. When a worker bee discovers a field of flowers, it returns to the hive and performs a special movement which is known as the waggle dance. This dance was described in detail by Karl von Frisch, an Austrian scientist who later won the Nobel Prize for his work.\n\nThe dance carries two important pieces of information. The direction of the dance shows the direction of the food in relation to the sun, and the length of the dance shows the distance. A long dance means that the flowers are far away, while a short one means that they are nearby. Other bees gather around the dancer, follow its movements and then fly out to the same place.\n\nResearchers have used cameras and small electronic devices to observe this behaviour more accurately. Their results demonstrate that bees can communicate complex information without words. This system enables a whole colony to collect food rapidly and to avoid wasted journeys, which is vital for its survival, especially in seasons when flowers are rare.",
               "question": "What is the main idea of the passage?",
               "options": [
@@ -91,6 +114,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Honeybees live in large groups, and they depend on each other to find food. When a worker bee discovers a field of flowers, it returns to the hive and performs a special movement which is known as the waggle dance. This dance was described in detail by Karl von Frisch, an Austrian scientist who later won the Nobel Prize for his work.\n\nThe dance carries two important pieces of information. The direction of the dance shows the direction of the food in relation to the sun, and the length of the dance shows the distance. A long dance means that the flowers are far away, while a short one means that they are nearby. Other bees gather around the dancer, follow its movements and then fly out to the same place.\n\nResearchers have used cameras and small electronic devices to observe this behaviour more accurately. Their results demonstrate that bees can communicate complex information without words. This system enables a whole colony to collect food rapidly and to avoid wasted journeys, which is vital for its survival, especially in seasons when flowers are rare.",
               "question": "According to the passage, the length of the dance shows ----.",
               "options": [
@@ -106,6 +130,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Honeybees live in large groups, and they depend on each other to find food. When a worker bee discovers a field of flowers, it returns to the hive and performs a special movement which is known as the waggle dance. This dance was described in detail by Karl von Frisch, an Austrian scientist who later won the Nobel Prize for his work.\n\nThe dance carries two important pieces of information. The direction of the dance shows the direction of the food in relation to the sun, and the length of the dance shows the distance. A long dance means that the flowers are far away, while a short one means that they are nearby. Other bees gather around the dancer, follow its movements and then fly out to the same place.\n\nResearchers have used cameras and small electronic devices to observe this behaviour more accurately. Their results demonstrate that bees can communicate complex information without words. This system enables a whole colony to collect food rapidly and to avoid wasted journeys, which is vital for its survival, especially in seasons when flowers are rare.",
               "question": "The word ‘they’ in paragraph 2 refers to ----.",
               "options": [
@@ -136,6 +161,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Volcanoes can be dangerous, but today scientists are often able to warn people before an eruption, which is the moment when hot rock and gas burst out of a mountain. To do this, volcanoes are watched closely by teams who use many different instruments.\n\nOne important signal is the movement of the ground. Before an eruption, hot liquid rock rises beneath the volcano and pushes the surface up slightly. This change is measured by special devices which can detect movements of less than a centimetre. Scientists also count small earthquakes, because their frequency often increases when rock is moving underground. In addition, the gases that come out of the volcano are collected and analysed, since a sudden change in these gases can point to danger.\n\nSatellites help as well. They take pictures from space and show changes in the heat and shape of a mountain. However, no method is perfect, and some eruptions still happen without clear warning. For this reason, experts combine all the data and share it with local governments, which then decide whether people should leave their homes.",
               "question": "The passage is mainly about ----.",
               "options": [
@@ -151,6 +177,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Volcanoes can be dangerous, but today scientists are often able to warn people before an eruption, which is the moment when hot rock and gas burst out of a mountain. To do this, volcanoes are watched closely by teams who use many different instruments.\n\nOne important signal is the movement of the ground. Before an eruption, hot liquid rock rises beneath the volcano and pushes the surface up slightly. This change is measured by special devices which can detect movements of less than a centimetre. Scientists also count small earthquakes, because their frequency often increases when rock is moving underground. In addition, the gases that come out of the volcano are collected and analysed, since a sudden change in these gases can point to danger.\n\nSatellites help as well. They take pictures from space and show changes in the heat and shape of a mountain. However, no method is perfect, and some eruptions still happen without clear warning. For this reason, experts combine all the data and share it with local governments, which then decide whether people should leave their homes.",
               "question": "According to the passage, the gases that come out of a volcano ----.",
               "options": [
@@ -166,6 +193,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Volcanoes can be dangerous, but today scientists are often able to warn people before an eruption, which is the moment when hot rock and gas burst out of a mountain. To do this, volcanoes are watched closely by teams who use many different instruments.\n\nOne important signal is the movement of the ground. Before an eruption, hot liquid rock rises beneath the volcano and pushes the surface up slightly. This change is measured by special devices which can detect movements of less than a centimetre. Scientists also count small earthquakes, because their frequency often increases when rock is moving underground. In addition, the gases that come out of the volcano are collected and analysed, since a sudden change in these gases can point to danger.\n\nSatellites help as well. They take pictures from space and show changes in the heat and shape of a mountain. However, no method is perfect, and some eruptions still happen without clear warning. For this reason, experts combine all the data and share it with local governments, which then decide whether people should leave their homes.",
               "question": "It can be inferred from the passage that ----.",
               "options": [
@@ -238,6 +266,28 @@
           "type": "lesson",
           "title": "Sağlık: Uyku ve yürüyüş",
           "description": "Metin 1: Gençlerde uyku ve hafıza. Metin 2: Her gün yürümenin sağlığa yararları. ys5 kelimeleri: gather, teenager, experiment, scientist, brain, anxiety, harm, mood ve 17 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ana fikir ve amaç soruları",
+              "body": "*main idea* ve *main purpose* soruları **bütün metni** sorar. Doğru şık bütün paragrafları kapsar; yalnızca bir cümlede geçen bilgi ayrıntıdır. *Purpose* sorusunda şıkların fiiline de bak: *explain, compare, warn* gibi fiiller yazarın amacını gösterir.",
+              "examples": [
+                "The main purpose of the passage is to explain why cats sleep so much. — Parçanın asıl amacı kedilerin neden bu kadar çok uyuduğunu açıklamaktır.",
+                "Every paragraph describes a different reason for long sleep. — Her paragraf uzun uykunun farklı bir nedenini anlatır."
+              ],
+              "tip": "Purpose sorusunda şıkların fiillerine bak: explain, compare, warn; yazarın metni ne için yazdığı o fiildedir."
+            },
+            {
+              "id": "r2",
+              "title": "Şıkkı metnin anlamıyla karşılaştır",
+              "body": "Metindeki kelimeyi tekrar eden şık her zaman doğru değildir. YDS çeldiricileri metnin kelimelerini kullanıp **yanlış bir şey** söyler. Şıkkı, metindeki cümlenin **anlamıyla** karşılaştır; metinde olmayan ya da tersini söyleyen şıkkı ele.",
+              "examples": [
+                "Text: Short naps can improve memory. — Metin: Kısa şekerlemeler hafızayı geliştirebilir.",
+                "Wrong option: Short naps always damage memory. — Yanlış şık: Kısa şekerlemeler hafızaya her zaman zarar verir."
+              ],
+              "tip": "Metnin kelimesini taşıyan şık papağan gibidir: aynı sesleri çıkarır ama aynı şeyi söylemeyebilir."
+            }
+          ],
           "reading": {
             "field": "saglik",
             "words": 391,
@@ -273,6 +323,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Many teenagers go to bed late and wake up early for school, so they often get less sleep than they need. Doctors recommend that people between the ages of thirteen and eighteen sleep for about eight to ten hours a night, but surveys suggest that a large proportion of them sleep much less.\n\nSleep is not only a time of rest for the body. During sleep, the brain is busy with an important task: it sorts the information which was gathered during the day and stores the most useful parts. In several experiments, students who slept well after learning new words remembered them better than students who stayed awake. Scientists believe that new memories are strengthened mainly during deep sleep.\n\nA lack of sleep can therefore harm learning, but its effects go further. Tired teenagers are more likely to have problems with mood and concentration, and some studies link short sleep to anxiety. For this reason, some schools in the United States and elsewhere have been encouraged to start classes later in the morning. Early results from these schools suggest that students who sleep longer arrive on time more often and pay more attention in class.",
               "question": "What is the main idea of the passage?",
               "options": [
@@ -288,6 +339,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Many teenagers go to bed late and wake up early for school, so they often get less sleep than they need. Doctors recommend that people between the ages of thirteen and eighteen sleep for about eight to ten hours a night, but surveys suggest that a large proportion of them sleep much less.\n\nSleep is not only a time of rest for the body. During sleep, the brain is busy with an important task: it sorts the information which was gathered during the day and stores the most useful parts. In several experiments, students who slept well after learning new words remembered them better than students who stayed awake. Scientists believe that new memories are strengthened mainly during deep sleep.\n\nA lack of sleep can therefore harm learning, but its effects go further. Tired teenagers are more likely to have problems with mood and concentration, and some studies link short sleep to anxiety. For this reason, some schools in the United States and elsewhere have been encouraged to start classes later in the morning. Early results from these schools suggest that students who sleep longer arrive on time more often and pay more attention in class.",
               "question": "According to the passage, during sleep the brain ----.",
               "options": [
@@ -333,6 +385,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Walking is one of the simplest forms of physical activity, and it costs nothing. Doctors often advise adults to walk for at least thirty minutes a day, and research which has followed large groups of people for many years supports this advice.\n\nRegular walking strengthens the heart and helps to control blood pressure. It also burns calories, so it can play a part in the fight against obesity, which is a growing problem in many countries. In addition, walking is good for bones and muscles, especially in elderly people, who are more likely to fall and break a bone. Studies have shown that people who walk every day have a lower risk of diabetes and some types of cancer.\n\nThe benefits are not only physical. Walking, especially in green places such as parks, is often linked to better mood and lower stress. Many people say that a short walk helps them to think more clearly. Experts point out that the walk does not have to be fast or long to be useful. Even ten minutes after each meal can make a difference, and the habit is easily kept up because no special equipment is needed.",
               "question": "The main purpose of the passage is to ----.",
               "options": [
@@ -348,6 +401,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Walking is one of the simplest forms of physical activity, and it costs nothing. Doctors often advise adults to walk for at least thirty minutes a day, and research which has followed large groups of people for many years supports this advice.\n\nRegular walking strengthens the heart and helps to control blood pressure. It also burns calories, so it can play a part in the fight against obesity, which is a growing problem in many countries. In addition, walking is good for bones and muscles, especially in elderly people, who are more likely to fall and break a bone. Studies have shown that people who walk every day have a lower risk of diabetes and some types of cancer.\n\nThe benefits are not only physical. Walking, especially in green places such as parks, is often linked to better mood and lower stress. Many people say that a short walk helps them to think more clearly. Experts point out that the walk does not have to be fast or long to be useful. Even ten minutes after each meal can make a difference, and the habit is easily kept up because no special equipment is needed.",
               "question": "According to the passage, walking for ten minutes after each meal ----.",
               "options": [
@@ -363,6 +417,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Walking is one of the simplest forms of physical activity, and it costs nothing. Doctors often advise adults to walk for at least thirty minutes a day, and research which has followed large groups of people for many years supports this advice.\n\nRegular walking strengthens the heart and helps to control blood pressure. It also burns calories, so it can play a part in the fight against obesity, which is a growing problem in many countries. In addition, walking is good for bones and muscles, especially in elderly people, who are more likely to fall and break a bone. Studies have shown that people who walk every day have a lower risk of diabetes and some types of cancer.\n\nThe benefits are not only physical. Walking, especially in green places such as parks, is often linked to better mood and lower stress. Many people say that a short walk helps them to think more clearly. Experts point out that the walk does not have to be fast or long to be useful. Even ten minutes after each meal can make a difference, and the habit is easily kept up because no special equipment is needed.",
               "question": "It can be inferred from the passage that ----.",
               "options": [
@@ -435,6 +490,28 @@
           "type": "lesson",
           "title": "Sosyal: Bahçeler ve kütüphaneler",
           "description": "Metin 1: Şehirlerdeki topluluk bahçeleri. Metin 2: Halk kütüphaneleri nasıl değişiyor? ys5 kelimeleri: spread, attract, cultural, urban, exchange, seed, heat, rapidly ve 11 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Çıkarım ve tutum soruları",
+              "body": "*It can be inferred* sorusunda cevap metinde aynı kelimelerle yazmaz ama metinden **kesin olarak çıkar**. Tutum (*attitude*) sorusunda yazarın seçtiği sözcüklere bak: yararları sayıyorsa olumlu, sorunları vurguluyorsa eleştirel olabilir. Metnin desteklemediği aşırı şıkları ele.",
+              "examples": [
+                "Many students use the library because they have no quiet room at home. — Birçok öğrenci evde sessiz odası olmadığı için kütüphaneyi kullanır.",
+                "Inference: For some students, the library is the only quiet place to study. — Çıkarım: Bazı öğrenciler için kütüphane çalışılacak tek sessiz yerdir."
+              ],
+              "tip": "Yazar faydaları sayıyorsa yüzü güler, sorunları sayıyorsa kaşları çatılır: tutumu sıfatlarından oku."
+            },
+            {
+              "id": "r2",
+              "title": "Ayrıntı: eş anlamlıyı da tara",
+              "body": "Ayrıntı sorusunda kökteki kelime metinde **aynen** geçmeyebilir. Yazar aynı bilgiyi bir **eş anlamlı** ile vermiş olabilir. Kökteki anahtar kelimeyi ve olası karşılıklarını aklında tutarak metni tara.",
+              "examples": [
+                "Question: some museums now lend ----. — Soru: bazı müzeler artık ---- ödünç veriyor.",
+                "Text: Visitors can now borrow old maps. — Metin: Ziyaretçiler artık eski haritaları ödünç alabiliyor."
+              ],
+              "tip": "Metin \"lend\" demeyebilir, \"allow people to borrow\" der: anahtar kelimenin kuzenlerini de tara."
+            }
+          ],
           "reading": {
             "field": "sosyal",
             "words": 384,
@@ -479,6 +556,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "In many large cities, people who live in flats have no garden of their own. Community gardens offer a solution. These are pieces of public or empty land which are shared by local people, who grow vegetables, fruit and flowers together.\n\nSuch gardens have spread rapidly over the past few decades. In New York, for example, hundreds of gardens were created on empty land in the 1970s, when many buildings in poor neighbourhoods had been left unused. Today, similar projects can be found in cities from Berlin to Istanbul.\n\nCommunity gardens bring several benefits. First, they provide fresh, cheap food, which is especially valuable for families on low incomes. Second, they improve the urban environment: plants clean the air, reduce heat in summer and attract birds and insects. Perhaps most importantly, the gardens bring neighbours together. People of different ages and cultural backgrounds work side by side, exchange seeds and advice, and get to know each other. However, many gardens face a serious problem, because the land is often owned by the city or by private companies, which may decide to sell it for new buildings.",
               "question": "According to the passage, many community gardens in New York ----.",
               "options": [
@@ -539,6 +617,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "For centuries, public libraries were places where people went mainly to borrow books. Currently their role is changing quickly, and many libraries are being transformed into modern community centres.\n\nOne reason for this change is technology. Much information is now available online, so fewer people visit libraries only to find facts. In response, libraries have added computers, free internet access and digital services, such as electronic books which can be borrowed from home. Some libraries even lend unusual items like musical instruments, tools or cameras.\n\nLibraries are also used for a wide range of activities. Children attend reading clubs, adults take language or computer courses, and people who are looking for work get help with writing a CV. In many cities, the library is one of the few indoor public places where people can stay for hours without paying anything. This is especially important for elderly people, students and families on low incomes, who may have no quiet place to study at home.\n\nNot everything is positive, however. In several countries, library budgets have been reduced, and some branches have closed. Supporters argue that libraries are vital for an equal society, because they give everyone access to knowledge.",
               "question": "According to the passage, some libraries now lend ----.",
               "options": [
@@ -554,6 +633,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "For centuries, public libraries were places where people went mainly to borrow books. Currently their role is changing quickly, and many libraries are being transformed into modern community centres.\n\nOne reason for this change is technology. Much information is now available online, so fewer people visit libraries only to find facts. In response, libraries have added computers, free internet access and digital services, such as electronic books which can be borrowed from home. Some libraries even lend unusual items like musical instruments, tools or cameras.\n\nLibraries are also used for a wide range of activities. Children attend reading clubs, adults take language or computer courses, and people who are looking for work get help with writing a CV. In many cities, the library is one of the few indoor public places where people can stay for hours without paying anything. This is especially important for elderly people, students and families on low incomes, who may have no quiet place to study at home.\n\nNot everything is positive, however. In several countries, library budgets have been reduced, and some branches have closed. Supporters argue that libraries are vital for an equal society, because they give everyone access to knowledge.",
               "question": "It can be inferred from paragraph 3 that libraries ----.",
               "options": [
@@ -569,6 +649,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "For centuries, public libraries were places where people went mainly to borrow books. Currently their role is changing quickly, and many libraries are being transformed into modern community centres.\n\nOne reason for this change is technology. Much information is now available online, so fewer people visit libraries only to find facts. In response, libraries have added computers, free internet access and digital services, such as electronic books which can be borrowed from home. Some libraries even lend unusual items like musical instruments, tools or cameras.\n\nLibraries are also used for a wide range of activities. Children attend reading clubs, adults take language or computer courses, and people who are looking for work get help with writing a CV. In many cities, the library is one of the few indoor public places where people can stay for hours without paying anything. This is especially important for elderly people, students and families on low incomes, who may have no quiet place to study at home.\n\nNot everything is positive, however. In several countries, library budgets have been reduced, and some branches have closed. Supporters argue that libraries are vital for an equal society, because they give everyone access to knowledge.",
               "question": "The author's attitude towards public libraries can best be described as ----.",
               "options": [
@@ -626,9 +707,32 @@
           "type": "lesson",
           "title": "Cümle çözümleme",
           "description": "Ünitedeki metinlerden uzun cümleler: ana fiil, which/who bağlantısı ve Türkçe karşılık (özne + ana fiil + nesne iskeleti)",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Önce cümlenin iskeletini bul",
+              "body": "Uzun cümlede önce **özne + ana fiil** iskeletini bul. *who, which, that* ile başlayan kısımlar yan cümledir; içlerindeki fiil ana fiil değildir. İskeleti bulduktan sonra çeviriyi kurmak da kolaylaşır.",
+              "examples": [
+                "The scientists who studied the birds wrote a report. — Kuşları inceleyen bilim insanları bir rapor yazdı. (Ana fiil: wrote)",
+                "The bridge, which was built in 1900, is still used. — 1900'de yapılan köprü hâlâ kullanılıyor. (Ana fiil: is used)"
+              ],
+              "tip": "who / which / that bölümünü kapat, iskeleti aç: The scientists … wrote. Ana fiil dışarıda kalandır."
+            },
+            {
+              "id": "r2",
+              "title": "Which neyi niteler?",
+              "body": "Virgülden sonra gelen **which** genellikle **hemen önceki isme** ya da isim öbeğine bağlanır. Bulduğun ismi which'in yerine koy ve cümleyi yeniden oku. Anlam mantıklıysa doğru ismi bulmuşsundur.",
+              "examples": [
+                "She bought fresh bread, which was still warm. — Taze ekmek aldı; ekmek hâlâ sıcaktı.",
+                "The data go to the city councils, which decide what to do. — Veriler ne yapılacağına karar veren belediye meclislerine gider."
+              ],
+              "tip": "which'in yerine bulduğun ismi koy: \"the bread was still warm\" mantıklıysa bağlantı doğru."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘In several experiments, students who slept well after learning new words remembered them better than students who stayed awake.’ Bu cümlenin ana fiili hangisidir?",
               "options": [
                 "learning",
@@ -643,6 +747,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘This change is measured by special devices which can detect movements of less than a centimetre.’ Bu cümlenin ana fiili hangisidir?",
               "options": [
                 "devices",
@@ -657,6 +762,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Shopkeepers who sold the same goods worked together in associations, which set prices and protected the quality of the products.’ Bu cümlenin ana fiili hangisidir?",
               "options": [
                 "goods",
@@ -671,6 +777,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "‘First, they provide fresh, cheap food, which is especially valuable for families on low incomes.’ Cümledeki ‘which’ neyi nitelemektedir?",
               "options": [
                 "fresh, cheap food",
@@ -685,6 +792,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "‘Experts combine all the data and share it with local governments, which then decide whether people should leave their homes.’ Cümledeki ‘which’ neyi nitelemektedir?",
               "options": [
                 "experts",
@@ -699,6 +807,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Much information is now available online, so fewer people visit libraries only to find facts.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Artık pek çok bilgi internette bulunduğu için kimse kütüphaneleri ziyaret etmiyor.",
@@ -713,6 +822,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Many gardens face a serious problem, because the land is often owned by the city or by private companies.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Pek çok bahçe ciddi bir sorunla karşı karşıya kalacak, çünkü belediye araziyi şirketlere verecek.",
@@ -727,6 +837,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘The dance was described in detail by Karl von Frisch, an Austrian scientist who later won the Nobel Prize.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Dans, daha sonra Nobel Ödülü'nü kazanan Avusturyalı bilim insanı Karl von Frisch tarafından ayrıntılı olarak tanımlandı.",
@@ -741,6 +852,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Even ten minutes after each meal can make a difference.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Her yemekten sonra on dakika hiçbir fark yaratmaz.",
@@ -1004,6 +1116,28 @@
           "type": "lesson",
           "title": "Fen: Su ayıları ve sonbahar",
           "description": "Metin 1: Aşırı koşullara dayanan küçük hayvanlar, tardigradlar. Metin 2: Yapraklar sonbaharda neden renk değiştirir? ys5 kelimeleri: expose, resist, experiment, scientist, researcher, laboratory, survive, vaccine ve 13 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ana fikir ilk paragrafta",
+              "body": "Bilgi metinlerinde yazar ana fikri çoğu zaman **ilk paragrafta**, özellikle son cümlesinde verir. Diğer paragrafların **ilk cümleleri** de konuyu özetler. Ana fikri kendi cümlenle söyle ve ona en yakın, en **genel** şıkkı seç.",
+              "examples": [
+                "Octopuses have several surprising skills. — Ahtapotların birkaç şaşırtıcı becerisi vardır. (Ana fikir cümlesi)",
+                "For example, they can change colour in a second. — Örneğin bir saniyede renk değiştirebilirler. (Ayrıntı)"
+              ],
+              "tip": "Bilgi metni ana fikri genelde ilk paragrafın son cümlesine saklar: kapının hemen arkasına bak."
+            },
+            {
+              "id": "r2",
+              "title": "Ayrıntı tek cümlededir",
+              "body": "Ayrıntı sorusunun cevabı genellikle **tek bir cümlede** bulunur. Anahtar kelimeyle ilgili paragrafı bul, o cümleyi dikkatle oku. Başka paragraftan gelen ya da metinde hiç olmayan bilgiyi içeren şıkkı ele.",
+              "examples": [
+                "When the water gets cold, the fish swim deeper. — Su soğuduğunda balıklar daha derine yüzer.",
+                "Question: When the water gets cold, the fish ----. — Soru: Su soğuduğunda balıklar ----."
+              ],
+              "tip": "Ayrıntı cevabı tek odada durur: doğru paragrafa gir, komşu odadan bilgi getiren şıkkı ele."
+            }
+          ],
           "reading": {
             "field": "fen",
             "words": 383,
@@ -1035,6 +1169,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Tardigrades are tiny animals, usually less than one millimetre long, which live almost everywhere on Earth, from mountain tops to the deep ocean. Because of their round bodies and slow movements, they are sometimes called 'water bears'. They were first described by a German scientist in 1773, but their most remarkable abilities were discovered much later.\n\nWhen their environment becomes dry, tardigrades lose almost all the water in their bodies and enter a state which looks very similar to death. In this state, their activity stops almost completely, and they can survive for years without food or water. When water returns, they slowly come back to life.\n\nLaboratory experiments have shown that tardigrades in this dry state can resist extreme conditions. They have survived temperatures close to minus 270 degrees, very high pressure and strong radiation. In 2007, some tardigrades were even sent into space, where they were exposed to the conditions outside a spacecraft, and some of them survived the journey. Scientists who study these animals hope to understand how they protect their cells. This knowledge could one day help researchers to store vaccines and other medicines without keeping them cold.",
               "question": "What is the main idea of the passage?",
               "options": [
@@ -1050,6 +1185,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Tardigrades are tiny animals, usually less than one millimetre long, which live almost everywhere on Earth, from mountain tops to the deep ocean. Because of their round bodies and slow movements, they are sometimes called 'water bears'. They were first described by a German scientist in 1773, but their most remarkable abilities were discovered much later.\n\nWhen their environment becomes dry, tardigrades lose almost all the water in their bodies and enter a state which looks very similar to death. In this state, their activity stops almost completely, and they can survive for years without food or water. When water returns, they slowly come back to life.\n\nLaboratory experiments have shown that tardigrades in this dry state can resist extreme conditions. They have survived temperatures close to minus 270 degrees, very high pressure and strong radiation. In 2007, some tardigrades were even sent into space, where they were exposed to the conditions outside a spacecraft, and some of them survived the journey. Scientists who study these animals hope to understand how they protect their cells. This knowledge could one day help researchers to store vaccines and other medicines without keeping them cold.",
               "question": "According to the passage, when their environment becomes dry, tardigrades ----.",
               "options": [
@@ -1095,6 +1231,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "In autumn, the leaves of many trees turn yellow, orange and red before they fall. This change of colour is caused by chemical processes inside the leaf, which depend on light and temperature.\n\nDuring spring and summer, leaves are green because they contain large amounts of chlorophyll, a substance which plants use to capture energy from sunlight. Chlorophyll is constantly broken down and replaced while the days are long and warm. Leaves also contain yellow and orange substances, but in summer these colours are hidden by the strong green.\n\nWhen the days become shorter and colder, the tree stops producing new chlorophyll. As the green slowly disappears, the yellow and orange colours, which were present all along, become visible. Red colours have a different origin. They are produced only in autumn by some trees, such as maples, especially when the days are sunny and the nights are cool. Scientists think that these red substances may protect the leaf from too much light while the tree moves useful nutrients from the leaves into its branches and roots. Afterwards, the leaves are no longer needed, and the tree lets them fall to save water during winter.",
               "question": "What is the main idea of the passage?",
               "options": [
@@ -1110,6 +1247,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "In autumn, the leaves of many trees turn yellow, orange and red before they fall. This change of colour is caused by chemical processes inside the leaf, which depend on light and temperature.\n\nDuring spring and summer, leaves are green because they contain large amounts of chlorophyll, a substance which plants use to capture energy from sunlight. Chlorophyll is constantly broken down and replaced while the days are long and warm. Leaves also contain yellow and orange substances, but in summer these colours are hidden by the strong green.\n\nWhen the days become shorter and colder, the tree stops producing new chlorophyll. As the green slowly disappears, the yellow and orange colours, which were present all along, become visible. Red colours have a different origin. They are produced only in autumn by some trees, such as maples, especially when the days are sunny and the nights are cool. Scientists think that these red substances may protect the leaf from too much light while the tree moves useful nutrients from the leaves into its branches and roots. Afterwards, the leaves are no longer needed, and the tree lets them fall to save water during winter.",
               "question": "According to the passage, the yellow and orange colours in autumn leaves ----.",
               "options": [
@@ -1197,6 +1335,28 @@
           "type": "lesson",
           "title": "Sağlık: Şeker ve el yıkama",
           "description": "Metin 1: Gazlı içeceklerdeki şeker. Metin 2: Ignaz Semmelweis ve el yıkamanın öyküsü. ys5 kelimeleri: consume, blood, thirst, disease, obesity, diabetes, bacteria, calorie ve 19 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Konu cümlesini bul",
+              "body": "Her paragrafın **ilk cümlesi** genellikle o paragrafın konusunu verir; buna **konu cümlesi** denir. Diğer cümleler onu örnekler ve sonuçlarla destekler. Ana fikir ya da paragrafla ilgili ayrıntı sorusunda önce konu cümlesine bak.",
+              "examples": [
+                "Salt can be harmful when we eat too much of it. — Fazla yediğimizde tuz zararlı olabilir. (Konu cümlesi)",
+                "It can raise blood pressure and hurt the kidneys. — Kan basıncını yükseltebilir ve böbreklere zarar verebilir. (Destek)"
+              ],
+              "tip": "Konu cümlesi paragrafın başlığı gibidir: ilk cümleyi oku, gerisi onun kanıtı ve örneğidir."
+            },
+            {
+              "id": "r2",
+              "title": "Çıkarım: metnin ötesine geçme",
+              "body": "Çıkarım sorusunda doğru şık metinde aynen yazmaz, ama metindeki bilgiden **mantıkla** çıkar. Metinde dayanağı olmayan ya da çok ileri giden şıkkı ele. Kendine sor: **Hangi cümle bunu destekliyor?**",
+              "examples": [
+                "After the new tax, the company made its snacks less salty. — Yeni vergiden sonra şirket atıştırmalıklarını daha az tuzlu yaptı.",
+                "Inference: The tax changed the company's products. — Çıkarım: Vergi şirketin ürünlerini değiştirdi."
+              ],
+              "tip": "Çıkarım için şu soruyu sor: \"Bu şıkkı hangi cümle destekliyor?\" Gösteremiyorsan şık uçuyor demektir."
+            }
+          ],
           "reading": {
             "field": "saglik",
             "words": 379,
@@ -1234,6 +1394,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Soft drinks such as cola are popular all over the world, but they often contain a surprising amount of sugar. A typical can of cola contains about 35 grams of sugar, which is roughly seven small spoons. The World Health Organization advises adults to keep added sugar below about 50 grams a day, so one can provides most of the daily maximum.\n\nThe main problem is that sugar in drinks is consumed quickly and does not make people feel full. As a result, people who drink soft drinks regularly often take in extra calories without eating less food. Over time, this habit has been linked to weight gain, obesity and type 2 diabetes, a disease in which the body cannot control blood sugar properly. Sugary drinks also damage teeth, because the bacteria in the mouth produce acids from sugar.\n\nIn response, a number of countries, including the United Kingdom and Mexico, have introduced special taxes on sugary drinks. Many companies then reduced the amount of sugar in their products in order to avoid the tax. Health experts welcome such measures, but they also argue that water remains the best choice for everyday thirst.",
               "question": "What is the main idea of the passage?",
               "options": [
@@ -1264,6 +1425,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Soft drinks such as cola are popular all over the world, but they often contain a surprising amount of sugar. A typical can of cola contains about 35 grams of sugar, which is roughly seven small spoons. The World Health Organization advises adults to keep added sugar below about 50 grams a day, so one can provides most of the daily maximum.\n\nThe main problem is that sugar in drinks is consumed quickly and does not make people feel full. As a result, people who drink soft drinks regularly often take in extra calories without eating less food. Over time, this habit has been linked to weight gain, obesity and type 2 diabetes, a disease in which the body cannot control blood sugar properly. Sugary drinks also damage teeth, because the bacteria in the mouth produce acids from sugar.\n\nIn response, a number of countries, including the United Kingdom and Mexico, have introduced special taxes on sugary drinks. Many companies then reduced the amount of sugar in their products in order to avoid the tax. Health experts welcome such measures, but they also argue that water remains the best choice for everyday thirst.",
               "question": "It can be inferred from the passage that the taxes on sugary drinks ----.",
               "options": [
@@ -1294,6 +1456,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Today, washing hands is known as one of the simplest ways to prevent disease, but this idea was not always accepted. In the 1840s, Ignaz Semmelweis, a Hungarian doctor who worked in a large hospital in Vienna, noticed a strange difference between two of its clinics.\n\nIn the first clinic, where mothers were cared for by doctors and medical students, many women died of a fever soon after giving birth. In the second clinic, which was run by specially trained women, far fewer mothers died. Semmelweis observed that the doctors often came directly from examining dead bodies. He concluded that they were carrying something harmful on their hands, even though bacteria had not yet been discovered.\n\nIn 1847 he ordered all doctors to wash their hands in a chemical solution before examining patients. As a result, the number of deaths in his clinic fell sharply. However, many senior doctors rejected his ideas, partly because they did not want to accept that they themselves were causing deaths. Semmelweis died in 1865, and his work was appreciated only years later, when scientists such as Louis Pasteur proved that tiny living things cause infection.",
               "question": "The passage is mainly about ----.",
               "options": [
@@ -1309,6 +1472,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Today, washing hands is known as one of the simplest ways to prevent disease, but this idea was not always accepted. In the 1840s, Ignaz Semmelweis, a Hungarian doctor who worked in a large hospital in Vienna, noticed a strange difference between two of its clinics.\n\nIn the first clinic, where mothers were cared for by doctors and medical students, many women died of a fever soon after giving birth. In the second clinic, which was run by specially trained women, far fewer mothers died. Semmelweis observed that the doctors often came directly from examining dead bodies. He concluded that they were carrying something harmful on their hands, even though bacteria had not yet been discovered.\n\nIn 1847 he ordered all doctors to wash their hands in a chemical solution before examining patients. As a result, the number of deaths in his clinic fell sharply. However, many senior doctors rejected his ideas, partly because they did not want to accept that they themselves were causing deaths. Semmelweis died in 1865, and his work was appreciated only years later, when scientists such as Louis Pasteur proved that tiny living things cause infection.",
               "question": "According to the passage, in the first clinic ----.",
               "options": [
@@ -1324,6 +1488,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Today, washing hands is known as one of the simplest ways to prevent disease, but this idea was not always accepted. In the 1840s, Ignaz Semmelweis, a Hungarian doctor who worked in a large hospital in Vienna, noticed a strange difference between two of its clinics.\n\nIn the first clinic, where mothers were cared for by doctors and medical students, many women died of a fever soon after giving birth. In the second clinic, which was run by specially trained women, far fewer mothers died. Semmelweis observed that the doctors often came directly from examining dead bodies. He concluded that they were carrying something harmful on their hands, even though bacteria had not yet been discovered.\n\nIn 1847 he ordered all doctors to wash their hands in a chemical solution before examining patients. As a result, the number of deaths in his clinic fell sharply. However, many senior doctors rejected his ideas, partly because they did not want to accept that they themselves were causing deaths. Semmelweis died in 1865, and his work was appreciated only years later, when scientists such as Louis Pasteur proved that tiny living things cause infection.",
               "question": "It can be inferred from paragraph 3 that many senior doctors ----.",
               "options": [
@@ -1396,6 +1561,28 @@
           "type": "lesson",
           "title": "Sosyal: Dört gün çalışmak, iki dil konuşmak",
           "description": "Metin 1: Dört günlük çalışma haftası denemeleri. Metin 2: İki dille büyüyen çocuklar. ys5 kelimeleri: wage, trial, researcher, stress, extra, suitable, instead of, as a consequence ve 10 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Son paragraftaki sınırı unutma",
+              "body": "Ana fikir bazen yalnızca ilk paragrafta değildir. Son paragraf **however, but, though** ile bir **sınırlama** ya da yeni bir sonuç ekleyebilir. Doğru şık genellikle hem olumlu sonucu hem de bu sınırı birlikte verir.",
+              "examples": [
+                "Online classes worked well in the study, though not for young children. — Çevrim içi dersler çalışmada iyi sonuç verdi, ama küçük çocuklar için değil.",
+                "Main idea: Online classes can work, but not for everyone. — Ana fikir: Çevrim içi dersler işe yarayabilir ama herkes için değil."
+              ],
+              "tip": "Son paragraftaki though ya da but, filmin son sahnesidir: ana fikir onu da içermeli."
+            },
+            {
+              "id": "r2",
+              "title": "May, might, questioned: ihtiyatlı dil",
+              "body": "Yazar **may, might, it is possible, has been questioned** gibi ifadeler kullanıyorsa bilgi **kesin değildir**. Çıkarım sorusunda bu ihtiyatı taşıyan şıkkı seç. *proved, always, all researchers agree* gibi kesin şıklar genellikle yanlıştır.",
+              "examples": [
+                "This result has been questioned by other scientists. — Bu sonuç başka bilim insanlarınca sorgulanmıştır.",
+                "Inference: Not every scientist accepts the result. — Çıkarım: Her bilim insanı bu sonucu kabul etmiyor."
+              ],
+              "tip": "Yazar may/might diyorsa sen proved deme: temkinli metnin cevabı da temkinlidir."
+            }
+          ],
           "reading": {
             "field": "sosyal",
             "words": 387,
@@ -1424,6 +1611,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "In recent years, a number of companies in countries such as the United Kingdom, Iceland and Spain have tested a four-day working week. In most of these trials, employees worked about 32 hours a week instead of 40, but their wages stayed the same. The idea is that people who are less tired can do the same amount of work in less time.\n\nOne of the largest trials took place in the United Kingdom in 2022, when around 60 companies and nearly 3,000 workers took part. The results were studied by researchers who collected information about sales, sick days and the health of workers. Most companies reported that their results stayed the same or even improved, while employees said they felt less stress and slept better. As a consequence, the majority of the companies decided to continue with the new system after the trial ended.\n\nHowever, the four-day week is not suitable for every job. In hospitals, schools and shops, which must stay open for fixed hours, more workers would be needed to cover the extra day. Critics also point out that the companies which joined the trials chose to do so, so they may have been especially likely to succeed.",
               "question": "What is the main idea of the passage?",
               "options": [
@@ -1454,6 +1642,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "In recent years, a number of companies in countries such as the United Kingdom, Iceland and Spain have tested a four-day working week. In most of these trials, employees worked about 32 hours a week instead of 40, but their wages stayed the same. The idea is that people who are less tired can do the same amount of work in less time.\n\nOne of the largest trials took place in the United Kingdom in 2022, when around 60 companies and nearly 3,000 workers took part. The results were studied by researchers who collected information about sales, sick days and the health of workers. Most companies reported that their results stayed the same or even improved, while employees said they felt less stress and slept better. As a consequence, the majority of the companies decided to continue with the new system after the trial ended.\n\nHowever, the four-day week is not suitable for every job. In hospitals, schools and shops, which must stay open for fixed hours, more workers would be needed to cover the extra day. Critics also point out that the companies which joined the trials chose to do so, so they may have been especially likely to succeed.",
               "question": "It can be inferred from the last sentence that the results of the trials ----.",
               "options": [
@@ -1484,6 +1673,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "Around the world, millions of children grow up speaking two languages. Some learn one language from their mother and another from their father, while others speak one language at home and a different one at school. In Germany, for example, many children whose families are of Turkish origin grow up with both Turkish and German.\n\nIn the past, some parents and teachers worried that two languages would confuse young children and slow down their development. Research which has been carried out since the 1960s does not support this belief. Bilingual children, that is, children who use two languages, may know fewer words in each language at first, but the total number of words they know is usually similar to that of other children. Moreover, mixing the two languages in one sentence is normal and is not a sign of confusion.\n\nSome studies have also suggested that bilingual children are better at switching their attention between tasks, although this result has been questioned by other researchers. What experts agree on is that children need regular, rich contact with both languages. If one language is used only rarely, it may slowly be forgotten.",
               "question": "What is the main idea of the passage?",
               "options": [
@@ -1514,6 +1704,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "passage": "Around the world, millions of children grow up speaking two languages. Some learn one language from their mother and another from their father, while others speak one language at home and a different one at school. In Germany, for example, many children whose families are of Turkish origin grow up with both Turkish and German.\n\nIn the past, some parents and teachers worried that two languages would confuse young children and slow down their development. Research which has been carried out since the 1960s does not support this belief. Bilingual children, that is, children who use two languages, may know fewer words in each language at first, but the total number of words they know is usually similar to that of other children. Moreover, mixing the two languages in one sentence is normal and is not a sign of confusion.\n\nSome studies have also suggested that bilingual children are better at switching their attention between tasks, although this result has been questioned by other researchers. What experts agree on is that children need regular, rich contact with both languages. If one language is used only rarely, it may slowly be forgotten.",
               "question": "It can be inferred from paragraph 3 that the claim about switching attention ----.",
               "options": [
@@ -1586,9 +1777,32 @@
           "type": "lesson",
           "title": "Cümle çözümleme",
           "description": "Ünitedeki metinlerden uzun cümleler: ana fiil, which/who bağlantısı ve Türkçe karşılık (özne + ana fiil + nesne iskeleti)",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Yan cümleyi ayır, ana fiili bul",
+              "body": "*as, when, where, which, who* ile başlayan kısımlar **yan cümledir**; onları parantez içine al. Geriye kalan **özne + ana fiil** cümlenin iskeletidir. Çeviride de önce bu iskeleti kur, sonra yan cümleleri ekle.",
+              "examples": [
+                "As the sun rises, the flowers, which were closed, open. — Güneş doğarken kapalı olan çiçekler açılır. (Ana fiil: open)",
+                "In the village, where life is quiet, people sleep early. — Hayatın sakin olduğu köyde insanlar erken uyur. (Ana fiil: sleep)"
+              ],
+              "tip": "Yan cümleleri paranteze al: As the sun rises, (which were closed) → the flowers open."
+            },
+            {
+              "id": "r2",
+              "title": "Which: fiilin tekil/çoğul oluşuna bak",
+              "body": "*which* her zaman en yakın kelimeye bağlanmaz; bazen önceki isim öbeğinin tamamına bağlanır. **Fiilin tekil ya da çoğul** oluşu ve **anlam** sana yol gösterir: *which depend* çoğul bir isim ister, *which depends* tekil.",
+              "examples": [
+                "The results of the test, which were surprising, came late. — Şaşırtıcı olan test sonuçları geç geldi. (were → results)",
+                "Cafés, bakeries and markets, which open early, are busy at 7 am. — Erken açılan kafeler, fırınlar ve pazarlar sabah 7'de kalabalıktır."
+              ],
+              "tip": "which'ten sonraki fiil ipucudur: which were → çoğul isim (the results), which was → tekil (the test)."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Tardigrades are tiny animals, usually less than one millimetre long, which live almost everywhere on Earth.’ Bu cümlenin ana fiili hangisidir?",
               "options": [
                 "long",
@@ -1603,6 +1817,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘As the green slowly disappears, the yellow and orange colours, which were present all along, become visible.’ Bu cümlenin ana fiili hangisidir?",
               "options": [
                 "present",
@@ -1617,6 +1832,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘In the first clinic, where mothers were cared for by doctors and medical students, many women died of a fever soon after giving birth.’ Bu cümlenin ana fiili hangisidir?",
               "options": [
                 "birth",
@@ -1631,6 +1847,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "‘This change of colour is caused by chemical processes inside the leaf, which depend on light and temperature.’ Cümledeki ‘which’ neyi nitelemektedir?",
               "options": [
                 "chemical processes",
@@ -1645,6 +1862,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "‘In hospitals, schools and shops, which must stay open for fixed hours, more workers would be needed to cover the extra day.’ Cümledeki ‘which’ neyi nitelemektedir?",
               "options": [
                 "more workers",
@@ -1659,6 +1877,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Laboratory experiments have shown that tardigrades can resist extreme conditions.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Tardigradlar laboratuvarda aşırı koşullara dayanabilecek deneyler yapmıştır.",
@@ -1673,6 +1892,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Over time, this habit has been linked to weight gain, obesity and type 2 diabetes.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Zamanla kilo alımı, obezite ve tip 2 diyabet bu alışkanlığa yol açacaktır.",
@@ -1687,6 +1907,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘In Germany, many children whose families are of Turkish origin grow up with both Turkish and German.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Almanya'da aileleri Türk kökenli olan pek çok çocuk hem Türkçe hem de Almanca ile büyür.",
@@ -1701,6 +1922,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "‘Most companies reported that their results stayed the same or even improved.’ Bu cümlenin en uygun Türkçe karşılığı hangisidir?",
               "options": [
                 "Birkaç şirket, sonuçlarının aynı kaldığını ya da hatta iyileştiğini bildirdi.",
@@ -1964,6 +2186,28 @@
           "type": "lesson",
           "title": "Fen: Mercanlar ve uydular",
           "description": "Metin 1: Mercanlar neden beyazlıyor? Metin 2: Uydu navigasyonu (GPS) nasıl çalışır? ys5 kelimeleri: partnership, scientist, researcher, stress, survive, wave, global, ocean ve 27 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "It mi them mi? Tekil/çoğul",
+              "body": "Gönderim sözcüğünü görünce **bir önceki cümleye** dön. *it* tekil, *they* ve *them* çoğul bir ismi gösterir. Aynı cümlede hem *it* hem *them* varsa farklı isimleri gösterirler; bulduğun ismi yerine koyup cümleyi yeniden oku.",
+              "examples": [
+                "The tree loses its leaves; without them, it rests in winter. — Ağaç yapraklarını döker; onlar olmadan kışın dinlenir. (them = leaves, it = tree)",
+                "The robot reads the map. It then chooses the shortest road. — Robot haritayı okur. Sonra en kısa yolu seçer. (It = robot)"
+              ],
+              "tip": "it tekil, they/them çoğul: aynı cümlede ikisi varsa iki farklı ismi işaret eder."
+            },
+            {
+              "id": "r2",
+              "title": "Zincir konuyu gösterir",
+              "body": "Yazar konuyu bir kez adıyla söyler, sonra *it, this, they* ile anmaya devam eder: *a coral → it → this process*. Metin boyunca **en çok gönderilen isim** genellikle metnin **konusudur**. Ana fikir sorusunda bu ismi içeren şıkka bak.",
+              "examples": [
+                "Bees make honey. They collect nectar, and this takes many trips. — Arılar bal yapar. Nektar toplarlar ve bu birçok uçuş gerektirir.",
+                "Topic: how bees make honey. — Konu: arıların nasıl bal yaptığı."
+              ],
+              "tip": "Metinde en çok it/they ile anılan isim baş roldür: ana fikir onun etrafında döner."
+            }
+          ],
           "reading": {
             "field": "fen",
             "words": 493,
@@ -2009,6 +2253,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r2",
               "question": "What is the main idea of the passage?",
               "options": [
                 "Corals are plants which produce food from sunlight with the help of tiny animals.",
@@ -2039,6 +2284,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "The word ‘them’ in paragraph 2 (‘Without them, it loses both its colour…’) refers to ----.",
               "options": [
                 "several weeks",
@@ -2069,6 +2315,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "The passage is mainly about ----.",
               "options": [
                 "why the United States army built its own satellites",
@@ -2099,6 +2346,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "The word ‘It’ in paragraph 2 (‘It needs signals from at least four satellites…’) refers to ----.",
               "options": [
                 "the satellite",
@@ -2171,6 +2419,28 @@
           "type": "lesson",
           "title": "Sağlık: Antibiyotik ve gürültü",
           "description": "Metin 1: Antibiyotik direnci. Metin 2: Gürültü ve sağlık. ys5 kelimeleri: resistance, gene, wound, infection, virus, surgery, survive, dose ve 27 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "These + isim: önceki cümleye dön",
+              "body": "**these survivors, these cells, this problem** gibi öbekler önceki cümlede anlatılan şeyi yeni bir adla tekrar eder. Ne olduğunu bulmak için **bir önceki cümleyi** oku. Bu zincir ayrıntı sorusunun cevabını da gösterebilir.",
+              "examples": [
+                "Most seeds die in the cold, but a few survive. These survivors grow in spring. — Tohumların çoğu soğukta ölür ama birkaçı yaşar. Hayatta kalanlar baharda büyür.",
+                "Loud music hurts some cells in the ear. These cells cannot grow back. — Yüksek müzik kulaktaki bazı hücrelere zarar verir. Bu hücreler yeniden büyüyemez."
+              ],
+              "tip": "\"These survivors\" yeni bir isim değil, önceki cümledeki kahramanın lakabıdır: bir cümle geri dön."
+            },
+            {
+              "id": "r2",
+              "title": "Tutum ve çıkarımda tona bak",
+              "body": "Yazarın tutumunu **tehdit, endişe, umut** gibi sözcükler gösterir. Yazar bir sorunu büyük bir tehlike olarak sunup çözüm de öneriyorsa **endişeli** bir tutumdadır. Çıkarım sorusunda **even if, even when** gibi ifadelerden çıkan sonucu ara.",
+              "examples": [
+                "Plastic waste is a serious threat, but recycling can help. — Plastik atık ciddi bir tehdittir ama geri dönüşüm yardımcı olabilir. (Tutum: endişeli)",
+                "Noise can raise your heart rate even if you stay asleep. — Uyumaya devam etsen bile gürültü kalp atışını yükseltebilir."
+              ],
+              "tip": "threat, worry gibi kelimeler + çözüm önerisi = endişeli ama umudunu kaybetmemiş yazar."
+            }
+          ],
           "reading": {
             "field": "saglik",
             "words": 499,
@@ -2246,6 +2516,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "The phrase ‘These survivors’ in paragraph 2 refers to ----.",
               "options": [
                 "the patients who recovered from an infection",
@@ -2261,6 +2532,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "The author's attitude towards the future of antibiotics can best be described as ----.",
               "options": [
                 "uninterested",
@@ -2291,6 +2563,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "According to the passage, hearing loss caused by loud sounds is permanent because ----.",
               "options": [
                 "the damaged hair cells in the ear cannot grow back",
@@ -2306,6 +2579,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "It can be inferred from paragraph 3 that ----.",
               "options": [
                 "children near airports read more books than other children",
@@ -2378,6 +2652,28 @@
           "type": "lesson",
           "title": "Sosyal: Kasabalar ve gönüllüler",
           "description": "Metin 1: Uzaktan çalışma ve küçük kasabalar. Metin 2: Gönüllülük ve iyi oluş. ys5 kelimeleri: connection, trend, attract, settle, payment, wage, transport, researcher ve 21 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Which bütün bir olayı gösterebilir",
+              "body": "Virgülden sonra gelen **which** bazen tek bir ismi değil, **önceki cümlenin anlattığı olayı** gösterir. *Prices have risen, which ...* cümlesinde *which* = fiyatların artması. Ne olduğunu bulunca yazarın bunu olumlu mu olumsuz mu gördüğünü de anlarsın.",
+              "examples": [
+                "The bus was late, which made us miss the film. — Otobüs geç kaldı, bu da filmi kaçırmamıza yol açtı. (which = otobüsün geç kalması)",
+                "Many shops closed, which worried the residents. — Birçok dükkân kapandı ve bu, sakinleri endişelendirdi."
+              ],
+              "tip": "Virgülden sonra gelen which bazen bütün olayı işaret eder: \"otobüs geç kaldı, which…\" = geç kalma olayı."
+            },
+            {
+              "id": "r2",
+              "title": "Olumlu ve olumsuz yanları ayır",
+              "body": "**On the positive side** ve **on the other hand** gibi ifadeler metni iki tarafa ayırır. Paragraf hem iyi hem kötü sonuçları sayıyorsa etkiler *mixed*, yani karışıktır. Ana fikir şıkkı da genellikle iki yanı birlikte verir.",
+              "examples": [
+                "On the positive side, new cafés opened. On the other hand, rents went up. — Olumlu yanından, yeni kafeler açıldı. Öte yandan kiralar yükseldi.",
+                "The effects of the festival were mixed. — Festivalin etkileri karışıktı (hem iyi hem kötü)."
+              ],
+              "tip": "\"On the positive side … On the other hand\" = madalyonun iki yüzü; cevap genelde mixed."
+            }
+          ],
           "reading": {
             "field": "sosyal",
             "words": 520,
@@ -2417,6 +2713,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r2",
               "question": "What is the main idea of the passage?",
               "options": [
                 "Most remote workers have returned to their offices in big cities.",
@@ -2432,6 +2729,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "According to the passage, one negative effect of the newcomers is that ----.",
               "options": [
                 "local schools have been forced to close",
@@ -2447,6 +2745,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "The word ‘which’ in paragraph 3 (‘…which makes life harder for local families…’) refers to ----.",
               "options": [
                 "the rise in house prices",
@@ -2462,6 +2761,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "The word ‘mixed’ in paragraph 3 (‘The effects on these towns have been mixed.’) is closest in meaning to ----.",
               "options": [
                 "very surprising",
@@ -2579,9 +2879,32 @@
           "type": "lesson",
           "title": "Cümle çözümleme",
           "description": "Ünitenin metinlerinden uzun cümleler: ana fiil, which ve çeviri",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Virgüllü ara cümleyi atla",
+              "body": "İki virgül arasındaki *which ...* kısmı yalnızca **ek bilgidir**. Onu atınca **özne + ana fiil** yan yana gelir. *that* ile başlayan yan cümlenin fiili de ana fiil değildir.",
+              "examples": [
+                "My laptop, which is very old, still works well. — Çok eski olan dizüstü bilgisayarım hâlâ iyi çalışıyor. (Ana fiil: works)",
+                "Villages that had lost their schools opened new ones. — Okullarını kaybetmiş köyler yenilerini açtı. (Ana fiil: opened)"
+              ],
+              "tip": "İki virgül arasındaki which bölümü cümlenin parantezidir: çıkar, özne ile fiil yan yana gelsin."
+            },
+            {
+              "id": "r2",
+              "title": "Which: önündeki isim ve fiil uyumu",
+              "body": "**which** genellikle hemen önündeki isme bağlanır. Kontrol için which'ten sonraki **fiile** bak: *lies, is* tekil bir isim, *are* çoğul bir isim ister. *a cold or the flu, which are* gibi iki isim birlikte de nitelenebilir.",
+              "examples": [
+                "Large parts of the forest, which covers the hill, were burned. — Tepeyi kaplayan ormanın büyük kısmı yandı. (covers → forest)",
+                "He ate apples or pears, which are rich in fibre. — Lif bakımından zengin olan elma ya da armut yedi."
+              ],
+              "tip": "which'in fiili sahibini ele verir: covers tekil → the forest; were burned çoğul → large parts."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "question": "Bu cümlenin ana fiili hangisidir? ‘Small towns that had been losing their young people for decades suddenly saw new arrivals.’",
               "options": [
                 "had been losing",
@@ -2596,6 +2919,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "Cümledeki ‘which’ neyi nitelemektedir? ‘Large parts of the Great Barrier Reef, which lies off the coast of Australia, were damaged by heat waves in recent years.’",
               "options": [
                 "Large parts",
@@ -2610,6 +2934,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "Bu cümlenin ana fiili hangisidir? ‘Your phone, which contains a small receiver, measures how long each signal took to arrive.’",
               "options": [
                 "contains",
@@ -2624,6 +2949,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "Cümledeki ‘which’ neyi nitelemektedir? ‘Many people, for example, take them for a cold or the flu, which are caused by viruses rather than bacteria.’",
               "options": [
                 "Many people",
@@ -2638,6 +2964,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "Bu cümlenin ana fiili hangisidir? ‘Several large studies, which followed thousands of adults for many years, have linked regular volunteering with better mental health.’",
               "options": [
                 "have linked",
@@ -2957,6 +3284,28 @@
           "type": "lesson",
           "title": "Fen: Plastik yiyen bakteri ve deprem",
           "description": "Metin 1: Plastiği parçalayan bakteriler. Metin 2: Depreme dayanıklı binalar. ys5 kelimeleri: remove, spread, modify, scientist, researcher, laboratory, discovery, protein ve 24 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "However, still: vurgu sonra gelir",
+              "body": "**However, still, but** yön değişimi bildirir: sonraki cümle öncekinin tersini ya da bir **sınırlamasını** söyler. Yazarın asıl vurgusu çoğu zaman bu bağlaçtan **sonra** gelir. Bir keşfi anlatıp sonra *still* ile uyarıyorsa yazar **umutlu ama temkinlidir**.",
+              "examples": [
+                "The new battery is cheap. Still, experts warn that it is not safe yet. — Yeni pil ucuz. Yine de uzmanlar henüz güvenli olmadığı konusunda uyarıyor.",
+                "At first, the robot was slow. Since then, however, it has become much faster. — Başta robot yavaştı. Ancak o zamandan beri çok daha hızlı hâle geldi."
+              ],
+              "tip": "Still = \"yine de\": bir keşfi alkışlayıp still ile uyaran yazar umutlu ama temkinlidir."
+            },
+            {
+              "id": "r2",
+              "title": "In contrast: karşıt örnek gelir",
+              "body": "**In contrast** önceki cümledekinin **tersi** olan bir örneği getirir. Önceki cümle bir şeyin olumlu özelliğini anlatıyorsa, sonrası olumsuz bir karşılığını anlatır. Bilmediğin bir kelime de bu zıtlıktan tahmin edilebilir.",
+              "examples": [
+                "Wooden houses can move a little. In contrast, stone houses often crack. — Ahşap evler biraz hareket edebilir. Buna karşılık taş evler sık sık çatlar.",
+                "Old shoes are stiff, but new ones bend easily. — Eski ayakkabılar serttir ama yenileri kolayca bükülür. (stiff = bükülmeyen)"
+              ],
+              "tip": "In contrast karşı kaldırımdaki örneği getirir: ahşap esner, taş ise çatlar; zıtlıktan kelime tahmin edilir."
+            }
+          ],
           "reading": {
             "field": "fen",
             "words": 502,
@@ -2999,6 +3348,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "question": "What is the main idea of the passage?",
               "options": [
                 "Most plastic is now recycled, so plastic waste is no longer a problem.",
@@ -3029,6 +3379,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "In paragraph 3, the phrase ‘Since then, however,’ shows that ----.",
               "options": [
                 "the process stayed as slow as before",
@@ -3044,6 +3395,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "The author's attitude towards using bacteria to break down plastic is ----.",
               "options": [
                 "hopeful but cautious",
@@ -3089,6 +3441,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "In paragraph 2, the phrase ‘In contrast’ introduces ----.",
               "options": [
                 "another advantage of steel frames",
@@ -3104,6 +3457,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "The word ‘stiff’ in paragraph 2 is closest in meaning to ----.",
               "options": [
                 "very tall",
@@ -3161,6 +3515,28 @@
           "type": "lesson",
           "title": "Sağlık: Aşı ve miyopi",
           "description": "Metin 1: Aşılar ve sürü bağışıklığı. Metin 2: Ekran süresi ve çocuklarda miyopi. ys5 kelimeleri: remove, spread, infection, virus, vaccine, vaccination, disease, respond ve 19 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "However: genel görüş ve sorun",
+              "body": "**However**'dan önceki kısım genellikle **yaygın görüşü** ya da genel kuralı verir. Sonraki kısım bunu **sınırlar** ya da bir sorunu ortaya koyar. Soru *however* cümlesini soruyorsa, cevap bu yeni yöndedir.",
+              "examples": [
+                "Many people blame sugar for bad teeth. However, poor brushing is also a cause. — Birçok kişi kötü dişler için şekeri suçlar. Ancak kötü fırçalama da bir nedendir.",
+                "The plan works well. If the budget falls, however, problems return. — Plan iyi işliyor. Ancak bütçe düşerse sorunlar geri döner."
+              ],
+              "tip": "However'dan önce \"herkes şekeri suçlar\", sonra \"asıl sebep fırçalamak\": soru dönüşü soruyorsa cevap yeni yöndedir."
+            },
+            {
+              "id": "r2",
+              "title": "Neden sorusu: because, since",
+              "body": "Kökte **because** varsa metinde bir **neden-sonuç** ilişkisi ara. *because, since, depends on, as a result* gibi ifadeler nedeni gösterir. Doğru şık metindeki **nedeni** verir; yalnızca sonucu tekrar eden şıkkı ele.",
+              "examples": [
+                "The town needs more doctors because its population is growing fast. — Kasabanın nüfusu hızla arttığı için daha çok doktora ihtiyacı var.",
+                "Plants grow slowly in winter since there is less light. — Işık daha az olduğu için bitkiler kışın yavaş büyür."
+              ],
+              "tip": "Neden sorusunda sonucu tekrar eden şık yuvarlak cevap verir: because'tan sonrasını ara."
+            }
+          ],
           "reading": {
             "field": "saglik",
             "words": 497,
@@ -3213,6 +3589,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "According to the passage, measles requires a very high level of immunity because ----.",
               "options": [
                 "its vaccine is weaker than other vaccines",
@@ -3228,6 +3605,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "In paragraph 3, the word ‘however’ signals that ----.",
               "options": [
                 "lower levels are always enough for every disease",
@@ -3273,6 +3651,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "According to the passage, bright daylight may protect the eyes because ----.",
               "options": [
                 "it releases a chemical that slows the eye's growth",
@@ -3288,6 +3667,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "In paragraph 2, the sentence beginning with ‘However’ suggests that ----.",
               "options": [
                 "screens are completely safe for children's eyes",
@@ -3360,6 +3740,28 @@
           "type": "lesson",
           "title": "Sosyal: Konut ve hızlı moda",
           "description": "Metin 1: Büyük şehirlerde artan konut maliyetleri. Metin 2: Hızlı moda. ys5 kelimeleri: attract, marriage, investor, finance, wage, transport, contrast, usual ve 11 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "However'dan sonrası ana fikirdir",
+              "body": "Metin çekici bir durumla başlayıp **However** ile dönüyorsa, yazarın asıl konusu dönüşten **sonra** gelir. Ana fikir sorusunda bu kısma öncelik ver. Ayrıntı sorusunun cevabı da çoğu zaman *however* cümlesini izler.",
+              "examples": [
+                "Cheap flights are popular. However, their hidden costs are high. — Ucuz uçuşlar popüler. Ancak gizli maliyetleri yüksektir.",
+                "Main idea: the hidden costs of cheap flights. — Ana fikir: ucuz uçuşların gizli maliyetleri."
+              ],
+              "tip": "Çekici bir girişten sonra However çıkıyorsa yazar asıl derdini şimdi açıyor: ana fikir oradadır."
+            },
+            {
+              "id": "r2",
+              "title": "In contrast ve nevertheless",
+              "body": "**In contrast** önceki görüşten **farklı** bir görüş ya da çözüm getirir. **Nevertheless** ise 'buna rağmen' demektir: sorunlar anlatıldıktan sonra durumun yine de sürdüğünü gösterir. Yazar bu bağlaçla endişesini de belli edebilir.",
+              "examples": [
+                "Some cities limit rents. In contrast, many experts want more houses built. — Bazı şehirler kiraları sınırlıyor. Buna karşılık birçok uzman daha çok ev yapılmasını istiyor.",
+                "The risks are well known. Nevertheless, sales keep rising. — Riskler iyi biliniyor. Buna rağmen satışlar artmaya devam ediyor."
+              ],
+              "tip": "Nevertheless = \"her şeye rağmen sürüyor\": sorunlar sayıldıktan sonra gelir ve endişeyi taşır."
+            }
+          ],
           "reading": {
             "field": "sosyal",
             "words": 495,
@@ -3404,6 +3806,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "According to the passage, the supply of new homes has not kept up because ----.",
               "options": [
                 "interest rates have been very high for years",
@@ -3434,6 +3837,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "In paragraph 4, ‘In contrast’ shows that many economists ----.",
               "options": [
                 "agree that rent limits are the best solution",
@@ -3449,6 +3853,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "The passage is mainly about ----.",
               "options": [
                 "how to follow the latest fashion trends cheaply",
@@ -3479,6 +3884,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "In paragraph 2, the word ‘However’ introduces ----.",
               "options": [
                 "another advantage for shoppers",
@@ -3494,6 +3900,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "The author's attitude towards fast fashion is mainly ----.",
               "options": [
                 "critical",
@@ -3551,9 +3958,32 @@
           "type": "lesson",
           "title": "Cümle çözümleme",
           "description": "Ünitenin metinlerinden uzun cümleler: ana fiil, which, bağlaç ve çeviri",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Bağlacın ilişkisini adlandır",
+              "body": "Her bağlaçta sor: **zıtlık mı, neden mi, sonuç mu?** *However, still, in contrast to* zıtlık; *because* neden; *so, therefore* sonuç bildirir. Çeviride de bu ilişkiyi koru: *still* = yine de, *in contrast to* = -in aksine.",
+              "examples": [
+                "Prices rose. However, people kept buying. — Fiyatlar arttı. Buna karşın insanlar almaya devam etti. (zıtlık)",
+                "In contrast to cars, bicycles cost little. — Arabaların aksine bisikletler az paraya mal olur."
+              ],
+              "tip": "still = yine de, in contrast to = -in aksine: çeviride bağlacın ilişkisini kaybetme."
+            },
+            {
+              "id": "r2",
+              "title": "Ara açıklamayı geç, fiili bul",
+              "body": "*called ..., for instance, who ...* gibi ara kısımlar ana fiil değildir. **Özneyi** bul ve ondan sonra gelen **çekimli fiile** bak. *may need, are* gibi yardımcı fiilli yapılar da ana fiil olabilir.",
+              "examples": [
+                "A small car, for example, may use less fuel. — Örneğin küçük bir araba daha az yakıt kullanabilir. (Ana fiil: may use)",
+                "Students who read every day are better writers. — Her gün okuyan öğrenciler daha iyi yazar. (Ana fiil: are)"
+              ],
+              "tip": "\"for example\" ve \"called …\" araya girmiş misafirlerdir: onları geç, öznenin peşinden fiile ulaş."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r2",
               "question": "Bu cümlenin ana fiili hangisidir? ‘The bacteria produce special proteins, called enzymes, that cut the long chains of the plastic into smaller pieces.’",
               "options": [
                 "called",
@@ -3582,6 +4012,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "Bu cümlenin ana fiili hangisidir? ‘Children who spend more time outside are less likely to become short-sighted.’",
               "options": [
                 "spend",
@@ -3596,6 +4027,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "Bu iki cümlede ‘However’ hangi anlam ilişkisini kurar? ‘Cities attract people because they offer jobs, universities and services, so the demand for homes keeps growing. However, the supply of new homes has not kept up.’",
               "options": [
                 "neden",
@@ -3610,6 +4042,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "question": "Bu cümlenin ana fiili hangisidir? ‘A single cotton shirt, for instance, may need over two thousand litres of water to produce.’",
               "options": [
                 "may need",
@@ -3638,6 +4071,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "Bu cümlenin en uygun Türkçe karşılığı hangisidir? ‘In contrast to many medical treatments, this advice costs nothing.’",
               "options": [
                 "Birçok tıbbi tedavi gibi bu tavsiye de pahalıdır.",
@@ -3666,6 +4100,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "question": "Bu cümlenin en uygun Türkçe karşılığı hangisidir? ‘Still, scientists warn that bacteria are not a magic solution.’",
               "options": [
                 "Bilim insanları bakterilerin her sorunu çözeceğine inanıyor.",
@@ -3929,6 +4364,28 @@
           "type": "lesson",
           "title": "Fen: gece ve göç",
           "description": "Metin 1: Işık kirliliği ve gece gökyüzü. Metin 2: Göçmen kuşlar yolunu nasıl bulur? ys5 kelimeleri: spread, attract, switch, reverse, ban, advertisement, scientist, signal ve 24 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Bilinmeyen kelimeyi çevresinden çöz",
+              "body": "Bilmediğin kelimede durma, cümleyi bitir. **Sonuç** (*so*, sonraki cümlenin anlattığı olay) ve **zıtlık** (*although, but*) ipuçları anlamın yönünü verir. Tahminini cümleye koy; anlam akıyorsa doğrudur.",
+              "examples": [
+                "The seeds were scattered by the wind all over the field. — Tohumlar rüzgârla tarlanın her yerine dağıldı. (scattered = farklı yönlere yayılmış)",
+                "Although we know a lot, the cause is still debated. — Çok şey bilsek de nedeni hâlâ tartışılıyor. (debated = anlaşılmadan tartışılan)"
+              ],
+              "tip": "Bilmediğin kelimede fren yapma: cümleyi bitir, so ve although sana kelimenin yönünü fısıldar."
+            },
+            {
+              "id": "r2",
+              "title": "Ana fikir bütün parçaları toplar",
+              "body": "Metin birkaç farklı bilgi veriyorsa (sorun, etkileri, çözüm) doğru ana fikir şıkkı **hepsini birlikte** kapsar. Yalnızca bir paragrafın konusunu veren şık eksiktir. Her paragrafın ilk cümlesini birleştirerek kontrol et.",
+              "examples": [
+                "Noise hides bird songs, harms animals and can be reduced. — Gürültü kuş seslerini gizler, hayvanlara zarar verir ve azaltılabilir.",
+                "Wrong: Noise hides bird songs. (only paragraph 1) — Yanlış: Gürültü kuş seslerini gizler. (yalnızca 1. paragraf)"
+              ],
+              "tip": "Her paragrafın ilk cümlesini art arda dizersen ana fikir kendiliğinden belirir: hepsini kapsayan şıkkı seç."
+            }
+          ],
           "reading": {
             "field": "fen",
             "words": 549,
@@ -3971,6 +4428,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "The passage is mainly about ----.",
               "passage": "For most of human history, people could look up on a clear night and see thousands of stars. Today, however, more than a third of humanity cannot see the Milky Way, the band of light which crosses the night sky. The main reason is light pollution, the extra light that is produced by street lamps, buildings, cars and advertisements. This light does not stay on the ground. It spreads into the atmosphere, where it is scattered by tiny pieces of dust and gas, so the sky above a city shines like a weak lamp.\n\nScientists say that the problem is growing rapidly. One study, which used reports from thousands of volunteers around the world, found that the night sky became almost ten per cent brighter every year between 2011 and 2022. Pictures from space had shown a smaller increase, because many satellites cannot detect the blue light of modern lamps.\n\nLight pollution is not only a problem for people who study the stars. Many creatures depend on darkness. Young sea turtles, for example, find the ocean by moving towards the brightest part of the sky, which is normally above the sea. Near bright shores, they are attracted to the land instead and often die. Insects are drawn to lamps, and birds which fly at night can lose their way. Even human sleep may be affected, since our bodies use darkness as a signal to rest.\n\nThe good news is that this kind of pollution is easy to reverse. When a light is switched off, the problem disappears immediately. Some towns now use lamps that point down to the ground, and several areas have been named dark sky places, where visitors can enjoy a sky full of stars.",
@@ -4016,6 +4474,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The word ‘scattered’ in paragraph 1 is closest in meaning to ----.",
               "passage": "For most of human history, people could look up on a clear night and see thousands of stars. Today, however, more than a third of humanity cannot see the Milky Way, the band of light which crosses the night sky. The main reason is light pollution, the extra light that is produced by street lamps, buildings, cars and advertisements. This light does not stay on the ground. It spreads into the atmosphere, where it is scattered by tiny pieces of dust and gas, so the sky above a city shines like a weak lamp.\n\nScientists say that the problem is growing rapidly. One study, which used reports from thousands of volunteers around the world, found that the night sky became almost ten per cent brighter every year between 2011 and 2022. Pictures from space had shown a smaller increase, because many satellites cannot detect the blue light of modern lamps.\n\nLight pollution is not only a problem for people who study the stars. Many creatures depend on darkness. Young sea turtles, for example, find the ocean by moving towards the brightest part of the sky, which is normally above the sea. Near bright shores, they are attracted to the land instead and often die. Insects are drawn to lamps, and birds which fly at night can lose their way. Even human sleep may be affected, since our bodies use darkness as a signal to rest.\n\nThe good news is that this kind of pollution is easy to reverse. When a light is switched off, the problem disappears immediately. Some towns now use lamps that point down to the ground, and several areas have been named dark sky places, where visitors can enjoy a sky full of stars.",
@@ -4031,6 +4490,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "What is the main idea of the passage?",
               "passage": "Every autumn, billions of birds leave their summer homes and fly thousands of kilometres to warmer places. Some small birds, which weigh less than a coin, cross deserts and oceans without a map, yet they often return to the same tree the following spring. How they manage this has been studied by scientists for more than a century, and the answer appears to be a combination of several senses.\n\nFirst, many birds use the sun. During the day they can calculate direction from its position, and they adjust this information as the sun moves across the sky. Birds which travel at night use the stars instead. In a famous experiment, young birds were kept in a planetarium, a building where an artificial night sky is shown on the ceiling. When the pattern of stars was turned, the birds changed their direction too.\n\nSecond, birds seem to sense the magnetic field of the Earth, the invisible force which makes the needle of a compass point north. Researchers believe that special cells in the eye may detect this field, although the exact process is still being debated. Some birds also use their sense of smell, and others remember landscapes, rivers and coasts that they have seen on earlier journeys.\n\nBecause birds rely on several signals at once, a mistake in one sense can often be corrected by another. However, modern life creates new problems. Bright city lights confuse birds that travel at night, and tall glass buildings kill millions of birds every year. Understanding how birds find their way may therefore help us to protect them.",
@@ -4076,6 +4536,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The word ‘debated’ in paragraph 3 is closest in meaning to ----.",
               "passage": "Every autumn, billions of birds leave their summer homes and fly thousands of kilometres to warmer places. Some small birds, which weigh less than a coin, cross deserts and oceans without a map, yet they often return to the same tree the following spring. How they manage this has been studied by scientists for more than a century, and the answer appears to be a combination of several senses.\n\nFirst, many birds use the sun. During the day they can calculate direction from its position, and they adjust this information as the sun moves across the sky. Birds which travel at night use the stars instead. In a famous experiment, young birds were kept in a planetarium, a building where an artificial night sky is shown on the ceiling. When the pattern of stars was turned, the birds changed their direction too.\n\nSecond, birds seem to sense the magnetic field of the Earth, the invisible force which makes the needle of a compass point north. Researchers believe that special cells in the eye may detect this field, although the exact process is still being debated. Some birds also use their sense of smell, and others remember landscapes, rivers and coasts that they have seen on earlier journeys.\n\nBecause birds rely on several signals at once, a mistake in one sense can often be corrected by another. However, modern life creates new problems. Bright city lights confuse birds that travel at night, and tall glass buildings kill millions of birds every year. Understanding how birds find their way may therefore help us to protect them.",
@@ -4133,6 +4594,28 @@
           "type": "lesson",
           "title": "Sağlık: bağırsak ve sıcak",
           "description": "Metin 1: Bağırsaktaki bakteriler. Metin 2: Sıcak hava dalgaları ve sağlık. ys5 kelimeleri: vary, fee, experiment, scientist, researcher, substance, diet, fat ve 38 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kelimenin içindeki ipucu",
+              "body": "Bilinmeyen kelimenin **kökü ve eki** anlamı verir: *dead + -est* = en ölümcül. Kelimenin içinde bulunduğu **yapıya** da bak: *A and B alike* iki şeyin **aynı şekilde** etkilendiğini söyler. Hemen sonra gelen örnek tahminini doğrular.",
+              "examples": [
+                "It was the coldest winter in fifty years. — Elli yılın en soğuk kışıydı. (-est = en)",
+                "The storm damaged old and new houses alike. — Fırtına eski ve yeni evlere aynı şekilde zarar verdi."
+              ],
+              "tip": "deadliest = dead + -est = en ölümcül: kelimeyi parçalarına ayır, sonra örnekle doğrula."
+            },
+            {
+              "id": "r2",
+              "title": "Çıkarımda ipucu cümlesini bul",
+              "body": "Çıkarım sorusunda metinde **dayanak cümlesini** bul. *a link is not the same as a cause* gibi bir uyarı, sonucun **henüz kesin olmadığını** gösterir. Bir şeyin neden 'sessiz' ya da 'gizli' olduğunu soran sorularda, metnin bunu açıklayan betimlemesine bak.",
+              "examples": [
+                "People who drink tea live longer, but a link is not a cause. — Çay içenler daha uzun yaşıyor ama bir bağlantı neden değildir.",
+                "Inference: It is not certain that tea makes people live longer. — Çıkarım: Çayın insanları daha uzun yaşattığı kesin değil."
+              ],
+              "tip": "\"A link is not a cause\" uyarısını gördüysen çıkarım şıkkı da \"kesin sebep\" diyemez."
+            }
+          ],
           "reading": {
             "field": "saglik",
             "words": 512,
@@ -4219,6 +4702,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "It can be inferred from the passage that ----.",
               "passage": "Your body contains roughly as many bacterial cells as human cells, and most of them live in your gut, the long tube that carries food from your stomach through the body. For a long time, these bacteria were seen mainly as a cause of infection. Today, however, scientists know that most of them are harmless, and many are actually helpful. Together they are called the gut microbiome, a community which includes hundreds of different species.\n\nThese tiny organisms do several important jobs. They break down parts of plant food, such as fibre, which our own bodies cannot digest. In the process they produce substances that feed the cells of the gut wall and help to keep it healthy. Some bacteria also make vitamins, and others train the immune system, the defence of the body against disease, to tell the difference between friends and enemies.\n\nResearchers have found links between the microbiome and many conditions, including obesity, diabetes and even depression. In one well-known experiment, mice which received gut bacteria from fat mice gained more weight than mice which received bacteria from thin ones. However, most of these findings come from animals, and scientists warn that a link is not the same as a cause.\n\nWhat can people do for their gut bacteria? The best advice is fairly simple. A varied diet that is rich in vegetables, fruit, beans and whole grains appears to support a richer community of species. Antibiotics, which kill harmful and helpful bacteria alike, should be used only when they are really needed.",
@@ -4234,6 +4718,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The word ‘alike’ in paragraph 4 is closest in meaning to ----.",
               "passage": "Your body contains roughly as many bacterial cells as human cells, and most of them live in your gut, the long tube that carries food from your stomach through the body. For a long time, these bacteria were seen mainly as a cause of infection. Today, however, scientists know that most of them are harmless, and many are actually helpful. Together they are called the gut microbiome, a community which includes hundreds of different species.\n\nThese tiny organisms do several important jobs. They break down parts of plant food, such as fibre, which our own bodies cannot digest. In the process they produce substances that feed the cells of the gut wall and help to keep it healthy. Some bacteria also make vitamins, and others train the immune system, the defence of the body against disease, to tell the difference between friends and enemies.\n\nResearchers have found links between the microbiome and many conditions, including obesity, diabetes and even depression. In one well-known experiment, mice which received gut bacteria from fat mice gained more weight than mice which received bacteria from thin ones. However, most of these findings come from animals, and scientists warn that a link is not the same as a cause.\n\nWhat can people do for their gut bacteria? The best advice is fairly simple. A varied diet that is rich in vegetables, fruit, beans and whole grains appears to support a richer community of species. Antibiotics, which kill harmful and helpful bacteria alike, should be used only when they are really needed.",
@@ -4279,6 +4764,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "It can be inferred from the passage that heat waves are called a silent disaster because ----.",
               "passage": "Heat waves, periods of unusually hot weather which last several days, are becoming more frequent and more intense as the climate changes. They are sometimes called a silent disaster, because their victims are rarely seen on television. Unlike floods or storms, heat does not destroy buildings, yet it can be one of the deadliest kinds of weather. In the summer of 2003, for example, tens of thousands of extra deaths were recorded in Europe.\n\nThe human body normally cools itself by sweating. When sweat dries on the skin, it removes heat. In very hot and wet air, however, sweat dries slowly, and the temperature of the body can rise to dangerous levels. The heart has to work harder to send blood to the skin, which puts extra pressure on people with heart or kidney problems. Heat stroke, the most serious result, can damage the brain and other organs if it is not treated quickly.\n\nSome groups face greater risk than others. Elderly people often feel thirst less strongly, so they may not drink enough water. Babies, outdoor workers and people who live alone in small flats under the roofs of old buildings are also in danger. Cities make the problem worse, because concrete and stone store heat during the day and release it at night.\n\nFortunately, many heat deaths can be prevented. After 2003, France introduced a warning system in which elderly people who live alone are contacted by telephone during heat waves. Simple actions also help: drinking water regularly, staying in the shade and checking on neighbours.",
@@ -4294,6 +4780,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The word ‘deadliest’ in paragraph 1 is closest in meaning to ----.",
               "passage": "Heat waves, periods of unusually hot weather which last several days, are becoming more frequent and more intense as the climate changes. They are sometimes called a silent disaster, because their victims are rarely seen on television. Unlike floods or storms, heat does not destroy buildings, yet it can be one of the deadliest kinds of weather. In the summer of 2003, for example, tens of thousands of extra deaths were recorded in Europe.\n\nThe human body normally cools itself by sweating. When sweat dries on the skin, it removes heat. In very hot and wet air, however, sweat dries slowly, and the temperature of the body can rise to dangerous levels. The heart has to work harder to send blood to the skin, which puts extra pressure on people with heart or kidney problems. Heat stroke, the most serious result, can damage the brain and other organs if it is not treated quickly.\n\nSome groups face greater risk than others. Elderly people often feel thirst less strongly, so they may not drink enough water. Babies, outdoor workers and people who live alone in small flats under the roofs of old buildings are also in danger. Cities make the problem worse, because concrete and stone store heat during the day and release it at night.\n\nFortunately, many heat deaths can be prevented. After 2003, France introduced a warning system in which elderly people who live alone are contacted by telephone during heat waves. Simple actions also help: drinking water regularly, staying in the shade and checking on neighbours.",
@@ -4351,6 +4838,28 @@
           "type": "lesson",
           "title": "Sosyal: platform ve müze",
           "description": "Metin 1: Platform ekonomisi (gig economy). Metin 2: Müzelerin dijitalleşmesi. ys5 kelimeleri: connect, vary, unite, union, labour, wage, pension, qualification ve 30 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "İki yan da varsa: dengeli",
+              "body": "Yazar önce destekçilerin, sonra eleştirmenlerin görüşünü veriyorsa metin **avantajlar ve dezavantajlar** üzerinedir. Tutum sorusunda böyle bir yazar **dengeli** (*balanced*) tutumdadır. *strongly positive* ya da *completely negative* gibi uç şıkları ele.",
+              "examples": [
+                "Supporters say the app saves time. Critics say it hurts privacy. — Destekçiler uygulamanın zaman kazandırdığını söylüyor. Eleştirmenler mahremiyete zarar verdiğini söylüyor.",
+                "The author's attitude: balanced. — Yazarın tutumu: dengeli."
+              ],
+              "tip": "Destekçiler + eleştirmenler = terazi: tutum balanced; tek kefeli şıklar (strongly, completely) düşer."
+            },
+            {
+              "id": "r2",
+              "title": "İpucu hemen sonra gelir",
+              "body": "Bilinmeyen kelimenin açıklaması çoğu zaman **hemen sonra** gelir. *since, because* ile başlayan kısım ya da sonraki cümle kelimenin ne demek olduğunu gösterir. Boşluk doldururken de bu açıklamaya uyan kelimeyi seç.",
+              "examples": [
+                "Old cars are hard to maintain, since parts must be replaced often. — Eski arabaların bakımı zordur, çünkü parçaların sık sık değişmesi gerekir. (maintain = iyi durumda tutmak)",
+                "The bridge is fragile, so heavy trucks cannot cross it. — Köprü kırılgandır, bu yüzden ağır kamyonlar geçemez. (fragile = kolay kırılan)"
+              ],
+              "tip": "Bilinmeyen kelimenin açıklaması genelde since ya da because ile hemen arkasından gelir: bir sonraki kelimelere bak."
+            }
+          ],
           "reading": {
             "field": "sosyal",
             "words": 534,
@@ -4399,6 +4908,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The passage is mainly about ----.",
               "passage": "In the past, most workers had one employer, a fixed salary and a contract that gave them holidays and a pension. Today a growing number of people earn money in a different way. They deliver food, drive taxis or design websites through online platforms, which connect them with customers for a single task, or gig. This kind of work is known as the gig economy, and it has expanded rapidly since smartphones became common.\n\nSupporters argue that gig work offers flexibility. Students, parents and people who already have another job can choose when and how much they work. For many, the platforms are also an easy way into the labour market, since few qualifications are required. Customers benefit too, because services are cheap and available at almost any hour.\n\nCritics, however, point to the costs which are hidden behind this convenience. Most gig workers are treated as independent contractors rather than employees, so they usually receive no sick pay, no paid holidays and no pension. Their income can vary sharply from week to week, and they must pay for their own vehicles, fuel and phones. Moreover, their work is often controlled by an algorithm, a set of computer rules that decides who gets the next order and may punish a driver for refusing a job.\n\nGovernments have started to respond. In 2021 the highest court in the United Kingdom ruled that Uber drivers were workers, not self-employed people, and were therefore entitled to the minimum wage. The European Union has also adopted rules on platform work. The central question remains: how can flexibility be kept without leaving workers unprotected?",
@@ -4444,6 +4954,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The author’s attitude towards the gig economy can best be described as ----.",
               "passage": "In the past, most workers had one employer, a fixed salary and a contract that gave them holidays and a pension. Today a growing number of people earn money in a different way. They deliver food, drive taxis or design websites through online platforms, which connect them with customers for a single task, or gig. This kind of work is known as the gig economy, and it has expanded rapidly since smartphones became common.\n\nSupporters argue that gig work offers flexibility. Students, parents and people who already have another job can choose when and how much they work. For many, the platforms are also an easy way into the labour market, since few qualifications are required. Customers benefit too, because services are cheap and available at almost any hour.\n\nCritics, however, point to the costs which are hidden behind this convenience. Most gig workers are treated as independent contractors rather than employees, so they usually receive no sick pay, no paid holidays and no pension. Their income can vary sharply from week to week, and they must pay for their own vehicles, fuel and phones. Moreover, their work is often controlled by an algorithm, a set of computer rules that decides who gets the next order and may punish a driver for refusing a job.\n\nGovernments have started to respond. In 2021 the highest court in the United Kingdom ruled that Uber drivers were workers, not self-employed people, and were therefore entitled to the minimum wage. The European Union has also adopted rules on platform work. The central question remains: how can flexibility be kept without leaving workers unprotected?",
@@ -4504,6 +5015,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "The word ‘maintain’ in paragraph 4 is closest in meaning to ----.",
               "passage": "Not long ago, the only way to see a famous painting was to travel to the museum where it hung. Today, millions of objects can be viewed on a phone. Large museums such as the Rijksmuseum in Amsterdam have photographed hundreds of thousands of works and placed the images online, often free of charge. Visitors can zoom in until they see single marks of the brush, details that are hard to notice even when standing in front of the original.\n\nThe change accelerated in 2020, when most museums were closed during the pandemic. Institutions that had treated their websites as simple advertisements suddenly needed them to reach their audience. Virtual tours, online lectures and digital exhibitions were created in a few months, and some attracted more viewers than the buildings themselves had ever done.\n\nDigital copies also help with preservation. Old manuscripts, which can be damaged by light and touch, can be studied by researchers through high-quality scans. When the National Museum of Brazil was largely destroyed by fire in 2018, much of its collection was lost forever, and the few digital records that existed became extremely valuable.\n\nYet not everyone is convinced that screens can replace a visit. Critics point out that a photograph cannot show the true size, surface or colour of a work, and that the experience of walking through quiet rooms is part of the meaning of art. Digital projects are also expensive to maintain, since files must be updated as technology changes. Most experts therefore see digital collections not as a replacement for museums, but as a door that invites new visitors inside.",
@@ -4544,6 +5056,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Digital projects are expensive to ___, since files must be updated as technology changes.",
               "translation": "Teknoloji değiştikçe dosyaların güncellenmesi gerektiğinden dijital projeleri sürdürmek pahalıdır.",
               "answer": "maintain",
@@ -4561,9 +5074,32 @@
           "type": "lesson",
           "title": "Cümle çözümleme",
           "description": "Ünitenin metinlerinden uzun cümleler: ana fiili bul, which/they neyi gösteriyor, en uygun Türkçe karşılık",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Uzun özne, that-cümleciği",
+              "body": "Özne bazen tek kelime değil, bütün bir öbektir: *How they manage this* gibi. **believe, find, suggest** gibi bir fiilden sonra gelen *that* cümleciği **nesnedir**; içindeki fiil ana fiil değildir. Virgüller arasındaki *which* kısmını da atla.",
+              "examples": [
+                "What she said surprised everyone. — Söylediği şey herkesi şaşırttı. (Ana fiil: surprised)",
+                "Doctors think that fresh air may help. — Doktorlar temiz havanın yardımcı olabileceğini düşünüyor. (Ana fiil: think)"
+              ],
+              "tip": "What she said surprised everyone: özne bir kelime değil koca bir paket olabilir; paketi tek özne say."
+            },
+            {
+              "id": "r2",
+              "title": "They ve which kimi gösterir?",
+              "body": "*so, and* ile bağlanan ikinci cümledeki **they** genellikle ilk cümlenin **öznesini** sürdürür. Özneden hemen sonra gelen virgüllü **which** ise o özneyi niteler. Bulduğun ismi yerine koyup cümleyi yeniden oku.",
+              "examples": [
+                "Most students work part-time, so they have little free time. — Öğrencilerin çoğu yarı zamanlı çalışır, bu yüzden az boş vakitleri olur. (they = students)",
+                "Vitamins, which help the body, should not be overused. — Vücuda yardım eden vitaminler aşırı kullanılmamalıdır. (which = vitamins)"
+              ],
+              "tip": "so ile bağlanan ikinci yarıdaki they genelde ilk cümlenin öznesidir: aynı oyuncu sahnede kalır."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "grammar",
               "question": "Bu cümlenin ana fiili hangisidir? ‘How they manage this has been studied by scientists for more than a century.’",
               "options": [
@@ -4578,6 +5114,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "grammar",
               "question": "Cümledeki ‘they’ neyi göstermektedir? ‘Most gig workers are treated as independent contractors rather than employees, so they usually receive no sick pay.’",
               "options": [
@@ -4592,6 +5129,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "grammar",
               "question": "Cümledeki ‘which’ neyi nitelemektedir? ‘Antibiotics, which kill harmful and helpful bacteria alike, should be used only when they are really needed.’",
               "options": [
@@ -4648,6 +5186,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "grammar",
               "question": "Bu cümlenin ana fiili hangisidir? ‘Researchers believe that special cells in the eye may detect this field.’",
               "options": [
@@ -4662,6 +5201,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "grammar",
               "question": "Bu cümlenin ana fiili hangisidir? ‘Old manuscripts, which can be damaged by light and touch, can be studied by researchers through high-quality scans.’",
               "options": [
@@ -4939,6 +5479,28 @@
           "type": "lesson",
           "title": "Fen: buz ve teleskop",
           "description": "Metin 1: Buzul buzu geçmiş iklimler hakkında ne anlatır? Metin 2: James Webb Uzay Teleskobu. ys5 kelimeleri: cycle, preserve, scientist, researcher, laboratory, surface, gas, earth ve 28 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "İlk dakika: kökler ve ilk cümleler",
+              "body": "Her metne yaklaşık **10 dakika** ayır. **İlk 1 dakikada** soru köklerine ve paragrafların **ilk cümlelerine** göz at. Bu kısa tarama ana fikri ve metnin planını önceden verir; ana fikir sorusunu hızla çözersin.",
+              "examples": [
+                "Paragraph 1: Rocks keep a record of Earth's past. — 1. paragraf: Kayalar Dünya'nın geçmişinin kaydını tutar.",
+                "Paragraph 2: Scientists read these layers. — 2. paragraf: Bilim insanları bu katmanları okur."
+              ],
+              "tip": "İlk dakika keşif turu: soru kökleri + paragraf ilk cümleleri. Harita çıkınca yol kısalır."
+            },
+            {
+              "id": "r2",
+              "title": "Ayrıntıda notuna dön",
+              "body": "Okurken her paragrafın konusunu bir iki kelimeyle not et. Ayrıntı sorusunda bütün metni yeniden okuma; notundan **ilgili paragrafı** bul ve yalnızca orayı oku. Sayılara ve karşılaştırmalara (*closer, same*) özellikle dikkat et.",
+              "examples": [
+                "Note: P2 = mirror, P3 = distance. — Not: 2. paragraf = ayna, 3. paragraf = uzaklık.",
+                "The mirror was made from six smaller parts. — Ayna altı küçük parçadan yapıldı."
+              ],
+              "tip": "Her paragrafa iki kelimelik etiket yapıştır (P2 = ayna): ayrıntı sorusunda doğrudan o rafa git."
+            }
+          ],
           "reading": {
             "field": "fen",
             "words": 533,
@@ -4985,6 +5547,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "What is the main idea of the passage?",
               "passage": "The ice sheets of Antarctica and Greenland are more than just frozen water. They are also a record of the past climate of the Earth, which scientists can read like the pages of a book. Each year, snow falls on the surface and is slowly pressed into ice by the weight of the snow above it. As this happens, tiny bubbles of air are trapped inside, so each layer keeps a sample of the atmosphere from the year when it formed.\n\nTo study these layers, researchers drill long pieces of ice, called ice cores, which can be more than three kilometres long. The deepest cores from Antarctica contain ice that is around 800,000 years old. Back in the laboratory, the air in the bubbles is released and its carbon dioxide is measured. The ice itself also contains information. The chemical structure of the water shows how cold the air was when the snow fell, and layers of dust or ash point to dry periods or volcanic eruptions.\n\nThe results are striking. Over the last 800,000 years, the Earth has moved through several cycles of ice ages and warmer periods, and carbon dioxide has risen and fallen together with temperature. During this whole time, its level never went above about 300 parts per million. Today it is over 420, a level which has been reached mainly because of the burning of coal, oil and gas.\n\nUnfortunately, this natural archive is disappearing. As mountain glaciers melt, their oldest layers are lost forever. For this reason, scientists have started to store ice cores from melting glaciers in a special cave in Antarctica, where they can be preserved for future generations.",
@@ -5000,6 +5563,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "According to the passage, ----.",
               "passage": "The ice sheets of Antarctica and Greenland are more than just frozen water. They are also a record of the past climate of the Earth, which scientists can read like the pages of a book. Each year, snow falls on the surface and is slowly pressed into ice by the weight of the snow above it. As this happens, tiny bubbles of air are trapped inside, so each layer keeps a sample of the atmosphere from the year when it formed.\n\nTo study these layers, researchers drill long pieces of ice, called ice cores, which can be more than three kilometres long. The deepest cores from Antarctica contain ice that is around 800,000 years old. Back in the laboratory, the air in the bubbles is released and its carbon dioxide is measured. The ice itself also contains information. The chemical structure of the water shows how cold the air was when the snow fell, and layers of dust or ash point to dry periods or volcanic eruptions.\n\nThe results are striking. Over the last 800,000 years, the Earth has moved through several cycles of ice ages and warmer periods, and carbon dioxide has risen and fallen together with temperature. During this whole time, its level never went above about 300 parts per million. Today it is over 420, a level which has been reached mainly because of the burning of coal, oil and gas.\n\nUnfortunately, this natural archive is disappearing. As mountain glaciers melt, their oldest layers are lost forever. For this reason, scientists have started to store ice cores from melting glaciers in a special cave in Antarctica, where they can be preserved for future generations.",
@@ -5045,6 +5609,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The passage is mainly about ----.",
               "passage": "On 25 December 2021, a rocket carrying the James Webb Space Telescope was launched from French Guiana. The telescope, which was developed by the space agencies of the United States, Europe and Canada, cost about ten billion dollars and took more than twenty years to build. It is the largest telescope that has ever been sent into space.\n\nThe main mirror of Webb is 6.5 metres wide, almost three times wider than that of the Hubble Space Telescope. Because it was too large to fit inside a rocket, it was made of eighteen smaller pieces which opened in space like the leaves of a flower. The telescope also differs from Hubble in the kind of light it collects. It observes mainly infrared light, a form of heat which the human eye cannot see. This is useful because light from the most distant galaxies has been stretched on its long journey through the growing universe, and it reaches us as infrared.\n\nTo detect such weak heat signals, the instruments must be extremely cold. Webb therefore has a huge sunshield, about the size of a tennis court, which protects it from the heat of the Sun, the Earth and the Moon. It works about 1.5 million kilometres from Earth, roughly four times further away than the Moon.\n\nSince its first images were published in July 2022, Webb has produced a number of surprises. It has found galaxies that formed only a few hundred million years after the Big Bang, and it has detected water and carbon dioxide in the atmospheres of planets that travel around other stars.",
@@ -5060,6 +5625,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "According to the passage, ----.",
               "passage": "On 25 December 2021, a rocket carrying the James Webb Space Telescope was launched from French Guiana. The telescope, which was developed by the space agencies of the United States, Europe and Canada, cost about ten billion dollars and took more than twenty years to build. It is the largest telescope that has ever been sent into space.\n\nThe main mirror of Webb is 6.5 metres wide, almost three times wider than that of the Hubble Space Telescope. Because it was too large to fit inside a rocket, it was made of eighteen smaller pieces which opened in space like the leaves of a flower. The telescope also differs from Hubble in the kind of light it collects. It observes mainly infrared light, a form of heat which the human eye cannot see. This is useful because light from the most distant galaxies has been stretched on its long journey through the growing universe, and it reaches us as infrared.\n\nTo detect such weak heat signals, the instruments must be extremely cold. Webb therefore has a huge sunshield, about the size of a tennis court, which protects it from the heat of the Sun, the Earth and the Moon. It works about 1.5 million kilometres from Earth, roughly four times further away than the Moon.\n\nSince its first images were published in July 2022, Webb has produced a number of surprises. It has found galaxies that formed only a few hundred million years after the Big Bang, and it has detected water and carbon dioxide in the atmospheres of planets that travel around other stars.",
@@ -5147,6 +5713,28 @@
           "type": "lesson",
           "title": "Sağlık: şeker ve hava",
           "description": "Metin 1: Şekerli içeceklere vergi. Metin 2: Hava kirliliği ve akciğerler. ys5 kelimeleri: unite, household, purchase, consumer, manufacturer, diet, alcohol, cigarette ve 19 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Amaç sorusu bütün metne bakar",
+              "body": "*mainly aims to* ya da *main idea* sorusunda tek bir paragrafa takılma. Metin bir şeyi anlatıp **lehte ve aleyhte görüşleri** de veriyorsa amaç **tanıtmak ve tartışmayı sunmaktır**. Zaman kazanmak için bu soruyu ilk taramadan sonra çöz.",
+              "examples": [
+                "The text explains a new law and gives views for and against it. — Metin yeni bir yasayı açıklıyor ve lehte ve aleyhte görüşleri veriyor.",
+                "Purpose: to describe the law and present the debate. — Amaç: yasayı anlatmak ve tartışmayı sunmak."
+              ],
+              "tip": "Amaç sorusu bütün metne bakar: lehte ve aleyhte görüş varsa amaç \"tanıtmak ve tartışmayı sunmak\"."
+            },
+            {
+              "id": "r2",
+              "title": "Tersini söyleyen şıkkı hızla ele",
+              "body": "Zaman kazanmak için önce **yanlış şıkları** ele. Metnin kelimesini kullanıp **tersini** söyleyen şık en sık çeldiricidir: metin *larger* derken şık *smaller* diyebilir. Kalan şıkları metindeki cümleyle karşılaştır.",
+              "examples": [
+                "Text: Big pieces are stopped in the nose. — Metin: Büyük parçalar burunda durdurulur.",
+                "Wrong option: Big pieces go deep into the lungs. — Yanlış şık: Büyük parçalar akciğerlerin derinine gider."
+              ],
+              "tip": "larger ↔ smaller: metnin kelimesini ters çeviren şık en hızlı elenen çeldiricidir."
+            }
+          ],
           "reading": {
             "field": "saglik",
             "words": 527,
@@ -5184,6 +5772,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The passage mainly aims to ----.",
               "passage": "Sugary drinks such as cola and many fruit drinks are among the biggest sources of added sugar in the modern diet. A single can may contain around nine teaspoons of sugar, which is more than the World Health Organization recommends for a whole day. Because these drinks are linked to obesity, diabetes and damage to teeth, more than fifty countries have introduced special taxes on them.\n\nThe idea is similar to taxes on cigarettes and alcohol: if a harmful product becomes more expensive, people will buy less of it. Mexico introduced one of the first national taxes in 2014, and studies showed that purchases of taxed drinks fell by several per cent in the following years. The largest falls were seen among poorer households, which are usually more sensitive to prices.\n\nThe United Kingdom chose a different design. Its tax, which started in 2018, is paid by manufacturers rather than consumers, and drinks with more sugar are taxed at a higher rate. As a result, many companies changed their recipes before the tax even began, and the amount of sugar sold in soft drinks fell by about a third.\n\nNot everyone supports these measures. Critics argue that such taxes hit low-income families hardest, since they spend a larger share of their income on food. Others say that people should be free to choose what they drink, and that education works better than taxation. Supporters reply that the money raised can be spent on health programmes, such as sport in schools, and that the main aim is not to punish consumers but to change the products themselves.",
@@ -5199,6 +5788,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "According to the passage, ----.",
               "passage": "Sugary drinks such as cola and many fruit drinks are among the biggest sources of added sugar in the modern diet. A single can may contain around nine teaspoons of sugar, which is more than the World Health Organization recommends for a whole day. Because these drinks are linked to obesity, diabetes and damage to teeth, more than fifty countries have introduced special taxes on them.\n\nThe idea is similar to taxes on cigarettes and alcohol: if a harmful product becomes more expensive, people will buy less of it. Mexico introduced one of the first national taxes in 2014, and studies showed that purchases of taxed drinks fell by several per cent in the following years. The largest falls were seen among poorer households, which are usually more sensitive to prices.\n\nThe United Kingdom chose a different design. Its tax, which started in 2018, is paid by manufacturers rather than consumers, and drinks with more sugar are taxed at a higher rate. As a result, many companies changed their recipes before the tax even began, and the amount of sugar sold in soft drinks fell by about a third.\n\nNot everyone supports these measures. Critics argue that such taxes hit low-income families hardest, since they spend a larger share of their income on food. Others say that people should be free to choose what they drink, and that education works better than taxation. Supporters reply that the money raised can be spent on health programmes, such as sport in schools, and that the main aim is not to punish consumers but to change the products themselves.",
@@ -5244,6 +5834,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "What is the main idea of the passage?",
               "passage": "Every day an adult breathes in about ten thousand litres of air. In many cities this air carries tiny particles which are produced by traffic, factories, power stations and the burning of wood and coal. The most dangerous of these are known as PM2.5, particles which are less than 2.5 thousandths of a millimetre wide, about thirty times thinner than a human hair.\n\nLarger particles are usually stopped in the nose and throat, but PM2.5 can travel deep into the lungs. There they reach millions of tiny air bags where oxygen passes into the blood. The particles harm the lung tissue and cause swelling, which over many years can lead to breathing disorders and lung cancer. Some particles are so small that they even pass into the blood, and as a result they have been linked to heart attacks and strokes as well.\n\nChildren are particularly at risk, because their lungs are still developing and they breathe faster than adults. A long study in southern California found that children who grew up in more polluted areas had weaker lungs as young adults. Encouragingly, when the air in the same region became cleaner, the lungs of later groups of children developed better.\n\nAccording to the World Health Organization, almost the entire population of the world breathes air that does not meet its guidelines, and air pollution is responsible for millions of early deaths each year. Experts say the most effective solutions are cleaner transport, cleaner energy and stricter limits for industry, although individuals can also reduce their exposure by avoiding busy roads on polluted days.",
@@ -5259,6 +5850,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "According to the passage, ----.",
               "passage": "Every day an adult breathes in about ten thousand litres of air. In many cities this air carries tiny particles which are produced by traffic, factories, power stations and the burning of wood and coal. The most dangerous of these are known as PM2.5, particles which are less than 2.5 thousandths of a millimetre wide, about thirty times thinner than a human hair.\n\nLarger particles are usually stopped in the nose and throat, but PM2.5 can travel deep into the lungs. There they reach millions of tiny air bags where oxygen passes into the blood. The particles harm the lung tissue and cause swelling, which over many years can lead to breathing disorders and lung cancer. Some particles are so small that they even pass into the blood, and as a result they have been linked to heart attacks and strokes as well.\n\nChildren are particularly at risk, because their lungs are still developing and they breathe faster than adults. A long study in southern California found that children who grew up in more polluted areas had weaker lungs as young adults. Encouragingly, when the air in the same region became cleaner, the lungs of later groups of children developed better.\n\nAccording to the World Health Organization, almost the entire population of the world breathes air that does not meet its guidelines, and air pollution is responsible for millions of early deaths each year. Experts say the most effective solutions are cleaner transport, cleaner energy and stricter limits for industry, although individuals can also reduce their exposure by avoiding busy roads on polluted days.",
@@ -5346,6 +5938,28 @@
           "type": "lesson",
           "title": "Sosyal: gelir ve yaşlanma",
           "description": "Metin 1: Temel gelir deneyleri. Metin 2: Yaşlanan nüfuslar. ys5 kelimeleri: remove, rural, poverty, teenager, payment, experiment, participant, comparison ve 21 kelime daha.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tutum: kanıtı ve sınırı birlikte",
+              "body": "Yazar olumlu bulguları verip **sınırlarını** da belirtiyorsa tutumu **nesnel ve dikkatli**dir. Bir gelişmeyi *a sign of success* gibi sözlerle niteliyorsa onu **olumlu** görür. Tutumu yazarın seçtiği **değer bildiren sözcüklerden** çıkar.",
+              "examples": [
+                "The results were good, but the study was small. — Sonuçlar iyiydi ama çalışma küçüktü. (Tutum: nesnel)",
+                "Longer lives are a sign of progress. — Daha uzun yaşamlar ilerlemenin bir işaretidir. (Tutum: olumlu)"
+              ],
+              "tip": "İyi sonuç + \"ama çalışma küçük\" = nesnel ve dikkatli yazar; tutumu değer kelimelerinden çıkar."
+            },
+            {
+              "id": "r2",
+              "title": "Ana fikir: but ile gelen ikinci yarı",
+              "body": "Ana fikir şıkkı çoğu zaman **iki yarıdan** oluşur: olumlu bir sonuç **but** ve bir soru ya da zorluk. Metnin sonundaki sınırlamayı ya da karşı görüşü atlayan şık eksiktir. Son paragrafın ilk cümlesine mutlaka bak.",
+              "examples": [
+                "Free buses helped many people, but the cost is still a question. — Ücretsiz otobüsler birçok kişiye yardım etti ama maliyet hâlâ bir soru işareti.",
+                "Cities are growing, which brings problems but also chances. — Şehirler büyüyor; bu sorunlar ama aynı zamanda fırsatlar da getiriyor."
+              ],
+              "tip": "Ana fikir çoğu zaman \"iyi sonuç + but + soru işareti\" ikilisidir: but'tan sonrasını atlayan şık eksiktir."
+            }
+          ],
           "reading": {
             "field": "sosyal",
             "words": 523,
@@ -5385,6 +5999,7 @@
           "exercises": [
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "What is the main idea of the passage?",
               "passage": "Imagine receiving a fixed sum of money from the government every month, whether you have a job or not, with no conditions attached. This is the idea of a universal basic income, which has been discussed by economists and philosophers for centuries. Supporters believe it could reduce poverty, give people security in a world of changing jobs and remove the complex rules of traditional welfare systems.\n\nTo test the idea, several experiments have been carried out. The most famous took place in Finland, where 2,000 unemployed people were paid 560 euros a month for two years, starting in 2017. Unlike ordinary benefits, the money was not reduced when they found work. The results were mixed. Participants were only slightly more likely to be employed than a comparison group, but they reported less stress, better health and greater trust in other people.\n\nAnother long-running project is managed by the charity GiveDirectly in rural Kenya, where thousands of villagers receive regular payments. Early findings suggest that people use the money to start small businesses, buy animals or improve their homes, rather than to stop working. An earlier experiment in a Canadian town in the 1970s similarly found that very few people stopped working, although young mothers and teenagers spent more time at home and in school.\n\nThe main objection is cost. Paying every adult enough to live on would require very high taxes, and critics fear that some people would choose not to work. Most experiments have also been small and temporary, so they cannot show what would happen if a whole country adopted the system permanently.",
@@ -5430,6 +6045,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "The author’s attitude towards basic income can best be described as ----.",
               "passage": "Imagine receiving a fixed sum of money from the government every month, whether you have a job or not, with no conditions attached. This is the idea of a universal basic income, which has been discussed by economists and philosophers for centuries. Supporters believe it could reduce poverty, give people security in a world of changing jobs and remove the complex rules of traditional welfare systems.\n\nTo test the idea, several experiments have been carried out. The most famous took place in Finland, where 2,000 unemployed people were paid 560 euros a month for two years, starting in 2017. Unlike ordinary benefits, the money was not reduced when they found work. The results were mixed. Participants were only slightly more likely to be employed than a comparison group, but they reported less stress, better health and greater trust in other people.\n\nAnother long-running project is managed by the charity GiveDirectly in rural Kenya, where thousands of villagers receive regular payments. Early findings suggest that people use the money to start small businesses, buy animals or improve their homes, rather than to stop working. An earlier experiment in a Canadian town in the 1970s similarly found that very few people stopped working, although young mothers and teenagers spent more time at home and in school.\n\nThe main objection is cost. Paying every adult enough to live on would require very high taxes, and critics fear that some people would choose not to work. Most experiments have also been small and temporary, so they cannot show what would happen if a whole country adopted the system permanently.",
@@ -5445,6 +6061,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "reading",
               "question": "What is the main idea of the passage?",
               "passage": "In 1950, there were about six children under 15 for every person aged over 65 in the world. Today the gap is closing fast, and in many countries older people will soon outnumber children. This change, which is known as population ageing, has two main causes. People are living longer thanks to better medicine, food and clean water, and at the same time women are having fewer children.\n\nJapan is often described as the most advanced example. Almost thirty per cent of its population is over 65, and in some rural villages schools have been closed because there are no longer enough pupils. Many European countries, as well as South Korea and China, are following the same path, and Türkiye, whose population is still relatively young, is also ageing more quickly than before.\n\nThe economic effects are serious. When the share of working-age people falls, fewer workers pay the taxes which fund pensions and health care for a growing number of retired people. Some governments have responded by raising the retirement age, while others encourage immigration or offer money to families who have more children. Robots and other technology are also being tested to support care for the elderly, particularly in Japan.\n\nHowever, experts warn against seeing older people only as a burden. Many stay healthy and active for longer than previous generations, and they contribute a great deal as volunteers, consumers and grandparents who look after children. The challenge for societies is therefore not to stop ageing, which is a sign of success, but to adapt their workplaces, cities and welfare systems to it.",
@@ -5475,6 +6092,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "reading",
               "question": "It can be inferred from the passage that the author ----.",
               "passage": "In 1950, there were about six children under 15 for every person aged over 65 in the world. Today the gap is closing fast, and in many countries older people will soon outnumber children. This change, which is known as population ageing, has two main causes. People are living longer thanks to better medicine, food and clean water, and at the same time women are having fewer children.\n\nJapan is often described as the most advanced example. Almost thirty per cent of its population is over 65, and in some rural villages schools have been closed because there are no longer enough pupils. Many European countries, as well as South Korea and China, are following the same path, and Türkiye, whose population is still relatively young, is also ageing more quickly than before.\n\nThe economic effects are serious. When the share of working-age people falls, fewer workers pay the taxes which fund pensions and health care for a growing number of retired people. Some governments have responded by raising the retirement age, while others encourage immigration or offer money to families who have more children. Robots and other technology are also being tested to support care for the elderly, particularly in Japan.\n\nHowever, experts warn against seeing older people only as a burden. Many stay healthy and active for longer than previous generations, and they contribute a great deal as volunteers, consumers and grandparents who look after children. The challenge for societies is therefore not to stop ageing, which is a sign of success, but to adapt their workplaces, cities and welfare systems to it.",
@@ -5547,9 +6165,32 @@
           "type": "lesson",
           "title": "Cümle çözümleme",
           "description": "Ünitenin metinlerinden uzun cümleler: ana fiili bul, which neyi niteliyor, en uygun Türkçe karşılık",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Araya giren açıklamayı atla",
+              "body": "*which* bazen kendinden önceki isme değil, araya giren bir açıklamadan **önceki isme** bağlanır: *a sunshield, about the size of a court, which ...* Açıklamayı atla ve **anlamı** kontrol et: koruyan, duyarlı olan kim?",
+              "examples": [
+                "He has a big dog, about the size of a sofa, which sleeps all day. — Bütün gün uyuyan, kanepe büyüklüğünde büyük bir köpeği var. (which = dog)",
+                "Prices hit small shops, which have fewer customers. — Fiyatlar daha az müşterisi olan küçük dükkânları vurdu. (which = small shops)"
+              ],
+              "tip": "Araya \"about the size of a sofa\" girse de which köpeğe bağlıdır: araya gireni atla, anlamı sına."
+            },
+            {
+              "id": "r2",
+              "title": "Ana fiili 10 saniyede bul",
+              "body": "Süre dar olduğunda iskeleti hızla bul: **özne + çekimli fiil**. Özne bir fiilimsi öbeği olabilir (*Paying every adult ...*). *which* ve *that* içindeki fiilleri atla; edilgen yapılar (*is paid, have been closed*) da ana fiil olabilir.",
+              "examples": [
+                "Walking to work every day keeps him fit. — Her gün işe yürümek onu formda tutar. (Ana fiil: keeps)",
+                "The museum, which opened in 2010, is visited by many tourists. — 2010'da açılan müze birçok turist tarafından ziyaret edilir. (Ana fiil: is visited)"
+              ],
+              "tip": "Ana fiili 10 saniyede bul: özne (bazen -ing paketi) + ilk çekimli fiil; which/that içindekiler sayılmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "grammar",
               "question": "Bu cümlenin ana fiili hangisidir? ‘The telescope, which was developed by the space agencies of the United States, Europe and Canada, cost about ten billion dollars.’",
               "options": [
@@ -5564,6 +6205,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "grammar",
               "question": "Cümledeki ‘which’ neyi nitelemektedir? ‘Webb therefore has a huge sunshield, about the size of a tennis court, which protects it from the heat of the Sun.’",
               "options": [
@@ -5578,6 +6220,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "qtype": "grammar",
               "question": "Cümledeki ‘which’ neyi nitelemektedir? ‘The largest falls were seen among poorer households, which are usually more sensitive to prices.’",
               "options": [
@@ -5592,6 +6235,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "translation",
               "question": "Bu cümlenin en uygun Türkçe karşılığı hangisidir? ‘Paying every adult enough to live on would require very high taxes.’",
               "options": [
@@ -5634,6 +6278,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "grammar",
               "question": "Bu cümlenin ana fiili hangisidir? ‘A long study in southern California found that children who grew up in more polluted areas had weaker lungs as young adults.’",
               "options": [
@@ -5648,6 +6293,7 @@
             },
             {
               "type": "choice",
+              "rule": "r2",
               "qtype": "grammar",
               "question": "Bu cümlenin ana fiili hangisidir? ‘Its tax, which started in 2018, is paid by manufacturers rather than consumers.’",
               "options": [

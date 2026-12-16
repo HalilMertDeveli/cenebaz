@@ -30,6 +30,18 @@
           "type": "lesson",
           "title": "Çoktan gitmişti",
           "description": "had + V3, already",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "had + V3 = …mişti",
+              "body": "Geçmişteki bir andan **daha önce** olmuş bir şeyi anlatırken **past perfect (had + V3)** kullanılır: *When I arrived, she had already left.* Türkçedeki \"-mişti\" ekinin tam karşılığıdır. Bütün öznelerle **had** kullanılır; *has* olmaz.",
+              "examples": [
+                "She had already left when I arrived. — Ben geldiğimde o çoktan gitmişti.",
+                "The shop had closed when we got there. — Oraya vardığımızda dükkân kapanmıştı."
+              ],
+              "tip": "-mişti = had + V3. Geçmişin de geçmişi."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -56,6 +68,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "When we arrived, the film had already ___.",
               "translation": "Biz vardığımızda film çoktan başlamıştı.",
               "answer": "started",
@@ -67,6 +80,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "When I got to the station, the train ___ already left.",
               "translation": "İstasyona vardığımda tren çoktan kalkmıştı.",
               "answer": "had",
@@ -78,6 +92,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ben geldiğimde o çoktan gitmişti.",
               "lang": "tr",
               "answers": [
@@ -105,6 +120,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I realised I had ___ my keys at home.",
               "translation": "Anahtarlarımı evde unuttuğumu fark ettim.",
               "answer": "left",
@@ -116,6 +132,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The shop had closed when we got there.",
               "lang": "en",
               "answers": [
@@ -179,6 +196,27 @@
           "type": "lesson",
           "title": "Vardığımda…",
           "description": "by the time, when + past perfect",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "By the time … = …dığında (çoktan)",
+              "body": "**By the time + past simple** bir anı verir, ana cümle o ana kadar **bitmiş** olanı **had + V3** ile anlatır: *By the time the taxi came, we had missed the flight.* **by the time**'lı tarafa past perfect gelmez: *By the time she got home.*",
+              "examples": [
+                "The concert had finished by the time we got there. — Biz oraya vardığımızda konser bitmişti.",
+                "By the time I woke up, the sun had risen. — Ben uyandığımda güneş doğmuştu."
+              ],
+              "tip": "by the time tarafı V2 (geç kalan), öbür taraf had V3 (çoktan biten)."
+            },
+            {
+              "id": "r2",
+              "title": "Her geçmiş past perfect değildir",
+              "body": "Tek bir geçmiş olay anlatıyorsan **past simple** yeter: *I went to the cinema yesterday.* **had + V3** ancak iki geçmiş olay arasında sıra göstermek gerektiğinde kullanılır. Gereksiz past perfect sınavda yanlış sayılır.",
+              "examples": [
+                "I went to the cinema yesterday. It was great! — Dün sinemaya gittim. Harikaydı!"
+              ],
+              "tip": "İki geçmiş olay yoksa had'e gerek yok. Tek olay = V2."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -205,6 +243,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "By the time the taxi came, we ___ missed the flight.",
               "translation": "Taksi geldiğinde uçağı çoktan kaçırmıştık.",
               "answer": "had",
@@ -216,6 +255,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "By the time she ___ home, everyone had gone to bed.",
               "translation": "O eve vardığında herkes yatmıştı.",
               "answer": "got",
@@ -227,6 +267,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Biz oraya vardığımızda konser bitmişti.",
               "lang": "tr",
               "answers": [
@@ -254,6 +295,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "By the time I woke up, the sun had risen.",
               "lang": "en",
               "answers": [
@@ -273,6 +315,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ to the cinema yesterday. It was great!",
               "translation": "Dün sinemaya gitmiştim, harikaydı! (Türkçedeki -mıştı her zaman past perfect değildir.)",
               "answer": "went",
@@ -436,6 +479,28 @@
           "type": "lesson",
           "title": "Önce ve sonra",
           "description": "before, after ve olayların sırası",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "after + had V3, sonra past simple",
+              "body": "**after**'dan sonra gelen olay önce olduğu için **had + V3** alabilir: *After she had sent the email, she turned off her computer.* **before** ile de daha önceki olay past perfect olur: *We had prepared dinner before the guests arrived.*",
+              "examples": [
+                "After I had finished my homework, I went out. — Ödevimi bitirdikten sonra dışarı çıktım.",
+                "We had prepared dinner before the guests arrived. — Misafirler gelmeden önce yemeği hazırlamıştık."
+              ],
+              "tip": "Önce olan had alır, sonra olan V2: had sent → turned off."
+            },
+            {
+              "id": "r2",
+              "title": "Fark etti ki …mişti",
+              "body": "**realised, was nervous because, knew** gibi geçmiş ifadelerden sonra daha önceki bir olayı anlatırken **had + V3** kullanılır: *She realised that she had made a mistake.* *He was nervous because he had never flown before.*",
+              "examples": [
+                "She realised that she had made a mistake. — Hata yaptığını fark etti.",
+                "He was nervous because he had never flown before. — Gergindi çünkü daha önce hiç uçmamıştı."
+              ],
+              "tip": "realised (o an) + had made (daha önce): fark ettiğin şey hep daha eskidir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -462,6 +527,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "After she ___ the email, she turned off her computer.",
               "translation": "E-postayı gönderdikten sonra bilgisayarını kapattı.",
               "answer": "had sent",
@@ -473,6 +539,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "He was nervous because he ___ never flown before.",
               "translation": "Gergindi, çünkü daha önce hiç uçmamıştı.",
               "answer": "had",
@@ -484,6 +551,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ödevimi bitirdikten sonra dışarı çıktım.",
               "lang": "tr",
               "answers": [
@@ -509,6 +577,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "She realised that she had made a mistake.",
               "lang": "en",
               "answers": [
@@ -528,6 +597,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ dinner before the guests arrived.",
               "translation": "Misafirler gelmeden önce yemeği hazırlamıştık.",
               "answer": "had prepared",
@@ -582,6 +652,18 @@
           "type": "lesson",
           "title": "Daha önce hiç",
           "description": "had never… before, Had you ever…?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "had never … before / Had you ever …?",
+              "body": "Geçmişteki bir ana kadarki deneyim **had never + V3 + before** ile anlatılır: *I had never eaten sushi before I went to Japan.* Soru **Had you ever + V3 …?** olur. Bu, present perfect'teki *I have never*'ın bir adım geçmişteki hâlidir.",
+              "examples": [
+                "I had never seen Cappadocia before. — Daha önce hiç Kapadokya'yı görmemiştim.",
+                "Had you met her before the party? — Partiden önce onunla tanışmış mıydın?"
+              ],
+              "tip": "O güne kadar hiç: had never. Bugüne kadar hiç: have never."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -608,6 +690,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I had never ___ sushi before I went to Japan.",
               "translation": "Japonya'ya gitmeden önce hiç suşi yememiştim.",
               "answer": "eaten",
@@ -619,6 +702,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ you ever been abroad before you got that job?",
               "translation": "O işe girmeden önce hiç yurt dışına gitmiş miydin?",
               "answer": "Had",
@@ -630,6 +714,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Daha önce hiç Kapadokya'yı görmemiştim.",
               "lang": "tr",
               "answers": [
@@ -652,6 +737,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Had you met her before the party?",
               "lang": "en",
               "answers": [
@@ -671,6 +757,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It was my first flight. I ___ flown before.",
               "translation": "İlk uçuşumdu. Daha önce hiç uçmamıştım.",
               "answer": "hadn't",
@@ -775,6 +862,27 @@
           "type": "lesson",
           "title": "Fırtına başladığında",
           "description": "was/were + -ing, when, while, suddenly",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Dekor was -ing, olay V2",
+              "body": "Hikâyenin arka planı **was/were + -ing** ile çizilir, araya giren kısa olay **past simple** ile anlatılır: *We were having dinner when the lights went out.* **while** genellikle uzun eylemin, **when** kısa olayın önüne gelir.",
+              "examples": [
+                "We were walking in the village when the storm started. — Fırtına başladığında köyde yürüyorduk.",
+                "She was reading the news when her phone rang. — Telefonu çaldığında haberleri okuyordu."
+              ],
+              "tip": "Film sahnesi: kamera akıyor (was -ing), sonra bir şey patlıyor (V2)."
+            },
+            {
+              "id": "r2",
+              "title": "knew, was knowing değil",
+              "body": "**know, want, like, understand** gibi durum fiilleri past continuous'a girmez. Hikâyede bile *I was knowing the answer* denmez; **I knew the answer** denir.",
+              "examples": [
+                "I knew the answer, so I raised my hand. — Cevabı biliyordum, bu yüzden elimi kaldırdım."
+              ],
+              "tip": "Bilmek bir an değil, bir durum: knew. -ing takma."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -801,6 +909,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ dinner when the lights suddenly went out.",
               "translation": "Işıklar aniden söndüğünde akşam yemeği yiyorduk.",
               "answer": "were having",
@@ -812,6 +921,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "While I was walking home, it suddenly ___ to rain.",
               "translation": "Eve yürürken aniden yağmur yağmaya başladı.",
               "answer": "started",
@@ -823,6 +933,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ the answer, so I raised my hand.",
               "translation": "Cevabı biliyordum, bu yüzden elimi kaldırdım. (know sürekli zamanda kullanılmaz.)",
               "answer": "knew",
@@ -834,6 +945,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Fırtına başladığında köyde yürüyorduk.",
               "lang": "tr",
               "answers": [
@@ -860,6 +972,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She was reading the news when her phone rang.",
               "lang": "en",
               "answers": [
@@ -921,9 +1034,22 @@
           "type": "lesson",
           "title": "Sonunda",
           "description": "first, then, after that, eventually, in the end",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "eventually ve in the end",
+              "body": "**eventually** uzun bir bekleyişten ya da zorluktan sonra gelen sonucu anlatır: *We waited for two hours, and eventually the bus came.* **in the end** ise tartışma ve değişikliklerden sonraki son durumu verir: *In the end, we agreed on a plan.* **finally** de olur, ama *at the end* \"sonunda\" anlamına gelmez.",
+              "examples": [
+                "Eventually, the storm passed and the sun came out. — Sonunda fırtına geçti ve güneş çıktı.",
+                "In the end, we decided to stay at home. — Sonunda evde kalmaya karar verdik."
+              ],
+              "tip": "Sabırla beklenen son: eventually. Bir sürü değişiklikten sonraki son: in the end."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "sonunda (uzun bir süreçten sonra)",
               "answer": "eventually",
               "choices": [
@@ -947,6 +1073,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We waited for two hours, and ___ the bus came.",
               "translation": "İki saat bekledik ve sonunda otobüs geldi.",
               "answer": "eventually",
@@ -958,6 +1085,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We argued for hours, but ___ we agreed on a plan.",
               "translation": "Saatlerce tartıştık ama sonunda bir plan üzerinde anlaştık.",
               "answer": "in the end",
@@ -969,6 +1097,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___, I booked the tickets. Then I called the hotel.",
               "translation": "Önce biletleri ayırttım. Sonra oteli aradım.",
               "answer": "First",
@@ -1008,6 +1137,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "In the end, we decided to stay at home.",
               "lang": "en",
               "answers": [
@@ -1187,9 +1317,32 @@
           "type": "lesson",
           "title": "Meğer…",
           "description": "it turned out (that), rumour, hikâyede past perfect",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Meğer: it turned out (that) …",
+              "body": "Sonradan ortaya çıkan sürprizi anlatırken **It turned out that + cümle** ya da **özne + turned out to be + isim/sıfat** kullanılır: *It turned out that the stranger was a doctor.* Türkçedeki \"meğer …mış\" anlamını tek başına taşır.",
+              "examples": [
+                "It turned out that the rumour wasn't true. — Meğer söylenti doğru değilmiş.",
+                "The new manager turned out to be very friendly. — Yeni müdür çok cana yakın çıktı."
+              ],
+              "tip": "Meğer = it turned out. Sürpriz son, tek kalıp."
+            },
+            {
+              "id": "r2",
+              "title": "Hikâyede arka plan: had + V3",
+              "body": "Hikâyedeki bir durumun sebebi daha önce olduysa **had + V3** ile verilir: *The village was empty because everyone had gone to the wedding.* Bu, okuyucuya \"bundan önce şu olmuştu\" der.",
+              "examples": [
+                "When we got to the station, we realised the last train had left. — İstasyona vardığımızda son trenin gitmiş olduğunu fark ettik.",
+                "The village was empty because everyone had gone to the wedding. — Köy boştu çünkü herkes düğüne gitmişti."
+              ],
+              "tip": "Sahne boşsa sebep daha eskidir: had gone, had left."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "meğer … çıkmak",
               "answer": "turn out",
               "choices": [
@@ -1213,6 +1366,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It ___ out that the stranger was a doctor.",
               "translation": "Meğer yabancı bir doktormuş.",
               "answer": "turned",
@@ -1235,6 +1389,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The new manager ___ to be very friendly.",
               "translation": "Yeni müdür çok cana yakın çıktı.",
               "answer": "turned out",
@@ -1246,6 +1401,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "When we got to the station, we realised the last train ___.",
               "translation": "İstasyona vardığımızda son trenin gitmiş olduğunu fark ettik.",
               "answer": "had left",
@@ -1257,6 +1413,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Meğer söylenti doğru değilmiş.",
               "lang": "tr",
               "answers": [
@@ -1283,6 +1440,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "The village was empty because everyone had gone to the wedding.",
               "lang": "en",
               "answers": [
@@ -1348,6 +1506,18 @@
           "type": "lesson",
           "title": "Hikâyeyi anlat",
           "description": "üç geçmiş zaman bir arada: while, by the time, eventually",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Üç geçmiş zaman, üç görev",
+              "body": "İyi bir hikâyede **was -ing** dekoru kurar (*I was driving along the coast*), **past simple** olayı anlatır (*when I saw a light*), **had + V3** daha önce olanı verir (*the stranger had disappeared*). Hangi zamanı seçeceğine olayın hikâyedeki görevine bakarak karar verirsin.",
+              "examples": [
+                "I was driving along the coast when I saw a strange light in the sky. — Gökyüzünde garip bir ışık gördüğümde sahil boyunca araba sürüyordum.",
+                "It was raining and everyone had gone home. — Yağmur yağıyordu ve herkes eve gitmişti."
+              ],
+              "tip": "Dekor: was -ing. Olay: V2. Daha önce: had V3."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1374,6 +1544,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ along the coast when I saw a strange light in the sky.",
               "translation": "Sahil boyunca araba sürüyordum ki gökyüzünde garip bir ışık gördüm.",
               "answer": "was driving",
@@ -1385,6 +1556,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "By the time the police arrived, the stranger ___.",
               "translation": "Polis geldiğinde yabancı ortadan kaybolmuştu.",
               "answer": "had disappeared",
@@ -1396,6 +1568,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ I was waiting for the ferry, I met my old teacher.",
               "translation": "Vapur beklerken eski öğretmenime rastladım. (beklerken = while, during değil)",
               "answer": "While",
@@ -1418,6 +1591,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yağmur yağıyordu ve herkes eve gitmişti.",
               "lang": "tr",
               "answers": [
@@ -1554,6 +1728,28 @@
           "type": "lesson",
           "title": "Kim olan kişi?",
           "description": "who / that ile insanları tanımlamak",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "who = …an/…en (insanlar için)",
+              "body": "Türkçede \"bana yardım eden komşu\" deriz; İngilizcede önce isim, sonra **who + fiil** gelir: *the neighbour who helped me.* İnsanlar için **who** (ya da **that**) kullanılır, **which** kullanılmaz.",
+              "examples": [
+                "Do you know the neighbour who helped me? — Bana yardım eden komşuyu tanıyor musun?",
+                "I need a flatmate who doesn't smoke. — Sigara içmeyen bir ev arkadaşına ihtiyacım var."
+              ],
+              "tip": "Türkçe tersten: yardım eden komşu = the neighbour who helped."
+            },
+            {
+              "id": "r2",
+              "title": "who'dan sonra fiil isme uyar",
+              "body": "**who**'dan sonraki fiil, önündeki isme göre çekimlenir: *a colleague who comes from İzmir* (tekil, -s), *the people who work here* (çoğul).",
+              "examples": [
+                "I have a colleague who comes from İzmir. — İzmirli bir iş arkadaşım var.",
+                "The people who work here are really friendly. — Burada çalışan insanlar çok cana yakın."
+              ],
+              "tip": "who aynadır: önündeki isim tekilse fiil -s alır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1580,6 +1776,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The woman ___ lives next door is a doctor.",
               "translation": "Yan dairede oturan kadın doktor.",
               "answer": "who",
@@ -1591,6 +1788,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I have a colleague who ___ from Izmir.",
               "translation": "İzmirli bir iş arkadaşım var.",
               "answer": "comes",
@@ -1602,6 +1800,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My flatmate is someone ___ never washes the dishes.",
               "translation": "Ev arkadaşım bulaşıkları hiç yıkamayan biri.",
               "answer": "who",
@@ -1613,6 +1812,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bana yardım eden komşuyu tanıyor musun?",
               "lang": "tr",
               "answers": [
@@ -1635,6 +1835,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I need a flatmate who doesn't smoke.",
               "lang": "en",
               "answers": [
@@ -1699,6 +1900,28 @@
           "type": "lesson",
           "title": "Hangi şey?",
           "description": "which / that ile nesneler, ilgi zamirinin düşmesi",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "which/that ve düşen zamir",
+              "body": "Nesneler için **which** ya da **that** kullanılır: *the laptop which I bought.* Zamirin arkasından **yeni bir özne** geliyorsa zamir düşebilir: *the film we watched yesterday.* Türkçedeki \"izlediğimiz film\" yapısı İngilizcede böyle ters sırayla kurulur.",
+              "examples": [
+                "The film we watched yesterday was very long. — Dün izlediğimiz film çok uzundu.",
+                "This is the recipe that my grandmother gave me. — Bu, büyükannemin bana verdiği tarif."
+              ],
+              "tip": "-diğimiz film = the film (that) we watched. İsim önce, kim yaptı sonra."
+            },
+            {
+              "id": "r2",
+              "title": "Ana fiili kaybetme",
+              "body": "Uzun bir ilgi cümlesinden sonra ana cümlenin fiili hâlâ gereklidir: *The book you lent me **was** really good.* Türkçede fiil sonda olduğu için ara cümleden sonra *was*'ı unutmak sık yapılan hatadır.",
+              "examples": [
+                "The book you lent me was really good. — Bana ödünç verdiğin kitap çok güzeldi.",
+                "The café that opened last week is always full. — Geçen hafta açılan kafe hep dolu."
+              ],
+              "tip": "Ara cümle bitti mi? Şimdi ana fiil: The book you lent me WAS good."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1725,6 +1948,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "This is the recipe ___ my grandmother gave me.",
               "translation": "Bu, büyükannemin bana verdiği tarif.",
               "answer": "that",
@@ -1736,6 +1960,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The laptop ___ I bought last month has already broken.",
               "translation": "Geçen ay aldığım dizüstü bilgisayar şimdiden bozuldu.",
               "answer": "which",
@@ -1747,6 +1972,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The book you lent me ___ really good.",
               "translation": "Bana ödünç verdiğin kitap gerçekten iyiydi.",
               "answer": "was",
@@ -1758,6 +1984,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Dün izlediğimiz film çok uzundu.",
               "lang": "tr",
               "answers": [
@@ -1783,6 +2010,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Is this the bag you were looking for?",
               "lang": "en",
               "answers": [
@@ -1955,6 +2183,28 @@
           "type": "lesson",
           "title": "Kimin? Nerede?",
           "description": "whose, where",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "whose = …in …ı olan",
+              "body": "**whose** sahiplik bildirir ve arkasından her zaman bir **isim** gelir: *a man whose son works with Kerem* (oğlu Kerem'le çalışan adam). *who's* (who is) ile karıştırma.",
+              "examples": [
+                "I met a man whose son works with Kerem. — Oğlu Kerem'le çalışan bir adamla tanıştım.",
+                "My colleague whose car broke down is working from home today. — Arabası bozulan iş arkadaşım bugün evden çalışıyor."
+              ],
+              "tip": "whose + isim = kimin …'ı: whose son, whose car, whose dog."
+            },
+            {
+              "id": "r2",
+              "title": "where = …dığı yer",
+              "body": "Bir yerin içinde olan şeyi anlatırken **where** kullanılır: *the restaurant where we had our first date.* \"Yaşadığım sokak\" da **the street where I live** olur. *which* kullanırsan sona edat eklemen gerekir: *the street which I live in.*",
+              "examples": [
+                "That's the restaurant where we had our first date. — İlk randevumuzu yaptığımız restoran orası.",
+                "This is the street where I live. — Bu yaşadığım sokak."
+              ],
+              "tip": "Yer + içinde olan olay = where. Edatsız, temiz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1981,6 +2231,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I met a man ___ son works with Kerem.",
               "translation": "Oğlu Kerem'le çalışan bir adamla tanıştım.",
               "answer": "whose",
@@ -1992,6 +2243,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "That's the restaurant ___ we had our first date.",
               "translation": "İlk buluşmamızı yaptığımız restoran o.",
               "answer": "where",
@@ -2003,6 +2255,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The neighbour ___ dog barks all night is very rude.",
               "translation": "Köpeği bütün gece havlayan komşu çok kaba.",
               "answer": "whose",
@@ -2014,6 +2267,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Arabası bozulan iş arkadaşım bugün evden çalışıyor.",
               "lang": "tr",
               "answers": [
@@ -2039,6 +2293,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "This is the street where I live.",
               "lang": "en",
               "answers": [
@@ -2101,6 +2356,27 @@
           "type": "lesson",
           "title": "Kısaca",
           "description": "that ya da hiç: ilgi zamirinin düşmesi",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Zamir ne zaman düşer?",
+              "body": "Zamirden sonra yeni bir özne geliyorsa zamir **nesnedir** ve düşebilir: *The people (who) I met were polite.* Zamirden hemen sonra fiil geliyorsa zamir **öznedir** ve düşemez: *Everyone who came brought something.*",
+              "examples": [
+                "The people I met were very polite. — Tanıştığım insanlar çok kibardı.",
+                "The man who owns this building lives in London. — Bu binanın sahibi olan adam Londra'da yaşıyor."
+              ],
+              "tip": "Zamirden sonra özne var mı? Varsa sil (people I met), yoksa tut (who came)."
+            },
+            {
+              "id": "r2",
+              "title": "anything / everything + that",
+              "body": "**anything, something, everything, nothing** gibi kelimelerden sonra **which** değil **that** kullanılır ya da zamir hiç kullanılmaz: *Is there anything (that) I can do for you?*",
+              "examples": [
+                "Is there anything that I can do for you? — Senin için yapabileceğim bir şey var mı?"
+              ],
+              "tip": "-thing'den sonra which yok: anything that, everything that."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2127,6 +2403,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The flatmate ___ I found online is really tidy.",
               "translation": "İnternette bulduğum ev arkadaşı çok düzenli.",
               "answer": "that",
@@ -2138,6 +2415,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Everyone ___ came to the party brought something.",
               "translation": "Partiye gelen herkes bir şey getirdi.",
               "answer": "who",
@@ -2160,6 +2438,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Is there anything ___ I can do for you?",
               "translation": "Senin için yapabileceğim bir şey var mı?",
               "answer": "that",
@@ -2171,6 +2450,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Tanıştığım insanlar çok kibardı.",
               "lang": "tr",
               "answers": [
@@ -2309,6 +2589,18 @@
           "type": "lesson",
           "title": "Virgülle ek bilgi",
           "description": "virgüllü who ve which; virgülden sonra that olmaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Virgüllü ek bilgi: , who … , / , which … ,",
+              "body": "Kimden bahsettiğin zaten belliyse ek bilgi **virgüller arasında** verilir: *My sister, who lives in Ankara, is a nurse.* Virgülden sonra **that kullanılmaz** ve zamir düşmez. Virgüller arasını silsen de cümle yine anlamlı kalır.",
+              "examples": [
+                "Sam, who is from London, teaches English in Istanbul. — Londralı olan Sam İstanbul'da İngilizce öğretiyor.",
+                "Istanbul, which is my hometown, never sleeps. — Memleketim olan İstanbul hiç uyumaz."
+              ],
+              "tip": "Virgül gördüysen that'e kapı kapalı: , who / , which."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2335,6 +2627,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My sister, ___ lives in Ankara, is a nurse.",
               "translation": "Ankara'da yaşayan kız kardeşim hemşire.",
               "answer": "who",
@@ -2346,6 +2639,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The Galata Tower, ___ is in Beyoğlu, was built in the 14th century.",
               "translation": "Beyoğlu'ndaki Galata Kulesi 14. yüzyılda inşa edildi. (Virgülden sonra that kullanılmaz.)",
               "answer": "which",
@@ -2357,6 +2651,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sam, ___ is from London, teaches English in Istanbul.",
               "translation": "Londralı olan Sam İstanbul'da İngilizce öğretiyor.",
               "answer": "who",
@@ -2368,6 +2663,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Öğretmen olan annem üç dil konuşuyor.",
               "lang": "tr",
               "answers": [
@@ -2393,6 +2689,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Istanbul, which is my hometown, never sleeps.",
               "lang": "en",
               "answers": [
@@ -2456,6 +2753,28 @@
           "type": "lesson",
           "title": "Markalar ve yazarlar",
           "description": "virgüllü whose; founded, located",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Virgüllü whose",
+              "body": "Ünlü bir kişi ya da marka hakkında sahiplik bilgisi eklerken **, whose + isim** kullanılır: *Orhan Pamuk, whose novels are read all over the world, won the Nobel Prize.* Ek bilgi olduğu için virgüllerle ayrılır.",
+              "examples": [
+                "Orhan Pamuk, whose novels are read all over the world, won the Nobel Prize. — Romanları dünyanın her yerinde okunan Orhan Pamuk Nobel Ödülü'nü kazandı.",
+                "This brand, whose founder is Turkish, is very popular in Germany. — Kurucusu Türk olan bu marka Almanya'da çok popüler."
+              ],
+              "tip": "Kitapları okunan yazar = the author, whose books are read."
+            },
+            {
+              "id": "r2",
+              "title": "was founded, is located",
+              "body": "Şirketler **kurulur**: *was founded in 1985.* Binalar bir yerde **bulunur**: *is located near the airport.* Türkçede \"bulunan, yer alan\" sıfat gibi dursa da İngilizcede bunlar **be + V3** edilgen kalıplarıdır.",
+              "examples": [
+                "The brand, which was founded in 1985, now has shops in 30 countries. — 1985'te kurulan marka şimdi 30 ülkede mağazaya sahip.",
+                "Our office, which is located near the airport, is easy to reach. — Havalimanının yakınında bulunan ofisimize ulaşmak kolay."
+              ],
+              "tip": "Kuruldu = was founded, bulunur = is located. İkisi de be ister."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2482,6 +2801,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Orhan Pamuk, ___ novels are read all over the world, won the Nobel Prize.",
               "translation": "Romanları tüm dünyada okunan Orhan Pamuk Nobel Ödülü'nü kazandı.",
               "answer": "whose",
@@ -2493,6 +2813,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The brand, which was ___ in 1985, now has shops in 30 countries.",
               "translation": "1985'te kurulan marka şimdi 30 ülkede mağazaya sahip. (found = kurmak, find = bulmak)",
               "answer": "founded",
@@ -2504,6 +2825,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Our office, which is ___ near the airport, is easy to reach.",
               "translation": "Havalimanının yakınında bulunan ofisimize ulaşmak kolay.",
               "answer": "located",
@@ -2515,6 +2837,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem'in yeni telefonu, ki çok pahalıydı, şimdiden bozuldu.",
               "lang": "tr",
               "answers": [
@@ -2540,6 +2863,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "This brand, whose founder is Turkish, is very popular in Germany.",
               "lang": "en",
               "answers": [
@@ -2721,9 +3045,31 @@
           "type": "lesson",
           "title": "Bu da…",
           "description": "cümleye yorum ekleyen which; by the way",
+          "rules": [
+            {
+              "id": "r1",
+              "title": ", which … = bu da …",
+              "body": "Bütün bir cümleye yorum eklerken virgülden sonra **which** kullanılır: *The train was late, which meant I missed the meeting.* Burada which tek bir ismi değil, olayın tamamını gösterir. Türkçedeki \"bu da\" yapısıdır; *that* ya da *what* kullanılmaz.",
+              "examples": [
+                "Mia quit her job, which surprised everyone. — Mia işini bıraktı, bu da herkesi şaşırttı.",
+                "It rained all weekend, which was a pity. — Bütün hafta sonu yağmur yağdı, bu da yazık oldu."
+              ],
+              "tip": "bu da = , which. Cümleye arkadan yorum iliştir."
+            },
+            {
+              "id": "r2",
+              "title": "By the way = bu arada",
+              "body": "Konuyu değiştirirken ya da aklına gelen bir şeyi eklerken **By the way, …** kullanılır: *By the way, have you seen my keys?* Mesajlarda **BTW** diye kısaltılır.",
+              "examples": [
+                "By the way, I've got some news. — Bu arada, bir haberim var."
+              ],
+              "tip": "Konu değiştir sinyali: By the way (BTW)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "bu arada (konu değiştirirken)",
               "answer": "by the way",
               "choices": [
@@ -2747,6 +3093,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The train was late, ___ meant I missed the meeting.",
               "translation": "Tren gecikti, bu da toplantıyı kaçırmama neden oldu.",
               "answer": "which",
@@ -2758,6 +3105,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem passed his driving test, ___ surprised everyone.",
               "translation": "Kerem ehliyet sınavını geçti, bu da herkesi şaşırttı.",
               "answer": "which",
@@ -2769,6 +3117,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "By the ___, have you seen my keys?",
               "translation": "Bu arada, anahtarlarımı gördün mü?",
               "answer": "way",
@@ -2780,6 +3129,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Mia işini bıraktı, bu da herkesi şaşırttı.",
               "lang": "tr",
               "answers": [
@@ -2803,6 +3153,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "It rained all weekend, which was a pity.",
               "lang": "en",
               "answers": [
@@ -2868,9 +3219,32 @@
           "type": "lesson",
           "title": "Tanım mı, ek bilgi mi?",
           "description": "virgüllü ve virgülsüz ilgi cümleleri",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Tanım mı, ek bilgi mi?",
+              "body": "İlgi cümlesi **hangisi** olduğunu söylüyorsa virgül yoktur: *The author who wrote this book lives near me.* Kişi zaten tekse (annen, Ankara) bilgi **ek**tir ve virgül gelir: *My mum, who is 60, …* Virgülsüz *my mum who is 60* birden fazla annen varmış gibi okunur.",
+              "examples": [
+                "My father, who I respect a lot, is retiring next year. — Çok saygı duyduğum babam seneye emekli oluyor.",
+                "Ankara, which is the capital of Turkey, is in the middle of the country. — Türkiye'nin başkenti olan Ankara ülkenin ortasında."
+              ],
+              "tip": "Tek annen, tek Ankara: virgül koy. Birçok yazardan biri: virgül yok."
+            },
+            {
+              "id": "r2",
+              "title": "15. yüzyılda = in the 15th century",
+              "body": "Yüzyıllar **in the + sıra sayısı + century** ile söylenir: *in the 15th century, in the nineteenth century.* **the** ve **-th** atlanmaz.",
+              "examples": [
+                "This palace was built in the 15th century. — Bu saray 15. yüzyılda inşa edildi.",
+                "This company was founded in the nineteenth century. — Bu şirket on dokuzuncu yüzyılda kuruldu."
+              ],
+              "tip": "Yüzyıl sıradır: in the 15th century, in 15 century değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "doğru yazım (tek bir annem var)",
               "answer": "My mum, who is 60, …",
               "choices": [
@@ -2890,6 +3264,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The author ___ wrote this book lives in my neighbourhood.",
               "translation": "Bu kitabı yazan yazar benim semtimde oturuyor.",
               "answer": "who",
@@ -2901,6 +3276,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Ankara, ___ is the capital of Turkey, is in the middle of the country.",
               "translation": "Türkiye'nin başkenti olan Ankara ülkenin ortasında.",
               "answer": "which",
@@ -2912,6 +3288,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "This palace was built in the 15th ___.",
               "translation": "Bu saray 15. yüzyılda yapıldı.",
               "answer": "century",
@@ -2923,6 +3300,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My father, ___ I respect a lot, is retiring next year.",
               "translation": "Çok saygı duyduğum babam seneye emekli oluyor.",
               "answer": "who",
@@ -2934,6 +3312,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu şirket on dokuzuncu yüzyılda kuruldu.",
               "lang": "tr",
               "answers": [
@@ -3073,6 +3452,27 @@
           "type": "lesson",
           "title": "O kadar yorgundum ki",
           "description": "so + sıfat/zarf + that",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "so + sıfat + that = o kadar … ki",
+              "body": "Bir özelliğin sonucunu vurgulamak için **so + sıfat/zarf + that + sonuç** kullanılır: *I was so tired that I fell asleep.* **so**'dan hemen sonra isim gelmez, sadece sıfat ya da zarf gelir.",
+              "examples": [
+                "I was so exhausted that I fell asleep immediately. — O kadar bitkindim ki hemen uyudum.",
+                "The metro was so crowded that we took a taxi. — Metro o kadar kalabalıktı ki taksiye bindik."
+              ],
+              "tip": "so tek başına sıfatı sever: so tired, so crowded. İsim gelirse such'a geç."
+            },
+            {
+              "id": "r2",
+              "title": "Uyuyakalmak = fall asleep",
+              "body": "\"Uyuyakalmak\" ya da \"uykuya dalmak\" **fall asleep** ile söylenir; geçmişi **fell asleep** olur. *sleep* uyumak eyleminin kendisidir, *fall asleep* ise uykuya geçiş anıdır.",
+              "examples": [
+                "The film was so boring that I fell asleep. — Film o kadar sıkıcıydı ki uyuyakaldım."
+              ],
+              "tip": "Uykuya düşersin: fall asleep → fell asleep."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3099,6 +3499,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I was ___ tired that I fell asleep on the sofa.",
               "translation": "O kadar yorgundum ki kanepede uyuyakaldım.",
               "answer": "so",
@@ -3110,6 +3511,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The film was so boring that I ___ asleep.",
               "translation": "Film o kadar sıkıcıydı ki uyuyakaldım.",
               "answer": "fell",
@@ -3121,6 +3523,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The street was ___ noisy that we couldn't talk.",
               "translation": "Sokak o kadar gürültülüydü ki konuşamadık. (very/too … that olmaz.)",
               "answer": "so",
@@ -3132,6 +3535,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "O kadar bitkindim ki hemen uyudum.",
               "lang": "tr",
               "answers": [
@@ -3158,6 +3562,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The metro was so crowded that we took a taxi.",
               "lang": "en",
               "answers": [
@@ -3221,6 +3626,18 @@
           "type": "lesson",
           "title": "Öyle bir…",
           "description": "such (a/an) + sıfat + isim + that",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "such (a/an) + sıfat + isim + that",
+              "body": "Arkada **isim** varsa **so** yerine **such** gelir: *It was such a beautiful day that we went to the beach.* Tekil sayılabilir isimde **a/an** şarttır; çoğul ya da sayılamayan isimde a/an kullanılmaz: *such nice people.*",
+              "examples": [
+                "There was such a long queue that we went home. — O kadar uzun bir kuyruk vardı ki eve döndük.",
+                "It was such an impressive building that we took lots of photos. — O kadar etkileyici bir binaydı ki bir sürü fotoğraf çektik."
+              ],
+              "tip": "such a + sıfat + isim: such a long queue. so a long queue diye bir şey yok."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3247,6 +3664,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It was ___ a beautiful day that we went to the beach.",
               "translation": "O kadar güzel bir gündü ki sahile gittik.",
               "answer": "such",
@@ -3258,6 +3676,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "They are such ___ people that everyone loves them.",
               "translation": "O kadar iyi insanlar ki herkes onları seviyor.",
               "answer": "nice",
@@ -3269,6 +3688,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The hotel had such an impressive ___ that we stayed on the balcony all evening.",
               "translation": "Otelin o kadar etkileyici bir manzarası vardı ki bütün akşam balkonda oturduk.",
               "answer": "view",
@@ -3291,6 +3711,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "O kadar uzun bir kuyruk vardı ki eve döndük.",
               "lang": "tr",
               "answers": [
@@ -3318,6 +3739,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "It was such an impressive building that we took lots of photos.",
               "lang": "en",
               "answers": [
@@ -3501,6 +3923,18 @@
           "type": "lesson",
           "title": "O kadar çok…",
           "description": "so many / so much / so few / so little",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "so many, so much, so little",
+              "body": "Miktar vurgusunda sayılabilen çoğul isimlerle **so many/so few**, sayılamayanlarla **so much/so little** kullanılır: *so many tourists, so much traffic.* Türkçede ikisi de \"o kadar çok\" olduğu için isme bakarak seç.",
+              "examples": [
+                "I got so many emails that I couldn't read them all. — O kadar çok e-posta aldım ki hepsini okuyamadım.",
+                "We had so little time that we only saw the museum. — O kadar az vaktimiz vardı ki sadece müzeyi gördük."
+              ],
+              "tip": "Sayabiliyorsan many/few, sayamıyorsan much/little: so much traffic."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3527,6 +3961,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There were ___ many tourists that we couldn't find a table.",
               "translation": "O kadar çok turist vardı ki masa bulamadık.",
               "answer": "so",
@@ -3538,6 +3973,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I have so ___ work this week that I can't meet you.",
               "translation": "Bu hafta o kadar çok işim var ki seninle buluşamam.",
               "answer": "much",
@@ -3549,6 +3985,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There was so much ___ that we were late for the meeting.",
               "translation": "O kadar çok trafik vardı ki toplantıya geç kaldık.",
               "answer": "traffic",
@@ -3560,6 +3997,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "O kadar çok e-posta aldım ki hepsini okuyamadım.",
               "lang": "tr",
               "answers": [
@@ -3587,6 +4025,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We had so little time that we only saw the museum.",
               "lang": "en",
               "answers": [
@@ -3653,9 +4092,22 @@
           "type": "lesson",
           "title": "Güçlü anlatım",
           "description": "so mu such mı? Karışık tekrar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "so mu such mı? Arkana bak",
+              "body": "Hemen arkadan **sıfat ya da zarf** geliyorsa **so** kullanılır: *so crowded, so fast.* **sıfat + isim** geliyorsa **such** kullanılır: *such a long day, such awful weather.* *weather* sayılamadığı için **a** almaz.",
+              "examples": [
+                "It was such a beautiful view that we couldn't speak. — O kadar güzel bir manzaraydı ki konuşamadık.",
+                "The coffee was so delicious that I ordered another one. — Kahve o kadar lezzetliydi ki bir tane daha sipariş ettim."
+              ],
+              "tip": "so + sıfat. such + (a) sıfat + isim. İsmi gördün mü? such."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "such ile doğru kalıp",
               "answer": "such a long day",
               "choices": [
@@ -3679,6 +4131,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The restaurant was ___ crowded that we waited forty minutes.",
               "translation": "Restoran o kadar kalabalıktı ki kırk dakika bekledik.",
               "answer": "so",
@@ -3690,6 +4143,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It was ___ awful weather that the flight was cancelled.",
               "translation": "Hava o kadar kötüydü ki uçuş iptal edildi. (weather sayılamaz)",
               "answer": "such",
@@ -3701,6 +4155,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She speaks so ___ that nobody can understand her.",
               "translation": "O kadar hızlı konuşuyor ki kimse onu anlayamıyor.",
               "answer": "fast",
@@ -3712,6 +4167,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "O kadar güzel bir manzaraydı ki konuşamadık.",
               "lang": "tr",
               "answers": [
@@ -3739,6 +4195,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The coffee was so delicious that I ordered another one.",
               "lang": "en",
               "answers": [
@@ -3857,6 +4314,18 @@
           "type": "lesson",
           "title": "Keşke olsa",
           "description": "I wish + past simple",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I wish + past = keşke …sa",
+              "body": "Şu anki bir durumun farklı olmasını dilerken **I wish + past simple** kullanılır: *I wish I had more free time.* Geçmiş biçim burada geçmişi değil, **gerçek olmayanı** gösterir. *I wish I have* yanlıştır.",
+              "examples": [
+                "I wish I lived closer to the office. — Keşke ofise daha yakın yaşasam.",
+                "I wish I didn't have to work on Saturdays. — Keşke cumartesileri çalışmak zorunda olmasam."
+              ],
+              "tip": "Keşke + şimdi = wish + geçmiş. Gerçekten bir adım uzaklaş."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3883,6 +4352,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ more free time.",
               "translation": "Keşke daha fazla boş vaktim olsa.",
               "answer": "had",
@@ -3894,6 +4364,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ closer to the office. My commute is two hours!",
               "translation": "Keşke ofise daha yakın otursam. İşe gidip gelmem iki saat sürüyor!",
               "answer": "lived",
@@ -3905,6 +4376,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ afford a car.",
               "translation": "Keşke bir araba almaya gücüm yetse.",
               "answer": "could",
@@ -3916,6 +4388,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Keşke İngilizcem akıcı olsa.",
               "lang": "tr",
               "answers": [
@@ -3942,6 +4415,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I wish I didn't have to work on Saturdays.",
               "lang": "en",
               "answers": [
@@ -4005,6 +4479,27 @@
           "type": "lesson",
           "title": "Keşke yapabilsem",
           "description": "I wish + could",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I wish I could = keşke …abilsem",
+              "body": "Yapamadığın bir şeyi dilerken **I wish + could + yalın fiil** kullanılır: *I wish I could speak Japanese.* Başka biri için de aynı kalıp kullanılır: *She wishes she could live abroad.*",
+              "examples": [
+                "I wish I could come with you. — Keşke seninle gelebilsem.",
+                "I wish I could take a day off. — Keşke bir gün izin alabilsem."
+              ],
+              "tip": "-abilsem = could. wish + could ile yetenek hayali kurulur."
+            },
+            {
+              "id": "r2",
+              "title": "abroad: edatsız",
+              "body": "**abroad** \"yurt dışında / yurt dışına\" demektir ve kendi içinde yön taşır, bu yüzden edat almaz: *work abroad, go abroad.* *to abroad* ya da *in abroad* yanlıştır. *aboard* ise gemide ya da uçakta demektir.",
+              "examples": [
+                "Kerem wishes he could work abroad for a year. — Kerem keşke bir yıl yurt dışında çalışabilse diyor."
+              ],
+              "tip": "abroad edatı yutmuş bir kelimedir: go abroad, to abroad değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4031,6 +4526,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ speak Japanese.",
               "translation": "Keşke Japonca konuşabilsem.",
               "answer": "could",
@@ -4042,6 +4538,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Kerem wishes he could work ___ for a year.",
               "translation": "Kerem keşke bir yıl yurt dışında çalışabilsem diyor.",
               "answer": "abroad",
@@ -4064,6 +4561,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Keşke seninle gelebilsem.",
               "lang": "tr",
               "answers": [
@@ -4087,6 +4585,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She wishes she could live abroad.",
               "lang": "en",
               "answers": [
@@ -4266,9 +4765,31 @@
           "type": "lesson",
           "title": "Keşke orada olsam",
           "description": "I wish I were, if only",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I wish I were / If only",
+              "body": "Dileklerde **be** fiili bütün öznelerle **were** olur: *I wish I were there. I wish you were here.* **If only** wish ile aynı yapıyı alır ama daha duygusal ve vurguludur: *If only it were Friday!*",
+              "examples": [
+                "I wish you were here. — Keşke burada olsan.",
+                "If only I were taller! I can't reach the top shelf. — Keşke daha uzun olsam! Üst rafa yetişemiyorum."
+              ],
+              "tip": "If only = wish'in ünlem işaretli hâli. İkisinde de were."
+            },
+            {
+              "id": "r2",
+              "title": "wish mi hope mu?",
+              "body": "Olabilecek güzel bir şey için **hope** kullanılır: *I hope you have a great time.* Olmayan ya da olamayacak bir şey için **wish** kullanılır. İyi dileklerde *I wish you have a great time* yanlıştır.",
+              "examples": [
+                "I hope you have a great time in London! — Umarım Londra'da harika vakit geçirirsin!"
+              ],
+              "tip": "Olabilir: hope + şimdiki zaman. Olmuyor ama keşke: wish + geçmiş."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "daha resmî ve dilbilgisel: \"Keşke orada olsam.\"",
               "answer": "I wish I were there.",
               "choices": [
@@ -4288,6 +4809,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If only I ___ taller! I can't reach the top shelf.",
               "translation": "Keşke daha uzun boylu olsam! Üst rafa yetişemiyorum.",
               "answer": "were",
@@ -4299,6 +4821,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If ___ it weren't raining! We could go for a walk.",
               "translation": "Keşke yağmur yağmasa! Yürüyüşe çıkabilirdik.",
               "answer": "only",
@@ -4310,6 +4833,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ you have a great time in London!",
               "translation": "Umarım Londra'da çok güzel vakit geçirirsin! (gerçekleşebilecek dilek = hope)",
               "answer": "hope",
@@ -4321,6 +4845,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Keşke burada olsan.",
               "lang": "tr",
               "answers": [
@@ -4340,6 +4865,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If only I didn't live so far away.",
               "lang": "en",
               "answers": [
@@ -4403,6 +4929,27 @@
           "type": "lesson",
           "title": "Dilekler ve gerçekler",
           "description": "wish ile olumsuz ve karışık tekrar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Olumsuz dilek: I wish I didn't …",
+              "body": "Sevmediğin bir zorunluluğu dilerken **I wish I didn't have to + fiil** kullanılır: *I wish I didn't have to commute.* Olumlu bir eksikliği dilerken **had** ya da **could** gelir: *I wish I had more money.*",
+              "examples": [
+                "I wish I didn't have to commute every day. — Keşke her gün işe gidip gelmek zorunda olmasam.",
+                "I wish I could study abroad. — Keşke yurt dışında okuyabilsem."
+              ],
+              "tip": "Gerçek: I have to. Dilek: I wish I didn't have to. Hep bir adım geri."
+            },
+            {
+              "id": "r2",
+              "title": "Kısa dilek: I wish I did",
+              "body": "Fiili tekrarlamamak için dilek **yardımcı fiille** kısaltılır: *I don't speak French. I wish I did.* *I can't swim. I wish I could.* Gerçekteki yardımcı fiil geçmişe kayar: don't → did, can't → could.",
+              "examples": [
+                "I don't speak French fluently. I wish I did. — Fransızcayı akıcı konuşamıyorum. Keşke konuşsam."
+              ],
+              "tip": "don't → I wish I did. can't → I wish I could. Yankı bir adım geride."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4429,6 +4976,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ to commute every day. It takes so long.",
               "translation": "Keşke her gün işe gidip gelmek zorunda olmasam. Çok uzun sürüyor.",
               "answer": "didn't have",
@@ -4440,6 +4988,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I don't speak French fluently. I wish I ___.",
               "translation": "Fransızcayı akıcı konuşmuyorum. Keşke konuşsam.",
               "answer": "did",
@@ -4462,6 +5011,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ more money.",
               "translation": "Keşke daha çok param olsa. (wish + would kendin için kullanılmaz.)",
               "answer": "had",
@@ -4473,6 +5023,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Keşke yurt dışında okuyabilsem.",
               "lang": "tr",
               "answers": [
@@ -4493,6 +5044,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I wish I had a spare room for guests.",
               "lang": "en",
               "answers": [
@@ -4609,6 +5161,27 @@
           "type": "lesson",
           "title": "Keşke yapsaydım",
           "description": "I wish I had + V3, If only I had…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I wish I had + V3 = keşke …saydım",
+              "body": "Geçmişteki bir pişmanlık için **I wish / If only + had + V3** kullanılır: *I wish I had studied harder.* Olmamış bir geçmişi dilediğin için zaman bir adım daha geriye gider. Olumsuzu **hadn't + V3** olur: *I wish I hadn't said that.*",
+              "examples": [
+                "I wish I had accepted that job. — Keşke o işi kabul etseydim.",
+                "I wish I hadn't said that. — Keşke bunu söylemeseydim."
+              ],
+              "tip": "Keşke …saydım = had + V3. Şimdi için wish + V2, geçmiş için wish + had V3."
+            },
+            {
+              "id": "r2",
+              "title": "regret + -ing",
+              "body": "**regret** (pişman olmak) arkasından fiil gelirse **-ing** alır: *She regrets missing the chance.* Yapmadığın bir şey için **regret not + -ing** denir.",
+              "examples": [
+                "She regrets missing the chance to study abroad. — Yurt dışında okuma fırsatını kaçırdığı için pişman."
+              ],
+              "tip": "Pişmanlık -ing ile gelir: regret missing, regret saying."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4635,6 +5208,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ harder for the exam last month.",
               "translation": "Keşke geçen ay sınava daha çok çalışsaydım.",
               "answer": "had studied",
@@ -4646,6 +5220,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish I ___ your advice last year.",
               "translation": "Keşke geçen yıl tavsiyeni dinleseydim. (geçmiş pişmanlık: wish + had + V3)",
               "answer": "had taken",
@@ -4657,6 +5232,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Keşke o işi kabul etseydim.",
               "lang": "tr",
               "answers": [
@@ -4682,6 +5258,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "She regrets ___ the chance to study abroad.",
               "translation": "Yurt dışında okuma fırsatını kaçırdığına pişman.",
               "answer": "missing",
@@ -4693,6 +5270,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I wish I hadn't said that.",
               "lang": "en",
               "answers": [
@@ -4754,9 +5332,22 @@
           "type": "lesson",
           "title": "Keşke yapmasaydın",
           "description": "I wish you had…, If only we hadn't…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I wish you had …, If only we hadn't …",
+              "body": "Başkasının geçmişte yaptığı ya da yapmadığı şeyden duyduğun pişmanlık da **had + V3** ile kurulur: *I wish you had told me the truth earlier.* Daha vurgulu ve dramatik söylemek için **If only** kullanılır: *If only we hadn't ignored the warning!*",
+              "examples": [
+                "I wish I hadn't eaten so much. — Keşke o kadar çok yemeseydim.",
+                "If only I had taken that chance. — Keşke o fırsatı değerlendirseydim."
+              ],
+              "tip": "Geçmiş geri gelmez, ama had + V3 ile keşke denir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "geçmiş için doğru pişmanlık cümlesi",
               "answer": "I wish I had gone",
               "choices": [
@@ -4776,6 +5367,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish you ___ me the truth earlier.",
               "translation": "Keşke bana gerçeği daha önce söyleseydin.",
               "answer": "had told",
@@ -4787,6 +5379,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If only we ___ the warning!",
               "translation": "Keşke uyarıyı görmezden gelmeseydik!",
               "answer": "hadn't ignored",
@@ -4798,6 +5391,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Keşke o kadar çok yemeseydim.",
               "lang": "tr",
               "answers": [
@@ -4832,6 +5426,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If only I had taken that chance.",
               "lang": "en",
               "answers": [
@@ -5004,9 +5599,31 @@
           "type": "lesson",
           "title": "Keşke bıraksa!",
           "description": "I wish you would…, keep + -ing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I wish you would … = keşke …sa (şikâyet)",
+              "body": "Başka birinin sinir bozucu bir davranışını değiştirmesini dilerken **I wish + kişi + would (n't) + fiil** kullanılır: *I wish you wouldn't interrupt me.* Kendin için kullanılmaz: *I wish I would* yanlıştır. Hava gibi kontrol edemediğin şeyler için de kullanılır: *I wish it would stop raining.*",
+              "examples": [
+                "I wish he would stop being late for meetings. — Keşke toplantılara geç kalmayı bıraksa.",
+                "I wish you wouldn't leave such a mess in the kitchen. — Keşke mutfakta böyle bir dağınıklık bırakmasan."
+              ],
+              "tip": "Başkası değişsin istiyorsan wish + would. Kendin için would yok."
+            },
+            {
+              "id": "r2",
+              "title": "keep + -ing = sürekli …mak",
+              "body": "Tekrar eden ve genellikle sinir bozucu davranışlar **keep + -ing** ile anlatılır: *He keeps complaining about the noise.* *keep to complain* yanlıştır.",
+              "examples": [
+                "He keeps complaining about the noise. — Sürekli gürültüden şikâyet ediyor."
+              ],
+              "tip": "Durmadan yapıyor = keeps doing. keep'in arkası hep -ing."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "sürekli (bir şey) yapmak",
               "answer": "keep doing",
               "choices": [
@@ -5030,6 +5647,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish my neighbour would ___ playing loud music at night.",
               "translation": "Keşke komşum gece yüksek sesle müzik çalmayı bıraksa.",
               "answer": "stop",
@@ -5041,6 +5659,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I wish you ___ interrupt me all the time.",
               "translation": "Keşke sürekli sözümü kesmesen.",
               "answer": "wouldn't",
@@ -5052,6 +5671,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "He keeps ___ about the noise.",
               "translation": "Gürültüden sürekli şikâyet ediyor.",
               "answer": "complaining",
@@ -5063,6 +5683,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Keşke toplantılara geç kalmayı bıraksa.",
               "lang": "tr",
               "answers": [
@@ -5090,6 +5711,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I wish it would stop raining.",
               "lang": "en",
               "answers": [
@@ -5151,6 +5773,28 @@
           "type": "lesson",
           "title": "Özür ve şikâyet",
           "description": "apologise for, complain about, regret + -ing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "apologise for, complain about",
+              "body": "Özür **apologise for + isim/-ing** ile, şikâyet **complain about** ile kurulur: *She apologised for forgetting the meeting.* *Customers complain about the long queue.* Edatlar sabittir; Türkçedeki \"-den/-dan\" ekine bakıp *from* seçme.",
+              "examples": [
+                "She apologised for forgetting the meeting. — Toplantıyı unuttuğu için özür diledi.",
+                "Customers often complain about the long queue. — Müşteriler sık sık uzun kuyruktan şikâyet ediyor."
+              ],
+              "tip": "Özür for, şikâyet about. from'a yer yok."
+            },
+            {
+              "id": "r2",
+              "title": "wish'in üç yüzü",
+              "body": "Şu an için **wish + V2** (*I wish I were patient*), geçmiş için **wish + had V3** (*I wish I had been more patient yesterday*), başkasının davranışı için **wish + would** (*I wish he would apologise*) kullanılır. Hangisini seçeceğine cümledeki zaman ipucu karar verir.",
+              "examples": [
+                "I wish I had been more patient with my brother yesterday. — Keşke dün kardeşime karşı daha sabırlı olsaydım.",
+                "He never apologises, and I wish he would. — Asla özür dilemiyor, keşke dilese."
+              ],
+              "tip": "yesterday varsa had V3, şimdi ise V2, başkası değişsin istiyorsan would."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5173,6 +5817,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She apologised ___ forgetting the meeting.",
               "translation": "Toplantıyı unuttuğu için özür diledi.",
               "answer": "for",
@@ -5184,6 +5829,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Customers often complain ___ the long queue.",
               "translation": "Müşteriler genellikle uzun kuyruktan şikâyet ediyor.",
               "answer": "about",
@@ -5195,6 +5841,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I wish I ___ more patient with my brother yesterday.",
               "translation": "Keşke dün kardeşime karşı daha sabırlı olsaydım.",
               "answer": "had been",
@@ -5206,6 +5853,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Keşke bana tavsiye verseydin.",
               "lang": "tr",
               "answers": [
@@ -5230,6 +5878,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "He never apologises, and I wish he would.",
               "lang": "en",
               "answers": [
@@ -5343,6 +5992,18 @@
           "type": "lesson",
           "title": "Güzel, değil mi?",
           "description": "olumlu cümle + olumsuz ek: isn't it?, don't you?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Olumlu cümle, olumsuz ek: isn't it?",
+              "body": "\"…değil mi?\" eki cümlenin **yardımcı fiiliyle** ve **zamirle** kurulur, olumlu cümleye **olumsuz** ek gelir: *It's lovely, isn't it?* Yardımcı fiil yoksa **do/does/did** kullanılır: *She lives in Kadıköy, doesn't she?*",
+              "examples": [
+                "The weather is awful today, isn't it? — Hava bugün berbat, değil mi?",
+                "You were at the meeting, weren't you? — Toplantıdaydın, değil mi?"
+              ],
+              "tip": "Değil mi her zaman tek kalıp değildir: cümledeki yardımcı fiili ters çevir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5369,6 +6030,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It's a lovely day, ___ it?",
               "translation": "Çok güzel bir gün, değil mi?",
               "answer": "isn't",
@@ -5380,6 +6042,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You work with Kerem, ___ you?",
               "translation": "Kerem'le çalışıyorsun, değil mi?",
               "answer": "don't",
@@ -5391,6 +6054,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She lives in Kadıköy, ___?",
               "translation": "Kadıköy'de yaşıyor, değil mi? ('değil mi' her zaman 'isn't it' değildir)",
               "answer": "doesn't she",
@@ -5402,6 +6066,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hava bugün berbat, değil mi?",
               "lang": "tr",
               "answers": [
@@ -5424,6 +6089,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "You were at the meeting, weren't you?",
               "lang": "en",
               "answers": [
@@ -5483,6 +6149,18 @@
           "type": "lesson",
           "title": "Unutmadın, değil mi?",
           "description": "olumsuz cümle + olumlu ek: have you?, can he?, did you?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Olumsuz cümle, olumlu ek: did you?",
+              "body": "Cümle olumsuzsa ek **olumlu** olur: *You haven't seen my keys, have you? He can't come, can he?* Ek her zaman cümledeki yardımcı fiili tekrarlar: haven't → have, didn't → did.",
+              "examples": [
+                "You didn't forget the meeting, did you? — Toplantıyı unutmadın, değil mi?",
+                "You don't eat meat, do you? — Et yemiyorsun, değil mi?"
+              ],
+              "tip": "Cümle eksi ise ek artı, cümle artı ise ek eksi. İkisi aynı olmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5509,6 +6187,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You haven't seen my keys, ___ you?",
               "translation": "Anahtarlarımı görmedin, değil mi?",
               "answer": "have",
@@ -5520,6 +6199,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He can't come tonight, ___ he?",
               "translation": "Bu akşam gelemez, değil mi?",
               "answer": "can",
@@ -5531,6 +6211,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You don't eat meat, ___?",
               "translation": "Et yemiyorsun, değil mi?",
               "answer": "do you",
@@ -5542,6 +6223,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Toplantıyı unutmadın, değil mi?",
               "lang": "tr",
               "answers": [
@@ -5735,9 +6417,31 @@
           "type": "lesson",
           "title": "Özel durumlar",
           "description": "I'm…, aren't I?; Let's…, shall we?; emir + will you?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "aren't I?, shall we?, will you?",
+              "body": "Üç özel ek ezberlenir: **I'm …, aren't I?** (*amn't I* yok), **Let's …, shall we?** (öneri), emir cümlesi + **will you?** (rica). *Let's go, don't we?* gibi biçimler yanlıştır.",
+              "examples": [
+                "I'm right, aren't I? — Haklıyım, değil mi?",
+                "Let's go out tonight, shall we? — Bu akşam dışarı çıkalım, olur mu?"
+              ],
+              "tip": "I'm → aren't I. Let's → shall we. Emir → will you."
+            },
+            {
+              "id": "r2",
+              "title": "Nobody …, did they?",
+              "body": "**nobody, nothing, never** cümleyi zaten olumsuz yapar, bu yüzden ek **olumlu** olur. **nobody / everybody** için zamir **they** seçilir: *Nobody called, did they?*",
+              "examples": [
+                "Nobody called, did they? — Kimse aramadı, değil mi?"
+              ],
+              "tip": "nobody gizli bir not'tur: ek olumlu olur ve they ile kurulur."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Hadi gidelim, olur mu?'",
               "answer": "Let's go, shall we?",
               "choices": [
@@ -5757,6 +6461,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm late again, ___ I?",
               "translation": "Yine geç kaldım, değil mi?",
               "answer": "aren't",
@@ -5768,6 +6473,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Let's order pizza, ___ we?",
               "translation": "Pizza sipariş edelim, olur mu?",
               "answer": "shall",
@@ -5779,6 +6485,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Remind me tomorrow, ___ you?",
               "translation": "Yarın bana hatırlat, olur mu?",
               "answer": "will",
@@ -5790,6 +6497,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Nobody called, ___ they?",
               "translation": "Kimse aramadı, değil mi?",
               "answer": "did",
@@ -5801,6 +6509,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu akşam dışarı çıkalım, olur mu?",
               "lang": "tr",
               "answers": [
@@ -5821,6 +6530,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I'm right, aren't I?",
               "lang": "en",
               "answers": [
@@ -5880,9 +6590,32 @@
           "type": "lesson",
           "title": "Sohbeti sürdürmek",
           "description": "Fancy…?, actually, anyway ve tonlama",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "actually = aslında, anyway = neyse",
+              "body": "**actually** \"şu anda\" demek değildir; \"aslında, gerçekte\" anlamına gelir ve karşı tarafın yanlış bildiği bir şeyi düzeltir: *Actually, I don't live in Beşiktaş any more.* **anyway** ise konuyu kapatıp ana konuya döner: *Anyway, let's get back to work.*",
+              "examples": [
+                "Actually, I don't live in Beşiktaş any more. — Aslında artık Beşiktaş'ta yaşamıyorum.",
+                "Anyway, let's get back to work. — Neyse, işimize dönelim."
+              ],
+              "tip": "Aktüel değil! actually = aslında. Şu anda = currently."
+            },
+            {
+              "id": "r2",
+              "title": "Fancy a …? = …ister misin?",
+              "body": "İngiliz İngilizcesinde samimi bir teklif **Fancy a coffee?** ya da **Do you fancy a walk?** ile yapılır. Arkasından fiil gelirse **-ing** olur: *Do you fancy going out?*",
+              "examples": [
+                "Fancy a coffee? — Kahve içer misin?",
+                "Do you fancy a walk along the Bosphorus? — Boğaz kıyısında yürüyüşe ne dersin?"
+              ],
+              "tip": "Fancy = canın çeker mi? Samimi teklifin en İngiliz hâli."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "'Kahve içer misin?' (gündelik)",
               "answer": "Fancy a coffee?",
               "choices": [
@@ -5902,6 +6635,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Do you ___ a walk along the Bosphorus?",
               "translation": "Boğaz boyunca yürüyüş yapmak ister misin?",
               "answer": "fancy",
@@ -5913,6 +6647,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___, I don't live in Beşiktaş any more. I moved last year.",
               "translation": "Aslında artık Beşiktaş'ta oturmuyorum. Geçen yıl taşındım. ('actually' = aslında, 'şu anda' değil)",
               "answer": "Actually",
@@ -5924,6 +6659,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___, let's get back to work.",
               "translation": "Neyse, işe dönelim.",
               "answer": "Anyway",
@@ -5957,6 +6693,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Actually, the weather was lovely, wasn't it?",
               "lang": "en",
               "answers": [
@@ -6071,9 +6808,22 @@
           "type": "lesson",
           "title": "İyi anlaşmak",
           "description": "get on with, fall out with, make up",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "get on with, fall out with, make up",
+              "body": "İlişkiler için üç temel phrasal verb: **get on (well) with** biriyle iyi anlaşmak, **fall out with** biriyle bozuşmak, **make up** barışmak. Kişiyi belirtmek için ilk ikisinin sonuna **with** eklenir: *I get on well with my flatmate.*",
+              "examples": [
+                "Do you get on with your boss? — Patronunla iyi anlaşıyor musun?",
+                "We fell out, but we made up after a week. — Bozuştuk ama bir hafta sonra barıştık."
+              ],
+              "tip": "Anlaş (get on), bozuş (fall out), barış (make up): ilişkinin üç perdesi."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "biriyle iyi anlaşmak",
               "answer": "get on with",
               "choices": [
@@ -6097,6 +6847,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I get ___ really well with my flatmate.",
               "translation": "Ev arkadaşımla çok iyi anlaşıyorum.",
               "answer": "on",
@@ -6108,6 +6859,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem ___ out with his brother over money.",
               "translation": "Kerem para yüzünden kardeşiyle bozuştu.",
               "answer": "fell",
@@ -6119,6 +6871,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "They argued last week, but they've ___ up now.",
               "translation": "Geçen hafta tartıştılar ama artık barıştılar.",
               "answer": "made",
@@ -6130,6 +6883,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Patronunla iyi anlaşıyor musun?",
               "lang": "tr",
               "answers": [
@@ -6153,6 +6907,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We fell out, but we made up after a week.",
               "lang": "en",
               "answers": [
@@ -6216,9 +6971,32 @@
           "type": "lesson",
           "title": "Örnek almak",
           "description": "look up to, bring up, count on",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "look up to, count on",
+              "body": "**look up to** birine hayranlıkla bakmak ve onu örnek almaktır. **count on** birine güvenmek ya da ona bel bağlamaktır. Edatlar sabittir: *look up to my grandmother, count on me.*",
+              "examples": [
+                "I've always looked up to my grandmother. — Babaannemi hep örnek aldım.",
+                "You can always count on me. — Bana her zaman güvenebilirsin."
+              ],
+              "tip": "look up to = başını kaldırıp bakmak, hayranlık. count on = parmak hesabı gibi sana yaslanmak."
+            },
+            {
+              "id": "r2",
+              "title": "bring up mı, grow up mı?",
+              "body": "**bring up** bir çocuğu yetiştirmektir ve nesne alır: *My mother brought me up alone.* **grow up** ise kendin büyümektir ve nesne almaz. \"Ben bir köyde büyüdüm\" iki şekilde söylenir: *I grew up in a village.* ya da *I was brought up in a village.*",
+              "examples": [
+                "My mother brought me up alone. — Beni tek başına annem büyüttü.",
+                "She was brought up in a small village near İzmir. — İzmir yakınlarında küçük bir köyde büyüdü."
+              ],
+              "tip": "Anne bring up eder, çocuk grow up olur."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "birini örnek almak",
               "answer": "look up to",
               "choices": [
@@ -6242,6 +7020,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I've always looked up ___ my grandmother.",
               "translation": "Babaannemi her zaman örnek almışımdır.",
               "answer": "to",
@@ -6253,6 +7032,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "She was brought ___ in a small village near İzmir.",
               "translation": "İzmir yakınlarındaki küçük bir köyde büyüdü.",
               "answer": "up",
@@ -6264,6 +7044,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You can always count ___ me.",
               "translation": "Bana her zaman güvenebilirsin.",
               "answer": "on",
@@ -6275,6 +7056,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Beni tek başına annem büyüttü.",
               "lang": "tr",
               "answers": [
@@ -6298,6 +7080,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Who do you look up to?",
               "lang": "en",
               "answers": [
@@ -6468,9 +7251,32 @@
           "type": "lesson",
           "title": "Katlanmak",
           "description": "put up with, let down",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "put up with = katlanmak",
+              "body": "Hoşlanmadığın bir şeye katlanmak **put up with** ile söylenir. Üç parçalı olduğu için nesne her zaman sona gelir: *I can't put up with this noise.*",
+              "examples": [
+                "How do you put up with his rudeness? — Onun kabalığına nasıl katlanıyorsun?",
+                "I won't put up with it any more. — Artık buna katlanmayacağım."
+              ],
+              "tip": "put up with + dert: üç kelime, tek sabır."
+            },
+            {
+              "id": "r2",
+              "title": "let someone down",
+              "body": "Birini hayal kırıklığına uğratmak **let + kişi + down** ile söylenir. Kişi ortaya girer: *He let me down. I won't let you down.*",
+              "examples": [
+                "I'm sorry I let you down. — Seni hayal kırıklığına uğrattığım için üzgünüm.",
+                "Please don't let me down. — Lütfen beni hayal kırıklığına uğratma."
+              ],
+              "tip": "Birini aşağı bırakmak = let him down. Kişi let ile down arasında."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "katlanmak, tahammül etmek",
               "answer": "put up with",
               "choices": [
@@ -6494,6 +7300,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I can't put up ___ this noise any more.",
               "translation": "Bu gürültüye artık katlanamıyorum.",
               "answer": "with",
@@ -6505,6 +7312,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "He promised to help, but he let me ___.",
               "translation": "Yardım edeceğine söz verdi ama beni yüzüstü bıraktı.",
               "answer": "down",
@@ -6516,6 +7324,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Don't worry, I won't ___.",
               "translation": "Merak etme, seni hayal kırıklığına uğratmam.",
               "answer": "let you down",
@@ -6527,6 +7336,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Onun kabalığına nasıl katlanıyorsun?",
               "lang": "tr",
               "answers": [
@@ -6551,6 +7361,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "I'm sorry I let you down.",
               "lang": "en",
               "answers": [
@@ -6615,9 +7426,22 @@
           "type": "lesson",
           "title": "Hepsi bir arada",
           "description": "ilişki fiilleri ve nesnenin yeri: bring me up, let him down",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Nesne nereye: brought me up, fell out with him",
+              "body": "İki parçalı ayrılabilen fiillerde zamir **ortaya** girer: *brought me up, let him down.* Üç parçalı fiillerde nesne her zaman **sona** gelir: *fell out with him, get on with all her staff, count on him.*",
+              "examples": [
+                "My grandparents brought me up after my parents moved abroad. — Annemler yurt dışına taşındıktan sonra beni dedemler büyüttü.",
+                "I can always count on him. — Ona her zaman güvenebilirim."
+              ],
+              "tip": "İki parçalı: zamir ortada. Üç parçalı ya da edatlı: nesne sonda."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Onunla bozuştum'",
               "answer": "I fell out with him",
               "choices": [
@@ -6637,6 +7461,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My grandparents brought ___ up after my parents moved abroad.",
               "translation": "Annemle babam yurt dışına taşındıktan sonra beni büyükannemle büyükbabam büyüttü.",
               "answer": "me",
@@ -6648,6 +7473,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif gets on well ___ all her staff.",
               "translation": "Elif bütün çalışanlarıyla iyi anlaşır.",
               "answer": "with",
@@ -6659,6 +7485,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "After the argument, it took them a month to make ___.",
               "translation": "Tartışmadan sonra barışmaları bir ay sürdü.",
               "answer": "up",
@@ -6670,6 +7497,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ona her zaman güvenebilirim.",
               "lang": "tr",
               "answers": [
@@ -6804,9 +7632,32 @@
           "type": "lesson",
           "title": "Bir fikir bul",
           "description": "come up with, figure out, set up",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "come up with = (fikir) bulmak",
+              "body": "Yeni bir fikir, plan ya da isim bulmak **come up with** ile söylenir: *Kerem came up with a great name.* Türkçedeki \"fikir bulmak\" için *find an idea* pek doğal değildir.",
+              "examples": [
+                "We need to come up with a new idea. — Yeni bir fikir bulmamız gerekiyor.",
+                "Let's come up with a plan. — Bir plan bulalım."
+              ],
+              "tip": "Fikir bulunmaz, ortaya çıkarılır: come up with an idea."
+            },
+            {
+              "id": "r2",
+              "title": "figure out, set up",
+              "body": "**figure out** düşünerek bir şeyi anlamak ya da çözmektir: *I can't figure out how this works.* **set up** bir şirket ya da sistem kurmaktır: *They set up a small company.*",
+              "examples": [
+                "Did you figure out the problem? — Sorunu çözdün mü?",
+                "Elif wants to set up a second café in Moda. — Elif Moda'da ikinci bir kafe açmak istiyor."
+              ],
+              "tip": "Kafada çöz: figure out. Sıfırdan kur: set up."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "(fikir) bulmak, ortaya atmak",
               "answer": "come up with",
               "choices": [
@@ -6830,6 +7681,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem came up ___ a great name for the app.",
               "translation": "Kerem uygulama için harika bir isim buldu.",
               "answer": "with",
@@ -6841,6 +7693,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I can't figure ___ how this machine works.",
               "translation": "Bu makinenin nasıl çalıştığını çözemiyorum.",
               "answer": "out",
@@ -6852,6 +7705,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Elif wants to set ___ a second café in Moda.",
               "translation": "Elif Moda'da ikinci bir kafe açmak istiyor.",
               "answer": "up",
@@ -6863,6 +7717,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yeni bir fikir bulmamız gerekiyor.",
               "lang": "tr",
               "answers": [
@@ -6887,6 +7742,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Did you figure out the problem?",
               "lang": "en",
               "answers": [
@@ -6947,9 +7803,32 @@
           "type": "lesson",
           "title": "Ret ve erteleme",
           "description": "turn down, put off; turn it down",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "turn down = reddetmek",
+              "body": "Bir teklifi ya da öneriyi reddetmek **turn down** ile söylenir: *She turned down the job offer.* Nesne zamirse ortaya girer: *I turned it down*, *turned down it* değil.",
+              "examples": [
+                "They turned down our proposal. — Teklifimizi reddettiler.",
+                "The offer was good, but I turned it down. — Teklif iyiydi ama reddettim."
+              ],
+              "tip": "Teklifi aşağı çevir: turn it down. it ortada kalır."
+            },
+            {
+              "id": "r2",
+              "title": "put off + -ing = ertelemek",
+              "body": "**put off** ertelemektir ve arkasından fiil gelirse **-ing** alır: *Don't put off going to the dentist.* Tarih vermek için **until** kullanılır: *put off the meeting until Friday.*",
+              "examples": [
+                "Don't put off going to the dentist. — Dişçiye gitmeyi erteleme.",
+                "We've put off the meeting until Friday. — Toplantıyı cumaya erteledik."
+              ],
+              "tip": "Ertelenen iş -ing giyer: put off going, put off doing."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "(teklifi) reddetmek",
               "answer": "turn down",
               "choices": [
@@ -6973,6 +7852,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She turned ___ the job offer because of the salary.",
               "translation": "Maaş yüzünden iş teklifini reddetti.",
               "answer": "down",
@@ -6984,6 +7864,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We've put ___ the meeting until Friday.",
               "translation": "Toplantıyı cumaya erteledik.",
               "answer": "off",
@@ -6995,6 +7876,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The offer was good, but I turned ___.",
               "translation": "Teklif iyiydi ama onu reddettim. (zamir ortaya gelir)",
               "answer": "it down",
@@ -7006,6 +7888,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Dişçiye gitmeyi erteleme.",
               "lang": "tr",
               "answers": [
@@ -7027,6 +7910,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "They turned down our proposal.",
               "lang": "en",
               "answers": [
@@ -7197,9 +8081,32 @@
           "type": "lesson",
           "title": "Devam mı, bırakmak mı?",
           "description": "carry on, give up, run out of",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "carry on / give up + -ing",
+              "body": "**carry on** devam etmek, **give up** bırakmak ya da pes etmektir. İkisinin arkasından da fiil gelirse **-ing** olur: *They carried on working. He gave up smoking.*",
+              "examples": [
+                "They carried on working. — Çalışmaya devam ettiler.",
+                "He gave up smoking two years ago. — İki yıl önce sigarayı bıraktı."
+              ],
+              "tip": "Devam et ya da bırak, fiil hep -ing: carry on working, give up smoking."
+            },
+            {
+              "id": "r2",
+              "title": "run out of = tükenmek",
+              "body": "Türkçede \"süt bitti\" deriz ve süt öznedir. İngilizcede ise kişi öznedir: **We've run out of milk.** **of** atlanmaz.",
+              "examples": [
+                "We've run out of milk again! — Sütümüz yine bitti!",
+                "We ran out of time. — Zamanımız tükendi."
+              ],
+              "tip": "Süt bitmez, sen sütsüz kalırsın: run out of milk."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "(bir şey) tükenmek, bitmek",
               "answer": "run out of",
               "choices": [
@@ -7223,6 +8130,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We've run out ___ milk again!",
               "translation": "Yine sütümüz bitti!",
               "answer": "of",
@@ -7234,6 +8142,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Don't give ___! You're nearly there.",
               "translation": "Pes etme! Neredeyse başardın.",
               "answer": "up",
@@ -7245,6 +8154,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sorry for interrupting. Please carry ___.",
               "translation": "Sözünü kestiğim için özür dilerim. Lütfen devam et.",
               "answer": "on",
@@ -7256,6 +8166,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He gave up ___ two years ago.",
               "translation": "İki yıl önce sigarayı bıraktı.",
               "answer": "smoking",
@@ -7267,6 +8178,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Çalışmaya devam ettiler.",
               "lang": "tr",
               "answers": [
@@ -7289,6 +8201,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "We ran out of time.",
               "lang": "en",
               "answers": [
@@ -7350,9 +8263,22 @@
           "type": "lesson",
           "title": "Nesne nereye?",
           "description": "put it off, figure it out, come up with it",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "put it off ama come up with it",
+              "body": "İki parçalı fiillerde zamir **ortaya** girer: *Put it off. Figure it out.* Üç parçalı fiillerde zamir **sona** gelir: *come up with it, run out of it.* Zamiri yanlış yere koymak (*put off it*) sınavın klasik tuzağıdır.",
+              "examples": [
+                "We need to figure it out by Monday. — Bunu pazartesiye kadar çözmemiz lazım.",
+                "Who came up with this idea? — Bu fikri kim buldu?"
+              ],
+              "tip": "İki parça: it ortada. Üç parça: it en sonda."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Onu ertele' (doğru sıra)",
               "answer": "Put it off",
               "choices": [
@@ -7372,6 +8298,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I can't figure ___ out.",
               "translation": "Bunu çözemiyorum.",
               "answer": "it",
@@ -7383,6 +8310,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We're running ___ of ideas.",
               "translation": "Fikirlerimiz tükeniyor.",
               "answer": "out",
@@ -7394,6 +8322,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Who came ___ this idea?",
               "translation": "Bu fikri kim buldu?",
               "answer": "up with",
@@ -7538,9 +8467,22 @@
           "type": "lesson",
           "title": "-mesine rağmen",
           "description": "although, even though + cümle",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "although + cümle; ama 'but' ekleme",
+              "body": "**although / even though** arkasından **özne + fiil** ister: *Although it was raining, we went out.* Türkçede \"…mesine rağmen\" sonrası \"ama\" demek doğal olsa da İngilizcede aynı cümleye **but eklenmez**. **even though** daha vurguludur.",
+              "examples": [
+                "Although it was expensive, it was worth it. — Pahalı olmasına rağmen buna değdi.",
+                "Even though I studied hard, I failed the exam. — Çok çalışmama rağmen sınavda kaldım."
+              ],
+              "tip": "although geldiyse but kapıda kalır: tek cümlede tek bağlaç."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "-e rağmen (+ tam cümle)",
               "answer": "although",
               "choices": [
@@ -7564,6 +8506,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ it was raining, we went for a walk.",
               "translation": "Yağmur yağmasına rağmen yürüyüşe çıktık.",
               "answer": "Although",
@@ -7575,6 +8518,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Even ___ she was tired, she finished the report.",
               "translation": "Yorgun olmasına rağmen raporu bitirdi.",
               "answer": "though",
@@ -7586,6 +8530,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Although the hotel was expensive, the service ___ poor.",
               "translation": "Otel pahalı olmasına rağmen hizmet kötüydü. (although ile ayrıca 'but' kullanılmaz)",
               "answer": "was",
@@ -7597,6 +8542,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Pahalı olmasına rağmen buna değdi.",
               "lang": "tr",
               "answers": [
@@ -7621,6 +8567,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Even though I studied hard, I failed the exam.",
               "lang": "en",
               "answers": [
@@ -7683,9 +8630,22 @@
           "type": "lesson",
           "title": "Trafiğe rağmen",
           "description": "despite / in spite of + isim ya da -ing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "despite + isim / -ing",
+              "body": "**despite** ve **in spite of** arkasından **isim ya da -ing** alır, tam cümle almaz: *despite the traffic, despite being tired.* *despite of* diye bir yapı yoktur. **of** yalnızca **in spite of**'ta bulunur.",
+              "examples": [
+                "Despite the traffic, we arrived on time. — Trafiğe rağmen zamanında vardık.",
+                "Despite being tired, she went to the gym. — Yorgun olmasına rağmen spor salonuna gitti."
+              ],
+              "tip": "despite yalnız gezer, in spite of ile of gelir. Arkası isim ya da -ing."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'trafiğe rağmen' (doğru hâli)",
               "answer": "despite the traffic",
               "choices": [
@@ -7705,6 +8665,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ the rain, the concert went ahead.",
               "translation": "Yağmura rağmen konser yapıldı.",
               "answer": "Despite",
@@ -7716,6 +8677,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "In spite ___ the noise, I fell asleep.",
               "translation": "Gürültüye rağmen uyuyakaldım.",
               "answer": "of",
@@ -7727,6 +8689,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Despite ___ tired, she went to the gym.",
               "translation": "Yorgun olmasına rağmen spor salonuna gitti.",
               "answer": "being",
@@ -7738,6 +8701,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yüksek fiyatlara rağmen restoran her zaman dolu.",
               "lang": "tr",
               "answers": [
@@ -7763,6 +8727,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Despite the traffic, we arrived on time.",
               "lang": "en",
               "answers": [
@@ -7934,9 +8899,31 @@
           "type": "lesson",
           "title": "Ancak ve oysa",
           "description": "However, whereas ve virgül kullanımı",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "However: yeni cümle, virgül",
+              "body": "**However** iki ayrı cümleyi bağlar: önceki cümle nokta ile biter, However büyük harfle başlar ve arkasından **virgül** gelir. Cümlenin ortasına da virgüller arasında girebilir: *It is, however, the best option.*",
+              "examples": [
+                "The flat is lovely. However, it's quite far from the city centre. — Daire çok güzel. Ancak şehir merkezine epey uzak.",
+                "The course was expensive. However, I learnt a lot. — Kurs pahalıydı. Ancak çok şey öğrendim."
+              ],
+              "tip": "However virgülsüz çıkmaz: . However, / , however,"
+            },
+            {
+              "id": "r2",
+              "title": "whereas = oysa, …ken",
+              "body": "İki şeyi **karşılaştırırken** aradaki farkı **whereas** ile verirsin: *Kerem loves cats, whereas Elif prefers dogs.* Türkçedeki \"İstanbul kalabalık, Ankara ise sakin\" yapısının karşılığıdır.",
+              "examples": [
+                "Istanbul is crowded, whereas Ankara is quieter. — İstanbul kalabalık, Ankara ise daha sakin."
+              ],
+              "tip": "…ise / oysa = whereas. İki tarafı terazinin iki kefesine koy."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ancak, bununla birlikte (yeni cümlenin başında)",
               "answer": "However",
               "choices": [
@@ -7960,6 +8947,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The flat is lovely. ___, it's quite far from the city centre.",
               "translation": "Daire çok güzel. Ancak şehir merkezine oldukça uzak.",
               "answer": "However",
@@ -7971,6 +8959,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Kerem loves cats, ___ Elif prefers dogs.",
               "translation": "Kerem kedileri sever, Elif ise köpekleri tercih eder.",
               "answer": "whereas",
@@ -7982,6 +8971,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The plan is expensive. It is, ___, the best option.",
               "translation": "Plan pahalı. Yine de en iyi seçenek bu.",
               "answer": "however",
@@ -7993,6 +8983,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "İstanbul kalabalık, Ankara ise daha sakin.",
               "lang": "tr",
               "answers": [
@@ -8016,6 +9007,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The course was expensive. However, I learnt a lot.",
               "lang": "en",
               "answers": [
@@ -8078,9 +9070,32 @@
           "type": "lesson",
           "title": "Hepsi bir arada",
           "description": "although, despite, however, whereas karşılaştırması",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Karşıtlık bağlaçları: arkasına bak",
+              "body": "Hangi bağlacı seçeceğine **arkasından ne geldiğine** bakarak karar verirsin. **although / even though** tam cümle ister. **despite / in spite of** isim ya da -ing ister. **However** ise yeni bir cümlenin başında virgülle gelir.",
+              "examples": [
+                "Although I was tired, I went to the party. — Yorgun olmama rağmen partiye gittim.",
+                "Despite having little money, they travelled around Europe. — Az paraları olmasına rağmen Avrupa'yı gezdiler."
+              ],
+              "tip": "Cümle gelirse although, isim/-ing gelirse despite, nokta varsa However."
+            },
+            {
+              "id": "r2",
+              "title": "worth it / worth + -ing",
+              "body": "\"Buna değdi\" **It was worth it** ile söylenir; **it** atlanmaz. Bir eyleme değiyorsa **worth + -ing** kullanılır: *It's worth reading.*",
+              "examples": [
+                "It was expensive, but it was worth it. — Pahalıydı ama buna değdi.",
+                "Despite the cost, many people think it's worth it. — Maliyetine rağmen pek çok kişi buna değdiğini düşünüyor."
+              ],
+              "tip": "Değdi mi? Was it worth it? it'siz worth yarım kalır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî bir raporda cümle başındaki 'ama'",
               "answer": "However",
               "choices": [
@@ -8100,6 +9115,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ having little money, they travelled around Europe.",
               "translation": "Az paraları olmasına rağmen Avrupa'yı gezdiler.",
               "answer": "Despite",
@@ -8122,6 +9138,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Was the trip worth ___?",
               "translation": "Yolculuk buna değdi mi?",
               "answer": "it",
@@ -8133,6 +9150,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yorgun olmama rağmen partiye gittim.",
               "lang": "tr",
               "answers": [
@@ -8160,6 +9178,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Despite the cost, many people think it's worth it.",
               "lang": "en",
               "answers": [
@@ -8275,9 +9294,31 @@
           "type": "lesson",
           "title": "Bence…",
           "description": "in my opinion, as far as I'm concerned, I agree",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Bence = In my opinion",
+              "body": "\"Bence\" için **In my opinion** ya da daha güçlü **As far as I'm concerned** kullanılır. *According to me* doğal değildir; **according to** başkalarının görüşünü aktarmak için kullanılır.",
+              "examples": [
+                "In my opinion, the film was too long. — Bence film fazla uzundu.",
+                "As far as I'm concerned, it's the best film of the year. — Bana kalırsa yılın en iyi filmi."
+              ],
+              "tip": "Bence = In my opinion. According to me deme; according to başkası içindir."
+            },
+            {
+              "id": "r2",
+              "title": "I agree, I am agree değil",
+              "body": "**agree** bir fiildir, sıfat değil; bu yüzden **am** almaz: *I agree with you.* Türkçedeki \"katılıyorum\" yapısını çevirirken *I am agree* hatası çok yapılır. Olumsuzu **I don't agree** ya da **I disagree** olur.",
+              "examples": [
+                "I agree with you about the ending. — Son konusunda sana katılıyorum."
+              ],
+              "tip": "I agree: am yok, s yok, sadece agree. Konuşmada en çok yakalanan hata."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'bence' (doğru kalıp)",
               "answer": "In my opinion",
               "choices": [
@@ -8301,6 +9342,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "In my ___, the book is better than the film.",
               "translation": "Bence kitap filmden daha iyi.",
               "answer": "opinion",
@@ -8312,6 +9354,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "As far as I'm ___, it's the best film of the year.",
               "translation": "Bana kalırsa bu, yılın en iyi filmi.",
               "answer": "concerned",
@@ -8323,6 +9366,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ with you about the ending.",
               "translation": "Sonu konusunda sana katılıyorum.",
               "answer": "agree",
@@ -8334,6 +9378,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bence film fazla uzundu.",
               "lang": "tr",
               "answers": [
@@ -8422,9 +9467,22 @@
           "type": "lesson",
           "title": "Katılmıyorum",
           "description": "I disagree, I see your point, but…, That's a fair point",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kibarca katılmamak",
+              "body": "Doğrudan *You're wrong* demek yerine önce karşı tarafı kabul et, sonra itirazını söyle: **I see your point, but …** / **I'm afraid I disagree.** **disagree** de bir fiildir: *I disagree*, *I am disagree* değil.",
+              "examples": [
+                "I see your point, but I disagree. — Ne demek istediğini anlıyorum ama katılmıyorum.",
+                "I'm afraid I disagree with you on this. — Maalesef bu konuda sana katılmıyorum."
+              ],
+              "tip": "Önce bal (I see your point), sonra itiraz (but…)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "kibarca katılmamak",
               "answer": "I see your point, but…",
               "choices": [
@@ -8448,6 +9506,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm afraid I ___ with you on this.",
               "translation": "Korkarım bu konuda sana katılmıyorum.",
               "answer": "disagree",
@@ -8459,6 +9518,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I see your ___, but I still think the ending was weak.",
               "translation": "Ne demek istediğini anlıyorum ama yine de sonun zayıf olduğunu düşünüyorum.",
               "answer": "point",
@@ -8481,6 +9541,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ne demek istediğini anlıyorum ama katılmıyorum.",
               "lang": "tr",
               "answers": [
@@ -8505,6 +9566,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I completely disagree with the critics.",
               "lang": "en",
               "answers": [
@@ -8676,9 +9738,32 @@
           "type": "lesson",
           "title": "Film ve kitap dili",
           "description": "plot, character, convincing, overrated, recommend",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "recommend + -ing / recommend it to someone",
+              "body": "**recommend** arkasından fiil gelirse **-ing** alır: *I'd recommend reading the book first.* Kişiye önermek için **to** gerekir: *I'd recommend this film to everyone.* *I recommend you this film* yapısı yanlıştır.",
+              "examples": [
+                "I would recommend this film to everyone. — Bu filmi herkese tavsiye ederim.",
+                "I'd recommend reading the book first. — Önce kitabı okumanı tavsiye ederim."
+              ],
+              "tip": "Tavsiye edilen şey önce, kişi to ile sonra: recommend it to you."
+            },
+            {
+              "id": "r2",
+              "title": "plot, convincing, overrated",
+              "body": "Film ve kitap yorumunun temel kelimeleri: **plot** (olay örgüsü), **convincing** (inandırıcı), **overrated** (olduğundan fazla övülen). Bunlar *good/bad* demekten çok daha net bir eleştiri yapmanı sağlar.",
+              "examples": [
+                "The plot was so complicated that I got confused. — Olay örgüsü o kadar karışıktı ki kafam karıştı.",
+                "In my opinion, the series is overrated. — Bence dizi abartılıyor."
+              ],
+              "tip": "good/bad yerine: gripping plot, convincing characters, overrated ending."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "olduğundan fazla övülen",
               "answer": "overrated",
               "choices": [
@@ -8702,6 +9787,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The ___ was so complicated that I got confused.",
               "translation": "Olay örgüsü o kadar karmaşıktı ki kafam karıştı.",
               "answer": "plot",
@@ -8713,6 +9799,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The main character isn't very ___. I didn't believe her.",
               "translation": "Ana karakter pek inandırıcı değil. Ona inanmadım.",
               "answer": "convincing",
@@ -8724,6 +9811,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'd recommend ___ the book first.",
               "translation": "Önce kitabı okumanı tavsiye ederim.",
               "answer": "reading",
@@ -8735,6 +9823,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu filmi herkese tavsiye ederim.",
               "lang": "tr",
               "answers": [
@@ -8760,6 +9849,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "In my opinion, the series is overrated.",
               "lang": "en",
               "answers": [
@@ -8821,9 +9911,31 @@
           "type": "lesson",
           "title": "İnceleme yazmak",
           "description": "I'd argue that…, overall, despite…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "İnceleme dili: I'd argue that, Overall",
+              "body": "Güçlü bir iddiayı **I'd argue that …** ile ortaya koyarsın. Yorumu **Overall, …** (genel olarak) ile toparlarsın. Zayıf yanı kabul etmek için **Despite + isim** kullanırsın: *Despite a slow start, the novel is gripping.*",
+              "examples": [
+                "I'd argue that the book is better than the film. — Bence kitap filmden daha iyi.",
+                "Overall, I'd recommend this book. — Genel olarak bu kitabı tavsiye ederim."
+              ],
+              "tip": "İddia: I'd argue that. Kabul: Despite… Sonuç: Overall."
+            },
+            {
+              "id": "r2",
+              "title": "discuss + nesne (about yok)",
+              "body": "**discuss** doğrudan nesne alır: *Let's discuss the plot.* Türkçedeki \"…hakkında tartışmak\" yüzünden *discuss about* hatası çok yapılır. **talk about** ise about alır.",
+              "examples": [
+                "Let's discuss the plot after the film. — Filmden sonra olay örgüsünü konuşalım."
+              ],
+              "tip": "discuss about deme: discuss the plot. about, talk'un arkadaşıdır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "inceleme yazısında güçlü bir iddia",
               "answer": "I'd argue that…",
               "choices": [
@@ -8843,6 +9955,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'd ___ that the book is better than the film.",
               "translation": "Kitabın filmden daha iyi olduğunu savunurum.",
               "answer": "argue",
@@ -8854,6 +9967,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Let's ___ the plot after the film.",
               "translation": "Filmden sonra olay örgüsünü tartışalım. ('discuss about' denmez)",
               "answer": "discuss",
@@ -8865,6 +9979,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ a slow start, the novel is really gripping.",
               "translation": "Yavaş bir başlangıca rağmen roman gerçekten sürükleyici.",
               "answer": "Despite",
@@ -8899,6 +10014,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Overall, I'd recommend this book.",
               "lang": "en",
               "answers": [

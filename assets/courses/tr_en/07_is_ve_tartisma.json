@@ -29,6 +29,18 @@
           "type": "lesson",
           "title": "Zamanında gelseydi",
           "description": "if + had + V3, would have + V3",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "If + had V3, would have V3 = …saydı …ardı",
+              "body": "Geçmişte olmamış bir durumu ve onun olmamış sonucunu anlatırken **third conditional** kullanılır: *If I had left earlier, I would have caught the train.* Türkçedeki \"-saydı, -ırdı\" yapısının karşılığıdır. if'li tarafa **would** girmez: *If I would have known* yanlıştır.",
+              "examples": [
+                "If we had left early, we wouldn't have missed the flight. — Erken çıksaydık uçağı kaçırmazdık.",
+                "If I had known, I would have called you. — Bilseydim seni arardım."
+              ],
+              "tip": "if tarafı had V3, sonuç tarafı would have V3. would if'e girmez."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -55,6 +67,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Bilseydim gelirdim' (doğru kalıp)",
               "answer": "If I had known, I'd have come",
               "choices": [
@@ -74,6 +87,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I had left home earlier, I ___ the train.",
               "translation": "Evden daha erken çıksaydım treni yakalardım.",
               "answer": "would have caught",
@@ -85,6 +99,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If she ___ on time, she would have got the job.",
               "translation": "Zamanında gelseydi işi alırdı.",
               "answer": "had turned up",
@@ -96,6 +111,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If we ___ about the deadline, we would have started earlier.",
               "translation": "Teslim tarihinden haberimiz olsaydı daha erken başlardık. (if'li kısımda would kullanılmaz)",
               "answer": "had known",
@@ -107,6 +123,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Erken çıksaydık uçağı kaçırmazdık.",
               "lang": "tr",
               "answers": [
@@ -136,6 +153,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If I had known, I would have called you.",
               "lang": "en",
               "answers": [
@@ -198,6 +216,27 @@
           "type": "lesson",
           "title": "Kaçan fırsat",
           "description": "wouldn't have, If I hadn't…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "If I hadn't …, I wouldn't have …",
+              "body": "Olumsuz third conditional'da if tarafı **hadn't + V3**, sonuç tarafı **wouldn't have + V3** olur. Cümle sırası değişebilir: *We would have hired her if she had applied earlier.* Sıra değişse de her yarı kendi kalıbını korur.",
+              "examples": [
+                "If you hadn't told me about the job, I wouldn't have applied. — Bana işten bahsetmeseydin başvurmazdım.",
+                "If I had accepted the offer, I would have moved to London. — Teklifi kabul etseydim Londra'ya taşınırdım."
+              ],
+              "tip": "Sırayı çevir ama kalıpları bozma: had V3 her zaman if'in yanında."
+            },
+            {
+              "id": "r2",
+              "title": "decline the offer = kibarca geri çevirmek",
+              "body": "İş dünyasında bir teklifi kibarca reddetmek **decline** ile söylenir: *I'm afraid I have to decline the offer.* **turn down** daha gündelik, **refuse** ise daha sert bir reddir.",
+              "examples": [
+                "She declined the offer politely. — Teklifi kibarca geri çevirdi."
+              ],
+              "tip": "Resmî ret: decline. Gündelik ret: turn down. Sert ret: refuse."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -224,6 +263,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "iş teklifini kibarca 'geri çevirmek'",
               "answer": "decline the offer",
               "choices": [
@@ -243,6 +283,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If the candidate hadn't been so nervous, we ___ him.",
               "translation": "Aday bu kadar gergin olmasaydı onu işe alırdık.",
               "answer": "would have hired",
@@ -254,6 +295,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We wouldn't have missed the deadline if the client ___ the files sooner.",
               "translation": "Müşteri dosyaları daha önce gönderseydi teslim tarihini kaçırmazdık.",
               "answer": "had sent",
@@ -265,6 +307,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If you hadn't told me about the job, I ___ applied.",
               "translation": "Bana o işten bahsetmeseydin başvurmazdım.",
               "answer": "wouldn't have",
@@ -276,6 +319,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Teklifi kabul etseydim Londra'ya taşınırdım.",
               "lang": "tr",
               "answers": [
@@ -304,6 +348,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We would have hired her if she had applied earlier.",
               "lang": "en",
               "answers": [
@@ -479,9 +524,22 @@
           "type": "lesson",
           "title": "Belki olurdu",
           "description": "could have, might have",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "could have / might have = …ebilirdi / belki …ırdı",
+              "body": "Geçmişte kaçırılmış bir **olasılık** için **could have + V3** (yapabilirdik), emin olmadığın bir sonuç için **might have + V3** (belki olurdu) kullanılır. **would have** ise kesin sonuçtur. Üçünde de **have + V3** kısmı değişmez.",
+              "examples": [
+                "If you had applied earlier, you could have got that job. — Erken başvursaydın o işi alabilirdin.",
+                "If it hadn't rained, we could have gone to the beach. — Yağmur yağmasaydı plaja gidebilirdik."
+              ],
+              "tip": "would have = kesin, could have = mümkündü, might have = belki."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'belki kazanırdık' (emin değilsin)",
               "answer": "We might have won",
               "choices": [
@@ -524,6 +582,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If we had had more time, we ___ have finished the report.",
               "translation": "Daha fazla vaktimiz olsaydı raporu bitirebilirdik. (have'in V3'ü: had)",
               "answer": "could",
@@ -535,6 +594,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If he had prepared better, he might ___ the job.",
               "translation": "Daha iyi hazırlansaydı belki işi alırdı.",
               "answer": "have got",
@@ -546,6 +606,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If you had called me, I could have ___ you.",
               "translation": "Beni arasaydın sana yardım edebilirdim.",
               "answer": "helped",
@@ -557,6 +618,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Erken başvursaydın o işi alabilirdin.",
               "lang": "tr",
               "answers": [
@@ -586,6 +648,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If it hadn't rained, we could have gone to the beach.",
               "lang": "en",
               "answers": [
@@ -648,6 +711,27 @@
           "type": "lesson",
           "title": "Sen ne yapardın?",
           "description": "What would you have done if…?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "What would you have done if …?",
+              "body": "Geçmişle ilgili hayalî bir soru **What would you have done if + had V3?** ile sorulur: *What would you have done if you hadn't got the job?* Evet/hayır sorusunda **Would you have + V3** başa gelir.",
+              "examples": [
+                "What would you have done if you had refused the offer? — Teklifi reddetseydin ne yapardın?",
+                "Would you have hired him? — Onu işe alır mıydın?"
+              ],
+              "tip": "Senin yerinde ben: What would you have done in my place?"
+            },
+            {
+              "id": "r2",
+              "title": "attend the meeting (to yok)",
+              "body": "Resmî dilde \"toplantıya katılmak\" **attend + nesne** ile söylenir: *attend the meeting.* Türkçedeki \"-e katılmak\" yüzünden *attend to the meeting* hatası yapılır. **attend to** ise \"ilgilenmek\" demektir.",
+              "examples": [
+                "I'm afraid I can't attend the meeting on Friday. — Maalesef cuma günkü toplantıya katılamıyorum."
+              ],
+              "tip": "attend the meeting: to'suz. attend to = bir işle ilgilenmek."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -674,6 +758,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "resmî e-postada toplantıya 'katılmak'",
               "answer": "attend",
               "choices": [
@@ -693,6 +778,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "What would you have done if you ___ the job?",
               "translation": "İşi alamasaydın ne yapardın?",
               "answer": "hadn't got",
@@ -704,6 +790,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Would you have taken the job if they ___ you more money?",
               "translation": "Sana daha çok para teklif etselerdi işi kabul eder miydin?",
               "answer": "had offered",
@@ -715,6 +802,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If the meeting ___ so long, I would have caught the last ferry.",
               "translation": "Toplantı o kadar uzun sürmeseydi son vapura yetişirdim.",
               "answer": "hadn't lasted",
@@ -726,6 +814,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Teklifi reddetseydin ne yapardın?",
               "lang": "tr",
               "answers": [
@@ -754,6 +843,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Would you have hired him?",
               "lang": "en",
               "answers": [
@@ -869,6 +959,18 @@
           "type": "lesson",
           "title": "Şimdi farklı olurdu",
           "description": "if + had + V3, would + V1 (now)",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Geçmiş karar, bugünkü sonuç",
+              "body": "Geçmişte olmayan bir şeyin **bugünkü** sonucunu anlatırken **mixed conditional** kullanılır: **If + had V3, would + yalın fiil (now)**. *If I had studied law, I would be a lawyer now.* Sonuç bugüne ait olduğu için *would have been* değil **would be** gelir.",
+              "examples": [
+                "If I hadn't made that decision, I wouldn't be here now. — O kararı vermeseydim şimdi burada olmazdım.",
+                "If he had finished his degree, he would have a better job now. — Diplomasını bitirseydi şimdi daha iyi bir işi olurdu."
+              ],
+              "tip": "now kelimesini gördün mü? Sonuç tarafı would + V1."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -895,6 +997,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Hukuk okusaydım şimdi avukat olurdum' sonucu",
               "answer": "I'd be a lawyer now",
               "choices": [
@@ -914,6 +1017,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I had studied law, I ___ a lawyer now.",
               "translation": "Hukuk okusaydım şimdi avukat olurdum.",
               "answer": "would be",
@@ -925,6 +1029,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If she ___ the offer in Berlin, she would be living abroad now.",
               "translation": "Berlin'deki teklifi kabul etseydi şimdi yurt dışında yaşıyor olurdu.",
               "answer": "had accepted",
@@ -936,6 +1041,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If we hadn't moved to İzmir, we ___ each other now.",
               "translation": "İzmir'e taşınmasaydık şimdi birbirimizi tanımazdık.",
               "answer": "wouldn't know",
@@ -947,6 +1053,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "O kararı vermeseydim şimdi burada olmazdım.",
               "lang": "tr",
               "answers": [
@@ -976,6 +1083,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If he had finished his degree, he would have a better job now.",
               "lang": "en",
               "answers": [
@@ -1043,6 +1151,18 @@
           "type": "lesson",
           "title": "Senin yerinde olsam",
           "description": "if + past (genel durum), would have + V3",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Bugünkü kişilik, geçmişteki sonuç",
+              "body": "Hâlâ süren bir özelliğin (utangaçlık, dil bilgisi) **geçmişteki** bir olayı nasıl etkilediğini anlatırken **If + past simple, would have + V3** kullanılır: *If I weren't so shy, I would have spoken to her last night.* Koşul genel ve şimdiki, sonuç ise geçmiştedir.",
+              "examples": [
+                "If I were braver, I would have accepted that job. — Daha cesur olsaydım o işi kabul ederdim.",
+                "If she spoke German, she would have got the job in Munich. — Almanca bilseydi Münih'teki işi alırdı."
+              ],
+              "tip": "Hep böyleysen (were, spoke) ve dün bir şey kaçtıysa (would have V3): ters mixed."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1088,6 +1208,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If I weren't so shy, I ___ to her at the party last night.",
               "translation": "Bu kadar utangaç olmasaydım dün akşam partide onunla konuşurdum.",
               "answer": "would have spoken",
@@ -1099,6 +1220,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If he ___ fluent in English, they would have given him the promotion.",
               "translation": "İngilizcesi akıcı olsaydı ona terfiyi verirlerdi. (Şu an da akıcı değil.)",
               "answer": "were",
@@ -1110,6 +1232,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If Elif ___ so hard-working, the café wouldn't have survived its first year.",
               "translation": "Elif bu kadar çalışkan olmasaydı kafe ilk yılını atlatamazdı.",
               "answer": "weren't",
@@ -1121,6 +1244,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Daha cesur olsaydım o işi kabul ederdim.",
               "lang": "tr",
               "answers": [
@@ -1150,6 +1274,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If she spoke German, she would have got the job in Munich.",
               "lang": "en",
               "answers": [
@@ -1324,9 +1449,32 @@
           "type": "lesson",
           "title": "Geçmiş ve şimdi",
           "description": "would be + -ing, mixed conditional soruları",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "would be + -ing = …yor olurdum",
+              "body": "Bugün farklı bir şey yapıyor olacağını söylerken **would be + -ing** kullanılır: *I'd be working in a bank.* Mixed conditional'da sonuç tarafına sıkça gelir: *If he hadn't accepted the promotion, he wouldn't be living in Ankara now.*",
+              "examples": [
+                "I'd be working in a bank now. — Şimdi bir bankada çalışıyor olurdum.",
+                "If we hadn't relocated, we would be neighbours now. — Taşınmasaydık şimdi komşu olurduk."
+              ],
+              "tip": "Şu an …yor olurdum = would be + -ing. Paralel evrendeki sen."
+            },
+            {
+              "id": "r2",
+              "title": "Hangi yarı hangi zamana ait?",
+              "body": "Mixed conditional'da her yarıya ayrı bak. Geçmişteki olay **had V3**, şimdiki durum **past simple** alır. Bugünkü sonuç **would + V1**, geçmişteki sonuç **would have V3** olur.",
+              "examples": [
+                "Would you be happier now if you had settled abroad? — Yurt dışına yerleşseydin şimdi daha mutlu olur muydun?",
+                "If I didn't love my job, I would have quit years ago. — İşimi sevmeseydim yıllar önce bırakırdım."
+              ],
+              "tip": "Her yarıya ayrı sor: ne zaman? Geçmişse had/have, şimdiyse V2/would."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Şimdi bir bankada çalışıyor olurdum'",
               "answer": "I'd be working in a bank",
               "choices": [
@@ -1369,6 +1517,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If he hadn't accepted the promotion, he ___ in Ankara now.",
               "translation": "Terfiyi kabul etmeseydi şimdi Ankara'da yaşıyor olmazdı.",
               "answer": "wouldn't be living",
@@ -1380,6 +1529,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Would you be happier now if you ___ abroad?",
               "translation": "Yurt dışına yerleşseydin şimdi daha mutlu olur muydun?",
               "answer": "had settled",
@@ -1391,6 +1541,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If I didn't love my job, I ___ years ago.",
               "translation": "İşimi sevmesem yıllar önce bırakırdım.",
               "answer": "would have quit",
@@ -1402,6 +1553,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Taşınmasaydık şimdi komşu olurduk.",
               "lang": "tr",
               "answers": [
@@ -1432,6 +1584,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "If I were qualified, I would have applied for the job.",
               "lang": "en",
               "answers": [
@@ -1495,6 +1648,27 @@
           "type": "lesson",
           "title": "Doğru karar mı?",
           "description": "if it hadn't been for, kararları değerlendirmek",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "If it hadn't been for … = … olmasaydı",
+              "body": "Bir kişinin ya da şeyin geçmişteki rolünü vurgulamak için **If it hadn't been for + isim** kullanılır: *If it hadn't been for my teacher, I couldn't speak English today.* Türkçedeki \"…olmasaydı\" yapısının kalıp karşılığıdır.",
+              "examples": [
+                "If it hadn't been for Kerem, this app wouldn't exist now. — Kerem olmasaydı bu uygulama şimdi var olmazdı.",
+                "If it hadn't been for you, I wouldn't be here. — Sen olmasaydın burada olmazdım."
+              ],
+              "tip": "…olmasaydı = If it hadn't been for … Teşekkür cümlelerinin kahramanı."
+            },
+            {
+              "id": "r2",
+              "title": "make a decision (do değil)",
+              "body": "Karar **verilir** ama İngilizcede fiil **make** olur: *make a decision.* *do a decision* ya da *give a decision* yanlıştır. En üstünlükle: *the hardest decision I have ever made.*",
+              "examples": [
+                "It was the hardest decision I have ever made. — Verdiğim en zor karardı."
+              ],
+              "tip": "Karar make ile verilir: make a decision, made a decision."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1517,6 +1691,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "If it hadn't been for my teacher, I ___ English today.",
               "translation": "Öğretmenim olmasaydı bugün İngilizce konuşamazdım.",
               "answer": "couldn't speak",
@@ -1528,6 +1703,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "It was the hardest decision I have ever ___.",
               "translation": "Şimdiye kadar verdiğim en zor karardı. ('give a decision' denmez)",
               "answer": "made",
@@ -1550,6 +1726,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Kerem olmasaydı bu uygulama şimdi var olmazdı.",
               "lang": "tr",
               "answers": [
@@ -1579,6 +1756,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "If I hadn't relocated, I wouldn't have this career.",
               "lang": "en",
               "answers": [
@@ -1695,6 +1873,27 @@
           "type": "lesson",
           "title": "Kontrol etmeliydim",
           "description": "should have / shouldn't have + V3",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "should have + V3 = …meliydi",
+              "body": "Geçmişte yapılmamış doğru bir şey için **should have + V3**, yapılmış yanlış bir şey için **shouldn't have + V3** kullanılır: *I should have double-checked the numbers.* Bu yapıyla hem kendini hem başkasını eleştirirsin.",
+              "examples": [
+                "We should have checked the invoice. — Faturayı kontrol etmeliydik.",
+                "You shouldn't have sent it without the attachment. — Onu eki olmadan göndermemeliydin."
+              ],
+              "tip": "-meliydi = should have V3. -memeliydi = shouldn't have V3."
+            },
+            {
+              "id": "r2",
+              "title": "Kibar eleştiri: It might have been better to …",
+              "body": "İş e-postasında *You should have waited* doğrudan ve sert durur. Daha kibar bir alternatif: **It might have been better to wait.** Kimseyi suçlamadan hatayı söylemiş olursun.",
+              "examples": [
+                "It might have been better to wait for the client's reply. — Müşterinin cevabını beklemek daha iyi olabilirdi."
+              ],
+              "tip": "Suçlama yerine öneri: It might have been better to…"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -1721,6 +1920,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "iş e-postasında kibar bir eleştiri",
               "answer": "It might have been better to wait",
               "choices": [
@@ -1740,6 +1940,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ have double-checked the numbers before sending the report.",
               "translation": "Raporu göndermeden önce rakamları iki kez kontrol etmeliydim.",
               "answer": "should",
@@ -1751,6 +1952,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You shouldn't have ___ the email to the whole team.",
               "translation": "E-postayı bütün ekibe iletmemeliydin.",
               "answer": "forwarded",
@@ -1762,6 +1964,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ have told me about the problem.",
               "translation": "Bana sorundan bahsetmeliydin. (-meliydin = should have, must have değil)",
               "answer": "should",
@@ -1773,6 +1976,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Faturayı kontrol etmeliydik.",
               "lang": "tr",
               "answers": [
@@ -1794,6 +1998,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "You shouldn't have sent it without the attachment.",
               "lang": "en",
               "answers": [
@@ -1855,9 +2060,22 @@
           "type": "lesson",
           "title": "Gözden kaçırmış olmalı",
           "description": "must have, can't have (çıkarım)",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "must have = …miş olmalı, can't have = …miş olamaz",
+              "body": "Geçmiş hakkında kanıta dayalı bir çıkarım yaparken **must have + V3** (eminim öyle oldu) ve **can't have + V3** (imkânsız) kullanılır: *She must have forgotten.* Olumsuz çıkarım için **mustn't have** kullanılmaz.",
+              "examples": [
+                "She must have forgotten the attachment. — Eki unutmuş olmalı.",
+                "He can't have overlooked such a big mistake. — Bu kadar büyük bir hatayı gözden kaçırmış olamaz."
+              ],
+              "tip": "Kesin oldu: must have. Kesin olmadı: can't have. mustn't have yok."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "güçlü çıkarım: 'kesin unutmuştur'",
               "answer": "She must have forgotten",
               "choices": [
@@ -1900,6 +2118,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He ___ have received our email. He would have replied by now.",
               "translation": "E-postamızı almış olamaz. Alsaydı şimdiye cevap verirdi.",
               "answer": "can't",
@@ -1911,6 +2130,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The office is dark. They must have ___ home.",
               "translation": "Ofis karanlık. Eve gitmiş olmalılar.",
               "answer": "gone",
@@ -1922,6 +2142,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You ___ have been exhausted after that twelve-hour shift.",
               "translation": "O on iki saatlik vardiyadan sonra çok yorulmuş olmalısın.",
               "answer": "must",
@@ -1933,6 +2154,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Eki unutmuş olmalı.",
               "lang": "tr",
               "answers": [
@@ -1955,6 +2177,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "He can't have overlooked such a big mistake.",
               "lang": "en",
               "answers": [
@@ -2129,9 +2352,22 @@
           "type": "lesson",
           "title": "Arayabilirdin",
           "description": "could have, might have, may have",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "could have = sitem, might have = olasılık",
+              "body": "**You could have + V3** \"…ebilirdin (ama yapmadın)\" diye sitem eder: *You could have called!* **might / may have + V3** ise geçmişte olmuş olabilecek bir şeyi tahmin eder: *The courier might have gone to the wrong address.* Olumsuzu **might not / may not have** olur.",
+              "examples": [
+                "You could have sent me a message. I waited for an hour! — Bana mesaj atabilirdin. Bir saat bekledim!",
+                "He might have forgotten the meeting. — Toplantıyı unutmuş olabilir."
+              ],
+              "tip": "could have = arayabilirdin ya! might have = belki aramıştır."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "sitem: 'Arayabilirdin!'",
               "answer": "You could have called!",
               "choices": [
@@ -2174,6 +2410,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The parcel isn't here yet. The courier ___ have gone to the wrong address.",
               "translation": "Koli hâlâ gelmedi. Kurye yanlış adrese gitmiş olabilir.",
               "answer": "might",
@@ -2185,6 +2422,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You could have ___ me a message. I waited for an hour!",
               "translation": "Bana bir mesaj atabilirdin. Bir saat bekledim!",
               "answer": "sent",
@@ -2196,6 +2434,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She ___ have seen the email, so let's call her.",
               "translation": "E-postayı görmemiş olabilir, o yüzden onu arayalım.",
               "answer": "may not",
@@ -2207,6 +2446,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Toplantıyı unutmuş olabilir.",
               "lang": "tr",
               "answers": [
@@ -2230,6 +2470,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We could have finished on time.",
               "lang": "en",
               "answers": [
@@ -2289,6 +2530,27 @@
           "type": "lesson",
           "title": "Ne olmuş olabilir?",
           "description": "must/might/can't have ile soru ve olumsuz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Soru ve olumsuz: Who could have …?",
+              "body": "Geçmişle ilgili tahmin sorusu **could** ile kurulur: *Who could have left the door open?* Olumsuz tahmin **might not have + V3** (olmamış olabilir) ya da **can't have + V3** (olmuş olamaz) ile yapılır.",
+              "examples": [
+                "The client might not have read our email. — Müşteri e-postamızı okumamış olabilir.",
+                "Where could they have gone? — Nereye gitmiş olabilirler?"
+              ],
+              "tip": "Soruda could have, emin olumsuzda can't have, kararsız olumsuzda might not have."
+            },
+            {
+              "id": "r2",
+              "title": "must have been + V3",
+              "body": "Çıkarım edilgen de olabilir: **must/might/can't have been + V3.** *The invoice must have been sent to the old address.* Burada fatura işi yapan değil, işin yapıldığı şeydir.",
+              "examples": [
+                "The invoice must have been sent to the old address. — Fatura eski adrese gönderilmiş olmalı."
+              ],
+              "tip": "-ilmiş olmalı = must have been + V3. been'i atlama."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2315,6 +2577,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "emin bir olumsuz çıkarım: 'onu yapmış olamaz'",
               "answer": "He can't have done it",
               "choices": [
@@ -2334,6 +2597,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Who ___ have left the door open?",
               "translation": "Kapıyı kim açık bırakmış olabilir?",
               "answer": "could",
@@ -2345,6 +2609,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem ___ have written this code. It's full of errors, and he's very careful.",
               "translation": "Bu kodu Kerem yazmış olamaz. Hata dolu ve o çok dikkatlidir.",
               "answer": "can't",
@@ -2356,6 +2621,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The invoice must have been ___ to the old address.",
               "translation": "Fatura eski adrese gönderilmiş olmalı.",
               "answer": "sent",
@@ -2367,6 +2633,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Müşteri e-postamızı okumamış olabilir.",
               "lang": "tr",
               "answers": [
@@ -2391,6 +2658,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Where could they have gone?",
               "lang": "en",
               "answers": [
@@ -2506,6 +2774,27 @@
           "type": "lesson",
           "title": "Duyuruldu",
           "description": "has been + V3, was + V3",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "has been + V3 mı, was + V3 mı?",
+              "body": "Yeni ve hâlâ geçerli bir haber **has/have been + V3** ile verilir: *The budget has been approved.* Tarih ya da zaman belirtilirse **was/were + V3** kullanılır: *The merger was announced yesterday. The bridge was built in 1973.*",
+              "examples": [
+                "The results of the survey have been published. — Anketin sonuçları yayımlandı.",
+                "The project was approved by the board. — Proje yönetim kurulu tarafından onaylandı."
+              ],
+              "tip": "Tarih var: was + V3. Taze haber, tarih yok: has been + V3."
+            },
+            {
+              "id": "r2",
+              "title": "It has been announced that …",
+              "body": "Resmî duyurular kişisiz bir girişle açılır: **It has been announced that …** Kimin duyurduğu değil, haberin kendisi önemlidir.",
+              "examples": [
+                "It has been announced that the headquarters will move. — Genel merkezin taşınacağı duyuruldu."
+              ],
+              "tip": "Duyuruldu ki… = It has been announced that…"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2532,6 +2821,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "resmî şirket duyurusuna giriş",
               "answer": "It has been announced that",
               "choices": [
@@ -2551,6 +2841,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The new budget ___ been approved by the board.",
               "translation": "Yeni bütçe yönetim kurulu tarafından onaylandı.",
               "answer": "has",
@@ -2562,6 +2853,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The merger was ___ at a press conference yesterday.",
               "translation": "Birleşme dün bir basın toplantısında duyuruldu.",
               "answer": "announced",
@@ -2573,6 +2865,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The Bosphorus Bridge ___ in 1973.",
               "translation": "Boğaziçi Köprüsü 1973'te inşa edildi. (yapıldı = edilgen)",
               "answer": "was built",
@@ -2584,6 +2877,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Proje yönetim kurulu tarafından onaylandı.",
               "lang": "tr",
               "answers": [
@@ -2606,6 +2900,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The results of the survey have been published.",
               "lang": "en",
               "answers": [
@@ -2667,6 +2962,28 @@
           "type": "lesson",
           "title": "Şu anda yapılıyor",
           "description": "is being + V3, will be / must be + V3",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "is being + V3 = şu anda …ılıyor",
+              "body": "Bir işin **şu anda yapılmakta** olduğunu anlatırken **is/are being + V3** kullanılır: *The bridge is being repaired now.* **being** atlanırsa cümle \"onarılır\" gibi genel bir anlama kayar.",
+              "examples": [
+                "The bridge is being repaired now. — Köprü şu anda onarılıyor.",
+                "The headquarters is being renovated, so we're working from home. — Genel merkez yenileniyor, bu yüzden evden çalışıyoruz."
+              ],
+              "tip": "-ılıyor (şu an) = is being + V3. being = şu anda."
+            },
+            {
+              "id": "r2",
+              "title": "must be / will be + V3",
+              "body": "Modal ile edilgen **modal + be + V3** olur: *Phones must be switched off. The results will be announced next week.* Modaldan sonra **be** hiç değişmez; *must are* ya da *will is* olmaz.",
+              "examples": [
+                "All visitors must be registered at reception. — Tüm ziyaretçiler resepsiyonda kayıt yaptırmalı.",
+                "The new office will be opened by the mayor. — Yeni ofis belediye başkanı tarafından açılacak."
+              ],
+              "tip": "must/will/can + be + V3: modal'dan sonra hep çıplak be."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -2693,6 +3010,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "resmî duyuruda 'telefonlar kapatılmalı'",
               "answer": "Phones must be switched off",
               "choices": [
@@ -2712,6 +3030,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The headquarters ___ being renovated, so we're working from home.",
               "translation": "Genel merkez yenileniyor, o yüzden evden çalışıyoruz.",
               "answer": "is",
@@ -2723,6 +3042,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "All visitors must ___ registered at reception.",
               "translation": "Tüm ziyaretçiler resepsiyonda kayıt yaptırmalıdır.",
               "answer": "be",
@@ -2734,6 +3054,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The results will be ___ next week.",
               "translation": "Sonuçlar gelecek hafta açıklanacak.",
               "answer": "announced",
@@ -2745,6 +3066,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Köprü şu anda onarılıyor.",
               "lang": "tr",
               "answers": [
@@ -2768,6 +3090,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "The new office will be opened by the mayor.",
               "lang": "en",
               "answers": [
@@ -2939,9 +3262,31 @@
           "type": "lesson",
           "title": "Söylendiğine göre",
           "description": "it is said that, is believed to, is expected to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "It is said that / is said to be",
+              "body": "Doğrulanmamış bilgi haberlerde iki şekilde verilir: **It is said / believed / expected that + cümle** ya da **özne + is said / expected + to + fiil**: *The price is expected to rise.* Türkçedeki \"…olduğu söyleniyor, …mesi bekleniyor\" yapılarının karşılığıdır.",
+              "examples": [
+                "It is said that the company has been sold. — Şirketin satıldığı söyleniyor.",
+                "The price is expected to rise. — Fiyatın artması bekleniyor."
+              ],
+              "tip": "It is said that + cümle. Özne + is said to + fiil. İki yol, aynı dedikodu."
+            },
+            {
+              "id": "r2",
+              "title": "According to mı, In my opinion mı?",
+              "body": "Başkasının bilgisini aktarırken **According to the survey / the spokesperson** kullanılır. Kendi fikrini söylerken **In my opinion** kullanılır; *according to me* doğal değildir.",
+              "examples": [
+                "According to the survey, most people work from home twice a week. — Ankete göre çoğu kişi haftada iki gün evden çalışıyor."
+              ],
+              "tip": "Kaynak başkasıysa according to, kaynak sensen in my opinion."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "haberde doğrulanmamış iddia: '…olduğu söyleniyor'",
               "answer": "is said to be",
               "choices": [
@@ -2961,6 +3306,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "kendi fikrini söylerken 'bana göre'",
               "answer": "In my opinion",
               "choices": [
@@ -2980,6 +3326,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It ___ believed that the company will move its headquarters.",
               "translation": "Şirketin genel merkezini taşıyacağına inanılıyor.",
               "answer": "is",
@@ -2991,6 +3338,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The minister is expected ___ the plan tomorrow.",
               "translation": "Bakanın planı yarın açıklaması bekleniyor.",
               "answer": "to announce",
@@ -3002,6 +3350,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "___ the survey, most people work from home twice a week.",
               "translation": "Ankete göre insanların çoğu haftada iki gün evden çalışıyor.",
               "answer": "According to",
@@ -3013,6 +3362,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şirketin satıldığı söyleniyor.",
               "lang": "tr",
               "answers": [
@@ -3037,6 +3387,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The price is expected to rise.",
               "lang": "en",
               "answers": [
@@ -3097,6 +3448,27 @@
           "type": "lesson",
           "title": "Basın bülteni",
           "description": "passive ile resmî duyuru ve e-posta",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Basın bülteninde edilgen",
+              "body": "Resmî duyurularda her zaman edilgen kullanılır, sadece zaman değişir: **will be informed** (gelecek), **has been downloaded** (bugüne kadar), **is going to be opened** (plan). Hepsinde son parça **be/been + V3**'tür.",
+              "examples": [
+                "The new product will be launched next month. — Yeni ürün gelecek ay piyasaya sürülecek.",
+                "The merger has not been approved yet. — Birleşme henüz onaylanmadı."
+              ],
+              "tip": "Zaman ne olursa olsun edilgenin kuyruğu aynı: be/been + V3."
+            },
+            {
+              "id": "r2",
+              "title": "We are pleased to inform you",
+              "body": "Resmî bir duyuruya iyi haberi vererek başlamak için **We are pleased to inform you that …** kullanılır. Kötü haber için **We regret to inform you that …** kalıbı vardır.",
+              "examples": [
+                "We are pleased to inform you that the new branch will open in September. — Yeni şubenin eylülde açılacağını bildirmekten memnuniyet duyarız."
+              ],
+              "tip": "İyi haber: pleased to inform. Kötü haber: regret to inform."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3123,6 +3495,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "resmî duyuruda 'sizi bilgilendirmek isteriz'",
               "answer": "We are pleased to inform you",
               "choices": [
@@ -3142,6 +3515,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Staff will be ___ of any changes by email.",
               "translation": "Personel her türlü değişiklikten e-postayla haberdar edilecek.",
               "answer": "informed",
@@ -3153,6 +3527,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The app has been ___ by more than a million users.",
               "translation": "Uygulama bir milyondan fazla kullanıcı tarafından indirildi.",
               "answer": "downloaded",
@@ -3164,6 +3539,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The new branch is going to ___ opened in September.",
               "translation": "Yeni şube eylülde açılacak.",
               "answer": "be",
@@ -3175,6 +3551,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Yeni ürün gelecek ay piyasaya sürülecek.",
               "lang": "tr",
               "answers": [
@@ -3198,6 +3575,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The merger has not been approved yet.",
               "lang": "en",
               "answers": [
@@ -3312,9 +3690,32 @@
           "type": "lesson",
           "title": "Önerdi",
           "description": "suggest + -ing / that, recommend",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "suggest + -ing / suggest that we + V1",
+              "body": "**suggest** iki kalıpla kullanılır: **suggest + -ing** (*She suggested taking a break*) ya da **suggest that + özne + yalın fiil** (*Sam suggested that we take the train*). *suggested us to take* yanlıştır; suggest kişi + to almaz.",
+              "examples": [
+                "Elif suggested trying a new menu. — Elif yeni bir menü denemeyi önerdi.",
+                "Sam suggested that we take the train instead. — Sam onun yerine trene binmemizi önerdi."
+              ],
+              "tip": "suggest + -ing ya da suggest that we + V1. suggest me to asla."
+            },
+            {
+              "id": "r2",
+              "title": "recommend + -ing",
+              "body": "**recommend** de fiille birlikte **-ing** alır: *I'd recommend trying the fish.* Bir yer ya da şeyi önermek için doğrudan nesne yeterlidir: *I recommend this restaurant.*",
+              "examples": [
+                "He recommended booking a table in advance. — Önceden masa ayırtmayı tavsiye etti.",
+                "I'd recommend trying the fish. — Balığı denemenizi tavsiye ederim."
+              ],
+              "tip": "Tavsiye edilen eylem -ing: recommend booking, recommend trying."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Bence biraz ara verelim' sözünü aktaran fiil",
               "answer": "suggested",
               "choices": [
@@ -3338,6 +3739,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Ara vermeyi önerdi' (doğru kalıp)",
               "answer": "She suggested taking a break",
               "choices": [
@@ -3357,6 +3759,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Kerem suggested ___ the meeting to Friday.",
               "translation": "Kerem toplantıyı cumaya almayı önerdi.",
               "answer": "moving",
@@ -3368,6 +3771,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I'd recommend ___ the fish. It's excellent here.",
               "translation": "Balığı denemenizi tavsiye ederim. Burada harikadır.",
               "answer": "trying",
@@ -3379,6 +3783,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Sam suggested that we ___ the train instead.",
               "translation": "Sam onun yerine trene binmemizi önerdi.",
               "answer": "take",
@@ -3390,6 +3795,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Elif yeni bir menü denemeyi önerdi.",
               "lang": "tr",
               "answers": [
@@ -3412,6 +3818,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "He recommended booking a table in advance.",
               "lang": "en",
               "answers": [
@@ -3475,6 +3882,28 @@
           "type": "lesson",
           "title": "İnkâr etti, kabul etti",
           "description": "deny / admit + -ing, refuse + to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "deny / admit + -ing",
+              "body": "**deny** (inkâr etmek) ve **admit** (kabul etmek, itiraf etmek) arkasından fiil gelirse **-ing** alır: *He denied taking the money. She admitted making a mistake.* *denied to take* yanlıştır.",
+              "examples": [
+                "The manager denied reading the email. — Müdür e-postayı okuduğunu inkâr etti.",
+                "She admitted making a mistake. — Hata yaptığını kabul etti."
+              ],
+              "tip": "İnkâr da itiraf da -ing ile: denied taking, admitted making."
+            },
+            {
+              "id": "r2",
+              "title": "refuse + to",
+              "body": "**refuse** (reddetmek) ise **to + yalın fiil** alır: *She refused to sign the contract.* Bunu deny ile karıştırma: deny bir şeyi yaptığını inkâr etmek, refuse bir şeyi yapmayı reddetmektir.",
+              "examples": [
+                "She refused to sign the contract. — Sözleşmeyi imzalamayı reddetti.",
+                "They refused to give us a discount. — Bize indirim yapmayı reddettiler."
+              ],
+              "tip": "Yapmadım diyorsa deny + -ing. Yapmam diyorsa refuse + to."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3501,6 +3930,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Hayır, parayı ben almadım!' sözünü aktaran fiil",
               "answer": "denied",
               "choices": [
@@ -3524,6 +3954,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The manager denied ___ the email.",
               "translation": "Müdür e-postayı okuduğunu inkâr etti.",
               "answer": "reading",
@@ -3535,6 +3966,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He admitted ___ the deadline.",
               "translation": "Teslim tarihini kaçırdığını kabul etti.",
               "answer": "missing",
@@ -3546,6 +3978,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "She refused ___ the contract.",
               "translation": "Sözleşmeyi imzalamayı reddetti.",
               "answer": "to sign",
@@ -3557,6 +3990,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hata yaptığını kabul etti.",
               "lang": "tr",
               "answers": [
@@ -3584,6 +4018,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "They refused to give us a discount.",
               "lang": "en",
               "answers": [
@@ -3762,6 +4197,18 @@
           "type": "lesson",
           "title": "Israr etti, suçladı",
           "description": "insist on, accuse … of, apologise for",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "insist on, accuse … of, apologise for + -ing",
+              "body": "Bu aktarma fiilleri sabit edat alır ve arkasından **-ing** gelir: **insist on paying** (ödemekte ısrar etmek), **accuse someone of lying** (birini yalan söylemekle suçlamak), **apologise for being late** (geç kaldığı için özür dilemek).",
+              "examples": [
+                "She accused us of lying. — Bizi yalan söylemekle suçladı.",
+                "He insisted on paying for dinner. — Akşam yemeğini ödemekte ısrar etti."
+              ],
+              "tip": "Israr on, suçlama of, özür for. Üçünün de arkası -ing."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3788,6 +4235,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Hayır, hesabı kesinlikle ben ödüyorum!' sözünün aktarımı",
               "answer": "insisted on paying",
               "choices": [
@@ -3807,6 +4255,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "My boss insisted ___ checking every report herself.",
               "translation": "Patronum her raporu kendisi kontrol etmekte ısrar etti.",
               "answer": "on",
@@ -3818,6 +4267,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "They accused him ___ lying.",
               "translation": "Onu yalan söylemekle suçladılar. ('-mekle' = with değil)",
               "answer": "of",
@@ -3829,6 +4279,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She apologised ___ being late.",
               "translation": "Geç kaldığı için özür diledi.",
               "answer": "for",
@@ -3840,6 +4291,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bizi yalan söylemekle suçladı.",
               "lang": "tr",
               "answers": [
@@ -3861,6 +4313,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "He insisted on paying for dinner.",
               "lang": "en",
               "answers": [
@@ -3925,6 +4378,28 @@
           "type": "lesson",
           "title": "Uyardı, söz verdi",
           "description": "warn / promise + to, warn someone not to, tell vs say",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "warn someone not to, promise to",
+              "body": "**warn + kişi + (not) to + fiil** birini uyarmaktır: *She warned us not to sign anything.* **not**, **to**'nun önüne gelir. **promise + to + fiil** söz vermektir: *He promised to send the report.*",
+              "examples": [
+                "She warned us not to be late. — Geç kalmamamız konusunda bizi uyardı.",
+                "He promised to call me back. — Beni geri arayacağına söz verdi."
+              ],
+              "tip": "Olumsuz uyarı: warn us not to. not, to'nun önünde durur."
+            },
+            {
+              "id": "r2",
+              "title": "told me ama said that",
+              "body": "Aktarmada kişi söyleniyorsa **tell + kişi** kullanılır: *He told me that the price would go up.* Kişi yoksa **say** kullanılır: *He said that …* *He said me* her seviyede yanlıştır.",
+              "examples": [
+                "He told me that the price would go up. — Bana fiyatın artacağını söyledi.",
+                "She told me that the meeting had been cancelled. — Bana toplantının iptal edildiğini söyledi."
+              ],
+              "tip": "tell bir kişiye söyler, say havaya söyler: told me, said that."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -3951,6 +4426,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Bir daha geç kalmayacağım' sözünü aktaran fiil",
               "answer": "promised",
               "choices": [
@@ -3974,6 +4450,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She warned us ___ to sign anything without reading it.",
               "translation": "Okumadan hiçbir şey imzalamamamız konusunda bizi uyardı.",
               "answer": "not",
@@ -3985,6 +4462,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He promised ___ me the report by Friday.",
               "translation": "Raporu cumaya kadar bana göndereceğine söz verdi.",
               "answer": "to send",
@@ -3996,6 +4474,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "He ___ me that the price would go up.",
               "translation": "Bana fiyatın artacağını söyledi. ('said me' denmez)",
               "answer": "told",
@@ -4007,6 +4486,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Geç kalmamamız konusunda bizi uyardı.",
               "lang": "tr",
               "answers": [
@@ -4028,6 +4508,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "He promised to call me back.",
               "lang": "en",
               "answers": [
@@ -4146,6 +4627,18 @@
           "type": "lesson",
           "title": "Olup olmadığını sordu",
           "description": "asked if / whether + özne + fiil",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "asked if / whether + düz cümle",
+              "body": "Evet/hayır soruları **asked if / whether** ile aktarılır ve soru düzeni bozulur: *She asked if I had finished*, *if had I finished* değil. Zaman da bir adım geri kayar: **can → could, has been → had been.** **whether** daha resmîdir ve tutanaklarda tercih edilir.",
+              "examples": [
+                "She asked me if I wanted coffee. — Bana kahve isteyip istemediğimi sordu.",
+                "He asked whether the budget had been approved. — Bütçenin onaylanıp onaylanmadığını sordu."
+              ],
+              "tip": "-ip -mediğini = if/whether. Ardından özne + fiil, soru düzeni yok."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -4172,6 +4665,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Bitirip bitirmediğimi sordu' (doğru kalıp)",
               "answer": "She asked if I had finished",
               "choices": [
@@ -4191,6 +4685,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "He asked ___ the budget had been approved.",
               "translation": "Bütçenin onaylanıp onaylanmadığını sordu.",
               "answer": "whether",
@@ -4202,6 +4697,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The client asked if we ___ deliver by Monday.",
               "translation": "Müşteri pazartesiye kadar teslim edip edemeyeceğimizi sordu.",
               "answer": "could",
@@ -4213,6 +4709,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She wanted to know whether the meeting ___ postponed.",
               "translation": "Toplantının ertelenip ertelenmediğini öğrenmek istedi.",
               "answer": "had been",
@@ -4224,6 +4721,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bana kahve isteyip istemediğimi sordu.",
               "lang": "tr",
               "answers": [
@@ -4250,6 +4748,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "They asked whether the attendees had received the agenda.",
               "lang": "en",
               "answers": [
@@ -4312,9 +4811,22 @@
           "type": "lesson",
           "title": "Ne zaman diye sordu",
           "description": "asked when / where / why + özne + fiil",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "asked when / where / why + özne + fiil",
+              "body": "Soru kelimeli sorular aktarılırken soru kelimesi kalır, ama arkası **düz cümle** olur: *He asked when the meeting was*, *when was the meeting* değil. **did** kaybolur, zaman bir adım geri kayar: *She asked why I was late.*",
+              "examples": [
+                "She asked why I was late. — Neden geç kaldığımı sordu.",
+                "The attendees wanted to know when the results would be announced. — Katılımcılar sonuçların ne zaman açıklanacağını öğrenmek istediler."
+              ],
+              "tip": "Soru kelimesi kalır, soru düzeni gider: asked where I lived."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'Toplantı ne zaman?' sorusunun aktarımı",
               "answer": "He asked when the meeting was",
               "choices": [
@@ -4357,6 +4869,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She wanted to know where the new office ___.",
               "translation": "Yeni ofisin nerede olduğunu öğrenmek istedi.",
               "answer": "was",
@@ -4368,6 +4881,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The CEO asked why the budget ___ been cut.",
               "translation": "CEO bütçenin neden kesildiğini sordu.",
               "answer": "had",
@@ -4379,6 +4893,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I asked them how long the project ___ take.",
               "translation": "Projenin ne kadar süreceğini onlara sordum.",
               "answer": "would",
@@ -4390,6 +4905,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Neden geç kaldığımı sordu.",
               "lang": "tr",
               "answers": [
@@ -4414,6 +4930,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The attendees wanted to know when the results would be announced.",
               "lang": "en",
               "answers": [
@@ -4588,9 +5105,32 @@
           "type": "lesson",
           "title": "Zaman kaydırma",
           "description": "will → would, is → was, today → that day",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "today → that day, tomorrow → the following day",
+              "body": "Söz başka bir gün aktarılıyorsa zaman ve yer kelimeleri de kayar: **today → that day, tomorrow → the following day / the next day, yesterday → the day before, here → there.** Tutanakta *She said she would send it today* yazmak, okuyan kişi için yanlış bir günü gösterir.",
+              "examples": [
+                "She said that the budget would be approved the following day. — Bütçenin ertesi gün onaylanacağını söyledi.",
+                "He said that the minutes would be ready the next day. — Tutanağın ertesi gün hazır olacağını söyledi."
+              ],
+              "tip": "Zaman kayarsa takvim de kayar: today → that day, tomorrow → the following day."
+            },
+            {
+              "id": "r2",
+              "title": "are → were, have booked → had booked",
+              "body": "Aktarılan cümlede şimdiki zamanlar bir adım geri gider: **are postponing → were postponing**, **have booked → had booked**. Türkçe aktarımda zaman değişmediği için bu kayma çoğu zaman unutulur.",
+              "examples": [
+                "He said they were postponing the launch. — Lansmanı ertelediklerini söyledi.",
+                "She told us that she had sent the agenda. — Bize gündemi gönderdiğini söyledi."
+              ],
+              "tip": "Aktarırken her fiil bir basamak iner: are → were, have → had."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî tutanakta 'ertesi gün'",
               "answer": "the following day",
               "choices": [
@@ -4633,6 +5173,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "'I will send the update today.' → She said she ___ send the update that day.",
               "translation": "'Güncellemeyi bugün göndereceğim.' → O gün güncellemeyi göndereceğini söyledi.",
               "answer": "would",
@@ -4644,6 +5185,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "'We are postponing the launch.' → He said they ___ postponing the launch.",
               "translation": "'Lansmanı erteliyoruz.' → Lansmanı ertelediklerini söyledi.",
               "answer": "were",
@@ -4655,6 +5197,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "'I have booked the room.' → She told us she ___ booked the room.",
               "translation": "'Odayı ayırttım.' → Bize odayı ayırttığını söyledi.",
               "answer": "had",
@@ -4666,6 +5209,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bütçenin ertesi gün onaylanacağını söyledi.",
               "lang": "tr",
               "answers": [
@@ -4695,6 +5239,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "She told us that she had sent the agenda.",
               "lang": "en",
               "answers": [
@@ -4757,9 +5302,32 @@
           "type": "lesson",
           "title": "E-postayla aktar",
           "description": "It was agreed that, asked attendees to, follow up on",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "It was agreed that / asked attendees to",
+              "body": "Tutanakta kararlar kişisiz bir yapıyla yazılır: **It was agreed that + cümle.** İstekler **asked + kişi + to + fiil** ile aktarılır: *The chair asked all attendees to send their reports.*",
+              "examples": [
+                "It was agreed that the launch would be postponed until June. — Lansmanın hazirana ertelenmesine karar verildi.",
+                "The chair asked all attendees to send their reports by Friday. — Toplantı başkanı tüm katılımcılardan raporlarını cumaya kadar göndermelerini istedi."
+              ],
+              "tip": "Karar: It was agreed that. İstek: asked them to + fiil."
+            },
+            {
+              "id": "r2",
+              "title": "Please find … attached / follow up on",
+              "body": "İş e-postasında ek gönderirken **Please find the minutes attached.** yazılır. Bir konuyu takip etmek için **I'd like to follow up on …** kullanılır; **on** atlanmaz.",
+              "examples": [
+                "Please find the minutes attached to this email. — Tutanak bu e-postanın ekindedir.",
+                "I'd like to follow up on the budget. — Bütçe konusunu takip etmek istiyorum."
+              ],
+              "tip": "Ek: Please find attached. Takip: follow up on."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "resmî e-postada 'konuyu takip etmek'",
               "answer": "I'd like to follow up on",
               "choices": [
@@ -4798,6 +5366,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It ___ agreed that the launch would be postponed until June.",
               "translation": "Lansmanın hazirana kadar ertelenmesine karar verildi.",
               "answer": "was",
@@ -4809,6 +5378,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The chair asked all attendees ___ their reports by Friday.",
               "translation": "Başkan tüm katılımcılardan raporlarını cumaya kadar göndermelerini istedi.",
               "answer": "to send",
@@ -4820,6 +5390,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Please find the minutes ___ to this email.",
               "translation": "Tutanak bu e-postanın ekindedir.",
               "answer": "attached",
@@ -4974,9 +5545,22 @@
           "type": "lesson",
           "title": "Tamir ettirdim",
           "description": "have something done",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have + nesne + V3 = …tirmek",
+              "body": "İşi kendin yapmayıp başkasına yaptırdığında **have + nesne + V3** kullanılır: *I had my hair cut.* (Saçımı kestirdim.) *I cut my hair* \"saçımı kendim kestim\" demektir. Türkçedeki \"-tir/-dir\" ettirgen ekinin karşılığıdır.",
+              "examples": [
+                "We had the contract translated into English. — Sözleşmeyi İngilizceye çevirttik.",
+                "I'm having my flat renovated. — Daireme tadilat yaptırıyorum."
+              ],
+              "tip": "-tirdim = had + şey + V3. Kuaför keser, sen had your hair cut."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Kuaförde saçımı kestirdim.",
               "answer": "I had my hair cut.",
               "choices": [
@@ -5000,6 +5584,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We had the boiler ___ last week.",
               "translation": "Geçen hafta kombiyi tamir ettirdik.",
               "answer": "repaired",
@@ -5011,6 +5596,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif ___ the café walls painted last month.",
               "translation": "Elif geçen ay kafenin duvarlarını boyattı.",
               "answer": "had",
@@ -5022,6 +5608,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sözleşmeyi İngilizceye çevirttik.",
               "lang": "tr",
               "answers": [
@@ -5044,6 +5631,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Where do you usually have your documents ___?",
               "translation": "Belgelerini genelde nerede bastırıyorsun?",
               "answer": "printed",
@@ -5055,6 +5643,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I'm having my flat renovated.",
               "lang": "en",
               "answers": [
@@ -5117,6 +5706,18 @@
           "type": "lesson",
           "title": "Hizmet almak",
           "description": "get something done, going to have / need to get",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "get something done (gündelik)",
+              "body": "**get + nesne + V3** de \"yaptırmak\" demektir ama daha gündelik bir tondadır: *You should get your eyes checked.* Resmî e-postada **have** daha uygundur: *We will have it repaired.* Gelecekte yaptıracağın işler için **going to have / get** kullanılır.",
+              "examples": [
+                "I'm going to have my car repaired tomorrow. — Arabamı yarın tamir ettireceğim.",
+                "Can we get these posters printed by Friday? — Bu posterleri cumaya kadar bastırabilir miyiz?"
+              ],
+              "tip": "Arkadaşa: get it fixed. Müşteriye: have it repaired."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -5143,6 +5744,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You should get your eyes ___.",
               "translation": "Gözlerini kontrol ettirmelisin.",
               "answer": "checked",
@@ -5154,6 +5756,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We're going to ___ the furniture delivered on Monday.",
               "translation": "Mobilyaları pazartesi teslim ettireceğiz.",
               "answer": "get",
@@ -5165,6 +5768,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Arabamı yarın tamir ettireceğim.",
               "lang": "tr",
               "answers": [
@@ -5193,6 +5797,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Can we get these posters printed by Friday?",
               "lang": "en",
               "answers": [
@@ -5214,6 +5819,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî e-postada 'tamir ettireceğiz'",
               "answer": "We will have it repaired.",
               "choices": [
@@ -5392,9 +5998,22 @@
           "type": "lesson",
           "title": "Ona yaptırdım",
           "description": "have someone do, get someone to do",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have someone do / get someone to do",
+              "body": "Kişiyi söylüyorsan iki kalıp var: **have + kişi + yalın fiil** (*I had Deniz check the invoices*) ve **get + kişi + to + fiil** (*I'll get Kerem to check the code*). **get** kalıbında ikna etme anlamı da vardır. **have** ile **to** kullanılmaz.",
+              "examples": [
+                "I had Deniz check the invoices. — Faturaları Deniz'e kontrol ettirdim.",
+                "Sam got his students to write a short essay. — Sam öğrencilerine kısa bir makale yazdırdı."
+              ],
+              "tip": "have biri do (to yok), get biri to do (to var)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Yazıcıyı teknisyene kontrol ettirdim.",
               "answer": "I had the technician check it.",
               "choices": [
@@ -5414,6 +6033,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'll get Kerem ___ the code before we launch.",
               "translation": "Yayına almadan önce kodu Kerem'e kontrol ettireceğim.",
               "answer": "to check",
@@ -5425,6 +6045,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The manager had his assistant ___ the report.",
               "translation": "Müdür raporu asistanına bastırdı.",
               "answer": "print",
@@ -5436,6 +6057,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Faturaları Deniz'e kontrol ettirdim.",
               "lang": "tr",
               "answers": [
@@ -5457,6 +6079,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We couldn't ___ the supplier to deliver on time.",
               "translation": "Tedarikçiye zamanında teslim ettiremedik.",
               "answer": "get",
@@ -5468,6 +6091,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Sam got his students to write a short essay.",
               "lang": "en",
               "answers": [
@@ -5489,6 +6113,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ikna ederek imzalatmak",
               "answer": "get him to sign",
               "choices": [
@@ -5526,9 +6151,32 @@
           "type": "lesson",
           "title": "Başıma geldi",
           "description": "have something stolen, have your car serviced",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I had my phone stolen = telefonum çalındı",
+              "body": "**have + nesne + V3** istemediğin, başına gelen olaylar için de kullanılır: *I had my phone stolen.* Burada sen kimseye bir şey yaptırmadın; olay senin eşyana oldu. *My phone was stolen* ile aynı anlamdadır, ama vurgu kişidedir.",
+              "examples": [
+                "She had her bag stolen on the tram. — Tramvayda çantası çalındı.",
+                "We had our flight cancelled twice last year. — Geçen yıl uçuşumuz iki kez iptal edildi."
+              ],
+              "tip": "had + eşya + stolen: yaptırmadın, başına geldi."
+            },
+            {
+              "id": "r2",
+              "title": "have your car serviced: düzenli hizmet",
+              "body": "Bakım, montaj ve yenileme gibi düzenli hizmetler de **have + nesne + V3** ile anlatılır: *How often do you have your car serviced?* Soru ve olumsuzda **do/does/did** kullanılır, *have* yardımcı fiil gibi davranmaz.",
+              "examples": [
+                "We had a new air conditioner installed in the office. — Ofise yeni bir klima taktırdık.",
+                "They had the old building renovated last year. — Eski binayı geçen yıl yenilettiler."
+              ],
+              "tip": "Soruda do gerekir: How often do you have it serviced?"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Metroda telefonum çalındı.",
               "answer": "I had my phone stolen.",
               "choices": [
@@ -5552,6 +6200,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She had her bag ___ on the tram.",
               "translation": "Tramvayda çantası çalındı.",
               "answer": "stolen",
@@ -5563,6 +6212,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We had our flight ___ twice last year.",
               "translation": "Geçen yıl uçuşumuz iki kez iptal edildi.",
               "answer": "cancelled",
@@ -5574,6 +6224,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Ofise yeni bir klima taktırdık.",
               "lang": "tr",
               "answers": [
@@ -5598,6 +6249,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "How often do you have your car ___?",
               "translation": "Arabana ne sıklıkla bakım yaptırırsın?",
               "answer": "serviced",
@@ -5609,6 +6261,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "They had the old building renovated last year.",
               "lang": "en",
               "answers": [
@@ -5749,9 +6402,22 @@
           "type": "lesson",
           "title": "Hiç bu kadar…",
           "description": "Never have I…, Rarely do we…, Seldom…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Never have I …: devrik vurgu",
+              "body": "**Never, Rarely, Seldom** gibi olumsuz zarflar resmî konuşmada cümle başına gelince yardımcı fiil **özneden önce** gelir: *Never have I seen such a presentation.* Yardımcı fiil yoksa **do/does/did** eklenir: *Rarely does the board agree.*",
+              "examples": [
+                "Never have I seen such an impressive city. — Hiç bu kadar etkileyici bir şehir görmedim.",
+                "Rarely do we see results like these. — Böyle sonuçları nadiren görürüz."
+              ],
+              "tip": "Never başa geldiyse soru gibi devir: Never have I, Rarely do we."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "vurgulu: 'Böyle bir şeyi hiç görmedim.'",
               "answer": "Never have I seen this.",
               "choices": [
@@ -5771,6 +6437,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Never ___ I seen such an impressive presentation.",
               "translation": "Hiç bu kadar etkileyici bir sunum görmedim.",
               "answer": "have",
@@ -5782,6 +6449,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Rarely ___ the board agree on anything so quickly.",
               "translation": "Yönetim kurulu bir konuda nadiren bu kadar hızlı anlaşır.",
               "answer": "does",
@@ -5793,6 +6461,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Seldom ___ we receive such positive feedback.",
               "translation": "Bu kadar olumlu geri bildirimi nadiren alırız.",
               "answer": "do",
@@ -5804,6 +6473,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hiç bu kadar etkileyici bir şehir görmedim.",
               "lang": "tr",
               "answers": [
@@ -5828,6 +6498,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Rarely do we see results like these.",
               "lang": "en",
               "answers": [
@@ -5889,9 +6560,22 @@
           "type": "lesson",
           "title": "Sadece o değil",
           "description": "Not only… but also",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Not only did … but … also",
+              "body": "**Not only** cümle başına gelirse ilk yarı devrik olur: *Not only did she win …* (*be* ile: *Not only was the project late …*). İkinci yarı normal kalır ve **but … also** ile bağlanır: *but it was also over budget.*",
+              "examples": [
+                "Not only was the report late, but it was also incomplete. — Rapor sadece geç gelmedi, eksikti de.",
+                "Not only did she reveal the plan, but she also explained the risks. — Sadece planı açıklamakla kalmadı, riskleri de anlattı."
+              ],
+              "tip": "İlk yarı devrik (did she), ikinci yarı düz (she also)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "doğru devrik yapı",
               "answer": "Not only did she win",
               "choices": [
@@ -5915,6 +6599,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Not only ___ the project late, but it was also over budget.",
               "translation": "Proje sadece gecikmekle kalmadı, bütçeyi de aştı.",
               "answer": "was",
@@ -5926,6 +6611,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Not only did the company ___ its profits, but it also hired 200 people.",
               "translation": "Şirket sadece kârını artırmakla kalmadı, 200 kişiyi de işe aldı.",
               "answer": "increase",
@@ -5937,6 +6623,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Not only did they apologise, but they ___ offered us a refund.",
               "translation": "Sadece özür dilemekle kalmadılar, bize para iadesi de teklif ettiler.",
               "answer": "also",
@@ -5948,6 +6635,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Rapor sadece geç gelmedi, eksikti de.",
               "lang": "tr",
               "answers": [
@@ -5973,6 +6661,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Not only did she reveal the plan, but she also explained the risks.",
               "lang": "en",
               "answers": [
@@ -5994,6 +6683,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî bir konuşmaya en uygun",
               "answer": "Not only is it costly…",
               "choices": [
@@ -6158,9 +6848,22 @@
           "type": "lesson",
           "title": "Daha yeni…",
           "description": "Hardly… when, No sooner… than",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "No sooner … than, Hardly … when = …ir …mez",
+              "body": "\"Eve varır varmaz telefon çaldı\" resmî dilde **No sooner had I got home than the phone rang** ile söylenir. **Hardly** ile ise **when** gelir: *Hardly had the meeting started when the power went out.* İlk yarı **had + özne + V3** biçiminde devriktir. Günlük karşılığı **As soon as …** olur.",
+              "examples": [
+                "No sooner had I got home than the phone rang. — Eve varır varmaz telefon çaldı.",
+                "Hardly had the results been revealed when the share price fell. — Sonuçlar açıklanır açıklanmaz hisse fiyatı düştü."
+              ],
+              "tip": "No sooner → than (comparative gibi). Hardly → when. Karıştırma."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'No sooner' ile kullanılan bağlaç",
               "answer": "than",
               "choices": [
@@ -6184,6 +6887,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "No sooner had we sat down ___ the fire alarm went off.",
               "translation": "Daha yeni oturmuştuk ki yangın alarmı çaldı.",
               "answer": "than",
@@ -6195,6 +6899,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Hardly had the meeting started ___ the power went out.",
               "translation": "Toplantı daha yeni başlamıştı ki elektrikler kesildi.",
               "answer": "when",
@@ -6206,6 +6911,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "No sooner ___ she sent the email than she noticed the mistake.",
               "translation": "E-postayı gönderir göndermez hatayı fark etti.",
               "answer": "had",
@@ -6217,6 +6923,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Eve varır varmaz telefon çaldı.",
               "lang": "tr",
               "answers": [
@@ -6243,6 +6950,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hardly had the results been revealed when the share price fell.",
               "lang": "en",
               "answers": [
@@ -6263,6 +6971,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'No sooner had I…' kalıbının gündelik karşılığı",
               "answer": "As soon as I…",
               "choices": [
@@ -6324,9 +7033,31 @@
           "type": "lesson",
           "title": "Hiçbir koşulda",
           "description": "Under no circumstances + tekrar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Under no circumstances should …",
+              "body": "**Under no circumstances** (hiçbir koşulda) da cümle başında devrik yapı ister: *Under no circumstances should visitors enter alone.* Yardımcı fiil gelecek için **will**, kural için **should**, genel durum için **do** olur.",
+              "examples": [
+                "Under no circumstances should you leave the door open. — Hiçbir koşulda kapıyı açık bırakmayın.",
+                "Under no circumstances will the company share customer data. — Şirket hiçbir koşulda müşteri verilerini paylaşmayacak."
+              ],
+              "tip": "Under no circumstances + should/will/do + özne. Kural metinlerinin imzası."
+            },
+            {
+              "id": "r2",
+              "title": "Devrik yapı resmîdir",
+              "body": "Devrik cümleler konuşmalarda, raporlarda ve resmî duyurularda kullanılır. Ekip arkadaşına yazdığın gündelik bir mesajda *Under no circumstances should you touch the server* tuhaf durur; **Don't touch the server, OK?** yeterlidir.",
+              "examples": [
+                "Don't touch the server, OK? — Sunucuya dokunma, tamam mı?"
+              ],
+              "tip": "Devrik yapı takım elbisedir: toplantıda giy, mesajlaşırken çıkar."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "hiçbir koşulda",
               "answer": "under no circumstances",
               "choices": [
@@ -6346,6 +7077,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Under no circumstances ___ visitors enter the warehouse alone.",
               "translation": "Ziyaretçiler hiçbir koşulda depoya yalnız girmemeli.",
               "answer": "should",
@@ -6357,6 +7089,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Under no circumstances will the company ___ customer data.",
               "translation": "Şirket hiçbir koşulda müşteri verilerini paylaşmayacaktır.",
               "answer": "share",
@@ -6368,6 +7101,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Under no circumstances ___ we accept late payments.",
               "translation": "Geç ödemeleri hiçbir koşulda kabul etmeyiz. (Türkçedeki gibi çift olumsuz yok!)",
               "answer": "do",
@@ -6379,6 +7113,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hiçbir koşulda kapıyı açık bırakmayın.",
               "lang": "tr",
               "answers": [
@@ -6424,6 +7159,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "ekip arkadaşına gündelik mesaj",
               "answer": "Don't touch the server, OK?",
               "choices": [
@@ -6539,9 +7275,22 @@
           "type": "lesson",
           "title": "Karar vermek",
           "description": "make a decision, take responsibility, run a business",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "make a decision, take responsibility, run a business",
+              "body": "İş dilinde fiil-isim eşleşmeleri sabittir: **make** a decision (karar vermek), **take** responsibility (sorumluluk almak), **run** a business (işletme yönetmek), **have** a meeting (toplantı yapmak). Türkçedeki \"vermek, yapmak\" fiillerini birebir çevirmek (*give a decision, do a meeting*) yanlış olur.",
+              "examples": [
+                "We had to make a difficult decision. — Zor bir karar vermek zorundaydık.",
+                "She takes responsibility for her mistakes. — Hatalarının sorumluluğunu üstlenir."
+              ],
+              "tip": "Karar verilmez, yapılır (make). Toplantı yapılmaz, sahip olunur (have)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "karar vermek",
               "answer": "make a decision",
               "choices": [
@@ -6561,6 +7310,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We need to ___ a decision by Friday.",
               "translation": "Cumaya kadar bir karar vermemiz gerekiyor.",
               "answer": "make",
@@ -6572,6 +7322,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Who is going to ___ responsibility for the delay?",
               "translation": "Gecikmenin sorumluluğunu kim üstlenecek?",
               "answer": "take",
@@ -6583,6 +7334,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Elif has ___ her own business for six years.",
               "translation": "Elif altı yıldır kendi işletmesini yönetiyor.",
               "answer": "run",
@@ -6594,6 +7346,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Zor bir karar vermek zorundaydık.",
               "lang": "tr",
               "answers": [
@@ -6616,6 +7369,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She takes responsibility for her mistakes.",
               "lang": "en",
               "answers": [
@@ -6635,6 +7389,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "toplantı yapmak",
               "answer": "have a meeting",
               "choices": [
@@ -6696,9 +7451,22 @@
           "type": "lesson",
           "title": "Teslim tarihi",
           "description": "meet a deadline, set a goal, launch a product",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "meet a deadline, set a goal, launch a product",
+              "body": "Teslim tarihine yetişmek **meet a deadline** ile söylenir; *catch a deadline* denmez. Hedef koymak **set a goal**, ürünü piyasaya sürmek **launch a product** olur. Yaklaşan bir son tarih için **The deadline is approaching** denir.",
+              "examples": [
+                "We won't meet the deadline. — Teslim tarihine yetişemeyeceğiz.",
+                "If we set realistic goals, we'll meet every deadline. — Gerçekçi hedefler koyarsak her teslim tarihine yetişiriz."
+              ],
+              "tip": "Deadline'la buluşursun (meet), hedefi yerine koyarsın (set)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "teslim tarihine yetişmek",
               "answer": "meet a deadline",
               "choices": [
@@ -6718,6 +7486,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We managed to ___ the deadline, but only just.",
               "translation": "Teslim tarihine yetişmeyi başardık ama kıl payı.",
               "answer": "meet",
@@ -6729,6 +7498,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The company is planning to ___ a new product in March.",
               "translation": "Şirket martta yeni bir ürünü piyasaya sürmeyi planlıyor.",
               "answer": "launch",
@@ -6740,6 +7510,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "At the start of each year, we ___ clear goals for the team.",
               "translation": "Her yılın başında ekip için net hedefler belirleriz.",
               "answer": "set",
@@ -6751,6 +7522,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Teslim tarihine yetişemeyeceğiz.",
               "lang": "tr",
               "answers": [
@@ -6795,6 +7567,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "doğal ifade: 'son tarih yaklaşıyor'",
               "answer": "The deadline is approaching.",
               "choices": [
@@ -6967,9 +7740,22 @@
           "type": "lesson",
           "title": "Anlaşmaya varmak",
           "description": "reach an agreement, raise a concern, pay attention",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "reach an agreement, raise a concern, pay attention",
+              "body": "Anlaşmaya **varılır**: **reach an agreement.** Endişe **dile getirilir**: **raise a concern.** Dikkat **ödenir**: **pay attention to.** Konuları tartışmak için **discuss** kullanılır ve edat almaz: *discuss the risks*.",
+              "examples": [
+                "We couldn't reach an agreement. — Bir anlaşmaya varamadık.",
+                "I'd like to raise a concern about the budget. — Bütçeyle ilgili bir endişemi dile getirmek istiyorum."
+              ],
+              "tip": "Anlaşmaya ulaş (reach), endişeyi kaldır (raise), dikkati öde (pay)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "anlaşmaya varmak",
               "answer": "reach an agreement",
               "choices": [
@@ -6989,6 +7775,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "After hours of talks, the two sides finally ___ an agreement.",
               "translation": "Saatler süren görüşmelerin ardından iki taraf sonunda anlaşmaya vardı.",
               "answer": "reached",
@@ -7000,6 +7787,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Several employees have ___ concerns about the new policy.",
               "translation": "Birçok çalışan yeni politikayla ilgili endişelerini dile getirdi.",
               "answer": "raised",
@@ -7011,6 +7799,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Please ___ attention to the figures on page three.",
               "translation": "Lütfen üçüncü sayfadaki rakamlara dikkat edin.",
               "answer": "pay",
@@ -7022,6 +7811,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bir anlaşmaya varamadık.",
               "lang": "tr",
               "answers": [
@@ -7044,6 +7834,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I'd like to raise a concern about the budget.",
               "lang": "en",
               "answers": [
@@ -7065,6 +7856,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "riskleri tartışmak",
               "answer": "discuss the risks",
               "choices": [
@@ -7126,9 +7918,31 @@
           "type": "lesson",
           "title": "Make mi, do mu?",
           "description": "make progress, do research, do business, make a profit",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "make mi, do mu?",
+              "body": "**make** genellikle bir sonuç ya da ürün ortaya çıkarır: *make progress, make a profit, make an effort, make a decision.* **do** ise bir faaliyeti ya da işi yapmaktır: *do research, do business, do your homework.* Kesin bir kural yoktur, bu eşleşmeleri kalıp olarak öğren.",
+              "examples": [
+                "We are making good progress with the new branch. — Yeni şubede iyi ilerleme kaydediyoruz.",
+                "Before you invest, you should do some research. — Yatırım yapmadan önce biraz araştırma yapmalısın."
+              ],
+              "tip": "Sonuç üretirsen make (profit, progress), faaliyet yürütürsen do (research, business)."
+            },
+            {
+              "id": "r2",
+              "title": "run a business = iş yönetmek",
+              "body": "Bir şirketi ya da dükkânı işletmek **run** ile söylenir: *Elif runs her own business.* *do a business* ya da *drive a business* denmez.",
+              "examples": [
+                "Elif runs her own business. — Elif kendi işini yönetiyor."
+              ],
+              "tip": "Şirketi koşturursun: run a business, run a café."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ilerleme kaydetmek",
               "answer": "make progress",
               "choices": [
@@ -7148,6 +7962,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We are ___ good progress with the new branch.",
               "translation": "Yeni şubede iyi ilerleme kaydediyoruz.",
               "answer": "making",
@@ -7159,6 +7974,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Before you invest, you should ___ some research.",
               "translation": "Yatırım yapmadan önce biraz araştırma yapmalısın.",
               "answer": "do",
@@ -7170,6 +7986,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It's a pleasure to ___ business with you.",
               "translation": "Sizinle iş yapmak bir zevk.",
               "answer": "do",
@@ -7181,6 +7998,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Elif kendi işini yönetiyor.",
               "lang": "tr",
               "answers": [
@@ -7201,6 +8019,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Everyone made an effort to meet the deadline.",
               "lang": "en",
               "answers": [
@@ -7222,6 +8041,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "kâr etmek",
               "answer": "make a profit",
               "choices": [
@@ -7337,9 +8157,32 @@
           "type": "lesson",
           "title": "Haklısın ama…",
           "description": "valid point, strongly disagree, I see your point",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "valid point, strongly disagree",
+              "body": "Tartışmada karşı tarafı kabul ederken **That's a valid point** dersin. Güçlü itiraz için **I strongly disagree** kullanılır. *I very disagree* denmez: disagree ile kullanılan zarf **strongly**'dir.",
+              "examples": [
+                "I strongly disagree with you on this. — Bu konuda size kesinlikle katılmıyorum.",
+                "You've made a valid point. — Geçerli bir noktaya değindiniz."
+              ],
+              "tip": "Kesinlikle katılmıyorum = strongly disagree. very disagree yok."
+            },
+            {
+              "id": "r2",
+              "title": "I agree / As far as I'm concerned",
+              "body": "**agree** fiildir, bu yüzden *I am agree* denmez; **I agree with you** denir. Kişisel görüşü vurgulamak için **As far as I'm concerned, …** (bana kalırsa) kullanılır.",
+              "examples": [
+                "I agree with you on this. — Bu konuda size katılıyorum.",
+                "As far as I'm concerned, the plan is too risky. — Bana kalırsa plan fazla riskli."
+              ],
+              "tip": "am agree diye bir şey yok: I agree. Bana kalırsa: As far as I'm concerned."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "kibarca katılmamak",
               "answer": "I take your point, but…",
               "choices": [
@@ -7359,6 +8202,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "That's a ___ point, but have you considered the cost?",
               "translation": "Bu geçerli bir nokta ama maliyeti düşündünüz mü?",
               "answer": "valid",
@@ -7370,6 +8214,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I ___ with you on this.",
               "translation": "Bu konuda sana katılıyorum.",
               "answer": "agree",
@@ -7381,6 +8226,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I ___ disagree with the proposal.",
               "translation": "Teklife kesinlikle katılmıyorum.",
               "answer": "strongly",
@@ -7392,6 +8238,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu konuda size kesinlikle katılmıyorum.",
               "lang": "tr",
               "answers": [
@@ -7415,6 +8262,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "You've made a valid point.",
               "lang": "en",
               "answers": [
@@ -7434,6 +8282,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "'bana kalırsa' (doğru kalıp)",
               "answer": "As far as I'm concerned",
               "choices": [
@@ -7496,9 +8345,31 @@
           "type": "lesson",
           "title": "Pek olası değil",
           "description": "highly unlikely, deeply concerned, fully aware",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "highly unlikely, deeply concerned",
+              "body": "Bazı sıfatlar belirli zarflarla birlikte kullanılır: **highly unlikely** (pek olası değil), **deeply concerned** (derin endişe duyan), **fully aware** (tamamen farkında), **vitally important**. *very unlikely* de olur ama **highly unlikely** daha resmî ve doğaldır.",
+              "examples": [
+                "It's highly unlikely that the project will finish on time. — Projenin zamanında bitmesi pek olası değil.",
+                "We are deeply concerned. — Derin endişe duyuyoruz."
+              ],
+              "tip": "Olasılık highly, endişe deeply, farkındalık fully ile güçlenir."
+            },
+            {
+              "id": "r2",
+              "title": "concerned about",
+              "body": "Bir konudan endişe duymak **concerned about** ile söylenir: *We are deeply concerned about the rising rents.* Türkçedeki \"-den endişe\" yüzünden *concerned from* hatası yapılır.",
+              "examples": [
+                "Many people are deeply concerned about the decision. — Birçok insan karar konusunda derin endişe duyuyor."
+              ],
+              "tip": "Endişe about ile gelir: concerned about, worried about."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "pek olası değil",
               "answer": "highly unlikely",
               "choices": [
@@ -7518,6 +8389,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "It's ___ unlikely that the council will approve the plan.",
               "translation": "Belediye meclisinin planı onaylaması pek olası değil.",
               "answer": "highly",
@@ -7529,6 +8401,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Residents are ___ concerned about the new airport.",
               "translation": "Bölge sakinleri yeni havalimanı konusunda derin endişe duyuyor.",
               "answer": "deeply",
@@ -7540,6 +8413,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We are deeply concerned ___ the rising rents in Istanbul.",
               "translation": "İstanbul'daki artan kiralar konusunda derin endişe duyuyoruz.",
               "answer": "about",
@@ -7551,6 +8425,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Projenin zamanında bitmesi pek olası değil.",
               "lang": "tr",
               "answers": [
@@ -7576,6 +8451,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Many people are deeply concerned about the decision.",
               "lang": "en",
               "answers": [
@@ -7597,6 +8473,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî açıklamada 'çok endişeliyiz'",
               "answer": "We are deeply concerned.",
               "choices": [
@@ -7769,9 +8646,32 @@
           "type": "lesson",
           "title": "Güçlü bir argüman",
           "description": "compelling argument, pros and cons, raise an objection",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "compelling argument, pros and cons",
+              "body": "İkna edici bir argüman **compelling** ya da **convincing** sıfatıyla anlatılır: *She made a compelling case.* Artıları ve eksileri tartmak için **weigh up the pros and cons** denir.",
+              "examples": [
+                "This plan has pros and cons. — Bu planın artıları ve eksileri var.",
+                "She made a compelling case for moving the office to Ankara. — Ofisi Ankara'ya taşımak için ikna edici bir gerekçe sundu."
+              ],
+              "tip": "Güçlü argüman = compelling. Karar öncesi: weigh up the pros and cons."
+            },
+            {
+              "id": "r2",
+              "title": "raise an objection to",
+              "body": "Resmî toplantıda itiraz etmek **raise an objection** ile söylenir: *I'd like to raise an objection.* Neye itiraz ettiğini söylemek için **to** kullanılır: *objections to the new schedule.*",
+              "examples": [
+                "Nobody raised any objections at the meeting. — Toplantıda kimse itiraz etmedi.",
+                "Does anyone have any objections to the new schedule? — Yeni programa itirazı olan var mı?"
+              ],
+              "tip": "İtiraz kaldırılır (raise) ve bir şeye yönelir (to)."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ikna edici bir argüman",
               "answer": "a compelling argument",
               "choices": [
@@ -7791,6 +8691,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "She made a ___ case for moving the office to Ankara.",
               "translation": "Ofisi Ankara'ya taşımak için ikna edici bir savunma yaptı.",
               "answer": "compelling",
@@ -7802,6 +8703,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Let's weigh up the pros and ___ before we decide.",
               "translation": "Karar vermeden önce artıları ve eksileri tartalım.",
               "answer": "cons",
@@ -7813,6 +8715,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Does anyone have any ___ to the new schedule?",
               "translation": "Yeni programa itirazı olan var mı?",
               "answer": "objections",
@@ -7824,6 +8727,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bu planın artıları ve eksileri var.",
               "lang": "tr",
               "answers": [
@@ -7845,6 +8749,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Nobody raised any objections at the meeting.",
               "lang": "en",
               "answers": [
@@ -7864,6 +8769,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "resmî toplantıda itiraz etmek",
               "answer": "I'd like to raise an objection.",
               "choices": [
@@ -7925,9 +8831,31 @@
           "type": "lesson",
           "title": "Ortak nokta",
           "description": "common ground, middle ground, make concessions",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "find common ground, make concessions",
+              "body": "Uzlaşma dilinde **find common ground** (ortak nokta bulmak), **find a middle ground** (orta yol bulmak) ve **make concessions** (taviz vermek) kullanılır. Fiil olarak **compromise on + konu** denir: *I'm willing to compromise on the price.*",
+              "examples": [
+                "We should find a middle ground. — Bir orta yol bulmalıyız.",
+                "Both sides had to make concessions to reach an agreement. — Anlaşmaya varmak için iki taraf da taviz vermek zorunda kaldı."
+              ],
+              "tip": "Taviz verilmez, yapılır: make concessions. Ortak zemin bulunur: find common ground."
+            },
+            {
+              "id": "r2",
+              "title": "Kibarca söz almak",
+              "body": "Tartışmada söz kesmeden araya girmek için **If I could just add something …** ya da **Could I come in here?** kullanılır. *Wait, listen to me!* gibi ifadeler toplantıda kaba kaçar.",
+              "examples": [
+                "If I could just add something… — Bir şey ekleyebilirsem…"
+              ],
+              "tip": "Söz almak kibarlık ister: If I could just add something…"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "ortak nokta bulmak",
               "answer": "find common ground",
               "choices": [
@@ -7947,6 +8875,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Despite their differences, they managed to find common ___.",
               "translation": "Farklılıklarına rağmen ortak bir nokta bulmayı başardılar.",
               "answer": "ground",
@@ -7969,6 +8898,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Both sides had to make ___ to reach an agreement.",
               "translation": "Anlaşmaya varmak için iki taraf da taviz vermek zorunda kaldı.",
               "answer": "concessions",
@@ -7980,6 +8910,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Bir orta yol bulmalıyız.",
               "lang": "tr",
               "answers": [
@@ -8003,6 +8934,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "I'm willing to compromise on the price.",
               "lang": "en",
               "answers": [
@@ -8022,6 +8954,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "kibarca söz almak",
               "answer": "If I could just add something…",
               "choices": [
@@ -8138,6 +9071,18 @@
           "type": "lesson",
           "title": "İndirim şartıyla",
           "description": "provided that, as long as, on condition that",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "provided that / as long as + şimdiki zaman",
+              "body": "Şart koşarken **provided that, as long as, on condition that** kullanılır. Bunlar **if** gibi davranır: arkalarından gelecek anlamında olsa bile **present simple** gelir. *as long as the supplier delivers on time* doğru, *will deliver* yanlıştır.",
+              "examples": [
+                "We'll order more provided that you give us a discount. — İndirim yapmanız şartıyla daha fazla sipariş veririz.",
+                "We can deliver tomorrow as long as you confirm today. — Bugün onaylamanız şartıyla yarın teslim edebiliriz."
+              ],
+              "tip": "Şart tarafında will yok: as long as you pay, as long as you will pay değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -8164,6 +9109,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We'll sign the contract ___ you lower the price.",
               "translation": "Fiyatı düşürmeniz şartıyla sözleşmeyi imzalarız.",
               "answer": "provided that",
@@ -8175,6 +9121,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "You can pay in instalments as ___ as you pay on time.",
               "translation": "Zamanında ödediğiniz sürece taksitle ödeyebilirsiniz.",
               "answer": "long",
@@ -8186,6 +9133,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "As long as the supplier ___ on time, we'll be fine.",
               "translation": "Tedarikçi zamanında teslim ettiği sürece sorun olmaz. (as long as'ten sonra will gelmez)",
               "answer": "delivers",
@@ -8197,6 +9145,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "İndirim yapmanız şartıyla daha fazla sipariş veririz.",
               "lang": "tr",
               "answers": [
@@ -8223,6 +9172,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "We can deliver tomorrow as long as you confirm today.",
               "lang": "en",
               "answers": [
@@ -8243,6 +9193,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "en resmî 'şartıyla'",
               "answer": "on condition that",
               "choices": [
@@ -8305,9 +9256,22 @@
           "type": "lesson",
           "title": "Kabul etmezseniz",
           "description": "unless = if… not",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "unless = if … not",
+              "body": "**unless** \"…mezse\" demektir ve kendi içinde olumsuzluk taşır, bu yüzden arkasından **olumlu** fiil gelir: *Unless we hurry, we'll miss it.* *Unless we don't hurry* çift olumsuz olur ve anlamı bozar. Şart tarafında **will** kullanılmaz.",
+              "examples": [
+                "We won't sign the contract unless you make a better offer. — Daha iyi bir teklif yapmazsanız sözleşmeyi imzalamayız.",
+                "Unless prices fall, we'll have to change suppliers. — Fiyatlar düşmezse tedarikçi değiştirmek zorunda kalacağız."
+              ],
+              "tip": "unless zaten not'u yutmuştur: unless you sign, unless you don't sign değil."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Acele etmezsek treni kaçıracağız.",
               "answer": "Unless we hurry, we'll miss it.",
               "choices": [
@@ -8327,6 +9291,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ you sign today, the offer will expire.",
               "translation": "Bugün imzalamazsanız teklifin süresi dolacak.",
               "answer": "Unless",
@@ -8338,6 +9303,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We won't accept the terms unless they ___ the price.",
               "translation": "Fiyatı düşürmedikleri sürece şartları kabul etmeyeceğiz.",
               "answer": "lower",
@@ -8349,6 +9315,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Unless the supplier ___ us a better discount, we'll look elsewhere.",
               "translation": "Tedarikçi bize daha iyi bir indirim vermezse başka yere bakacağız.",
               "answer": "offers",
@@ -8360,6 +9327,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Daha iyi bir teklif yapmazsanız sözleşmeyi imzalamayız.",
               "lang": "tr",
               "answers": [
@@ -8386,6 +9354,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Unless prices fall, we'll have to change suppliers.",
               "lang": "en",
               "answers": [
@@ -8406,6 +9375,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "'unless' ile aynı anlam",
               "answer": "if… not",
               "choices": [
@@ -8585,9 +9555,22 @@
           "type": "lesson",
           "title": "Teklif ve karşı teklif",
           "description": "We could offer…, Would you consider…?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kibar teklif: We could offer …, Would you consider …?",
+              "body": "Pazarlıkta **could / would** teklifleri yumuşatır: *We could offer you 5%.* *Would you consider a two-year contract?* Şartlı teklif **would + if + past** ile kurulur: *We would be willing to lower the price if you ordered more.*",
+              "examples": [
+                "We could give you a ten percent discount. — Size yüzde on indirim yapabiliriz.",
+                "Would you accept our terms if we paid in advance? — Peşin ödesek şartlarımızı kabul eder miydiniz?"
+              ],
+              "tip": "Pazarlıkta can/will sert, could/would yumuşak. Teklifi would ile sar."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "kibar bir fiyat teklifi",
               "answer": "We could offer you 5%.",
               "choices": [
@@ -8607,6 +9590,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Would you ___ a two-year contract?",
               "translation": "İki yıllık bir sözleşmeyi değerlendirir miydiniz?",
               "answer": "consider",
@@ -8618,6 +9602,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We ___ be willing to lower the price if you ordered more.",
               "translation": "Daha fazla sipariş verseniz fiyatı düşürmeye razı olurduk.",
               "answer": "would",
@@ -8640,6 +9625,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Size yüzde on indirim yapabiliriz.",
               "lang": "tr",
               "answers": [
@@ -8665,6 +9651,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Would you accept our terms if we paid in advance?",
               "lang": "en",
               "answers": [
@@ -8747,9 +9734,32 @@
           "type": "lesson",
           "title": "Anlaştık",
           "description": "strike a deal, final offer, It's a deal",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "strike a deal, It's a deal!",
+              "body": "Anlaşma sağlamak **strike a deal** (geçmişi **struck**) ile söylenir. Pazarlığın sonunda **It's a deal!** ya da **I think we have a deal** denir. Kararlı ama kibar bir son söz için **I'm afraid that's our final offer** kullanılır.",
+              "examples": [
+                "We finally struck a deal with the new supplier. — Sonunda yeni tedarikçiyle anlaştık.",
+                "I'm afraid that's our final offer. — Maalesef bu bizim son teklifimiz."
+              ],
+              "tip": "Anlaşma vurulur: strike a deal → struck a deal."
+            },
+            {
+              "id": "r2",
+              "title": "on condition that / on one condition",
+              "body": "En resmî şart kalıbı **on condition that + cümle** olur. Bir şartı kısaca belirtmek için **but on one condition** denir. Burada edat her zaman **on**'dur; *with one condition* denmez.",
+              "examples": [
+                "We accept, on condition that the payment is made within 30 days. — Ödemenin 30 gün içinde yapılması şartıyla kabul ediyoruz.",
+                "We accept the terms, but on one condition. — Şartları kabul ediyoruz ama bir koşulla."
+              ],
+              "tip": "Şart on ile kurulur: on condition that, on one condition."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Pazarlık sonunda: 'Anlaştık!'",
               "answer": "It's a deal!",
               "choices": [
@@ -8769,6 +9779,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We accept, on condition ___ the payment is made within 30 days.",
               "translation": "Ödemenin 30 gün içinde yapılması şartıyla kabul ediyoruz.",
               "answer": "that",
@@ -8791,6 +9802,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We finally ___ a deal with the new supplier.",
               "translation": "Sonunda yeni tedarikçiyle anlaşma sağladık.",
               "answer": "struck",
@@ -8802,6 +9814,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Şartları kabul ediyoruz ama bir koşulla.",
               "lang": "tr",
               "answers": [
@@ -8844,6 +9857,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "müzakerede kararlı ama kibar",
               "answer": "I'm afraid that's our final offer.",
               "choices": [
@@ -8959,9 +9973,32 @@
           "type": "lesson",
           "title": "Özür dileriz",
           "description": "apologise for, passive: have been contacted, will be delivered",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "We apologise for … / We regret to inform you",
+              "body": "Resmî özür **apologise for + isim/-ing** ile yapılır: *We apologise for any inconvenience.* Kötü bir haberi duyururken **We regret to inform you that …** kalıbıyla başlanır. *sorry for the delay* gündelik, *apologise* daha resmîdir.",
+              "examples": [
+                "We sincerely apologise for the delay. — Gecikme için içtenlikle özür dileriz.",
+                "We apologise for any inconvenience this may have caused. — Bunun yol açmış olabileceği rahatsızlık için özür dileriz."
+              ],
+              "tip": "Kriz e-postası: We regret to inform you… We apologise for…"
+            },
+            {
+              "id": "r2",
+              "title": "have been contacted, will be delivered",
+              "body": "Kriz duyurularında yapılan ve yapılacak adımlar **edilgen** verilir. Yapılanlar **have been + V3**, yapılacaklar **will be + V3** ile anlatılır. Odak şirkette değil, müşteriye ne olduğundadır.",
+              "examples": [
+                "All affected customers have been contacted. — Etkilenen tüm müşterilerle iletişime geçildi.",
+                "Your order will be delivered within 48 hours. — Siparişiniz 48 saat içinde teslim edilecek."
+              ],
+              "tip": "Yapıldı: have been + V3. Yapılacak: will be + V3. Özne müşteri."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Gecikme için özür dileriz.",
               "answer": "We apologise for the delay.",
               "choices": [
@@ -8981,6 +10018,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We apologise ___ any inconvenience this may have caused.",
               "translation": "Bunun yol açmış olabileceği her türlü rahatsızlık için özür dileriz.",
               "answer": "for",
@@ -8992,6 +10030,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "All affected customers ___ been contacted.",
               "translation": "Etkilenen tüm müşterilerle iletişime geçildi.",
               "answer": "have",
@@ -9003,6 +10042,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "Your order ___ delivered within 48 hours.",
               "translation": "Siparişiniz 48 saat içinde teslim edilecek.",
               "answer": "will be",
@@ -9014,6 +10054,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Gecikme için içtenlikle özür dileriz.",
               "lang": "tr",
               "answers": [
@@ -9054,6 +10095,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "resmî kriz e-postasının girişi",
               "answer": "We regret to inform you…",
               "choices": [
@@ -9116,9 +10158,32 @@
           "type": "lesson",
           "title": "Ne yanlış gitti?",
           "description": "should have been, must have, If we had…, we wouldn't have…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "should have been + V3 = …ılmalıydı",
+              "body": "Yapılması gerekip yapılmayan bir işi edilgen olarak anlatırken **should have been + V3** kullanılır: *The system should have been tested.* Olası bir sebep için **might have been + V3** kullanılır: *The delay might have been caused by an error.*",
+              "examples": [
+                "We should have informed the customers earlier. — Müşterileri daha erken bilgilendirmeliydik.",
+                "The delay might have been caused by a software error. — Gecikmeye bir yazılım hatası neden olmuş olabilir."
+              ],
+              "tip": "-ılmalıydı = should have been + V3. been'i unutursan anlam bozulur."
+            },
+            {
+              "id": "r2",
+              "title": "If we had …, we wouldn't have …",
+              "body": "Krizin sebebini analiz ederken **third conditional** kullanılır: *If we had backed up the data, we wouldn't have lost it.* Edilgen de olabilir: *If the warning had been taken seriously, the crisis could have been avoided.*",
+              "examples": [
+                "If we had been more careful, this wouldn't have happened. — Daha dikkatli olsaydık bu olmazdı.",
+                "If the warning had been taken seriously, the crisis could have been avoided. — Uyarı ciddiye alınsaydı kriz önlenebilirdi."
+              ],
+              "tip": "Krizden ders: If we had …, we wouldn't have … Geçmiş değişmez, ama analiz edilir."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "yapılmalıydı (ama yapılmadı)",
               "answer": "should have been done",
               "choices": [
@@ -9138,6 +10203,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The system should have ___ tested before the update.",
               "translation": "Sistem güncellemeden önce test edilmeliydi.",
               "answer": "been",
@@ -9149,6 +10215,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If we had backed up the data, we ___ have lost it.",
               "translation": "Verileri yedekleseydik onları kaybetmezdik.",
               "answer": "wouldn't",
@@ -9160,6 +10227,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "If the warning ___ taken seriously, the crisis could have been avoided.",
               "translation": "Uyarı ciddiye alınsaydı kriz önlenebilirdi. (if'li tarafta would have kullanılmaz)",
               "answer": "had been",
@@ -9171,6 +10239,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Müşterileri daha erken bilgilendirmeliydik.",
               "lang": "tr",
               "answers": [
@@ -9193,6 +10262,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "The delay might have been caused by a software error.",
               "lang": "en",
               "answers": [
@@ -9387,9 +10457,31 @@
           "type": "lesson",
           "title": "Açıklama yapıldı",
           "description": "said that…, asked whether…, promised to…, admitted that…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Açıklamayı aktarmak",
+              "body": "Resmî bir açıklamayı aktarırken doğru fiil ve kalıp seçilir: **told us that**, **asked whether**, **promised to + fiil**, **admitted that**, **denied + isim/-ing.** Zaman bir adım geri kayar: *has been solved → had been solved.*",
+              "examples": [
+                "She admitted that mistakes had been made. — Hatalar yapıldığını kabul etti.",
+                "Deniz promised to call every customer personally. — Deniz her müşteriyi bizzat arayacağına söz verdi."
+              ],
+              "tip": "Fiil, sözün türünü söyler: promised to, admitted that, denied -ing."
+            },
+            {
+              "id": "r2",
+              "title": "explain something to someone",
+              "body": "**explain** doğrudan kişi almaz: *They didn't explain the reason to us.* *They didn't explain us the reason* yanlıştır. Kişi her zaman **to** ile bağlanır.",
+              "examples": [
+                "They didn't explain the reason for the delay to us. — Gecikmenin nedenini bize açıklamadılar."
+              ],
+              "tip": "explain me deme: explain it to me."
+            }
+          ],
           "exercises": [
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Müdür bize dedi ki…",
               "answer": "The manager told us that…",
               "choices": [
@@ -9409,6 +10501,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The spokesperson said that the problem ___ been solved.",
               "translation": "Sözcü sorunun çözüldüğünü söyledi.",
               "answer": "had",
@@ -9420,6 +10513,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "A journalist asked ___ customers would receive compensation.",
               "translation": "Bir gazeteci müşterilerin tazminat alıp almayacağını sordu.",
               "answer": "whether",
@@ -9431,6 +10525,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Deniz promised ___ every customer personally.",
               "translation": "Deniz her müşteriyi bizzat arayacağına söz verdi.",
               "answer": "to call",
@@ -9442,6 +10537,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Gecikmenin nedenini bize açıklamadılar.",
               "lang": "tr",
               "answers": [
@@ -9467,6 +10563,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "She admitted that mistakes had been made.",
               "lang": "en",
               "answers": [
@@ -9485,6 +10582,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Suçlamayı reddetti.",
               "answer": "She denied the accusation.",
               "choices": [
@@ -9546,6 +10644,27 @@
           "type": "lesson",
           "title": "Çözüm planı",
           "description": "take measures, are being introduced, Rest assured…",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Had we been … = If we had been …",
+              "body": "Resmî dilde third conditional'ın **if**'i düşürülüp **had** başa alınabilir: *Had we been more transparent, customers would have trusted us more.* Anlam *If we had been …* ile aynıdır, ama ton daha resmîdir.",
+              "examples": [
+                "Had we been more transparent, customers would have trusted us more. — Daha şeffaf olsaydık müşteriler bize daha çok güvenirdi."
+              ],
+              "tip": "if'i sil, had'i başa al: Had we known… Raporların şık koşulu."
+            },
+            {
+              "id": "r2",
+              "title": "reassure / Rest assured",
+              "body": "Müşteriye güven vermek **reassure + kişi + that** ile söylenir: *We want to reassure our customers that their data is safe.* Kapanışta **Rest assured, …** (emin olabilirsiniz) kullanılır. Atılan adımlar **are being introduced** gibi süren edilgenle verilir.",
+              "examples": [
+                "We want to reassure our customers that their data is safe. — Müşterilerimize verilerinin güvende olduğu konusunda güvence vermek istiyoruz.",
+                "Rest assured, it won't happen again. — Emin olabilirsiniz, bir daha olmayacak."
+              ],
+              "tip": "Güvence ver: reassure you that. Kapat: Rest assured…"
+            }
+          ],
           "exercises": [
             {
               "type": "select",
@@ -9568,6 +10687,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "New measures ___ introduced to prevent similar problems.",
               "translation": "Benzer sorunları önlemek için yeni önlemler getiriliyor.",
               "answer": "are being",
@@ -9579,6 +10699,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "We want to ___ our customers that their data is safe.",
               "translation": "Müşterilerimize verilerinin güvende olduğuna dair güvence vermek istiyoruz.",
               "answer": "reassure",
@@ -9590,6 +10711,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Had we been more transparent, customers ___ have trusted us more.",
               "translation": "Daha şeffaf olsaydık müşteriler bize daha çok güvenirdi.",
               "answer": "would",
@@ -9644,6 +10766,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "güven veren kapanış cümlesi",
               "answer": "Rest assured, it won't happen again.",
               "choices": [

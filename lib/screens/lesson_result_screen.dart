@@ -7,6 +7,7 @@ import '../data/practice.dart';
 import '../data/progress.dart';
 import '../data/stoic.dart';
 import '../data/test_retry.dart';
+import '../models/course.dart';
 import '../nav/flow.dart';
 import '../theme.dart';
 import '../data/wallet.dart' show GoldReason;
@@ -14,6 +15,7 @@ import '../services/billing/premium.dart' show premiumProvider;
 import '../services/billing/premium_perks.dart' show paywallPacerProvider;
 import '../services/growth/analytics.dart' show PaywallPlacement;
 import '../ui/premium_offer.dart';
+import '../ui/rule_card.dart';
 import '../ui/gold_coin.dart';
 import '../ui/my_avatar.dart';
 import '../ui/mascot.dart';
@@ -38,6 +40,19 @@ List<EndStep> celebrationSteps(LessonReward reward) => [
 /// Whether [reward] moved the daily goal or a daily quest.
 bool hasQuestStep(LessonReward reward) => reward.questProgress.any((q) => q.moved);
 
+/// Rule cards in the lesson-end recap ("Bu derste öğrendiklerin").
+const recapRuleCount = 3;
+
+/// Up to [recapRuleCount] rule cards of [lesson] for the recap: the ones
+/// whose questions were missed ([missed] ids) first, then in lesson order.
+List<RuleCard> recapRules(PathNode? lesson, Set<String> missed) {
+  final rules = lesson?.rules ?? const <RuleCard>[];
+  return [
+    ...rules.where((r) => missed.contains(r.id)),
+    ...rules.where((r) => !missed.contains(r.id)),
+  ].take(recapRuleCount).toList();
+}
+
 /// First screen of the chain: the XP counter, accuracy and time.
 class LessonResultScreen extends StatefulWidget {
   const LessonResultScreen({
@@ -47,15 +62,30 @@ class LessonResultScreen extends StatefulWidget {
     required this.duration,
     required this.perfect,
     this.bestCombo = 0,
+    this.comboBonus = 0,
+    this.comboMultiplier = 1,
     this.headline,
     this.onContinue,
     this.showStreak = true,
     this.showQuests = true,
     this.quote,
     this.stoicStats,
+    this.rules = const [],
+    this.missedRules = const {},
+    this.ruleColor,
   });
 
   final LessonReward reward;
+
+  /// "Bu derste öğrendiklerin": the lesson's rule cards (see [recapRules]);
+  /// tapping one opens it. No section when empty.
+  final List<RuleCard> rules;
+
+  /// Ids of [rules] missed in this lesson, marked "Tekrara eklendi".
+  final Set<String> missedRules;
+
+  /// Accent of the rule sheet (the unit colour).
+  final Color? ruleColor;
 
   /// Stoic saying under the results (Profil > Stoacı sözler); none when null.
   final StoicQuote? quote;
@@ -66,6 +96,11 @@ class LessonResultScreen extends StatefulWidget {
   final Duration duration;
   final bool perfect;
   final int bestCombo;
+
+  /// Combo XP included in the total, and the highest multiplier (x2, x3)
+  /// that earned it (lib/data/combo_xp.dart).
+  final int comboBonus;
+  final int comboMultiplier;
 
   /// Overrides the default "Ders tamamlandı!" title.
   final String? headline;
@@ -192,6 +227,17 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
                     icon: Icons.whatshot_rounded,
                     text: 'En uzun seri: ${widget.bestCombo} doğru üst üste',
                   ),
+                if (widget.comboBonus > 0)
+                  KeyedSubtree(
+                    key: const Key('combo-bonus'),
+                    child: _Banner(
+                      delay: next(),
+                      color: Brand.streak,
+                      icon: Icons.local_fire_department_rounded,
+                      text: 'Seri bonusu: +${widget.comboBonus} XP',
+                      trailing: 'x${widget.comboMultiplier}',
+                    ),
+                  ),
                 if (widget.showStreak && reward.streakExtended)
                   _Banner(
                     delay: next(),
@@ -223,7 +269,26 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
                 const SizedBox(height: 6),
                 // Where this lesson is saved: phone only, account, or waiting.
                 const SyncStatusLine(center: true),
-                if (widget.quote case final quote?) ...[
+                if (widget.rules.isNotEmpty) ...[
+                  const SizedBox(height: 14),
+                  Flexible(
+                    flex: 3,
+                    child: PopIn(
+                      delay: next(),
+                      from: 0.9,
+                      child: SingleChildScrollView(
+                        child: _RuleRecap(
+                          rules: widget.rules,
+                          missed: widget.missedRules,
+                          onTap: (r) => showRuleSheet(context, r, color: widget.ruleColor),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+                // With rules, the recap takes the space: the quote card would push it
+                // out of sight on a phone screen.
+                if (widget.quote case final quote? when widget.rules.isEmpty) ...[
                   const SizedBox(height: 16),
                   Flexible(
                     flex: 3,
@@ -253,6 +318,81 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// "Bu derste öğrendiklerin": the lesson's rule cards, each with its title
+/// and "Aklında kalsın" tip; a tap opens the full card.
+class _RuleRecap extends StatelessWidget {
+  const _RuleRecap({required this.rules, required this.missed, required this.onTap});
+
+  final List<RuleCard> rules;
+  final Set<String> missed;
+  final void Function(RuleCard rule) onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    return Container(
+      key: const Key('rule-recap'),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: p.card,
+        borderRadius: BorderRadius.circular(Radii.md),
+        border: Border.all(color: p.line),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            'BU DERSTE ÖĞRENDİKLERİN',
+            style: TextStyle(color: p.muted, fontWeight: FontWeight.w900, fontSize: 12, letterSpacing: 1.1),
+          ),
+          for (final r in rules) ...[
+            const SizedBox(height: 8),
+            Material(
+              color: Colors.transparent,
+              child: InkWell(
+                key: Key('recap-rule-${r.id}'),
+                borderRadius: BorderRadius.circular(12),
+                onTap: () => onTap(r),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 4, horizontal: 2),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(Icons.auto_stories_rounded, size: 18, color: p.primary),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              r.title,
+                              style: TextStyle(color: p.ink, fontWeight: FontWeight.w800),
+                            ),
+                          ),
+                          if (missed.contains(r.id))
+                            Text(
+                              'Tekrara eklendi',
+                              key: Key('recap-missed-${r.id}'),
+                              style: TextStyle(color: p.muted, fontSize: 12, fontWeight: FontWeight.w700),
+                            ),
+                          Icon(Icons.chevron_right_rounded, color: p.muted),
+                        ],
+                      ),
+                      if (r.tip case final tip?) ...[
+                        const SizedBox(height: 6),
+                        RuleTipLine(tip: tip, compact: true),
+                      ],
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ],
       ),
     );
   }
@@ -916,4 +1056,115 @@ class _ResultAvatar extends StatelessWidget {
       child: MyAvatar(key: ValueKey('result-avatar'), size: 48),
     );
   }
+}
+
+/// After a lesson on a mastery path (lib/data/mastery.dart) whose first-try
+/// score stayed under the mark: the lesson is not done yet. "Bir tur daha"
+/// asks the missed questions again with their rule cards.
+class MasteryRetryScreen extends StatelessWidget {
+  const MasteryRetryScreen({
+    super.key,
+    required this.percent,
+    required this.passPercent,
+    required this.missed,
+    required this.onRetry,
+    this.rules = const [],
+  });
+
+  /// First-try score of the round that just ended.
+  final int percent;
+  final int passPercent;
+
+  /// Questions missed on the first try (the next round's questions).
+  final int missed;
+
+  /// Titles of the rules behind the missed questions.
+  final List<String> rules;
+  final VoidCallback onRetry;
+
+  @override
+  Widget build(BuildContext context) => Scaffold(
+    key: const Key('mastery-retry'),
+    body: SafeArea(
+      child: Padding(
+        padding: const EdgeInsets.all(20),
+        child: Column(
+          children: [
+            Expanded(
+              child: SingleChildScrollView(
+                child: Column(
+                  children: [
+                    const SizedBox(height: 12),
+                    const Mascot(mood: Mood.think, size: 130, react: true),
+                    const SizedBox(height: 12),
+                    Text('Konu henüz oturmadı', style: Theme.of(context).textTheme.headlineSmall),
+                    const SizedBox(height: 10),
+                    Text(
+                      'İlk denemede %$percent doğru yaptın. Dersin bitmesi için %$passPercent gerekiyor.\n'
+                      'Yanlış yaptığın $missed soruyu kurallarıyla bir tur daha çalışalım; kısa sürer.',
+                      textAlign: TextAlign.center,
+                      style: TextStyle(color: Brand.muted, fontSize: 16, height: 1.4),
+                    ),
+                    if (rules.isNotEmpty) ...[
+                      const SizedBox(height: 16),
+                      Container(
+                        key: const Key('mastery-rules'),
+                        width: double.infinity,
+                        padding: const EdgeInsets.all(14),
+                        decoration: BoxDecoration(
+                          color: context.palette.card,
+                          borderRadius: BorderRadius.circular(Radii.md),
+                          border: Border.all(color: context.palette.line),
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              'TEKRAR EDECEĞİN KURALLAR',
+                              style: TextStyle(
+                                color: Brand.muted,
+                                fontWeight: FontWeight.w900,
+                                fontSize: 12,
+                                letterSpacing: 1.1,
+                              ),
+                            ),
+                            const SizedBox(height: 8),
+                            for (final r in rules)
+                              Padding(
+                                padding: const EdgeInsets.symmetric(vertical: 3),
+                                child: Row(
+                                  children: [
+                                    Icon(
+                                      Icons.auto_stories_rounded,
+                                      size: 18,
+                                      color: context.palette.primary,
+                                    ),
+                                    const SizedBox(width: 8),
+                                    Expanded(
+                                      child: Text(r, style: const TextStyle(fontWeight: FontWeight.w700)),
+                                    ),
+                                  ],
+                                ),
+                              ),
+                          ],
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: 12),
+                  ],
+                ),
+              ),
+            ),
+            PressableButton(key: const Key('mastery-again'), label: 'BİR TUR DAHA', onPressed: onRetry),
+            const SizedBox(height: 12),
+            PressableButton(
+              label: 'SONRA DEVAM EDERİM',
+              outlined: true,
+              onPressed: () => Navigator.of(context).pop(),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
 }

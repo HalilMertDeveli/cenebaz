@@ -1059,21 +1059,6 @@
      "explanation": "Tom'un 'standing still for eight hours isn't exactly healthy either' (sekiz saat ayakta durmak da pek sağlıklı değil) yanıtı, Leyla'nın ayakta durmanın da sırt ağrısı ve bacak şişmesi gibi sorunları olduğunu söylemesine uyar. Oturmanın en iyi pozisyon olduğunu söyleyen yanıt Leyla'nın düzenli hareket vurgusuyla çelişir; fiyat ve sigara yasağıyla ilgili yanıtlar konuyu değiştirir."
     },
     {
-     "id": "yds_m1_q68",
-     "section": "yds_dialogue",
-     "passage": "Kerem: Is it true that a cup of coffee before training can improve performance?\nDietitian: For many people, yes. Caffeine can reduce the perception of effort, especially in endurance events.\nKerem: ----\nDietitian: Not necessarily. Responses vary widely, partly because of genetic differences in how fast caffeine is broken down, and too much can cause anxiety and poor sleep.\nKerem: So I should experiment carefully in training rather than on race day.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Does caffeine also appear in drinks such as tea and cola?",
-      "What is the best time of day to train for a marathon?",
-      "Have you ever taken part in an endurance event yourself?",
-      "Should I avoid drinking water during long races?",
-      "So does that mean the more coffee I drink, the better I'll perform?"
-     ],
-     "answer": 4,
-     "explanation": "Diyetisyen 'Not necessarily' (her zaman değil) diyerek tepkinin kişiden kişiye değiştiğini ve fazlasının kaygı ile uykusuzluğa yol açabileceğini söylüyor; bu, 'ne kadar çok kahve içersem o kadar iyi performans gösteririm' varsayımına verilmiş bir yanıttır. Çay ve kola, antrenman saati, kişisel deneyim ya da su tüketimiyle ilgili sorular bu açıklamayla örtüşmez."
-    },
-    {
      "id": "yds_m1_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nHad the patient been diagnosed earlier, the tumour could probably have been removed before it spread to other organs.",
@@ -1114,6 +1099,20 @@
      ],
      "answer": 4,
      "explanation": "'It was not until ... that ...' (ancak ... olduktan sonra) yapısı, etkili önleme kampanyalarının ancak sivrisineklerin sıtmayı bulaştırdığı anlaşıldıktan sonra tasarlanabildiğini anlatır; 'only ... once' ifadesi aynı anlamı verir. Kampanyaların bu bilgiden önce de etkili olduğunu ya da bu bilginin pek işe yaramadığını söyleyen cümleler anlamı tersine çevirir."
+    },
+    {
+     "id": "yds_m1_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nAlthough central banks raised interest rates several times during the year, inflation remained well above target, largely because energy prices continued to climb on international markets.",
+     "options": [
+      "Inflation stayed considerably higher than the target mainly owing to rising global energy prices, despite repeated interest rate increases by central banks over the year.",
+      "Inflation remained above target because central banks repeatedly raised interest rates, which pushed energy prices up on international markets.",
+      "Energy prices kept rising on international markets mainly because inflation had stayed well above target in spite of higher interest rates.",
+      "Central banks raised interest rates only once during the year, and this was enough to bring inflation slightly below target despite rising energy prices.",
+      "Once energy prices stopped climbing on international markets, the interest rate increases by central banks finally brought inflation back to target."
+     ],
+     "answer": 0,
+     "explanation": "'Although' bir karşıtlık bildirir: Faiz artışlarına rağmen enflasyon hedefin üstünde kaldı ve bunun asıl nedeni enerji fiyatlarıydı. Faiz artışlarını enflasyonun nedeni gibi sunan cümle karşıtlığı nedene dönüştürme tuzağıdır; enerji fiyatlarını enflasyonun sonucu sayan cümle ise neden-sonuç ilişkisini tersine çevirir."
     },
     {
      "id": "yds_m1_q72",
@@ -2231,21 +2230,6 @@
      "explanation": "Hannah'nın 'Haklısın; sonuç çıkarmadan önce yaş ve geliri kontrol etmeliyiz' yanıtı, Kerem'in iki grubun yaş ya da gelir gibi başka açılardan farklı olabileceğini ('respondents': katılımcılar) belirttiğini gösterir. Kırsal yaşamın huzuru ya da anketin aceleyle yapılması, yaş ve gelir değişkenlerinin kontrol edilmesi önerisine yol açmaz."
     },
     {
-     "id": "yds_m2_q68",
-     "section": "yds_dialogue",
-     "passage": "Ayşe: I'm writing my thesis on nineteenth-century trade between Izmir and Marseille.\nTom: Where are you getting your data from?\nAyşe: Mostly from customs registers in the national archives.\nTom: ----\nAyşe: Yes, that's a problem. Smuggled goods never appear in official records, so my figures will be underestimates.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Those registers must be written in several different languages.",
-      "Have you considered publishing your findings as a book?",
-      "Marseille was one of the busiest ports in the Mediterranean.",
-      "How long did it take you to obtain permission to use them?",
-      "Don't they leave out any trade that avoided the authorities?"
-     ],
-     "answer": 4,
-     "explanation": "Ayşe'nin 'Evet, bu bir sorun; kaçak mallar resmî kayıtlarda görünmez' yanıtı, Tom'un gümrük kayıtlarının yetkililerden kaçırılan ticareti dışarıda bıraktığına ('leave out': dışarıda bırakmak) dikkat çektiğini gösterir. Kayıtların dili, izin süresi ya da kitap yayımlama soruları kaçakçılıkla ilgili bu yanıta uymaz."
-    },
-    {
      "id": "yds_m2_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nHad the city council not introduced strict building regulations after the earthquake, many of the historic houses in the old quarter would have been replaced by concrete apartment blocks.",
@@ -2286,6 +2270,20 @@
      ],
      "answer": 2,
      "explanation": "'However prosperous ... may have been' (ne kadar varlıklı olurlarsa olsunlar) yapısı 'no matter how rich they were' ile, 'rarely displayed' (nadiren sergilediler) ise 'seldom made a show of' ile karşılanır. Venedikli ailelerin zenginliğini daha açık sergilediğini ya da varlıklı olmadığını söyleyen cümleler asıl anlamla çelişir; diğer şehirlerin soylularının daha yoksul olduğu bilgisi ise cümlede yoktur."
+    },
+    {
+     "id": "yds_m2_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nMost adults who regularly sleep fewer than six hours a night show measurable declines in attention, even when they report feeling fully alert during the day.",
+     "options": [
+      "All adults who sleep fewer than six hours a night feel tired during the day, which is why their attention declines.",
+      "Regularly getting under six hours of sleep a night leads to a measurable drop in attention in the majority of adults, though many of them believe they are perfectly alert.",
+      "Adults whose attention declines during the day tend to sleep fewer than six hours a night in order to stay alert.",
+      "Most adults who sleep less than six hours a night feel fully alert, so their attention is not measurably affected.",
+      "Only a few adults who sleep fewer than six hours a night report problems with attention, and these problems are rarely measurable."
+     ],
+     "answer": 1,
+     "explanation": "Cümle, düzenli olarak altı saatten az uyuyan yetişkinlerin çoğunda, kendilerini tamamen uyanık hissetseler bile dikkatin ölçülebilir biçimde azaldığını söyler. 'Most' yerine 'all' kullanan ve yorgunluk hissini neden olarak sunan cümle derece ve neden değiştirme tuzağıdır; uyanık hissetmeyi dikkatin etkilenmediğinin kanıtı sayan cümle ise 'even when' ile verilen karşıtlığı yok sayar."
     },
     {
      "id": "yds_m2_q72",
@@ -3403,21 +3401,6 @@
      "explanation": "Ms Carter 'In that case' (o hâlde) diyerek yüz yüze derslerin düzeninden faydalanacağını söylüyor; bu, Ali'nin öz disiplin konusunda zayıf olduğunu, ödevlerini son dakikaya ertelediğini ('put off' – ertelemek) itiraf ettiğini gösterir. Zamanını iyi yönettiğini söylemesi bu öneriyle çelişir; ücret, arkadaşlar ya da mesafe ise disiplin konusuyla ilgili değildir."
     },
     {
-     "id": "yds_m3_q68",
-     "section": "yds_dialogue",
-     "passage": "Sara: I read that somewhere in the world a language disappears roughly every few weeks.\nJames: That's alarming. But why should it matter to people who don't speak those languages?\nSara: ----\nJames: I hadn't considered that. So losing a language is a bit like losing a library.\nSara: Exactly, and often there's no copy of it anywhere else.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Because each language holds unique knowledge, for example about local plants and ecosystems.",
-      "Because learning a second language has been shown to improve memory and concentration in old age.",
-      "Most of them are spoken only in remote mountain villages.",
-      "Linguists have recorded only a few of them so far.",
-      "Because English is now the dominant language of science."
-     ],
-     "answer": 0,
-     "explanation": "James dil kaybını bir kütüphane kaybına benzetiyor; bu benzetme, Sara'nın her dilin yerel bitkiler ve ekosistemler gibi konularda eşsiz bilgi barındırdığını söylemesiyle anlam kazanır. İkinci dil öğrenmenin belleğe etkisi ya da İngilizcenin bilimdeki yeri soruyu yanıtlamaz; dillerin nerede konuşulduğu da 'neden önemli' sorusuna cevap değildir."
-    },
-    {
      "id": "yds_m3_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nUnless governments invest heavily in renewable energy over the next decade, it will be almost impossible to keep global warming below the agreed limit.",
@@ -3458,6 +3441,20 @@
      ],
      "answer": 3,
      "explanation": "'Not so much X as Y' (X'ten çok Y) yapısı Y'nin daha belirleyici olduğunu anlatır: Öğrenmeyi belirleyen, çalışma süresinden çok çalışma biçimidir. Sürenin her zaman daha önemli olduğunu ya da ikisinin eşit önemde olduğunu söyleyen cümleler bu karşılaştırmayı bozar; çalışma biçiminin süreye bağlı olduğu ise hiç söylenmemiştir."
+    },
+    {
+     "id": "yds_m3_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nThe printing press did not immediately end the copying of manuscripts by hand; for several decades after its introduction, wealthy collectors continued to commission handwritten books as symbols of status.",
+     "options": [
+      "As soon as the printing press was introduced, wealthy collectors stopped ordering handwritten books, which had lost their value as status symbols.",
+      "Wealthy collectors commissioned handwritten books for several decades, and this delayed the introduction of the printing press.",
+      "Hand-copied manuscripts did not disappear at once with the arrival of printing, as rich collectors went on ordering them for decades to display their status.",
+      "For several decades before the printing press was introduced, handwritten books were commissioned only by wealthy collectors.",
+      "The printing press quickly ended the copying of manuscripts, although some printers produced books that looked handwritten for wealthy collectors."
+     ],
+     "answer": 2,
+     "explanation": "Cümleye göre matbaa el yazmalarının kopyalanmasına hemen son vermedi; zengin koleksiyoncular onlarca yıl boyunca statü simgesi olarak el yazması kitap sipariş etmeyi sürdürdü. Koleksiyoncuların matbaanın gelişini geciktirdiğini söyleyen cümle neden-sonuç ilişkisini tersine çevirir; 'after' yerine 'before' kullanan cümle ise zamanı değiştirir."
     },
     {
      "id": "yds_m3_q72",
@@ -4575,21 +4572,6 @@
      "explanation": "Zeynep'in 'görünüşe göre araştırmalar … gösteriyor' diyerek bir gerekçe sunması, Tom'un kararın nedenini sorduğunu gösterir. Ortaöğretim öğrencileri hakkındaki yorum konuyu değiştirir; bakanlığın daha fazla ödev vermesi gerektiği görüşü planla çelişir; Zeynep'in kendi ödevi ve okulların erken kapanması ise gelen yanıtla bağ kurmaz."
     },
     {
-     "id": "yds_m4_q68",
-     "section": "yds_dialogue",
-     "passage": "Ali: Why do British and American people spell some words differently, like 'colour' and 'color'?\nProfessor Grant: ----\nAli: So many of the differences were introduced deliberately rather than developing naturally?\nProfessor Grant: In many cases, yes, although his reforms were only partly successful.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "British English is spoken by far fewer people than American English.",
-      "Spelling differences make it very hard for learners of English to understand native speakers from both sides of the Atlantic.",
-      "Pronunciation varies considerably even within Britain itself.",
-      "Many American spellings go back to a nineteenth-century dictionary writer who wanted to simplify the language.",
-      "Both spellings are accepted in most international examinations."
-     ],
-     "answer": 3,
-     "explanation": "Ali'nin farkların 'bilinçli olarak' getirildiği çıkarımı ve profesörün 'his reforms' ifadesi, boşlukta yazımı sadeleştirmek isteyen bir sözlük yazarından söz edildiğini gösterir. Konuşucu sayısı, öğrenenlerin anlama güçlüğü ve İngiltere içindeki telaffuz çeşitliliği bilinçli bir değişikliğe işaret etmez; iki yazımın da kabul edilmesi ise 'his' zamirine dayanak oluşturmaz."
-    },
-    {
      "id": "yds_m4_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nThe new building regulations are so strict that few developers are willing to invest in the area.",
@@ -4630,6 +4612,20 @@
      ],
      "answer": 2,
      "explanation": "'However + sıfat' yapısı 'No matter how …' ile aynı anlamı verir; 'compensate for' da 'make up for' (telafi etmek) ile karşılanır. Yetersiz beslenmenin hareketle dengelenebileceği fikri yönü tersine çevirir; besleyici diyetin hareketsizliği önemsiz kıldığını ya da hareket gereksinimini azalttığını söyleyen cümleler asıl yargıyla çelişir."
+    },
+    {
+     "id": "yds_m4_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nUnless the data used to train a facial recognition system includes a wide range of skin tones, the system is likely to make more errors when identifying people with darker skin.",
+     "options": [
+      "Facial recognition systems always make more errors with darker skin tones, no matter how varied their training data is.",
+      "Because facial recognition systems make more errors with darker skin, their developers have stopped including a wide range of skin tones in training data.",
+      "A facial recognition system trained on a wide range of skin tones will make no errors at all when identifying people.",
+      "A facial recognition system will probably be less accurate in identifying darker-skinned people if its training data does not cover a broad variety of skin tones.",
+      "Facial recognition systems tend to make more errors with people who have lighter skin, since their training data rarely includes them."
+     ],
+     "answer": 3,
+     "explanation": "'Unless' (-medikçe) bir koşul bildirir: Eğitim verisi geniş bir ten rengi yelpazesi içermezse sistem koyu tenli kişilerde muhtemelen daha çok hata yapar. Hataların veri ne olursa olsun her zaman görüleceğini söyleyen cümle koşulu düşürür; çeşitli veriyle hiç hata yapılmayacağını söyleyen cümle ise 'likely' ve 'more errors' ifadelerinin derecesini abartır."
     },
     {
      "id": "yds_m4_q72",
@@ -5747,21 +5743,6 @@
      "explanation": "Selin'in bataryaların mevsimler arası değil gün içi kaydırma için daha uygun olduğu çıkarımı, mühendisin bataryaların zamanla şarj kaybettiğini ve aylarca depolama için çok pahalı olacağını söylemesine dayanır. Bataryaların uzun süreli depolamada en ucuz yol olduğu ya da kış elektriğinin zaten bataryalarda depolandığı bu çıkarımla çelişir; güneş enerjisine dair genel bilgiler ise soruyu yanıtlamaz."
     },
     {
-     "id": "yds_m5_q68",
-     "section": "yds_dialogue",
-     "passage": "Tom: I read that the oceans absorb most of the extra heat caused by global warming.\nAylin: That's right, more than ninety per cent of it.\nTom: ----\nAylin: In a sense, yes. But warmer water also holds less oxygen, which is bad news for marine life.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "How deep is the ocean at its deepest point?",
-      "Why do oceans cover so much of the Earth's surface?",
-      "Isn't that good for us, since it keeps the air from warming even faster?",
-      "Shall we go swimming at the beach this weekend?",
-      "Who was the first person to measure the temperature of the sea?"
-     ],
-     "answer": 2,
-     "explanation": "Aylin'in 'In a sense, yes. But …' (bir bakıma evet, ama …) diye yanıt vermesi, Tom'un okyanusların ısıyı emmesinin olumlu bir yanı olup olmadığını sorduğunu gösterir: Bu, havanın daha hızlı ısınmasını önlemez mi? Okyanusun derinliği ve yüzölçümü, hafta sonu yüzme planı ve ilk ölçümü yapan kişiye dair sorular 'evet, ama' yanıtıyla uyuşmaz."
-    },
-    {
      "id": "yds_m5_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nScarcely had the crew lowered the instruments into the water when the storm forced them to abandon the survey.",
@@ -5802,6 +5783,20 @@
      ],
      "answer": 3,
      "explanation": "'Far from being primitive' (ilkel olmak bir yana) yöntemlerin ilkel olmadığını vurgular; 'appear to have been remarkably well adapted' da 'seem to have suited … extremely well' ile karşılanır. Yöntemlerin ilkel olduğunu kabul eden cümleler bu vurguyla çelişir; iklim için fazla gelişmiş olmaları ve uyumun belirsiz olduğu ise asıl cümlenin anlamını değiştirir."
+    },
+    {
+     "id": "yds_m5_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nResearchers found that neighbourhoods with more public green space reported lower levels of loneliness, although they cautioned that wealthier residents might simply be more able to choose such areas.",
+     "options": [
+      "Researchers proved that public green space reduces loneliness, since only wealthy residents can afford to live near parks.",
+      "According to researchers, people who feel lonely tend to move to neighbourhoods with more public green space.",
+      "Researchers warned that wealthier residents feel lonelier because they choose neighbourhoods with less public green space.",
+      "Neighbourhoods with more public green space were found to have higher levels of loneliness among their wealthier residents.",
+      "Lower loneliness was observed in neighbourhoods with more public green space, but the researchers noted that this could partly reflect the greater ability of richer people to live in such places."
+     ],
+     "answer": 4,
+     "explanation": "Araştırmacılar yeşil alanı fazla olan mahallelerde yalnızlığın daha düşük olduğunu bulmuş, ancak bunun varlıklı kişilerin bu bölgeleri daha kolay seçebilmesinden kaynaklanabileceği konusunda uyarmıştır. Yeşil alanın yalnızlığı azalttığını kanıtlanmış sayan ve uyarıyı gerekçeye dönüştüren cümle, temkinli bir bulguyu kesin bir neden-sonuç ilişkisine çevirme tuzağıdır."
     },
     {
      "id": "yds_m5_q72",
@@ -6919,21 +6914,6 @@
      "explanation": "Mina'nın 'Fortunately, a few elderly fishermen still remember them' yanıtı, şarkıların kaybolduğuna dair bir endişeye karşılıktır; bu nedenle teknelerin makineleşmesiyle şarkıların yok olup olmadığını soran soru uyar. Mina'nın enstrüman çalıp çalmadığı ya da tezin kaç bölüm olacağı sorusu bu yanıtla karşılanmaz."
     },
     {
-     "id": "yds_m6_q68",
-     "section": "yds_dialogue",
-     "passage": "Official: We're considering making flu vaccination compulsory for all hospital staff.\nUnion representative: ----\nOfficial: We understand, but patient safety has to come first.\nUnion representative: Then perhaps you could start by making the vaccine more easily available during working hours.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "That is an excellent idea, and our union fully supports it on behalf of all its members.",
-      "Flu is far more common in winter than in summer.",
-      "How many hospitals are there in the region?",
-      "Our members have already been vaccinated against measles.",
-      "Many of our members feel that such a decision should be left to the individual."
-     ],
-     "answer": 4,
-     "explanation": "Yetkilinin 'We understand, but patient safety has to come first' yanıtı sendika temsilcisinin bir itirazda bulunduğunu gösterir; kararın bireye bırakılması gerektiğini söyleyen yanıt buna uyar. Fikri tamamen desteklediğini söyleyen yanıt 'but' ile verilen karşılığı anlamsız kılar; gribin kışın daha yaygın olması da bir itiraz değildir."
-    },
-    {
      "id": "yds_m6_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nNot until the second half of the twentieth century did scientists realise that certain industrial chemicals could damage the ozone layer.",
@@ -6974,6 +6954,20 @@
      ],
      "answer": 2,
      "explanation": "'So effective was ... that' devrik yapısı kampanyanın o kadar etkili olduğunu ki bir zamanlar yaygın olan hastalığın on yılı aşkın süredir görülmediğini anlatır. Kampanyanın başarısız olduğunu söyleyen cümle anlamı tersine çevirir; kampanyanın on yıl önce başladığını söyleyen cümle sonuç ilişkisini kaybeder; kampanyanın uzatıldığı bilgisi ise özgün cümlede yoktur."
+    },
+    {
+     "id": "yds_m6_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nSome coral species can survive a short period of bleaching, in which they expel the algae living in their tissues, but repeated heat waves leave them too little time to recover.",
+     "options": [
+      "All coral species die as soon as they expel the algae living in their tissues, whether or not heat waves are repeated.",
+      "Repeated heat waves give corals more time to recover because they expel the algae living in their tissues.",
+      "Certain corals are able to recover from brief bleaching, during which they lose the algae in their tissues, yet frequent heat waves do not allow them enough time to do so.",
+      "The algae living in coral tissues leave the corals during repeated heat waves, which allows the corals to recover more quickly.",
+      "Some coral species could once survive short periods of bleaching, but they no longer expel the algae in their tissues."
+     ],
+     "answer": 2,
+     "explanation": "Cümleye göre bazı mercan türleri kısa süreli ağarmayı atlatabilir, fakat tekrarlanan sıcak hava dalgaları toparlanmaları için yeterli zaman bırakmaz. Bütün mercanların hemen öldüğünü söyleyen cümle 'some' ifadesini 'all' yaparak dereceyi değiştirir; yosunların mercanı kendiliğinden terk ettiğini söyleyen cümle ise eylemi yapanı değiştirir."
     },
     {
      "id": "yds_m6_q72",
@@ -8091,21 +8085,6 @@
      "explanation": "Gazetecinin 'That sounds rather ordinary' demesi ve dilbilimcinin bu kayıtların gündelik yaşamı anlattığını söylemesi, tabletlerin tahıl teslimatları ve işçi erzakları gibi sıradan kayıtlar içerdiğini gösterir. İki kral arasındaki büyük savaş sıradan değildir; bilgisayar programı ya da tabletlerin bulunuşu ise 'What did they turn out to say?' sorusunu yanıtlamaz."
     },
     {
-     "id": "yds_m7_q68",
-     "section": "yds_dialogue",
-     "passage": "Parent: My daughter is three and still has tantrums almost every day. Should I be worried?\nPaediatrician: ----\nParent: That's reassuring. Is there anything I can do to help her?\nPaediatrician: Try to stay calm, and name her feelings for her so that she learns to express them in words.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Not really. At her age, tantrums are a normal part of learning to manage strong emotions.",
-      "Yes, you should take her to a specialist immediately, as this kind of behaviour is very unusual.",
-      "Children usually start school at around the age of six.",
-      "Has she been vaccinated against measles?",
-      "My own children never had tantrums at that age."
-     ],
-     "answer": 0,
-     "explanation": "Ebeveynin 'That's reassuring' (içimi rahatlattı) demesi, doktorun endişelenmeye gerek olmadığını söylediğini gösterir; öfke nöbetlerinin bu yaşta normal olduğunu belirten yanıt buna uyar. Hemen bir uzmana gitmesini söyleyen yanıt rahatlatıcı değildir; okul yaşı ve aşı sorusu da ebeveynin sorusunu yanıtlamaz."
-    },
-    {
      "id": "yds_m7_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nIt is not so much the strength of an earthquake as the quality of local construction that determines how many lives are lost.",
@@ -8146,6 +8125,20 @@
      ],
      "answer": 2,
      "explanation": "'No sooner ... than' (-ir -mez) yapısı katılımın yeni planın uygulanmasının hemen ardından keskin biçimde arttığını anlatır; 'as soon as' aynı anlamı verir. Artışın plandan önce gerçekleştiğini söyleyen cümle zaman sırasını tersine çevirir; artışın hafif olduğunu ya da çok sonra geldiğini söyleyen cümleler de anlamı bozar."
+    },
+    {
+     "id": "yds_m7_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nDespite steady demand for their products, small firms in the region hired fewer workers last year, mainly because rising rents had reduced the money available for wages.",
+     "options": [
+      "Although the demand for what they produced did not fall, small regional firms took on fewer employees last year, largely as higher rents had cut their wage budgets.",
+      "Small firms in the region hired fewer workers last year because the demand for their products had fallen sharply.",
+      "Since small firms in the region hired fewer workers last year, they were unable to pay their rising rents.",
+      "Small firms in the region will hire fewer workers next year unless demand for their products rises steadily.",
+      "Rising rents forced all firms in the region to stop hiring workers last year, even though demand for their products was increasing."
+     ],
+     "answer": 0,
+     "explanation": "'Despite' ürünlere olan talebin istikrarlı kaldığını vurgular; işe alımların azalmasının asıl nedeni artan kiraların ücretlere ayrılan parayı azaltmasıdır. Talebin düştüğünü neden olarak gösteren cümle karşıtlığı nedene dönüştürür; kiraları ödeyememeyi sonuç olarak sunan cümle ise neden-sonuç ilişkisini tersine çevirir."
     },
     {
      "id": "yds_m7_q72",
@@ -9263,21 +9256,6 @@
      "explanation": "Leyla'nın 'those go-betweens' (o aracılar) ifadesi, profesörün tüccarlarla yerel halk arasında aracılık eden kişilerden söz ettiğini gösterir: 'They often relied on interpreters and brokers who lived in the ports and knew several languages.' Silahlı muhafızlar ya da gümüş sikkeler aracılardan söz etmediği için 'go-betweens' göndermesini karşılamaz."
     },
     {
-     "id": "yds_m8_q68",
-     "section": "yds_dialogue",
-     "passage": "Can: I started learning Japanese at forty. My teacher says I'll never lose my accent. Is that true?\nLinguist: ----\nCan: So it's still possible to become very fluent even if I sound a bit foreign?\nLinguist: Absolutely. Plenty of adult learners reach an advanced level in every other respect.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Japanese is one of the most widely spoken languages in Asia.",
-      "Pronunciation is the area in which adult learners find it hardest to sound native, but it says little about your overall progress.",
-      "You should have started when you were a teenager, so there's no point continuing with your lessons now; adults simply cannot learn to speak it well.",
-      "Most adults learn grammar more slowly than vocabulary.",
-      "Your teacher is probably from a different region of Japan."
-     ],
-     "answer": 1,
-     "explanation": "Can'ın 'So it's still possible to become very fluent even if I sound a bit foreign?' sorusu, dilbilimcinin aksanın genel ilerleme hakkında pek bir şey söylemediğini belirttiğini gösterir: 'Pronunciation is the area in which adult learners find it hardest to sound native, but it says little about your overall progress.' '... there's no point continuing' dilbilimcinin son olumlu yanıtıyla çelişir."
-    },
-    {
      "id": "yds_m8_q69",
      "section": "yds_restatement",
      "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nScarcely had the new consent procedure been introduced when participants' understanding of the trial improved noticeably.",
@@ -9318,6 +9296,20 @@
      ],
      "answer": 4,
      "explanation": "'No other route ... such ... as the Pale Road did' olumsuz karşılaştırma yoluyla üstünlük bildirir; bu 'The Pale Road offered merchants a more reliable combination ... than any other route.' ile aynı anlamdadır. 'Some routes were safer than the Pale Road ...' ve '... its tolls were higher' Pale Road'un üstünlüğünü ortadan kaldırır."
+    },
+    {
+     "id": "yds_m8_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nAccording to the study, electric vehicles produce fewer emissions over their lifetime than petrol cars only if the electricity used to charge them comes largely from low-carbon sources rather than from coal.",
+     "options": [
+      "The study found that electric vehicles always produce fewer lifetime emissions than petrol cars, regardless of how their electricity is generated.",
+      "According to the study, electric vehicles charged with electricity from coal produce fewer lifetime emissions than those charged from low-carbon sources.",
+      "The study suggests that petrol cars produce fewer emissions than electric vehicles because most electricity now comes from low-carbon sources.",
+      "According to the study, electric vehicles would produce fewer lifetime emissions than petrol cars if coal were used more widely to generate electricity.",
+      "The study indicates that the lifetime emission advantage of electric vehicles over petrol cars depends on their being charged mainly with low-carbon rather than coal-based electricity."
+     ],
+     "answer": 4,
+     "explanation": "'Only if' bir ön koşul bildirir: Araştırmaya göre elektrikli araçların ömür boyu daha az emisyon üretmesi, şarj elektriğinin büyük ölçüde düşük karbonlu kaynaklardan gelmesine bağlıdır. Elektrikli araçların her durumda daha az emisyon ürettiğini söyleyen cümle bu koşulu düşürme tuzağıdır."
     },
     {
      "id": "yds_m8_q72",
@@ -10502,22 +10494,6 @@
      "explanation": "Arkadaşın, bunun her an çok iyi bir yön duygusu gerektirdiği yorumu, dilbilimcinin bu dillerde sol-sağ yerine ‘compass’ yönlerinin (kuzey, güney vb.) kullanıldığını söylemesiyle anlam kazanır. Konuşucu sayısının ‘thousand’ altında olması, kelimelerin İngilizceden ‘borrow’ edilmesi, dillerin ‘nineteenth century’ dan beri incelenmesi ve çocukların bu dilleri ‘later’ öğrenmesi yön duygusuyla ilgili bir çıkarıma yol açmaz."
     },
     {
-     "id": "yds_m9_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Manager: Our new recycling scheme doesn't seem to be working. People keep putting plastic in the paper bins.\nColleague: ----\nManager: Good idea. If the bins are easier to tell apart, there should be fewer mistakes.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Plastic takes hundreds of years to break down in landfills.",
-      "Why don't we stop recycling paper altogether?",
-      "I think most of our staff already recycle at home.",
-      "We could hire extra cleaners to empty the bins more often.",
-      "Maybe we should use different colours and clear pictures on each bin."
-     ],
-     "answer": 4,
-     "explanation": "Yönetici, kutular birbirinden daha kolay ayırt edilirse hataların azalacağını söylüyor; bu, meslektaşın her kutuda farklı renkler ve açık resimler kullanılmasını önermesine verilen bir yanıttır. Plastiğin ‘landfills’ içinde çözünme süresi, kâğıt geri dönüşümünü ‘altogether’ bırakma önerisi, personelin evde ‘already recycle’ etmesi ve fazladan ‘cleaners’ tutulması kutuların ayırt edilmesiyle ilgili değildir."
-    },
-    {
      "id": "yds_m9_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -10561,6 +10537,20 @@
      ],
      "answer": 3,
      "explanation": "‘However promising ... may seem’ (ne kadar umut verici görünse de) zıtlık bildirir ve ‘until larger trials have been completed’ tedavinin önerilmesi için daha büyük denemelerin tamamlanması gerektiğini söyler; bu anlamı ‘Even though ... must be completed before’ verir. ‘Has been recommended’ tedavinin zaten önerildiğini söyler; ‘unnecessary’ büyük denemeleri gereksiz sayar; ‘disappointing’ sonuçları olumsuz gösterir; ‘Unless’ ile kurulan cümle ise koşulu değiştirir."
+    },
+    {
+     "id": "yds_m9_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nLong before the germ theory of disease was accepted, some physicians had already noticed that washing their hands between patients reduced the number of deaths in their wards.",
+     "options": [
+      "Physicians began to wash their hands between patients only after the germ theory of disease had been widely accepted.",
+      "Some doctors had observed that hand-washing between patients lowered mortality in their wards well before the idea that germs cause disease gained acceptance.",
+      "Long before the germ theory was accepted, most physicians believed that washing their hands increased the number of deaths in their wards.",
+      "The germ theory of disease was accepted because physicians proved that hand-washing had no effect on the number of deaths in their wards.",
+      "Because fewer patients died in their wards, some physicians stopped washing their hands between patients long before the germ theory was accepted."
+     ],
+     "answer": 1,
+     "explanation": "Cümleye göre mikrop kuramı kabul görmeden çok önce bazı hekimler, hastalar arasında el yıkamanın ölüm sayısını azalttığını fark etmişti. El yıkamanın ancak kuram kabul edildikten sonra başladığını söyleyen cümle zaman sırasını tersine çevirir; 'some' yerine 'most' kullanan cümle ise hem dereceyi hem de gözlemin yönünü değiştirir."
     },
     {
      "id": "yds_m9_q72",
@@ -11754,22 +11744,6 @@
      "explanation": "Sanat tarihçisi ‘With infrared imaging’ diyerek bir yöntem açıklar ve resme zarar vermeden alttaki katmanları görebildiklerini söyler; bu, alttakini tabloya zarar vermeden nasıl görebildiklerini soran soruya uyar. Müzenin tabloları neden ‘sell’ ettiği, en çok hangi ressamı ‘admire’ ettiği, sergi ‘exhibition’ tarihi ya da tabloların ‘stolen’ edilip edilmediği soruları bir yöntemle yanıtlanmaz."
     },
     {
-     "id": "yds_m10_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Farmer: This year's harvest was much better than last year's, even though we had less rain.\nAgronomist: That's probably because you started leaving the stubble from the previous crop on the fields.\nFarmer: ----\nAgronomist: It acts like a blanket, so less water evaporates from the soil and more is left for the plants.\nFarmer: Then I'll certainly keep doing it next year.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Should I sell my harvest now or wait until prices rise?",
-      "How could leaving stubble make any difference to how much water the crops get?",
-      "Do you think it will rain more next year?",
-      "Which crop would you recommend planting instead?",
-      "Isn't stubble a good source of food for farm animals?"
-     ],
-     "answer": 1,
-     "explanation": "Agronomun yanıtı anızın bir battaniye gibi davranarak topraktan buharlaşmayı azalttığını açıklar; bu, anız bırakmanın bitkilerin aldığı su miktarını nasıl etkilediğini soran soruya karşılık gelir. Ürünü ne zaman ‘sell’ etmesi gerektiği, gelecek yıl daha çok ‘rain’ yağıp yağmayacağı, hangi ürünün ‘instead’ ekileceği ya da anızın hayvanlar için ‘food’ olup olmadığı soruları bu açıklamayla yanıtlanmaz."
-    },
-    {
      "id": "yds_m10_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -11813,6 +11787,20 @@
      ],
      "answer": 2,
      "explanation": "‘But for’ (… olmasaydı) yapısı gerçekleşmemiş bir durumu anlatır: Gönüllüler zamanında müdahale etmeseydi elyazmalarının çoğu yok olacaktı; yani elyazmaları gönüllüler sayesinde kurtulmuştur. Gönüllülerin ‘too late’ kaldığını, elyazmalarının yine de ‘destroyed’ edildiğini ya da gönüllüler ‘reach’ edemeden yok olduğunu söyleyen cümleler gerçeği tersine çevirir; gönüllülerin ‘warned’ edilmesiyle kurulan koşul ise özgün cümlede yoktur."
+    },
+    {
+     "id": "yds_m10_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nPatients who were told the possible side effects of a harmless sugar pill reported those very symptoms more often than patients who received no such information, suggesting that expectations alone can produce discomfort.",
+     "options": [
+      "Patients who received no information about side effects reported more symptoms, which suggests that a sugar pill can be harmful.",
+      "Because the sugar pill caused real side effects, the patients who had been warned about them reported more symptoms.",
+      "All patients who took the sugar pill developed side effects, whether or not they had been told about them.",
+      "Being informed about the possible side effects of an inactive pill made patients more likely to report those symptoms, which indicates that merely expecting discomfort may cause it.",
+      "Patients who had experienced side effects in the past were more likely to expect symptoms from a harmless sugar pill."
+     ],
+     "answer": 3,
+     "explanation": "Cümleye göre zararsız bir şeker hapının olası yan etkileri söylenen hastalar bu belirtileri daha sık bildirmiştir; bu da yalnızca beklentinin rahatsızlık yaratabileceğini düşündürür. Belirtileri hapın gerçek etkisine bağlayan cümle nedeni değiştirir; geçmiş deneyimleri beklentinin nedeni yapan cümle ise neden-sonuç ilişkisini tersine çevirir."
     },
     {
      "id": "yds_m10_q72",
@@ -13006,22 +12994,6 @@
      "explanation": "Mehmet ‘if the classes are only twice a week’ diyerek Ali'nin söylediği ders düzenine gönderme yapar; bu yalnızca kursun salı ve perşembe akşamları yapıldığını söyleyen yanıtla uyuşur. Japonya'ya üç kez gitmiş olmak (‘three times’), müdürün akıcı Japonca konuşması (‘fluently’), öğretmenin ünlü bir romancı (‘novelist’) olması ve yemek yapmayı (‘cook’) tercih etmek ders sıklığıyla ilgili değildir."
     },
     {
-     "id": "yds_m11_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Reporter: Many readers are surprised to learn that you worked as a printer before becoming a novelist.\nAuthor: Yes, I spent ten years setting type in a small print shop.\nReporter: ----\nAuthor: Enormously. Handling every letter of a text makes you pay attention to each word and its place in a sentence.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Why did the print shop eventually close down?",
-      "How many novels have you sold so far?",
-      "Where did you go to university?",
-      "Do you still own any printing equipment?",
-      "Did that experience influence the way you write?"
-     ],
-     "answer": 4,
-     "explanation": "Yazar ‘Enormously’ (muazzam ölçüde) diyerek harflerle uğraşmanın her kelimeye dikkat etmesini sağladığını anlatır; bu, matbaa deneyiminin yazma biçimini etkileyip etkilemediğini soran soruya uyar. Matbaanın neden kapandığı (‘close down’), kaç roman sattığı (‘sold’), hangi üniversiteye gittiği (‘university’) ve hâlâ matbaa ekipmanı (‘equipment’) olup olmadığı soruları ‘Enormously’ ile yanıtlanamaz."
-    },
-    {
      "id": "yds_m11_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -13065,6 +13037,20 @@
      ],
      "answer": 1,
      "explanation": "Özgün cümle yangının kasten çıkarıldığına yaygın olarak inanıldığını ama bunu destekleyen bir kanıt bulunmadığını söyler. Kanıtın bunu gösterdiğini (‘shown’) söyleyen cümle kanıt yokluğuyla çelişir; az kişinin inandığı (‘Few people’) ve açık kanıt bulunduğu ifadesi iki bilgiyi de tersine çevirir; yangının kaza olduğunun kanıtlandığı (‘accidental’) ve araştırmacıların kanıt aramayı bıraktığı (‘no longer’) bilgileri özgün cümlede yoktur."
+    },
+    {
+     "id": "yds_m11_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nWhen the government abolished import tariffs on grain in the nineteenth century, bread became cheaper for urban workers, although many landowners whose income depended on high grain prices suffered heavy losses.",
+     "options": [
+      "Landowners suffered heavy losses in the nineteenth century because urban workers refused to buy expensive bread.",
+      "Bread became cheaper for urban workers only after landowners persuaded the government to abolish tariffs on imported grain.",
+      "The abolition of grain tariffs benefited both urban workers and landowners, since bread became cheaper and grain prices rose.",
+      "The removal of nineteenth-century import duties on grain lowered the price of bread for city workers, even though it caused serious losses for numerous landowners who relied on high grain prices.",
+      "All landowners lost their income when the government introduced import tariffs on grain, which made bread more expensive for urban workers."
+     ],
+     "answer": 3,
+     "explanation": "Tahıl ithalat vergilerinin kaldırılması kentli işçiler için ekmeği ucuzlatmış, ancak geliri yüksek tahıl fiyatlarına bağlı birçok toprak sahibi ağır kayıplara uğramıştır. Vergilerin kaldırılmasını toprak sahiplerinin girişimine bağlayan cümle eylemi yapanı değiştirir; vergilerin kaldırılması yerine konulmasından söz eden cümle ise olayı tersine çevirir."
     },
     {
      "id": "yds_m11_q72",
@@ -14258,22 +14244,6 @@
      "explanation": "Öğrenci, yurt dışında bir doğa koruma projesinde gönüllü çalışmak ve para biriktirmek istediğini anlatır; bu yanıt, o bir yıl boyunca ne yapmak istediğini soran ‘What would you like to do during that year?’ sorusuna karşılık gelir. Ebeveynlerin okuduğu üniversite (‘parents’), tarih ödevi (‘essay’), tıp okuma önerisi (‘medicine’) ve sınıftan kaç kişinin başvurduğu (‘class’) soruları bu yanıtla eşleşmez."
     },
     {
-     "id": "yds_m12_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Mia: I've read that some towns are switching off their street lights after midnight to save energy.\nLeo: ----\nMia: Surprisingly, studies in Britain found no clear increase in crime or road accidents where lights were dimmed or turned off.\nLeo: Interesting. I'd have expected the opposite.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Doesn't that make the streets more dangerous at night?",
-      "How much does a new street light cost?",
-      "Which company produces the lamps?",
-      "Isn't it better to put solar panels on houses?",
-      "When were street lights first introduced?"
-     ],
-     "answer": 0,
-     "explanation": "Mia, ışıkların kısıldığı yerlerde suç ya da kazalarda belirgin bir artış görülmediğini söyler; bu yanıt sokakların geceleri daha tehlikeli olup olmayacağını soran ‘Doesn't that make the streets more dangerous at night?’ sorusuna uyar. Yeni bir lambanın fiyatı (‘cost’), lambaları üreten şirket (‘company’), evlere güneş paneli (‘solar panels’) ve sokak lambalarının ilk kullanıldığı tarih (‘introduced’) soruları suç ve kaza verileriyle yanıtlanmaz."
-    },
-    {
      "id": "yds_m12_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -14317,6 +14287,20 @@
      ],
      "answer": 3,
      "explanation": "‘Not so much A as B’ yapısı asıl nedenin B olduğunu vurgular: Ailelerin iyi beslenememesinin temel nedeni maliyet değil hazırlık için zaman eksikliğidir; ‘mainly because they lack time … rather than because such food is expensive’ bunu aktarır. Nedeni yalnızca fiyata (‘afford’) bağlayan cümle vurguyu tersine çevirir; daha çok para harcama (‘spend’) ilişkisi cümlede yoktur; iki nedeni eşit (‘same extent’) sayan ve ailelerin iyi beslendiğini (‘cheaper’) söyleyen cümleler de anlamı değiştirir."
+    },
+    {
+     "id": "yds_m12_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nStudents who took notes by hand remembered the main ideas of a lecture better than those who typed on laptops, probably because writing slowly forced them to summarise rather than copy.",
+     "options": [
+      "Students who typed on laptops remembered more of the lecture because they were able to copy every word the lecturer said.",
+      "Taking notes by hand appears to have led to better recall of a lecture's key points than typing them, perhaps since the slower pace made students condense the material instead of transcribing it.",
+      "Students who remembered the main ideas of a lecture better preferred to take notes by hand because they wrote more slowly.",
+      "Writing notes by hand definitely made students remember every detail of the lecture, as they had to copy it word for word.",
+      "Students who took notes by hand will remember lectures better only if they are given more time to copy them."
+     ],
+     "answer": 1,
+     "explanation": "Cümleye göre elle not alan öğrenciler dersin ana fikirlerini daha iyi hatırlamıştır ve bunun olası nedeni yavaş yazmanın onları kopyalamak yerine özetlemeye zorlamasıdır. 'Probably' ifadesini kesinliğe çeviren ve özetlemeyi kelimesi kelimesine kopyalamaya dönüştüren cümle, hem derece hem de ayrıntı değiştirme tuzağıdır."
     },
     {
      "id": "yds_m12_q72",
@@ -15510,22 +15494,6 @@
      "explanation": "Hastanın ikinci bir enfeksiyonun daha kötü olabileceği çıkarımı, hemşirenin yalnızca geçirilen tipe karşı korunduğunu, başka bir tipin daha ağır hastalık yapabileceğini söylemesiyle anlam kazanır. Bir daha asla (‘never’) enfekte olamayacağı yanıtı bu çıkarımla çelişir; hastalığın yağmur mevsiminde (‘rainy season’) yaygın olması ve test sonuçlarının pazartesi (‘monday’) çıkacağı bilgisi ilgisizdir; antibiyotik (‘antibiotics’) önerisi ise viral bir hastalık için yanlıştır ve hastanın yanıtına yol açmaz."
     },
     {
-     "id": "yds_m13_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Student: Why is Ronald Fisher mentioned so often in my statistics textbook?\nLecturer: ----\nStudent: I had no idea that modern experimental methods came from farming research.\nLecturer: Few people do, but those field trials changed the way science is done.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "He was born in London in 1890 and later studied mathematics at Cambridge.",
-      "Because he wrote the textbook that you are reading now.",
-      "His ideas were completely forgotten soon after his death.",
-      "Because he was the first person ever to use the word \"statistics\".",
-      "Because he developed randomised experiments while studying crop yields at an agricultural research station."
-     ],
-     "answer": 4,
-     "explanation": "Öğrencinin modern deney yöntemlerinin tarım araştırmalarından çıktığına şaşırması, öğretim üyesinin Fisher'ın tarımsal bir araştırma istasyonunda ürün verimini incelerken rastgele deneyleri geliştirdiğini söylemesine dayanır. Doğum yeri ve ‘Cambridge’ eğitimi tarımla bağlantı kurmaz; ders kitabını ‘wrote’ ettiği söylenmez; fikirlerinin ‘forgotten’ olduğu iddiası sık anılmasıyla çelişir; sözcüğü ilk kullanan kişi olması (‘first person’) da tarımla ilgili bir çıkarıma yol açmaz."
-    },
-    {
      "id": "yds_m13_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -15569,6 +15537,20 @@
      ],
      "answer": 2,
      "explanation": "‘Generous though … may be’ (ne kadar cömert olsa da) ve ‘cannot on their own make up for’ (tek başına telafi edemez) yapıları doğru seçenekte ‘even if … not sufficient by themselves to compensate for’ ile verilmiştir. ‘No longer need’ anlamı tersine çevirir; kamu yatırımının ‘decline’ ettiği ve hükümetler yatırım yaparsa havalelerin artacağı (‘would be far more’) bilgileri olmayan neden-sonuç ilişkileri kurar; ‘receive more money’ ise cümlede olmayan bir karşılaştırmadır."
+    },
+    {
+     "id": "yds_m13_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nAlthough the planet lies within the habitable zone of its star, astronomers doubt that it can support life, since frequent stellar flares are likely to have stripped away much of its atmosphere.",
+     "options": [
+      "Astronomers believe the planet can support life because it lies within the habitable zone of its star, despite frequent stellar flares.",
+      "Since the planet lies within the habitable zone of its star, its atmosphere has protected it from frequent stellar flares.",
+      "The planet has lost much of its atmosphere because it lies outside the habitable zone of its star.",
+      "Astronomers doubt that the planet lies within the habitable zone, as its atmosphere has caused frequent flares on its star.",
+      "Even though the planet is located in its star's habitable zone, astronomers are sceptical about its capacity to sustain life, as repeated flares from the star have probably removed a large part of its atmosphere."
+     ],
+     "answer": 4,
+     "explanation": "'Although' gezegenin yaşanabilir bölgede bulunmasına rağmen yaşamı destekleyemeyebileceğini vurgular; gerekçe, yıldız patlamalarının atmosferin büyük kısmını muhtemelen yok etmiş olmasıdır. Gezegenin yaşanabilir bölgede olduğu için yaşamı destekleyebileceğini söyleyen cümle karşıtlığı gerekçeye dönüştürür ve astronomların şüphesini tersine çevirir."
     },
     {
      "id": "yds_m13_q72",
@@ -16762,22 +16744,6 @@
      "explanation": "Araştırmacı gün doğumu ve batımı saatlerinin konuma göre değiştiğini açıklayarak ışık verisinden kuşun yerinin nasıl kestirildiğini anlatır; bu, ışık düzeylerinin kuşun yerini nasıl gösterdiğini soran soruya uyar. Kuşların neden ‘rare’ hâle geldiği, hangi ‘countries’ üzerinden uçtuğu, aygıtın ‘cost’u ve kuşlara ‘harm’ verip vermediği soruları bir yöntem açıklamasıyla yanıtlanmaz."
     },
     {
-     "id": "yds_m14_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Resident: I don't understand why the council removed the parking spaces on our street to build a cycle lane.\nOfficial: Our surveys showed that many people would cycle to work if they felt safer on the roads.\nResident: ----\nOfficial: Actually, in other cities, shops near new cycle lanes have often seen their sales increase, since cyclists tend to visit local businesses more frequently.\nResident: Well, I hope that happens here too.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "How long does it take to cycle to the city centre?",
-      "Who paid for the new street lights?",
-      "But won't local shops lose customers if people can no longer park outside?",
-      "Will the cycle lane be open at weekends as well?",
-      "Why don't cyclists wear helmets more often?"
-     ],
-     "answer": 2,
-     "explanation": "Yetkili ‘Actually’ diyerek bir kaygıyı düzeltir ve bisiklet yolları yakınındaki dükkânların satışlarının arttığını söyler; bu, park yeri kalmayınca dükkânların müşteri kaybedeceği endişesine uyar. Kent merkezine bisikletle ne kadar sürede gidildiği (‘centre’), sokak ‘lights’ masrafı, yolun ‘weekends’ açık olup olmadığı ve kask (‘helmets’) kullanımı soruları bu yanıtla ilgisizdir."
-    },
-    {
      "id": "yds_m14_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -16821,6 +16787,20 @@
      ],
      "answer": 0,
      "explanation": "‘Not so much A as B’ yapısı B’nin A’dan daha belirleyici olduğunu anlatır: Hastaları caydıran maliyetten çok yan etkilerdir; ‘more by its side effects than by its cost’ bunu aktarır. İki etkeni eşit gösteren ‘both’ yapısı, maliyeti ‘main reason’ yapan cümle, tedaviye ‘continued’ edildiğini söyleyen cümle ve yan etkilerin ‘few’ olduğu iddiası özgün anlamı bozar."
+    },
+    {
+     "id": "yds_m14_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nAs birth rates have fallen across much of Europe, several governments have begun offering generous parental leave, yet there is little evidence so far that such policies have significantly raised fertility.",
+     "options": [
+      "In response to declining birth rates in large parts of Europe, a number of governments have introduced generous parental leave, though it has not yet been clearly shown to boost fertility much.",
+      "Birth rates have fallen across much of Europe because several governments have offered generous parental leave.",
+      "Generous parental leave policies introduced by all European governments have already raised birth rates significantly.",
+      "Several European governments stopped offering parental leave once it became clear that birth rates were falling.",
+      "There is strong evidence that birth rates will rise in Europe if governments begin offering generous parental leave."
+     ],
+     "answer": 0,
+     "explanation": "Cümleye göre doğum oranları düştüğü için bazı Avrupa hükümetleri cömert ebeveyn izni sunmaya başlamıştır, ancak bu politikaların doğurganlığı belirgin biçimde artırdığına dair şimdilik pek kanıt yoktur. Doğum oranlarındaki düşüşü ebeveyn iznine bağlayan cümle neden-sonuç ilişkisini tersine çevirir; politikaların bütün hükümetlerce uygulandığını ve başarılı olduğunu söyleyen cümle ise dereceyi ve sonucu değiştirir."
     },
     {
      "id": "yds_m14_q72",
@@ -18014,22 +17994,6 @@
      "explanation": "Başkanın 'Because ...' ile başlayan yanıtı, araçlar yavaşladığı hâlde yolculuk sürelerinin neden değişmediğini açıklar; bu yüzden boşluğa 'How is that possible if cars are now driving more slowly?' gelmelidir. Yeni sınırın ne zaman 'introduced' (getirilmek) edildiği, otoyollarda 'motorways' sınırının düşürülüp düşürülmeyeceği, kaç sürücünün 'fined' (ceza almak) olduğu ve bisikletin 'popular' olup olmadığı soruları kavşak ve trafik ışıklarıyla ilgili bu açıklamayla yanıtlanmaz."
     },
     {
-     "id": "yds_m15_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Child: What's that fish stuck to the shark's belly?\nAquarium guide: That's a remora. It has a sucker on top of its head that lets it hold on tightly.\nChild: ----\nGuide: Not really. Remoras mostly eat scraps from the shark's meals and parasites from its skin, so the shark doesn't seem to mind.\nChild: So it gets a free ride and a free lunch!",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "How fast can a shark swim when it is hunting?",
-      "Where do remoras lay their eggs?",
-      "Doesn't the shark get annoyed at having a passenger?",
-      "Can I touch the shark if I'm careful?",
-      "Why is the shark's skin so rough?"
-     ],
-     "answer": 2,
-     "explanation": "Rehberin 'Not really' yanıtı ve köpekbalığının bundan rahatsız olmuyor gibi görünmesi, çocuğun köpekbalığının bu 'yolcudan' rahatsız olup olmadığını sorduğunu gösterir: 'Doesn't the shark get annoyed at having a passenger?'. Köpekbalığının 'fast' (hızlı) yüzmesi, vantuzlu balığın yumurtalarını nereye 'eggs' bıraktığı, köpekbalığına 'touch' (dokunmak) edilip edilemeyeceği ya da derisinin neden 'rough' (pürüzlü) olduğu soruları bu yanıtla uyuşmaz."
-    },
-    {
      "id": "yds_m15_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -18073,6 +18037,20 @@
      ],
      "answer": 3,
      "explanation": "'However carefully ...' (ne kadar özenle ... olursa olsun) ve 'unless' yapısı, iyi tasarlanmış bir bisiklet yolunun bile daha geniş bir ağa bağlı değilse az kullanılacağını anlatır. Ağın parçası olan yolların tasarımında özene 'need' (gerek) olmadığı ve tasarım özenliyse bağlantıların daha az 'important' (önemli) olduğu iddiaları cümlenin mantığını çarpıtır; bisikletçilerin ana ağdan ayrı yolları 'prefer' (tercih etmek) ettiği ve tasarımcıların kullanıcı sayısını 'rarely' (nadiren) düşündüğü bilgileri cümlede yoktur."
+    },
+    {
+     "id": "yds_m15_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nThe discovery of imported pottery at the inland settlement suggests that its inhabitants traded with coastal communities, but it does not prove that they ever travelled to the coast themselves.",
+     "options": [
+      "Imported pottery found at the inland settlement proves that its inhabitants regularly travelled to the coast to trade.",
+      "Coastal communities must have travelled inland to settle there, since imported pottery was discovered at the site.",
+      "Although the imported pottery found at the inland site points to trade with coastal peoples, it is not proof that the settlers themselves made journeys to the coast.",
+      "Because its inhabitants never travelled to the coast, the inland settlement had no trade links with coastal communities.",
+      "The inhabitants of the inland settlement began making their own pottery after they stopped trading with coastal communities."
+     ],
+     "answer": 2,
+     "explanation": "İthal çanak çömlek, iç bölgedeki yerleşimin kıyı topluluklarıyla ticaret yaptığını düşündürür; ancak yerleşimcilerin kıyıya bizzat gittiğini kanıtlamaz. Bu buluntunun düzenli kıyı yolculuklarını kanıtladığını söyleyen cümle 'suggests' ifadesini kesinliğe çevirerek dereceyi değiştirir; kıyı topluluklarını iç bölgeye yerleşen taraf yapan cümle ise eylemi yapanı değiştirir."
     },
     {
      "id": "yds_m15_q72",
@@ -19266,22 +19244,6 @@
      "explanation": "Öğrenci ‘That’s a good idea’ diyerek bir öneriyi kabul eder ve ağ onarımına yardım etmeyi düşünür; bu, yalnızca görüşme yapmak yerine günlük işlere katılmayı öneren soruya uyar. Tezi ne zaman ‘submit’ edeceği, neden bir balıkçı köyünü ‘choose’ ettiği, köyde kaç balıkçının ‘live’ ettiği ve yeterli ‘notebooks’ alıp almadığı soruları bir öneri içermez ve yanıta bağlanmaz."
     },
     {
-     "id": "yds_m16_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Resident: Is it really worth separating aluminium cans from the rest of the rubbish?\nCouncil officer: Definitely. Recycling aluminium uses only a small fraction of the energy needed to make it from raw ore.\nResident: ----\nCouncil officer: Yes. As far as we know, it can be recycled again and again without losing its quality.\nResident: Then I'll start doing it today.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "How much does a new can cost to produce?",
-      "Which day is the rubbish collected?",
-      "And can the same metal be recycled more than once?",
-      "Is plastic easier to recycle than glass?",
-      "Where is the ore mined?"
-     ],
-     "answer": 2,
-     "explanation": "Görevli ‘Yes’ diyerek metalin kalitesini yitirmeden tekrar tekrar geri dönüştürülebildiğini söyler; bu, aynı metalin birden fazla kez geri dönüştürülüp dönüştürülemeyeceğini soran soruya uyar. Yeni bir kutunun ‘cost’u, çöpün hangi gün ‘collected’ edildiği, plastiğin camdan ‘easier’ olup olmadığı ve cevherin nerede ‘mined’ edildiği soruları evet-hayır yanıtına ve devamına bağlanmaz."
-    },
-    {
      "id": "yds_m16_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -19325,6 +19287,20 @@
      ],
      "answer": 3,
      "explanation": "‘By no means accepted by all’ bulguların herkesçe kabul görmediğini, ‘some of whom questioned her methods’ ise bazı meslektaşların yöntemlerinden kuşkulandığını anlatır; ‘Not every colleague accepted’ diye başlayan cümle bunu doğru aktarır. Herkesin kabul ettiğini söyleyip yalnızca yöntemlerin ‘disliked’ edildiğini ekleyen cümle anlamı tersine çevirir; yöntemleri ‘questioned’ edeni antropolog yapan cümle özneyi değiştirir; ‘None’ ile başlayan cümle fazla kesindir; yaklaşımı onaylayıp bütün sonuçları ‘dismissed’ eden meslektaşlar ise özgün cümlede yoktur."
+    },
+    {
+     "id": "yds_m16_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nRaising the price of sugary drinks through taxation tends to reduce their consumption among low-income households, whereas it seems to have little effect on the purchasing habits of wealthier families.",
+     "options": [
+      "Taxing sugary drinks reduces consumption in all households equally, regardless of their income.",
+      "Wealthier families buy fewer sugary drinks than low-income households because they are more affected by taxes.",
+      "Low-income households consume more sugary drinks, which is why governments have raised taxes on them.",
+      "Taxes on sugary drinks seem to change the habits of wealthier families, while low-income households continue to buy the same amount.",
+      "A tax that makes sugary drinks more expensive generally lowers how much poorer households drink them but appears to do little to change what richer families buy."
+     ],
+     "answer": 4,
+     "explanation": "Şekerli içeceklere vergi yoluyla zam yapmak düşük gelirli hanelerde tüketimi genellikle azaltır, varlıklı ailelerin alışkanlıklarını ise pek etkilemez. Etkiyi varlıklı ailelere, etkisizliği düşük gelirli hanelere yükleyen cümle iki grubun yerini değiştirme tuzağıdır."
     },
     {
      "id": "yds_m16_q72",
@@ -20518,22 +20494,6 @@
      "explanation": "Tom ‘Really? I had no idea’ diyerek yeni bir bilgi öğrendiğini belirtir ve ertesi gece yeniden denemeye karar verir; bu, meteorların çoğunun gece yarısından sonra görüldüğünü açıklayan cümleye uyar. Dürbün sorusu (‘binoculars’) ve neden uzun süre dışarıda kaldığını soran soru (‘stay outside’) ‘Really?’ yanıtına uymaz; televizyondan izlemek (‘television’) yeni bir bilgi vermez; son yağmurun bir yüzyıl önce olduğunu (‘century’) söylemek ise yeniden deneme kararıyla çelişir."
     },
     {
-     "id": "yds_m17_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Student: I'm writing an essay on the Great Depression, but I'm not sure where to start.\nTutor: Have you looked at the debates about what caused it?\nStudent: ----\nTutor: In that case, begin with the collapse of the American banking system; most accounts give it a central role.\nStudent: Thanks, I'll start there.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "Yes, and I've already finished the first draft of the essay.",
-      "The essay has to be handed in next Friday.",
-      "My grandfather often told me stories about those years.",
-      "Not yet; there seem to be so many explanations that I don't know which to focus on.",
-      "I think the Depression lasted longer in Europe."
-     ],
-     "answer": 3,
-     "explanation": "Öğretmen ‘In that case’ diyerek nereden başlanacağını önerir; bu, öğrencinin tartışmalara henüz bakmadığını ve hangi açıklamaya odaklanacağını bilmediğini söyleyen yanıta uyar. Taslağı zaten bitirdiğini (‘first draft’) söylemek başlangıç önerisini gereksiz kılar; teslim tarihi (‘handed in’), dedenin anlattıkları (‘grandfather’) ve Avrupa’daki süre (‘lasted longer’) öğretmenin ‘In that case’ önerisine bağlanmaz."
-    },
-    {
      "id": "yds_m17_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -20577,6 +20537,20 @@
      ],
      "answer": 0,
      "explanation": "‘Less concerned about shipwreck than about … pirates’ tüccarların korsanlıktan daha çok kaygılandığını anlatır; ‘the risk of piracy was a greater worry’ bunu doğru aktarır. ‘Equally worried’ eşitlik kurar; batmanın daha çok kaygılandırdığını söyleyen ‘Shipwrecks worried’ karşılaştırmayı tersine çevirir; hiç kaygılanmadıklarını söyleyen ‘not concerned’ ve korsanların gemileri kasten batırdığı (‘deliberately’) iddiası ise özgün cümlede yoktur."
+    },
+    {
+     "id": "yds_m17_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nEven small doses of certain pesticides can impair a honeybee's ability to find its way back to the hive for several days, which may weaken the colony long before any bees die.",
+     "options": [
+      "Only large doses of pesticides affect a honeybee's ability to return to the hive, and they do so only after many bees have died.",
+      "Honeybees that cannot find their way back to the hive are more likely to be exposed to certain pesticides for several days.",
+      "A colony may be weakened well before bees start dying, since certain pesticides, even in low doses, can disrupt honeybees' navigation back to the hive for days.",
+      "Certain pesticides kill honeybees within several days, which permanently prevents the colony from finding its hive.",
+      "Even small doses of certain pesticides weaken a colony because they kill the bees that guide others back to the hive."
+     ],
+     "answer": 2,
+     "explanation": "Cümleye göre bazı tarım ilaçları küçük dozlarda bile arıların kovana dönüş yeteneğini birkaç gün bozabilir ve bu, arılar ölmeye başlamadan çok önce koloniyi zayıflatabilir. Yalnızca yüksek dozların etkili olduğunu ve etkinin arılar öldükten sonra görüldüğünü söyleyen cümle hem dereceyi hem de zaman sırasını değiştirir."
     },
     {
      "id": "yds_m17_q72",
@@ -21770,22 +21744,6 @@
      "explanation": "Tarihçi ‘Because’ ile başlayan bir neden verir: Uzun buğday ağır başaklar yüzünden devrilir, kısa bitkiler ise daha büyük ürünü taşıyabilir; bu, kısa saplı bitkilerin neden daha büyük hasat sağladığını soran soruya uyar. Çeşitlerin ilk yetiştirildiği yer (‘grown’), tohumların ücreti (‘pay’), traktör öncesi hasat (‘tractors’) ve besin değeri (‘nutritious’) soruları bu nedenle yanıtlanmaz."
     },
     {
-     "id": "yds_m18_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Journalist: In some countries, village elders still settle disputes according to local tradition. Is that actually legal?\nExpert: In many cases, yes. Several constitutions formally recognise customary law alongside the laws passed by parliament.\nJournalist: ----\nExpert: Usually the constitution prevails. Customary rules that discriminate against women, for example, have been struck down by courts in a number of countries.\nJournalist: So the two systems are not entirely equal.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "How are the village elders chosen?",
-      "What happens if a customary rule conflicts with the constitution?",
-      "Are these traditions written down anywhere?",
-      "Do the elders receive a salary from the state?",
-      "How many people still live in rural areas?"
-     ],
-     "answer": 1,
-     "explanation": "Uzman ‘Usually the constitution prevails’ diyerek iki kural çatıştığında anayasanın üstün geldiğini söyler ve örnek verir; bu, örf ve adet kuralı anayasayla çatışırsa ne olacağını soran soruya uyar. Yaşlıların nasıl seçildiği (‘chosen’), geleneklerin yazılı olup olmadığı (‘written’), devletten maaş (‘salary’) ve kırsal nüfus (‘rural’) soruları bir üstünlük yanıtı gerektirmez."
-    },
-    {
      "id": "yds_m18_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -21829,6 +21787,20 @@
      ],
      "answer": 1,
      "explanation": "‘Not because of the drought, but because of a fungal disease’ yapısı nedeni kuraklıktan alıp hızla yayılan mantar hastalığına bağlar; ‘It was … rather than the drought, that …’ cümlesi bunu aktarır. İki etkeni eşit (‘equally’) gösteren, hastalığı kuraklığa bağlayan (‘destroyed’), hasadın daha iyi (‘better’) olduğunu söyleyen ve kuraklığın hasadı koruduğunu (‘even poorer’) ima eden cümleler özgün anlamı bozar."
+    },
+    {
+     "id": "yds_m18_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nAlthough online news platforms have made information more widely available than ever, many readers now encounter mainly the views they already hold, as recommendation algorithms favour content similar to what they have previously clicked on.",
+     "options": [
+      "Because online news platforms have made information widely available, readers now encounter a far greater variety of views than before.",
+      "Recommendation algorithms favour content that readers have never clicked on, so that all readers are exposed to unfamiliar views.",
+      "Many readers have stopped using online news platforms because recommendation algorithms show them views they disagree with.",
+      "Despite the unprecedented availability of information on online news platforms, recommendation algorithms that promote content resembling earlier clicks mean that many readers mostly see opinions they already share.",
+      "Readers who already hold strong views designed recommendation algorithms to favour content similar to what they had clicked on."
+     ],
+     "answer": 3,
+     "explanation": "'Although' bir karşıtlık kurar: Çevrimiçi haber platformları bilgiyi her zamankinden yaygın kılsa da öneri algoritmaları nedeniyle birçok okur çoğunlukla zaten benimsediği görüşlerle karşılaşır. Bilginin yaygınlaşmasını görüş çeşitliliğinin nedeni yapan cümle, karşıtlığı nedene dönüştürme tuzağıdır."
     },
     {
      "id": "yds_m18_q72",
@@ -23022,22 +22994,6 @@
      "explanation": "Hasta ilaçları bırakmanın yeni böbreği tehlikeye atacağı sonucuna varır; bu, bağışıklık sisteminin organı hâlâ yabancı tanıyıp ilaçsız saldıracağını söyleyen yanıttan çıkar. Ameliyatı yapan ‘surgical team’ ve böbreğin ‘relative’ bir akrabadan gelmesi ilaç gerekliliğini açıklamaz; eve ‘within a week’ dönme ve ‘two litres’ su içme önerileri de ‘why’ sorusunu yanıtlamaz."
     },
     {
-     "id": "yds_m19_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Journalist: If climate models disagree about how rainfall will change in this region, why should the public trust them at all?\nScientist: Because their disagreement concerns mostly regional details, not the overall direction of change.\nJournalist: ----\nScientist: Yes. Virtually every model shows global temperatures rising for as long as emissions continue.",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "So on the broad picture, they are in substantial agreement?",
-      "Which model was developed first, and by whom?",
-      "Is it true that rainfall has decreased in every region?",
-      "Why do you think journalists exaggerate scientific findings?",
-      "How much does it cost to run a single climate model?"
-     ],
-     "answer": 0,
-     "explanation": "Bilim insanı ‘Yes’ diyerek modellerin küresel ısınma yönünde neredeyse tümüyle uzlaştığını söyler; bu, genel tabloda uzlaşma olup olmadığını soran evet-hayır sorusuna uyar. İlk modelin ‘developed first’ olması ve çalıştırma ‘cost’u sorulan yanıtla ilgisizdir; yağışın her bölgede ‘decreased’ olduğu sorusu modellerin bölgesel ayrıntıda anlaşmadığı bilgisiyle çelişir; gazetecilerin ‘exaggerate’ etmesi ise konuyu değiştirir."
-    },
-    {
      "id": "yds_m19_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -23081,6 +23037,20 @@
      ],
      "answer": 2,
      "explanation": "‘Far from being a malfunction’ (bir arıza olmak şöyle dursun) ve ‘essential step in tissue repair’ (onarımda zorunlu bir adım) ile ‘though … if it persists’ (sürerse zararlı olabilir) doğru seçenekte eksiksizdir. İltihabı ‘malfunction’ sayan cümle anlamı tersine çevirir; iltihabın ‘always persists’ ettiği ve onarımın zararlı olduğu iddiası yanlıştır; onarımın yalnızca iltihap ‘turned harmful’ olduğunda gerektiği ve onarıma yol açmadıkça ‘harmless’ olduğu ifadeleri de ilişkiyi bozar."
+    },
+    {
+     "id": "yds_m19_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nThanks to the switch to drought-resistant crops that farmers in the valley made a decade ago, the region avoided the severe food shortages that the dry years which followed would otherwise have caused.",
+     "options": [
+      "If the valley's farmers had not adopted drought-resistant crops ten years ago, the subsequent dry years would have led to serious food shortages in the region.",
+      "The valley's farmers adopted drought-resistant crops ten years ago because the region had already suffered severe food shortages.",
+      "Despite the switch to drought-resistant crops, the region faced severe food shortages during the dry years that followed.",
+      "The region will avoid severe food shortages in future dry years only if farmers in the valley switch to drought-resistant crops.",
+      "The government forced farmers in the valley to grow drought-resistant crops, which caused severe food shortages during the following dry years."
+     ],
+     "answer": 0,
+     "explanation": "Cümle, vadideki çiftçilerin on yıl önce kuraklığa dayanıklı ürünlere geçmesi sayesinde bölgenin ardından gelen kurak yıllarda ciddi gıda kıtlığından kurtulduğunu anlatır; 'otherwise' geçmişe yönelik bir koşul anlamı taşır. Bu geçişi kıtlığın sonucu olarak sunan cümle neden-sonuç ilişkisini tersine çevirir; aynı durumu geleceğe taşıyan cümle ise zamanı değiştirir."
     },
     {
      "id": "yds_m19_q72",
@@ -24274,22 +24244,6 @@
      "explanation": "Ayşe'nin ‘less revenue’ itirazı ve Can'ın küresel asgari ‘rate’ten söz etmesi, şirketlerin bu ülkelere düşük kurumlar vergisi nedeniyle kaydolduğunu söyleyen yanıtı gerektirir. İşçilerin ‘productive’ olması, küçük ülkelerin geniş ‘markets’i, şirketlerin bir yüzyıl önce ‘founded’ olması ve çalışanlara daha çok ‘employees’ ücreti ödenmesi önerisi vergi gelirine ilişkin itirazı açıklamaz."
     },
     {
-     "id": "yds_m20_q68",
-     "section": "yds_dialogue",
-     "qtype": "dialogue",
-     "passage": "Lecturer: During the Second World War, analysts examined the damage on bombers returning from missions to decide where to add armour.\nStudent: ----\nLecturer: That was the first instinct, but one statistician pointed out that planes hit elsewhere had never made it back.\nStudent: So the areas without holes were actually the most vulnerable ones!",
-     "text": "Diyalogdaki boşluğa hangisi getirilmelidir?",
-     "options": [
-      "How many bombers did each country manage to produce?",
-      "Were the pilots paid extra for especially dangerous missions?",
-      "Why did the war in Europe end in 1945?",
-      "Surely they decided to reinforce the parts with the most holes?",
-      "Did the analysts ever fly on any of the missions themselves?"
-     ],
-     "answer": 3,
-     "explanation": "Öğretim üyesi ‘That was the first instinct’ diyerek öğrencinin akla ilk gelen çözümü önerdiğini, ardından bunun yanlış olduğunu açıklar; bu da en çok deliği olan bölümlerin güçlendirildiğini varsayan soruya uyar. Ülkelerin kaç bombardıman uçağı ‘produce’ ettiği, pilotlara ‘extra’ ödeme, ‘Europe’daki savaşın neden 1945'te bittiği ve analistlerin görevlere ‘themselves’ katılıp katılmadığı soruları ‘first instinct’ yanıtıyla bağlanmaz."
-    },
-    {
      "id": "yds_m20_q69",
      "section": "yds_restatement",
      "qtype": "restatement",
@@ -24333,6 +24287,20 @@
      ],
      "answer": 4,
      "explanation": "‘Were it not for X’ (X olmasaydı) yapısı X'in bir şeyi engellediğini anlatır: rekombinasyon olmasaydı zararlı mutasyonlar çok daha kolay birikirdi, yani rekombinasyon birikmeyi zorlaştırır. Birikmenin rekombinasyon yaygın olduğu için (‘common’) gerçekleştiği, rekombinasyonun mutasyonların ‘source’u olduğu, mutasyonsuz popülasyonların ona ‘need’ duymadığı ve rekombinasyonun ‘impossible’ olacağı iddiaları ilişkiyi tersine çevirir ya da değiştirir."
+    },
+    {
+     "id": "yds_m20_q68r",
+     "section": "yds_restatement",
+     "text": "Verilen cümleye anlamca en yakın cümle hangisidir?\n\nAntibiotics are ineffective against viral infections such as the common cold, yet they continue to be prescribed for such illnesses, which contributes to the spread of resistant bacteria.",
+     "options": [
+      "Because antibiotics are effective against viral infections such as the common cold, doctors prescribe them widely despite the risk of resistance.",
+      "Even though antibiotics do not work against viral illnesses like the common cold, they are still prescribed for them, and this helps resistant bacteria to spread.",
+      "The spread of resistant bacteria has made antibiotics ineffective against viral infections such as the common cold.",
+      "Antibiotics are no longer prescribed for viral infections such as the common cold, which has slowed the spread of resistant bacteria.",
+      "Resistant bacteria cause most viral infections, such as the common cold, which is why antibiotics are prescribed for them."
+     ],
+     "answer": 1,
+     "explanation": "Antibiyotikler soğuk algınlığı gibi viral enfeksiyonlara karşı etkisizdir, buna rağmen bu hastalıklar için reçete edilmeye devam etmektedir ve bu durum dirençli bakterilerin yayılmasına katkıda bulunur. Dirençli bakterilerin yayılmasını antibiyotiklerin viral enfeksiyonlara karşı etkisizliğinin nedeni yapan cümle neden-sonuç ilişkisini tersine çevirir."
     },
     {
      "id": "yds_m20_q72",

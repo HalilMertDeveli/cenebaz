@@ -11,10 +11,13 @@ import '../core/text.dart';
 import '../data/course_repository.dart';
 import '../data/exam_pack_repository.dart';
 import '../data/exam_path.dart';
+import '../data/mastery.dart';
 import '../data/practice.dart';
 import '../data/progress.dart';
 import '../data/sections.dart';
 import '../data/skip_exam.dart';
+import '../data/test_retry.dart';
+import '../data/unit_boss.dart';
 import '../models/course.dart';
 import '../models/exam.dart';
 import '../nav/tab_navigator.dart';
@@ -28,6 +31,7 @@ import '../ui/hearts.dart';
 import '../ui/tea_art.dart';
 import '../ui/theme_art.dart';
 import '../data/topic_themes.dart';
+import 'boss_screen.dart';
 import 'lesson_screen.dart';
 import 'path_map.dart';
 import 'account_nudge.dart';
@@ -605,6 +609,26 @@ class _PathListState extends ConsumerState<_PathList> {
     await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => screen));
   }
 
+  /// "Ünite Boss'u": the unit's hardest questions against the clock.
+  Future<void> _openBoss(Unit pathUnit) async {
+    _hideCard();
+    final resolved = await _withContent(pathUnit);
+    if (resolved == null || !mounted) return;
+    final unit = resolved.$1;
+    final screen = bossScreenFor(
+      unit,
+      ref.read(progressProvider),
+      ref.read(testRetryStoreProvider),
+      color: Brand.tone(unit.color),
+    );
+    if (screen == null) {
+      ScaffoldMessenger.of(context)
+          .showSnackBar(const SnackBar(content: Text('Bu ünitede boss sorusu yok.')));
+      return;
+    }
+    await Navigator.of(context).push(MaterialPageRoute<void>(fullscreenDialog: true, builder: (_) => screen));
+  }
+
   /// Unit number inside its section ("ÜNİTE 3").
   int _numberOf(Unit unit) {
     for (final s in widget.course.sections) {
@@ -718,6 +742,16 @@ class _PathListState extends ConsumerState<_PathList> {
   Widget build(BuildContext context) {
     final course = widget.course;
     final p = ref.watch(progressProvider);
+    // "Ustalık %" on the unit bands of a mastery path.
+    final scores = masteryOn(course.id) ? ref.watch(masteryProvider) : null;
+    int? masteryOf(Unit u) => scores == null ? null : unitMastery(u, scores);
+    // Lessons added to a finished unit count as done for a learner past them.
+    final behind = insertedLessonsBehind(course, p);
+    if (behind.isNotEmpty) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) ref.read(progressProvider.notifier).markKnown(behind);
+      });
+    }
     final all = course.allNodes;
     // Each open section has its own next node; the path focuses on the one in
     // the furthest section (see currentNode).
@@ -806,6 +840,7 @@ class _PathListState extends ConsumerState<_PathList> {
                             key: _bandKeyOf(unit.id),
                             unit: unit,
                             index: section.units.indexOf(unit) + 1,
+                            mastery: masteryOf(unit),
                             onGuide: () => _guide(unit, section.units.indexOf(unit) + 1, stateOf),
                             // "Bu üniteyi atla", right on the band.
                             onSkip: open[section.id]! && unitSkipOffered(unit, p)
@@ -825,6 +860,15 @@ class _PathListState extends ConsumerState<_PathList> {
                             onNode: (n, st) => _showCard(n, unit, st, open[section.id]!),
                             onStart: (n, st) => _open(n, unit, st),
                           ),
+                          if (bossReady(unit, p)) ...[
+                            const SizedBox(height: 8),
+                            UnitBossTile(
+                              key: ValueKey('boss-${unit.id}'),
+                              color: Brand.tone(unit.color),
+                              beaten: bossBeaten(unit, p),
+                              onTap: () => _openBoss(unit),
+                            ),
+                          ],
                           const SizedBox(height: 24),
                         ],
                       ),
@@ -872,6 +916,7 @@ class _PathListState extends ConsumerState<_PathList> {
                                 unit: pinned,
                                 index: numberInSection(pinned),
                                 compact: true,
+                                mastery: masteryOf(pinned),
                                 onGuide: () => _guide(pinned, numberInSection(pinned), stateOf),
                               ),
                             ),

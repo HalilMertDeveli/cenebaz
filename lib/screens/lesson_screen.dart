@@ -6,7 +6,9 @@ import 'package:flutter_riverpod/flutter_riverpod.dart';
 import '../core/spelling.dart';
 import '../core/tr_errors.dart';
 import '../data/app_settings.dart';
+import '../data/combo_xp.dart';
 import '../data/course_repository.dart';
+import '../data/mastery.dart';
 import '../data/mistake_nudge.dart';
 import '../data/option_glosses.dart';
 import '../data/practice.dart';
@@ -40,10 +42,12 @@ import '../study/mistake_cards.dart';
 import '../study/mistake_reasons.dart' show unitOfItem;
 import '../study/question_types.dart' show exerciseType;
 import '../study/review_queue.dart' show ydsVocabProvider;
+import '../ui/combo_badge.dart';
 import '../ui/explain_more.dart';
 import '../ui/motion.dart';
 import '../ui/hearts.dart';
 import '../ui/premium_offer.dart';
+import '../ui/rule_card.dart';
 import '../ui/session.dart';
 import '../ui/test_retry_widgets.dart';
 import '../ui/why_wrong.dart';
@@ -81,6 +85,7 @@ class LessonScreen extends ConsumerStatefulWidget {
     this.readingWords = 0,
     this.hearts,
     this.resume,
+    this.round = 1,
   });
 
   /// Lesson for a path node.
@@ -130,13 +135,56 @@ class LessonScreen extends ConsumerStatefulWidget {
   /// (see lib/data/resume.dart).
   final LessonResume? resume;
 
+  /// Round of a lesson on a mastery path: 1, then 2, 3… for "Bir tur daha"
+  /// with the questions missed on the first try (lib/data/mastery.dart).
+  final int round;
+
   @override
   ConsumerState<LessonScreen> createState() => _LessonScreenState();
 }
 
 class _LessonScreenState extends ConsumerState<LessonScreen> {
-  late final List<LessonItem> _queue = [...widget.items, ...?widget.resume?.requeued];
-  late final int _total = widget.items.length;
+  /// Path nodes of the loaded course by id (rule cards, warm-up, mastery).
+  late final Map<String, PathNode> _nodes = {
+    for (final n in ref.read(courseProvider).value?.allNodes ?? const <PathNode>[]) n.id: n,
+  };
+
+  /// A lesson of a mastery path: the first-try gate, warm-up and rule cards.
+  late final bool _mastery =
+      widget.mode == LessonMode.lesson &&
+      widget.onAnswered == null &&
+      _nodes.containsKey(widget.nodeId) &&
+      masteryOn(ref.read(courseProvider).value?.id);
+
+  /// Warm-up questions from lessons done before (first round of a new session only).
+  late final List<LessonItem> _warmup = _mastery && widget.round == 1 && widget.resume == null
+      ? warmupItems(ref.read(courseProvider).value!, widget.nodeId, ref.read(progressProvider).isDone)
+      : const [];
+
+  late final List<LessonItem> _queue = [..._warmup, ...widget.items, ...?widget.resume?.requeued];
+  late final int _total = _warmup.length + widget.items.length;
+
+  /// Whether each question was right the first time it came up.
+  final Map<String, bool> _firstTry = {};
+
+  /// Rule cards already shown in this session.
+  final Set<String> _shownRules = {};
+
+  /// Ids of this lesson's rule cards whose questions were answered wrong in
+  /// this session (queued for review; marked in the lesson-end recap).
+  final Set<String> _missedRules = {};
+
+  /// The rule card of [item]'s lesson that the item practises, if any.
+  RuleCard? _ruleOf(LessonItem item) => _nodes[nodeOfKey(item.key)]?.ruleById(item.ex.rule);
+
+  /// A rule card to read before the current question: the first question of
+  /// this lesson that practises a rule not shown yet. Warm-up questions from
+  /// earlier lessons never stop for a card.
+  RuleCard? get _pendingRule {
+    if (_lastCorrect != null || nodeOfKey(_current.key) != widget.nodeId) return null;
+    final rule = _ruleOf(_current);
+    return rule == null || _shownRules.contains(rule.id) ? null : rule;
+  }
 
   /// When the session started (minus time spent before a resume). Set in
   /// [initState]: a lazy initialiser starts the clock at its first read, which
@@ -152,6 +200,14 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   int _mistakes = 0;
   int _combo = 0;
   int _bestCombo = 0;
+
+  /// Combo XP of this session (x2 from 5 in a row, x3 from 10); not for
+  /// mistakes practice or spaced review.
+  late final bool _comboOn = widget.mode != LessonMode.practice && widget.onAnswered == null;
+  late final ComboXp _comboXp = ComboXp(
+    earned: widget.resume?.snapshot.comboXp ?? 0,
+    bestMultiplier: comboMultiplier(widget.resume?.snapshot.bestCombo ?? 0),
+  );
   int _shake = 0;
   late int _heartsLeft = widget.resume?.snapshot.heartsLeft ?? widget.hearts ?? 0;
   final Map<QuestMetric, int> _questStats = {};
@@ -271,6 +327,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         mistakes: _mistakes,
         combo: _combo,
         bestCombo: _bestCombo,
+        comboXp: _comboXp.earned,
         questStats: {for (final e in _questStats.entries) e.key.name: e.value},
         elapsedSeconds: DateTime.now().difference(_started).inSeconds,
         hearts: widget.hearts,
@@ -328,6 +385,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     widget.onAnswered?.call(_current, correct);
     // "Neden yanlış?": free a few times a day, unlimited with Premium.
     final glossLocked = !correct && !_claimGloss();
+    _firstTry.putIfAbsent(_current.key, () => correct);
     setState(() {
       _glossLocked = glossLocked;
       _why = why;
@@ -338,6 +396,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         _solved++;
         _combo++;
         if (_combo > _bestCombo) _bestCombo = _combo;
+        if (_comboOn) _comboXp.onCorrect(_combo);
         final metric = switch (_current.ex.type) {
           ExerciseType.listen => QuestMetric.listen,
           ExerciseType.translate => QuestMetric.translate,
@@ -379,7 +438,23 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         );
         _saveMistakeCard();
       }
+      _queueRule();
     }
+  }
+
+  /// A wrong answer to a question that practises a rule card: the card goes
+  /// to "Tekrar kartları", due tomorrow, then in three days.
+  void _queueRule() {
+    final item = _current;
+    final rule = _ruleOf(item);
+    if (rule == null) return;
+    final nodeId = nodeOfKey(item.key);
+    if (nodeId == widget.nodeId) _missedRules.add(rule.id);
+    ref
+        .read(progressProvider.notifier)
+        .queueRuleReview(
+          ruleMistakeCard(rule, nodeId: nodeId, key: item.key, day: dayKey(ref.read(clockProvider)())),
+        );
   }
 
   /// Word meanings for mistake cards, read once per lesson.
@@ -538,6 +613,10 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     }
     if (_gated) ref.read(testRetryStoreProvider).clear(widget.nodeId);
 
+    // Mastery path: the lesson is done only with enough first-try answers;
+    // below the mark "Bir tur daha" asks the missed ones again.
+    if (_mastery && !_masteryPassed()) return;
+
     final xp = switch (widget.mode) {
       LessonMode.lesson => baseLessonXp + (perfect ? perfectBonusXp : 0),
       LessonMode.test => widget.rewardXp + (perfect ? perfectBonusXp : 0),
@@ -546,7 +625,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     notifier.addReading(widget.readingWords);
     final reward = notifier.completeNode(
       widget.nodeId,
-      xp: xp,
+      xp: xp + _comboXp.earned,
       correct: _answered - _mistakes,
       answered: _answered,
       perfect: perfect,
@@ -597,6 +676,10 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     final stoicStats = resultQuote == null
         ? null
         : StoicStats.of(ref.read(progressProvider), ref.read(clockProvider)());
+    // "Bu derste öğrendiklerin": the lesson's rule cards, missed ones first.
+    final lessonRules = widget.mode == LessonMode.lesson
+        ? recapRules(_nodes[widget.nodeId], _missedRules)
+        : const <RuleCard>[];
     showEndSequence(nav, [
       (next) => LessonResultScreen(
         reward: reward,
@@ -604,10 +687,15 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         duration: duration,
         perfect: perfect,
         bestCombo: _bestCombo,
+        comboBonus: _comboXp.earned,
+        comboMultiplier: _comboXp.bestMultiplier,
         quote: resultQuote,
         stoicStats: stoicStats,
         showStreak: !reward.streakExtended,
         showQuests: !hasQuestStep(reward),
+        rules: lessonRules,
+        missedRules: _missedRules,
+        ruleColor: widget.color,
         onContinue: next,
         headline: switch (widget.mode) {
           LessonMode.test => widget.passHeadline ?? 'Ünite sınavını geçtin!',
@@ -626,6 +714,64 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         ),
       if (autoPaywall) (_) => const PaywallScreen(placement: PaywallPlacement.afterLessons),
     ], onDone: askReview == null ? null : () => askReview(moment!));
+  }
+
+  /// Scores the round (this lesson's own questions, not the warm-up) and keeps
+  /// the best score. False when it stayed under [masteryPercent]: the retry
+  /// screen opens instead of the result. A later round that reaches the mark
+  /// counts as the mark (its few questions would overstate the lesson).
+  bool _masteryPassed() {
+    final own = {
+      for (final it in _queue)
+        if (nodeOfKey(it.key) == widget.nodeId) it.key: it,
+    };
+    final percent = firstTryPercent(own.values, _firstTry);
+    final scores = ref.read(masteryProvider.notifier);
+    if (percent >= masteryPercent) {
+      scores.record(widget.nodeId, widget.round == 1 ? percent : masteryPercent);
+      return true;
+    }
+    if (widget.round == 1) scores.record(widget.nodeId, percent);
+    final missed = [
+      for (final it in own.values)
+        if (_firstTry[it.key] == false) it,
+    ];
+    final rules = {for (final it in missed) ?_ruleOf(it)?.title}.toList();
+    logEvent(
+      ref,
+      AnalyticsEvent.lessonFinish(
+        widget.nodeId,
+        mode: 'mastery_retry',
+        accuracy: percent,
+        xp: 0,
+        durationSec: DateTime.now().difference(_started).inSeconds,
+      ),
+    );
+    final nav = Navigator.of(context);
+    nav.pushReplacement(
+      MaterialPageRoute<void>(
+        builder: (_) => MasteryRetryScreen(
+          percent: percent,
+          passPercent: masteryPercent,
+          missed: missed.length,
+          rules: rules,
+          onRetry: () => nav.pushReplacement(
+            MaterialPageRoute<void>(
+              fullscreenDialog: true,
+              builder: (_) => LessonScreen(
+                nodeId: widget.nodeId,
+                title: widget.title,
+                items: missed,
+                color: widget.color,
+                readingWords: widget.readingWords,
+                round: widget.round + 1,
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    return false;
   }
 
   /// Due notebook questions for the "Bunlar senin hataların" reminder, or
@@ -686,7 +832,13 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
     // Key by position so a re-queued exercise starts fresh.
     final key = ValueKey('$_pos-${ex.type}');
     return switch (ex.type) {
-      ExerciseType.select => SelectExercise(key: key, ex: ex, locked: locked, onReady: onReady),
+      ExerciseType.select => SelectExercise(
+        key: key,
+        ex: ex,
+        locked: locked,
+        onReady: onReady,
+        onText: onText,
+      ),
       ExerciseType.translate => TranslateExercise(
         key: key,
         ex: ex,
@@ -694,7 +846,13 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
         onReady: onReady,
         onText: onText,
       ),
-      ExerciseType.fillBlank => FillBlankExercise(key: key, ex: ex, locked: locked, onReady: onReady),
+      ExerciseType.fillBlank => FillBlankExercise(
+        key: key,
+        ex: ex,
+        locked: locked,
+        onReady: onReady,
+        onText: onText,
+      ),
       ExerciseType.listen => ListenExercise(
         key: key,
         ex: ex,
@@ -750,6 +908,50 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   /// Under the answer: the Turkish explanation of an exam question (right or
   /// wrong), or "Neden yanlış?" after a wrong English sentence.
   Widget? _feedbackDetail(Exercise ex) {
+    final detail = _answerDetail(ex);
+    final rule = _lastCorrect! ? null : _ruleOf(_current);
+    if (rule == null) return detail;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        ?detail,
+        Align(
+          alignment: Alignment.centerLeft,
+          child: TextButton.icon(
+            key: const Key('show-rule'),
+            onPressed: () => showRuleSheet(context, rule, color: widget.color, mistake: _ruleMistake(ex)),
+            icon: const Icon(Icons.auto_stories_rounded, size: 18),
+            label: const Text('Kuralı göster', style: TextStyle(fontWeight: FontWeight.w800)),
+          ),
+        ),
+      ],
+    );
+  }
+
+  /// The wrong answer to show under its rule in "Kuralı göster": what was
+  /// picked or typed, the right answer and why the pick does not fit (the
+  /// option's own reason while today's free "Neden yanlış?" lasts or for
+  /// Premium, else the question's explanation). Null when nothing was given.
+  RuleMistake? _ruleMistake(Exercise ex) {
+    final i = _pickedOption;
+    final choice = ex.type == ExerciseType.choice;
+    final picked = choice
+        ? (i != null && i >= 0 && i < ex.options.length ? ex.options[i].trim() : null)
+        : _answerText.trim();
+    if (picked == null || picked.isEmpty) return null;
+    final own = choice && i != null && (!_glossLocked || ref.read(premiumProvider))
+        ? _gloss()?.whyOf(i)
+        : null;
+    final explanation = ex.explanation?.trim() ?? '';
+    return RuleMistake(
+      picked: picked,
+      answer: ex.displayAnswer,
+      why: own ?? (explanation.isEmpty ? null : explanation),
+    );
+  }
+
+  Widget? _answerDetail(Exercise ex) {
     final explanation = ex.explanation?.trim() ?? '';
     final locked =
         ex.type == ExerciseType.choice && !_lastCorrect! && _glossLocked && !ref.watch(premiumProvider);
@@ -808,7 +1010,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
       color: widget.color,
       combo: _combo,
       onClose: _confirmQuit,
-      trailing: badge,
+      trailing: ComboTrailing(combo: _comboOn ? _combo : 0, child: badge),
       caption: switch (widget.mode) {
         LessonMode.lesson => null,
         LessonMode.test => widget.badge ?? 'ÜNİTE SINAVI',
@@ -821,6 +1023,8 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
   Widget build(BuildContext context) {
     // A restored session with nothing left: the result opens next frame.
     if (_pos >= _queue.length || (_outOfHearts && _lastCorrect == null)) return const Scaffold();
+    final rule = _pendingRule;
+    final Key bodyKey = rule == null ? ValueKey(_pos) : ValueKey('rule-${rule.id}');
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
@@ -841,7 +1045,7 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                   layoutBuilder: (current, previous) =>
                       Stack(alignment: Alignment.topCenter, children: [...previous, ?current]),
                   transitionBuilder: (child, anim) {
-                    final incoming = child.key == ValueKey(_pos);
+                    final incoming = child.key == bodyKey;
                     final slide = Tween(begin: Offset(incoming ? 1 : -1, 0), end: Offset.zero).animate(anim);
                     return FadeTransition(
                       opacity: anim,
@@ -849,17 +1053,20 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
                     );
                   },
                   child: SingleChildScrollView(
-                    key: ValueKey(_pos),
+                    key: bodyKey,
                     padding: const EdgeInsets.fromLTRB(20, 12, 20, 20),
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        if (_pos == 0 && (_help?.attempt ?? 1) >= hintFromAttempt) RetryBanner(help: _help!),
-                        ?_retryHelp(),
-                        Shake(trigger: _shake, child: _exercise()),
-                        // "Bildir": on the question and, after checking, on its explanation.
-                        ReportQuestionButton(target: _reportTarget),
-                      ],
+                      children: rule != null
+                          ? [RuleCardView(rule: rule, color: widget.color)]
+                          : [
+                              if (_pos == 0 && (_help?.attempt ?? 1) >= hintFromAttempt)
+                                RetryBanner(help: _help!),
+                              ?_retryHelp(),
+                              Shake(trigger: _shake, child: _exercise()),
+                              // "Bildir": on the question and, after checking, on its explanation.
+                              ReportQuestionButton(target: _reportTarget),
+                            ],
                     ),
                   ),
                 ),
@@ -867,7 +1074,16 @@ class _LessonScreenState extends ConsumerState<LessonScreen> {
               AnimatedSwitcher(
                 duration: const Duration(milliseconds: 160),
                 transitionBuilder: (child, anim) => FadeTransition(opacity: anim, child: child),
-                child: _lastCorrect == null
+                child: rule != null
+                    ? CheckBar(
+                        key: const ValueKey('rule-ok'),
+                        label: 'ANLADIM',
+                        onCheck: () => setState(() {
+                          _shownRules.add(rule.id);
+                          _shownAt = DateTime.now();
+                        }),
+                      )
+                    : _lastCorrect == null
                     ? CheckBar(key: const ValueKey('check'), onCheck: _grader != null ? _check : null)
                     : AnswerFeedbackPanel(
                         key: ValueKey('fb$_answered'),

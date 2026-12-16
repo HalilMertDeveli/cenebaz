@@ -14,6 +14,26 @@
           "type": "lesson",
           "title": "Dinleme: Anı anlatanlar",
           "description": "Anılarını anlatan insanları dinle, olayları ve duyguları yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "so … that = o kadar … ki",
+              "body": "Bir duygunun sonucunu anlatırken **so + sıfat + that + sonuç** kullanılır: *I was so nervous that I couldn't say a word.* Türkçedeki \"o kadar gergindim ki\" yapısıyla birebir aynıdır.",
+              "examples": [
+                "I was so nervous that I couldn't say a word at the start. — O kadar gergindim ki başta tek kelime edemedim."
+              ],
+              "tip": "o kadar … ki = so … that. Duygu ortada, sonuç that'ten sonra."
+            },
+            {
+              "id": "r2",
+              "title": "one of the best … I've ever …",
+              "body": "Anılarda sık geçen **one of the + en üstünlük + çoğul isim + I've ever + V3** kalıbı \"…diğim en iyi …lerden biri\" demektir: *one of the best days I've ever had.* İsim çoğul olur: *days*, *day* değil.",
+              "examples": [
+                "It's one of the best days I've ever had in my whole life. — Hayatım boyunca yaşadığım en güzel günlerden biri."
+              ],
+              "tip": "one of the best + çoğul: one of the best days. Tekil isim bu kalıba sığmaz."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -25,6 +45,7 @@
             },
             {
               "type": "listen",
+              "rule": "r1",
               "text": "I was so nervous that I couldn't say a word at the start.",
               "answers": [
                 "I was so nervous that I couldn't say a word at the start.",
@@ -39,6 +60,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "It's one of the best days I've ever had in my whole life.",
               "answers": [
                 "It's one of the best days I've ever had in my whole life.",
@@ -114,9 +136,31 @@
           "type": "lesson",
           "title": "Okuma: Mia'nın blog yazısı",
           "description": "Mia'nın İzmir'deki ilk gecesini anlattığı blog yazısını oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Ana fikir sorusu: tek ayrıntıya kanma",
+              "body": "\"Yazının ana konusu ne?\" sorusunda metnin bir köşesindeki ayrıntı değil, **baştan sona taşınan konu** sorulur. Doğru cevap genelde başlıkla ve son paragrafla uyuşur. Metinde geçen ama tek bir cümlede kalan şıklar tuzaktır.",
+              "examples": [
+                "The main topic is a stranger who helped Mia on her first night. — Ana konu, ilk gecesinde Mia'ya yardım eden bir yabancı."
+              ],
+              "tip": "Ana fikir = metnin her paragrafına dokunan şık. Tek cümlelik ayrıntı tuzaktır."
+            },
+            {
+              "id": "r2",
+              "title": "Anıya tepki: How awful! Were you OK?",
+              "body": "Biri kötü bir anı anlatınca **How awful! / That sounds terrible!** ile empati kurup kısa bir soru sorarsın: *Were you OK?* İyi bir haber için **How amazing!** dersin. Konuyu kendine çevirmek ya da sadece *OK* demek soğuk kaçar.",
+              "examples": [
+                "How awful! Were you OK? — Ne korkunç! İyi miydin?",
+                "That sounds amazing! — Harika görünüyor!"
+              ],
+              "tip": "Dinlerken How + duygu sıfatı + bir soru: How awful! Were you OK?"
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "The night I got lost in İzmir\n\nI've lived in Turkey for four years now, but I still remember my first night here as if it were yesterday. I was twenty-two, I didn't speak a word of Turkish, and my phone had died on the plane.\n\nMy hostel was in Karşıyaka, so I took the metro from the airport to the city centre and then a ferry across the bay. It was dark and windy, and I was cold and hungry. When the ferry arrived, I realised that I had no idea where the hostel was. I only had the name of the street, written on a piece of paper.\n\nI asked an old man in a tea garden for help. He didn't speak English, but he looked at my paper, smiled and stood up. Then he walked with me for twenty minutes through narrow streets, and he even carried my suitcase. When we finally found the hostel, he refused to take any money. He just said \"Hoş geldin\" and walked away.\n\nAt that moment I felt embarrassed, relieved and very lucky at the same time. I never found out his name, so I've never been able to thank him properly.\n\nThat night taught me something important. Now, when I see a tourist with a map and a worried face, I always stop and ask if they need help. It's the least I can do.",
               "question": "Yazının ana konusu ne?",
               "options": [
@@ -182,6 +226,7 @@
             },
             {
               "type": "choice",
+              "rule": "r1",
               "passage": "The night I got lost in İzmir\n\nI've lived in Turkey for four years now, but I still remember my first night here as if it were yesterday. I was twenty-two, I didn't speak a word of Turkish, and my phone had died on the plane.\n\nMy hostel was in Karşıyaka, so I took the metro from the airport to the city centre and then a ferry across the bay. It was dark and windy, and I was cold and hungry. When the ferry arrived, I realised that I had no idea where the hostel was. I only had the name of the street, written on a piece of paper.\n\nI asked an old man in a tea garden for help. He didn't speak English, but he looked at my paper, smiled and stood up. Then he walked with me for twenty minutes through narrow streets, and he even carried my suitcase. When we finally found the hostel, he refused to take any money. He just said \"Hoş geldin\" and walked away.\n\nAt that moment I felt embarrassed, relieved and very lucky at the same time. I never found out his name, so I've never been able to thank him properly.\n\nThat night taught me something important. Now, when I see a tourist with a map and a worried face, I always stop and ask if they need help. It's the least I can do.",
               "question": "Mia o geceye bugün nasıl bakıyor?",
               "options": [
@@ -231,6 +276,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Bir arkadaşın başından geçen korkutucu bir olayı anlattı. En uygun tepki hangisi?",
               "answer": "How awful! Were you OK?",
               "choices": [
@@ -445,6 +491,27 @@
           "type": "lesson",
           "title": "Konuşma: Bir dakikalık anı",
           "description": "Unutamadığın bir günü bir dakikada, duygularınla anlat",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Hiç bu kadar … olmamıştım",
+              "body": "\"Hayatımda hiç bu kadar utanmamıştım\" demek için **I've never been so + sıfat + in my life** kullanılır. Türkçedeki \"-mamıştım\" bu kalıpta İngilizcede present perfect ile karşılanır, çünkü söz konusu olan bugüne kadarki hayatındır.",
+              "examples": [
+                "I've never been so embarrassed in my life. — Hayatımda hiç bu kadar utanmamıştım."
+              ],
+              "tip": "Bugüne kadar hiç: I've never been so … Ömür boyu rekor cümlesi."
+            },
+            {
+              "id": "r2",
+              "title": "Merak uyandıran geçişler",
+              "body": "Anlatırken dinleyiciyi tutmak için **Then something strange happened.** ya da **You won't believe what happened next.** gibi geçişler kullan. Dürüst bir değerlendirme için **Honestly, it was a nightmare.** demek, tek kelimelik *bad* demekten çok daha canlıdır.",
+              "examples": [
+                "Then something strange happened. — Sonra tuhaf bir şey oldu.",
+                "Honestly, it was a nightmare. — Açıkçası tam bir kâbustu."
+              ],
+              "tip": "İyi anı anlatıcısı fren yapar: Then something strange happened…"
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -480,6 +547,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Arkadaşın \"How was your trip?\" diye sordu. Yolculuk çok kötü geçti. En uygun cevap hangisi?",
               "answer": "Honestly, it was a nightmare.",
               "choices": [
@@ -503,6 +571,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Anını anlatırken dinleyicinin merakını artırmak istiyorsun. Hangisi en uygun?",
               "answer": "Then something strange happened.",
               "choices": [
@@ -526,6 +595,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Hayatımda hiç bu kadar utanmamıştım.",
               "lang": "tr",
               "answers": [
@@ -555,6 +625,27 @@
           "type": "lesson",
           "title": "Yazma: Unutulmaz bir gün",
           "description": "Unutamadığın bir günü 120 kelimelik bir hikâye olarak yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Anı yazısının açılışı ve kapanışı",
+              "body": "Anı hikâyesi güçlü bir cümleyle açılır: **I'll never forget that day.** Kapanışta bugünden geriye bakılır: **Looking back now, …** (şimdi dönüp bakınca). Arada **at first, after that, at that moment, in the end** olayları sıralar.",
+              "examples": [
+                "I'll never forget that day. — O günü asla unutmayacağım.",
+                "Looking back now, it was a perfect day for both of us. — Şimdi dönüp bakınca, ikimiz için de mükemmel bir gündü."
+              ],
+              "tip": "Aç: I'll never forget… Kapat: Looking back now… Ortası olaylar."
+            },
+            {
+              "id": "r2",
+              "title": "so surprised that I couldn't …",
+              "body": "Duyguyu sonucuyla birlikte vermek hikâyeyi canlandırır: **so + sıfat + that + sonuç.** *I was so surprised that I couldn't say a word.* Geçmişte anlattığın için sonuç kısmı **couldn't/didn't** olur.",
+              "examples": [
+                "I was so surprised that I couldn't say a word. — O kadar şaşırdım ki tek kelime edemedim."
+              ],
+              "tip": "Hissettiğini söyleme, göster: so surprised that I couldn't speak."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
@@ -591,6 +682,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "O kadar şaşırdım ki tek kelime edemedim.",
               "lang": "tr",
               "answers": [
@@ -627,6 +719,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Şimdi dönüp bakınca, ikimiz için de mükemmel bir gündü.",
               "lang": "tr",
               "answers": [
@@ -653,6 +746,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ back now, it was the best day of the whole year.",
               "translation": "Şimdi dönüp bakınca, bütün yılın en güzel günüydü.",
               "answer": "Looking",
@@ -664,6 +758,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bir anı hikâyesinin ilk cümlesi hangisi olmalı?",
               "answer": "I'll never forget that day.",
               "choices": [
@@ -788,6 +883,27 @@
           "type": "lesson",
           "title": "Dinleme: Radyo haberleri",
           "description": "Kısa radyo haberlerinden ana bilgiyi ve ayrıntıları yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "According to = …e göre",
+              "body": "Haberi kaynağıyla aktarırken **According to + kaynak** kullanılır: *According to the news, the bridge will be closed.* Kaynağın kendisi sen olamazsın: *According to me* yerine **In my opinion** denir.",
+              "examples": [
+                "According to the news, the bridge will be closed for two weeks. — Haberlere göre köprü iki hafta kapalı olacak."
+              ],
+              "tip": "Başkasına göre: according to. Sana göre: in my opinion."
+            },
+            {
+              "id": "r2",
+              "title": "because mi because of mu?",
+              "body": "**because**'tan sonra **cümle** gelir: *because the weather was bad.* **because of**'tan sonra **isim** gelir: *because of the bad weather.* Haberlerde iptal ve gecikme sebepleri genellikle because of ile verilir.",
+              "examples": [
+                "The concert was cancelled because of the bad weather. — Konser kötü hava yüzünden iptal edildi.",
+                "The ferries won't run tomorrow because of the wind. — Rüzgâr yüzünden vapurlar yarın çalışmayacak."
+              ],
+              "tip": "because + özne + fiil. because of + isim. of gelirse fiil gelmez."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -819,6 +935,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "___ to the news, the bridge will be closed for two weeks.",
               "translation": "Habere göre köprü iki hafta kapalı olacak.",
               "answer": "According",
@@ -843,6 +960,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The open-air concert was cancelled because ___ the bad weather.",
               "translation": "Açık hava konseri kötü hava yüzünden iptal edildi.",
               "answer": "of",
@@ -884,6 +1002,26 @@
           "type": "lesson",
           "title": "Okuma: Yerel haber",
           "description": "Vapur uygulaması hakkındaki haberin ana noktalarını bul",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "has been downloaded: bugüne kadarki sonuç",
+              "body": "Haberlerde \"şimdiye kadar … kez indirildi\" gibi sonuçlar **has/have been + V3** ile verilir: *The app has been downloaded 40,000 times so far.* Bu yapı present perfect ile edilgenin birleşimidir.",
+              "examples": [
+                "The app has been downloaded more than 40,000 times so far. — Uygulama şimdiye kadar 40.000'den fazla kez indirildi."
+              ],
+              "tip": "so far + edilgen = has been + V3. Sayaç hâlâ dönüyor."
+            },
+            {
+              "id": "r2",
+              "title": "Haberi açmak: Did you hear about …?",
+              "body": "Bir arkadaşına haber aktarmaya **Did you hear about …?** ya da **Have you heard about …?** diye başlarsın. Sohbet bu soruyla doğal açılır. Haber metnini okur gibi başlamak resmî ve yapay durur.",
+              "examples": [
+                "Did you hear about the ferry app? — Vapur uygulamasını duydun mu?"
+              ],
+              "tip": "Haberi soru ile aç: Did you hear about…? Merak, dinleyiciyi yakalar."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -990,6 +1128,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "The app ___ downloaded more than 40,000 times so far.",
               "translation": "Uygulama şimdiye kadar 40.000'den fazla kez indirildi.",
               "answer": "has been",
@@ -1001,6 +1140,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Bu haberi bir arkadaşına anlatmaya başlıyorsun. Hangisi en uygun başlangıç?",
               "answer": "Did you hear about the ferry app?",
               "choices": [
@@ -1229,6 +1369,28 @@
           "type": "lesson",
           "title": "Konuşma: Haberi özetle",
           "description": "Duyduğun bir haberi bir arkadaşına kısaca ve kaynağıyla aktar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kaynak vererek aktarmak",
+              "body": "Duyduğun bilgiyi **According to the radio, …**, **Apparently, …** ya da **They said on the news that …** ile aktarırsın. **said** geçmişte olduğu için arkasından gelen zaman kayar: *They said the metro would be free.*",
+              "examples": [
+                "According to the radio, it's free. — Radyoya göre ücretsiz.",
+                "They said on the news that the metro would be free tomorrow. — Haberlerde yarın metronun ücretsiz olacağını söylediler."
+              ],
+              "tip": "Apparently = duyduğuma göre. Bilgi senin değilse kaynağı ekle."
+            },
+            {
+              "id": "r2",
+              "title": "So what's the main point?",
+              "body": "Uzun bir anlatımda sonuca gelmek için **So what's the main point?** diye sorulur. Özetlerken de **Basically, the main point is that …** kalıbı kullanılır.",
+              "examples": [
+                "So what's the main point? — Peki ana fikir ne?",
+                "Basically, the main point is that the road will be closed all week. — Kısacası, yol bütün hafta kapalı olacak."
+              ],
+              "tip": "Lafı uzatan arkadaşa: So what's the main point? Özetlerken: Basically…"
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -1264,6 +1426,7 @@
             },
             {
               "type": "select",
+              "rule": "r2",
               "prompt": "Arkadaşın uzun bir haberi anlatıyor, sen sadece sonucu merak ediyorsun. En uygun soru hangisi?",
               "answer": "So what's the main point?",
               "choices": [
@@ -1287,6 +1450,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Bilgiyi kaynağını belirterek aktarmak istiyorsun. Hangisi en uygun?",
               "answer": "According to the radio, it's free.",
               "choices": [
@@ -1306,6 +1470,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Haberlerde yarın metronun ücretsiz olacağını söylediler.",
               "lang": "tr",
               "answers": [
@@ -1346,9 +1511,30 @@
           "type": "lesson",
           "title": "Yazma: Sam için özet",
           "description": "Türkçe bir haberi Sam için İngilizce özetle",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "However, = Ancak,",
+              "body": "**However** iki cümle arasında zıtlık kurar. Cümle başında gelir ve arkasından **virgül** alır: *However, if it rains, the concert will be moved.* **but** gibi iki cümleyi tek cümlede bağlamaz.",
+              "examples": [
+                "However, if it rains, the concert will be moved to the culture centre. — Ancak yağmur yağarsa konser kültür merkezine taşınacak."
+              ],
+              "tip": "Nokta, However, virgül. But ise cümlenin ortasında yaşar."
+            },
+            {
+              "id": "r2",
+              "title": "Yapılacak = will be held",
+              "body": "Gelecekteki bir etkinliği duyururken **will be + V3** kullanılır: *It will be held from 20 to 22 October.* Aynı yapı taşınma ve değişiklikler için de geçerlidir: *will be moved.*",
+              "examples": [
+                "This year it will be held from 20 to 22 October. — Bu yıl 20–22 Ekim tarihleri arasında yapılacak."
+              ],
+              "tip": "Yapılacak = will be held. Edilgen gelecek: will + be + V3."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bu yıl 20–22 Ekim tarihleri arasında yapılacak.",
               "lang": "tr",
               "answers": [
@@ -1376,6 +1562,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "There will be a concert on Saturday. ___, if it rains, it will be moved indoors.",
               "translation": "Cumartesi bir konser olacak. Ancak yağmur yağarsa kapalı bir yere taşınacak.",
               "answer": "However",
@@ -1426,6 +1613,7 @@
             },
             {
               "type": "translate",
+              "rule": "r1",
               "text": "Ancak yağmur yağarsa konser kültür merkezine taşınacak.",
               "lang": "tr",
               "answers": [
@@ -1590,6 +1778,27 @@
           "type": "lesson",
           "title": "Dinleme: Müşteri hizmetleri",
           "description": "Telefondaki şikâyet ve çözüm konuşmalarından ayrıntıları yakala",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "complain about, wait for",
+              "body": "Şikâyet dilinin iki temel fiili sabit edat alır: **complain about** (…den şikâyet etmek), **wait for** (…i beklemek). Türkçede edat kullanmadığımız için *wait a reply* ya da *complain the service* hatası çok yapılır.",
+              "examples": [
+                "I'm writing to complain about the service I received last week. — Geçen hafta aldığım hizmetten şikâyet etmek için yazıyorum.",
+                "We're still waiting for a reply to our email. — Hâlâ e-postamıza cevap bekliyoruz."
+              ],
+              "tip": "Beklenen şey for ile, şikâyet edilen şey about ile gelir."
+            },
+            {
+              "id": "r2",
+              "title": "Could you tell me when … is?",
+              "body": "Kibar soru kalıbının içindeki soru **düz cümle** gibi dizilir: *Could you tell me when the technician is going to arrive?* *when is the technician going to arrive* sırası yanlıştır.",
+              "examples": [
+                "Could you tell me when the technician is going to arrive? — Teknisyenin ne zaman geleceğini söyleyebilir misiniz?"
+              ],
+              "tip": "Could you tell me ile soru biter, devamı düz cümle olur: when he is."
+            }
+          ],
           "exercises": [
             {
               "type": "listen",
@@ -1607,6 +1816,7 @@
             },
             {
               "type": "listen",
+              "rule": "r2",
               "text": "Could you tell me when the technician is going to arrive?",
               "answers": [
                 "Could you tell me when the technician is going to arrive?"
@@ -1627,6 +1837,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "I'm writing to complain ___ the service I received last week.",
               "translation": "Geçen hafta aldığım hizmetten şikâyet etmek için yazıyorum.",
               "answer": "about",
@@ -1652,6 +1863,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "We're still waiting ___ a reply to our email.",
               "translation": "E-postamıza hâlâ cevap bekliyoruz.",
               "answer": "for",
@@ -1693,6 +1905,26 @@
           "type": "lesson",
           "title": "Okuma: Sam'in şikâyet e-postası",
           "description": "Sam'in havayolu şirketine yazdığı resmî şikâyeti oku",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Yours faithfully mi, sincerely mi?",
+              "body": "**Dear Sir or Madam** ile başladıysan (alıcının adını bilmiyorsan) **Yours faithfully** ile bitirirsin. **Dear Mr Smith** gibi adla başladıysan **Yours sincerely** kullanırsın. Bu eşleşme İngiliz resmî yazışmasında sınav klasiğidir.",
+              "examples": [
+                "Dear Sir or Madam, … Yours faithfully, Sam Taylor — Sayın Yetkili, … Saygılarımla, Sam Taylor"
+              ],
+              "tip": "Adını bilmiyorsan faithfully (f-f: faceless), biliyorsan sincerely."
+            },
+            {
+              "id": "r2",
+              "title": "I would be grateful if you could …",
+              "body": "Resmî bir ricanın en kibar kalıbı **I would be grateful if you could + yalın fiil** olur. Burada **could** gelir, *can* gelmez; cümle bir hayali koşul gibi kurulur.",
+              "examples": [
+                "I would be grateful if you could reply as soon as possible. — En kısa sürede cevap verirseniz minnettar olurum."
+              ],
+              "tip": "grateful if you could: resmî e-postanın en kibar anahtarı."
+            }
+          ],
           "exercises": [
             {
               "type": "choice",
@@ -1799,6 +2031,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Resmî e-postaya \"Dear Sir or Madam\" ile başladın. Hangi kapanış uygun?",
               "answer": "Yours faithfully,",
               "choices": [
@@ -1822,6 +2055,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "I would be grateful if you ___ reply as soon as possible.",
               "translation": "En kısa sürede cevap verebilirseniz minnettar olurum.",
               "answer": "could",
@@ -2038,6 +2272,28 @@
           "type": "lesson",
           "title": "Konuşma: Telefonla şikâyet",
           "description": "Bir şirketi arayıp sorununu kibarca ama net anlat",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I'm afraid … = kibar ama net",
+              "body": "**I'm afraid** burada \"korkuyorum\" değil, \"maalesef / üzgünüm ama\" anlamındadır. Hoş olmayan bir şeyi kibarca söyletir: *I'm afraid this isn't acceptable.* Bağırmadan ciddiyetini gösterir.",
+              "examples": [
+                "I'm afraid this isn't acceptable. — Maalesef bu kabul edilemez.",
+                "I'm afraid this is the third time I've called about the same problem. — Maalesef aynı sorun için üçüncü kez arıyorum."
+              ],
+              "tip": "I'm afraid = korku değil, kibar fren. Kızgın ama kibar."
+            },
+            {
+              "id": "r2",
+              "title": "We were told that … = Bize … söylendi",
+              "body": "Sana daha önce verilmiş bir sözü hatırlatırken **I was / We were told that + bir adım geri zaman** kullanılır: *We were told that the invoice would be sent this week.*",
+              "examples": [
+                "We were told that the invoice would be sent this week. — Bize faturanın bu hafta gönderileceği söylendi.",
+                "I was told that someone would contact me. — Biriyle iletişime geçileceği söylendi."
+              ],
+              "tip": "Bize söylendi = We were told. Söz hatırlatmanın sihirli kalıbı."
+            }
+          ],
           "exercises": [
             {
               "type": "shadow",
@@ -2073,6 +2329,7 @@
             },
             {
               "type": "select",
+              "rule": "r1",
               "prompt": "Müşteri hizmetlerine kızgınsın ama kibar kalmak istiyorsun. Hangisi en uygun?",
               "answer": "I'm afraid this isn't acceptable.",
               "choices": [
@@ -2115,6 +2372,7 @@
             },
             {
               "type": "translate",
+              "rule": "r2",
               "text": "Bize faturanın bu hafta gönderileceği söylendi.",
               "lang": "tr",
               "answers": [
@@ -2145,6 +2403,26 @@
           "type": "lesson",
           "title": "Yazma: Resmî şikâyet e-postası",
           "description": "Taşıma şirketine 120–150 kelimelik resmî bir şikâyet e-postası yaz",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "by = en geç",
+              "body": "Bir son tarih verirken **by** kullanılır: *Could you reply by the end of next week?* **until** ise bir şeyin o zamana kadar **sürdüğünü** anlatır. *reply until Friday* yanlıştır.",
+              "examples": [
+                "Could you please reply by the end of next week? — Lütfen en geç gelecek haftanın sonuna kadar cevap verebilir misiniz?"
+              ],
+              "tip": "by = son teslim, until = o ana kadar sürer. Cevap by ile istenir."
+            },
+            {
+              "id": "r2",
+              "title": "On top of that = üstelik",
+              "body": "Şikâyetinde ikinci bir sorunu eklerken **On top of that,** ya da **What's more,** kullanırsın: *The van arrived late. On top of that, two screens were broken.* Sorunları tek tek ve sırayla eklemek e-postayı güçlendirir.",
+              "examples": [
+                "The van arrived late. On top of that, two screens were broken. — Kamyonet geç geldi. Üstelik iki ekran kırıktı."
+              ],
+              "tip": "Yetmezmiş gibi = On top of that. İkinci darbeyi bununla indir."
+            }
+          ],
           "exercises": [
             {
               "type": "translate",
@@ -2218,6 +2496,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r2",
               "text": "The van arrived late. On top of ___, two screens were broken.",
               "translation": "Minibüs geç geldi. Üstüne üstlük iki ekran kırıldı.",
               "answer": "that",
@@ -2254,6 +2533,7 @@
             },
             {
               "type": "fillBlank",
+              "rule": "r1",
               "text": "Could you please reply ___ the end of next week?",
               "translation": "Lütfen gelecek haftanın sonuna kadar cevap verebilir misiniz?",
               "answer": "by",

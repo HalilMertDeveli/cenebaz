@@ -5,6 +5,7 @@ import '../data/catalog.dart';
 import '../data/course_repository.dart';
 import '../data/practice.dart';
 import '../data/progress.dart';
+import '../data/tuzak.dart' show tuzakSeconds;
 import '../models/course.dart';
 import '../nav/tab_navigator.dart';
 import '../nav/top_bar.dart';
@@ -24,6 +25,7 @@ import 'speed_match_screen.dart';
 import 'study/notebook_screen.dart';
 import 'study/srs_review_screen.dart';
 import 'study/today_screen.dart';
+import 'tuzak_screen.dart';
 import '../study/mistake_cards.dart' show MistakeTotals;
 import '../study/review_queue.dart';
 import 'weekly_coach_card.dart';
@@ -159,6 +161,15 @@ class PracticeHubScreen extends ConsumerWidget {
             title: 'Hızlı eşleştirme',
             subtitle: '$speedMatchSeconds saniyede kelime eşleştir',
             onTap: course == null ? null : () => fullScreen(SpeedMatchScreen(pool: _pool(course, p))),
+          ),
+          _HubTile(
+            key: const Key('hub-tuzak'),
+            icon: Icons.search_rounded,
+            emoji: '🔍',
+            color: Brand.streak,
+            title: 'Tuzağı yakala',
+            subtitle: 'Cümledeki yanlış kelimeyi bul: $tuzakSeconds saniyelik oyun',
+            onTap: () => fullScreen(const TuzakScreen()),
           ),
           _HubTile(
             key: const Key('hub-errors'),

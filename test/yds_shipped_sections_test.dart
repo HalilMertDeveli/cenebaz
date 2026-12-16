@@ -6,6 +6,7 @@ import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:lingora/data/mastery.dart';
 import 'package:lingora/data/progress.dart';
 import 'package:lingora/data/sections.dart';
 
@@ -22,16 +23,25 @@ void main() {
     for (final MapEntry(key: id, value: ids) in frozen.entries) {
       final section = byId[id];
       expect(section, isNotNull, reason: id);
-      expect(section!.nodes.map((n) => n.id).toList(), ids, reason: '$id changed shape');
+      // Lessons added later must say so ("inserted"): they are counted done for
+      // a learner past them (insertedLessonsBehind), so nothing shipped moves.
+      expect(
+        section!.nodes.where((n) => !n.inserted).map((n) => n.id).toList(),
+        ids,
+        reason: '$id changed shape',
+      );
     }
   });
 
   test('a learner who finished ys1–ys11 stays at 100 %, with every section open', () {
-    final done = Progress(
+    final shipped = Progress(
       completed: {
         for (final ids in frozen.values)
           for (final n in ids) n: 1,
       },
+    );
+    final done = Progress(
+      completed: {...shipped.completed, for (final id in insertedLessonsBehind(course, shipped)) id: 1},
     );
     for (final id in frozen.keys) {
       final section = byId[id]!;

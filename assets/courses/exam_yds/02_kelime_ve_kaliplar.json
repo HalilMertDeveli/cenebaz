@@ -1868,6 +1868,948 @@
      ]
     },
     {
+     "id": "ys2u3z1",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Neden olmak ve kaynaklanmak",
+     "description": "Sebep–sonuç kuran phrasal verb'ler: bring about, lead to, stem from, account for",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Neden olmak: bring about, lead to, give rise to, result in",
+       "body": "Bir şeyin **sonuç doğurduğunu** anlatan fiiller: **bring about** (meydana getirmek, yol açmak), **lead to** (yol açmak), **give rise to** (doğurmak, sebep olmak), **result in** (ile sonuçlanmak). Hepsinde yapı aynıdır: **SEBEP + fiil + SONUÇ**. *The reform brought about major changes.* *Stress can lead to illness.* *The discovery gave rise to new questions.* *The storm resulted in power cuts.* Dikkat: *lead to* ve *give rise to* sonrasında fiil gelirse **-ing** alır (*lead to losing*).",
+       "examples": [
+        "Smoking can lead to serious heart disease. — Sigara ciddi kalp hastalıklarına yol açabilir.",
+        "The new law brought about important social changes. — Yeni yasa önemli toplumsal değişiklikler meydana getirdi."
+       ],
+       "tip": "SEBEP → lead to / result in → SONUÇ: ok ileri bakar; lead to'dan sonra fiil -ing alır (lead to losing)."
+      },
+      {
+       "id": "r2",
+       "title": "Kaynaklanmak ve açıklamak: stem from, result from, account for, rest on",
+       "body": "Burada yön tersine döner: **SONUÇ + fiil + SEBEP**. **stem from** ve **result from** (-den kaynaklanmak), **account for** (açıklamak; ayrıca bir oranı oluşturmak), **rest on** (-e dayanmak). *Many conflicts stem from misunderstandings.* *The damage resulted from the flood.* *Genetics may account for the difference.* *The theory rests on two assumptions.* İpucu: **result in** sonucu, **result from** sebebi gösterir.",
+       "examples": [
+        "Most of his problems stem from a lack of sleep. — Sorunlarının çoğu uykusuzluktan kaynaklanıyor.",
+        "Young people account for 40 percent of the users. — Kullanıcıların yüzde 40'ını gençler oluşturuyor."
+       ],
+       "tip": "stem from = ağacın gövdeden (stem) çıkması: sonuç sebebin kökünden filizlenir, ok geriye bakar."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Yol açmak: Eating too much sugar can ---- health problems.",
+       "options": [
+        "look into",
+        "lead to",
+        "stem from"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'lead to'. Sebep (çok şeker yemek) önce, sonuç (sağlık sorunları) sonra geliyor; 'lead to' tam da yol açmak demektir. 'stem from' ters yönlüdür, sonucun bir sebepten kaynaklandığını söyler."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Meydana getirmek: The internet has ---- huge changes in the way we shop.",
+       "options": [
+        "brought about",
+        "given up",
+        "put up with"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'brought about'. 'bring about' bir değişikliği meydana getirmek demektir ve 'changes' ile çok sık kullanılır. 'put up with' katlanmak anlamına gelir; internet değişikliklere katlanmaz, onları yaratır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "The heavy rain ___ flooding in several villages.",
+       "translation": "Şiddetli yağmur birkaç köyde sele yol açtı.",
+       "answer": "resulted in",
+       "choices": [
+        "resulted in",
+        "resulted from",
+        "stemmed from"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The discovery of penicillin ---- a whole new field of medical research.",
+       "options": [
+        "gave rise to",
+        "relied on",
+        "stemmed from",
+        "accounted for"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'gave rise to'. Penisilinin keşfi yeni bir araştırma alanının doğmasına neden olmuştur; 'give rise to' bu anlamı verir. 'stemmed from' yönü tersine çevirir ve keşfin bu alandan kaynaklandığını söyler."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Kaynaklanmak: Many of her worries ---- her childhood experiences.",
+       "options": [
+        "lead to",
+        "stem from",
+        "take up"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'stem from'. Endişeler (sonuç) çocukluk deneyimlerinden (sebep) kaynaklanıyor; sonuç önce geldiği için 'stem from' gerekir. 'lead to' ters yönlüdür, endişelerin deneyimlere yol açtığını söyler."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Açıklamak: How can we ---- the sudden drop in sales?",
+       "options": [
+        "bring about",
+        "account for",
+        "come down with"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'account for'. Satışlardaki ani düşüşün nedeni soruluyor; 'account for' açıklamak demektir. 'bring about' düşüşü yaratmak anlamına gelir, nedenini anlamaya çalışan bu soruya uymaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The success of the plan ___ the support of local people.",
+       "translation": "Planın başarısı yerel halkın desteğine dayanıyor.",
+       "answer": "rests on",
+       "choices": [
+        "rests on",
+        "leads to",
+        "gives up"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The engine failure ---- poor maintenance rather than a design fault, the report concluded.",
+       "options": [
+        "resulted in",
+        "gave rise to",
+        "brought about",
+        "resulted from"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'resulted from'. Arıza sonuçtur, kötü bakım ise sebeptir; sebep fiilden sonra geldiği için 'result from' gerekir. 'resulted in' arızanın kötü bakıma yol açtığını söyleyerek mantığı tersine çevirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Researchers argue that the rapid expansion of irrigated farming in the region has ---- a steady decline in groundwater levels, threatening the long-term supply of drinking water.",
+       "options": [
+        "put up with",
+        "turned down",
+        "handed down",
+        "led to",
+        "stemmed from"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'led to'. Sulu tarımın yayılması sebep, yeraltı suyunun azalması sonuçtur; 'lead to' sebepten sonuca giden yapıyı kurar. 'stemmed from' yönü tersine çevirir ve tarımın su azalmasından kaynaklandığını söylerdi."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Although the two species look almost identical, differences in their diets may ---- why one thrives in cold climates while the other is found only near the equator.",
+       "options": [
+        "bring about",
+        "account for",
+        "carry on",
+        "give up",
+        "take over"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'account for'. Cümle iki tür arasındaki farkın nedenini açıklıyor; 'account for' açıklamak demektir ve 'why' ile başlayan yan cümleyi nesne olarak alabilir. 'bring about' bir olayı meydana getirmek demektir ve 'why' yan cümlesiyle anlam kurmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys2u3z2",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Başa çıkmak, katlanmak, güvenmek",
+     "description": "Zorluklarla başa çıkmak ve bir kaynağa güvenmek: cope with, put up with, rely on, draw on",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Başa çıkmak ve katlanmak: cope with, put up with, keep up with, catch up with",
+       "body": "**cope with** (ile başa çıkmak), **put up with** (-e katlanmak, tahammül etmek), **keep up with** (-e ayak uydurmak, geri kalmamak), **catch up with** (geride kaldıktan sonra yetişmek). *She coped with the pressure well.* *I can't put up with this noise.* *It is hard to keep up with new technology.* *He studied hard to catch up with his classmates.* Fark: **keep up with** aynı hızda kalmak, **catch up with** geride kalınca yetişmektir.",
+       "examples": [
+        "Small hospitals cannot cope with so many patients. — Küçük hastaneler bu kadar çok hastayla başa çıkamaz.",
+        "Why do you put up with such rude behaviour? — Neden böyle kaba davranışlara katlanıyorsun?"
+       ],
+       "tip": "keep up = yan yana koşmak, catch up = arkadan yetişmek, put up with = dişini sıkıp katlanmak."
+      },
+      {
+       "id": "r2",
+       "title": "Güvenmek ve yararlanmak: rely on, depend on, draw on, back up",
+       "body": "**rely on** ve **depend on** (-e güvenmek, bağlı olmak), **draw on** (bir birikimden ya da kaynaktan yararlanmak), **back up** (desteklemek; bir iddiayı kanıtla doğrulamak). *Many farmers rely on rainfall.* *The result depends on the weather.* *The writer drew on her own experience.* *The data back up his claim.* **depend on** ayrıca duruma bağlı olmak anlamı taşır: *It depends on the price.*",
+       "examples": [
+        "The island depends on tourism for most of its income. — Ada gelirinin çoğu için turizme bağlıdır.",
+        "The author drew on letters written by soldiers. — Yazar, askerlerin yazdığı mektuplardan yararlandı."
+       ],
+       "tip": "draw on = kuyudan su çekmek gibi birikimden yararlanmak; back up = iddiaya arka çıkmak, kanıtla desteklemek."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Katlanmak: I can't ---- the noise from the street any longer.",
+       "options": [
+        "set up",
+        "put up with",
+        "account for"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'put up with'. 'any longer' ve rahatsız edici gürültü, artık tahammül edilemeyen bir durumu gösterir; 'put up with' katlanmak demektir. 'account for' açıklamak anlamına gelir ve burada anlamsızdır."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Başa çıkmak: She learned to ---- stress by doing yoga.",
+       "options": [
+        "hand down",
+        "lead to",
+        "cope with"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'cope with'. Yoga stresle başa çıkmanın bir yoludur. 'lead to' stresi doğurmak anlamına gelir ve 'by doing yoga' ile çelişir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Prices are rising so fast that wages cannot ___ them.",
+       "translation": "Fiyatlar o kadar hızlı artıyor ki maaşlar onlara ayak uyduramıyor.",
+       "answer": "keep up with",
+       "choices": [
+        "keep up with",
+        "put up with",
+        "come up with"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "After missing three weeks of school because of illness, Ali worked hard to ---- the rest of the class.",
+       "options": [
+        "cope with",
+        "come down with",
+        "put up with",
+        "catch up with"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'catch up with'. Ali üç hafta geride kalmış; geride kalan birinin diğerlerine yetişmesi 'catch up with' ile anlatılır. 'put up with' katlanmak demektir, sınıf arkadaşlarına katlanmak bu bağlamda anlamsızdır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Güvenmek: You can always ---- me; I will help you.",
+       "options": [
+        "cut off",
+        "give up",
+        "rely on"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'rely on'. 'I will help you' sözü konuşanın güvenilir olduğunu gösterir; 'rely on' -e güvenmek demektir. 'give up' birinden vazgeçmek anlamına gelir ve yardım vaadiyle çelişir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Bağlı olmak: Whether we go to the beach ---- the weather.",
+       "options": [
+        "depends on",
+        "stems from",
+        "takes over"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'depends on'. Plaja gidip gitmeyeceğimiz havaya bağlı; 'depend on' duruma bağlı olmak anlamını verir. 'stems from' bir şeyin kaynağını anlatır, bir kararın koşulunu anlatmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The novelist ___ her years as a nurse when she wrote the book.",
+       "translation": "Romancı kitabı yazarken hemşirelik yıllarından yararlandı.",
+       "answer": "drew on",
+       "choices": [
+        "drew on",
+        "gave up",
+        "put off"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "The scientist's claims were not taken seriously because she had no data to ---- them.",
+       "options": [
+        "back up",
+        "cut off",
+        "turn down",
+        "phase out"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'back up'. İddiaların ciddiye alınmamasının nedeni kanıt eksikliğidir; 'back up' bir iddiayı veriyle desteklemek demektir. 'turn down' reddetmek anlamına gelir; bilim insanının kendi iddialarını reddedecek veriye ihtiyacı yoktur."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Rural clinics, which are often staffed by a single doctor, have struggled to ---- the sharp rise in patient numbers since the regional hospital closed its emergency unit last year.",
+       "options": [
+        "bring about",
+        "show off",
+        "hand down",
+        "rule out",
+        "cope with"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'cope with'. Tek doktorlu klinikler artan hasta sayısıyla başa çıkmakta zorlanıyor; 'struggle to cope with' çok yaygın bir kalıptır. 'bring about' artışa yol açmak demek olurdu, oysa artışın sebebi acil servisin kapanmasıdır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "In writing her history of the textile industry, the author ---- interviews with former factory workers as well as company records that had never been made public before.",
+       "options": [
+        "took over",
+        "drew on",
+        "ran into",
+        "cut off",
+        "put off"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'drew on'. Yazar kitabını yazarken röportajlardan ve şirket kayıtlarından kaynak olarak yararlanmış; 'draw on' tam bu anlamı verir. 'ran into' tesadüfen karşılaşmak demektir ve kaynak kullanımını anlatmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys2u3z3",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Araştırmak ve çözüm bulmak",
+     "description": "Araştırma, keşif ve fikir üretme: look into, carry out, figure out, come up with, rule out",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Araştırmak ve anlamak: look into, carry out, figure out, find out",
+       "body": "**look into** (incelemek, araştırmak), **carry out** (deney, araştırma ya da plan yürütmek, gerçekleştirmek), **figure out** (düşünerek çözmek, anlamak), **find out** (öğrenmek, bilgiyi bulmak). *The police are looking into the case.* *They carried out a survey.* *I can't figure out this puzzle.* *She found out the truth.* Akademik metinlerde **carry out** neredeyse her zaman *research, experiment, study, survey* ile gelir.",
+       "examples": [
+        "The team carried out experiments on 200 mice. — Ekip 200 fare üzerinde deneyler yaptı.",
+        "Engineers are looking into the cause of the crash. — Mühendisler kazanın nedenini araştırıyor."
+       ],
+       "tip": "Akademik metinde research, survey, experiment gördün mü fiil hep carry out; \"do a survey\" bile ondan zayıf."
+      },
+      {
+       "id": "r2",
+       "title": "Fikir üretmek, belirtmek, elemek: come up with, point out, rule out",
+       "body": "**come up with** (bir fikir ya da çözüm bulmak, ortaya atmak), **point out** (dikkat çekmek, belirtmek), **rule out** (bir olasılığı dışlamak, elemek). *She came up with a clever idea.* *He pointed out a mistake in the report.* *Doctors ruled out a heart problem.* Fark: **come up with** yeni bir şey üretmek, **find out** var olan bir bilgiyi öğrenmektir.",
+       "examples": [
+        "Students came up with a cheap way to clean water. — Öğrenciler suyu temizlemenin ucuz bir yolunu buldu.",
+        "The police have not ruled out murder. — Polis cinayet olasılığını dışlamadı."
+       ],
+       "tip": "come up with yeni bir şey üretir, find out var olanı öğrenir, rule out masadan siler."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Öğrenmek: I want to ---- what time the train leaves.",
+       "options": [
+        "find out",
+        "give up",
+        "put off"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'find out'. Trenin kalkış saati var olan bir bilgidir ve öğrenilmek isteniyor; 'find out' öğrenmek demektir. 'put off' ertelemek anlamına gelir ve cümleye uymaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Gerçekleştirmek: The students ---- a simple experiment in the lab.",
+       "options": [
+        "stemmed from",
+        "put up with",
+        "carried out"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'carried out'. Deney yapmak için kullanılan kalıp 'carry out an experiment'tır. 'put up with' katlanmak demektir; deneye katlanmak anlamsızdır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "It took me an hour to ___ how the new phone works.",
+       "translation": "Yeni telefonun nasıl çalıştığını çözmem bir saatimi aldı.",
+       "answer": "figure out",
+       "choices": [
+        "figure out",
+        "rely on",
+        "take over"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "A special committee has been formed to ---- complaints about the hospital's waiting times.",
+       "options": [
+        "show off",
+        "look into",
+        "come down with",
+        "turn out"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'look into'. Bir komitenin şikâyetleri incelemesi beklenir; 'look into' araştırmak demektir. 'turn out' bir şeyin sonunda öyle çıkması anlamına gelir ve şikâyetleri incelemeyi anlatmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Fikir bulmak: We need to ---- a new name for the shop.",
+       "options": [
+        "come up with",
+        "cut off",
+        "depend on"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'come up with'. Dükkân için yeni bir isim üretmek gerekiyor; 'come up with' yeni bir fikir bulmak demektir. 'depend on' bir şeye bağlı olmak anlamına gelir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Dikkat çekmek: My teacher ---- two spelling mistakes in my essay.",
+       "options": [
+        "pointed out",
+        "took up",
+        "gave rise to"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'pointed out'. Öğretmen hataları göstermiş, onlara dikkat çekmiş; 'point out' bu anlamdadır. 'gave rise to' hatalara yol açtı demek olur, öğretmenin yaptığı şey bu değildir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The doctor did several tests to ___ a serious illness.",
+       "translation": "Doktor ciddi bir hastalığı dışlamak için birkaç test yaptı.",
+       "answer": "rule out",
+       "choices": [
+        "rule out",
+        "come up with",
+        "catch up with"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Although the fire was first thought to be an accident, investigators have not ---- the possibility that it was started deliberately.",
+       "options": [
+        "ruled out",
+        "carried out",
+        "pointed out",
+        "figured out"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'ruled out'. 'Although' ile kurulan zıtlık, kaza düşüncesine rağmen kasıt olasılığının hâlâ açık tutulduğunu gösterir; 'not rule out' bir olasılığı dışlamamak demektir. 'pointed out' dikkat çekmek anlamına gelir ve bu zıtlığı kurmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Before the new drug can be approved for general use, researchers must ---- large-scale clinical trials to determine whether its benefits clearly outweigh any possible side effects.",
+       "options": [
+        "show off",
+        "hand down",
+        "stem from",
+        "carry out",
+        "put up with"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'carry out'. Klinik deney (clinical trials) yürütmek için kullanılan kalıp 'carry out'tır. 'put up with' katlanmak demektir ve araştırmacıların deneyleri yapmasını anlatmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Faced with a severe shortage of fresh water, engineers in the coastal town ---- an inexpensive system that collects moisture from fog and turns it into drinking water.",
+       "options": [
+        "cut off",
+        "came up with",
+        "gave up",
+        "put off",
+        "turned down"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'came up with'. Su kıtlığıyla karşılaşan mühendisler ucuz bir sistem geliştirmiş; 'come up with' yeni bir çözüm üretmek demektir. 'turned down' reddetmek anlamına gelir ve kıtlık karşısında işe yarar bir sistemi reddetmek mantıksızdır."
+      }
+     ]
+    },
+    {
+     "id": "ys2u3z4",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Başlamak, sürdürmek, bırakmak",
+     "description": "Bir işe başlamak, sürdürmek ya da vazgeçmek: take up, set up, carry on, give up, phase out",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Başlamak ve üstlenmek: take up, take on, set up, take over",
+       "body": "**take up** (bir uğraşa başlamak; yer ya da zaman kaplamak), **take on** (iş, sorumluluk üstlenmek; işe almak), **set up** (kurmak), **take over** (devralmak, kontrolü ele geçirmek). *He took up painting.* *She took on extra work.* *They set up a company.* *A big firm took over the shop.* Fark: **take on** yeni bir görev eklemek, **take over** başkasının yerini ya da kontrolünü almaktır.",
+       "examples": [
+        "My father took up swimming after he retired. — Babam emekli olduktan sonra yüzmeye başladı.",
+        "The charity was set up in 1995. — Yardım kuruluşu 1995'te kuruldu."
+       ],
+       "tip": "take ON sırtına yük alır, take OVER direksiyonu ele geçirir, take UP yeni hobiye başlar."
+      },
+      {
+       "id": "r2",
+       "title": "Sürdürmek ve bırakmak: carry on, give up, put off, phase out, do away with",
+       "body": "**carry on** (devam etmek), **give up** (vazgeçmek, bırakmak), **put off** (ertelemek), **phase out** (aşamalı olarak kaldırmak), **do away with** (tamamen kaldırmak, son vermek). *Carry on working.* *She gave up smoking.* *They put off the meeting.* *Old bulbs are being phased out.* *The school did away with uniforms.* **carry on, give up, put off** sonrasında fiil gelirse **-ing** alır.",
+       "examples": [
+        "The government plans to phase out coal power by 2035. — Hükümet kömür enerjisini 2035'e kadar aşamalı olarak kaldırmayı planlıyor.",
+        "Don't put off your homework until Sunday. — Ödevini pazara kadar erteleme."
+       ],
+       "tip": "phase out \"fazlar hâlinde\" yavaş yavaş kaldırır, do away with bir anda süpürür; put off ise sadece erteler."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Başlamak: Last year my mother ---- yoga, and now she does it every morning.",
+       "options": [
+        "gave up",
+        "took up",
+        "cut off"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'took up'. Annem artık her sabah yoga yapıyor, demek ki geçen yıl başlamış; 'take up' bir uğraşa başlamak demektir. 'gave up' bırakmak anlamına gelir ve 'now she does it every morning' ile çelişir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Kurmak: They ---- a small business selling handmade soap.",
+       "options": [
+        "came about",
+        "relied on",
+        "set up"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'set up'. Bir işletme kurmak 'set up a business' kalıbıyla anlatılır. 'came about' nesne almaz ve meydana gelmek demektir."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "When the manager retired, his daughter ___ the family company.",
+       "translation": "Müdür emekli olunca aile şirketini kızı devraldı.",
+       "answer": "took over",
+       "choices": [
+        "took over",
+        "took up",
+        "took off"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "I'd love to help, but I can't ---- any more work this month; I'm already too busy.",
+       "options": [
+        "take on",
+        "come about",
+        "take over",
+        "put up"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'take on'. Çok meşgul biri ek iş üstlenemez; 'take on work' yeni bir görev üstlenmek demektir. 'take over' başkasının işini ya da kontrolünü devralmayı anlatır ve 'any more work' ile uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Devam etmek: Please ---- reading; I won't interrupt you again.",
+       "options": [
+        "give up",
+        "phase out",
+        "carry on"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'carry on'. 'I won't interrupt you again' sözü okumanın sürmesini istediğini gösterir; 'carry on' devam etmek demektir. 'give up' bırakmak anlamına gelir ve cümlenin anlamıyla çelişir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Vazgeçmek: He ---- smoking because of his health.",
+       "options": [
+        "gave up",
+        "set up",
+        "took over"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'gave up'. Sağlık nedeniyle sigarayı bırakmak 'give up smoking' ile anlatılır. 'took over' devralmak demektir ve bir alışkanlıkla kullanılmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The match was ___ until next week because of the rain.",
+       "translation": "Maç yağmur yüzünden gelecek haftaya ertelendi.",
+       "answer": "put off",
+       "choices": [
+        "put off",
+        "carried on",
+        "given up"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Many countries have decided to ---- single-use plastic bags gradually over the next five years.",
+       "options": [
+        "carry on",
+        "catch up with",
+        "phase out",
+        "take up"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'phase out'. 'gradually' ve 'over the next five years' aşamalı bir kaldırmayı gösterir; 'phase out' tam bu anlamdadır. 'carry on' devam etmek demektir ve aşamalı bir değişiklik kararını anlatmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "When the founder stepped down after thirty years, a group of investors ---- the publishing house and quickly moved most of its operations from Istanbul to Ankara.",
+       "options": [
+        "put off",
+        "took up",
+        "stemmed from",
+        "took over",
+        "looked into"
+       ],
+       "answer": 3,
+       "explanation": "Doğru cevap 'took over'. Kurucu görevi bırakınca yatırımcılar yayınevinin kontrolünü devralmış; 'take over' bir şirketi devralmak demektir. 'took up' bir uğraşa başlamak anlamındadır ve şirketin yönetimini ele almayı anlatmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Some education experts argue that schools should ---- traditional exams altogether and instead assess students through projects completed over the whole academic year.",
+       "options": [
+        "do away with",
+        "come down with",
+        "end up with",
+        "catch up with",
+        "put up with"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'do away with'. 'altogether' ve 'instead' sınavların tamamen kaldırılıp yerine başka bir yöntemin konmasını anlatır; 'do away with' tamamen kaldırmak demektir. 'put up with' katlanmak anlamına gelir ve 'instead' ile önerilen alternatife uymaz."
+      }
+     ]
+    },
+    {
+     "id": "ys2u3z5",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Ortaya çıkmak ve sonuçlanmak",
+     "description": "Beklenmedik sonuçlar, karşılaşmalar ve aktarım: turn out, end up with, run into, hand down, cut off",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Ortaya çıkmak ve sonuçlanmak: turn out, come about, end up with, run into, break down",
+       "body": "**turn out** (sonunda öyle çıkmak, anlaşılmak), **come about** (meydana gelmek, olmak), **end up with** (sonunda bir şeyle kalmak), **run into** (bir sorunla ya da biriyle karşılaşmak), **break down** (bozulmak; çökmek). *The test turned out to be easy.* *How did this change come about?* *We ended up with too much food.* *The project ran into problems.* *The talks broke down.* **turn out** genellikle **to be** ya da **that** ile kullanılır.",
+       "examples": [
+        "The rumour turned out to be false. — Söylentinin yanlış olduğu ortaya çıktı.",
+        "The researchers ran into serious funding problems. — Araştırmacılar ciddi finansman sorunlarıyla karşılaştı."
+       ],
+       "tip": "turn out = sonunda ortaya çıkan sürpriz: \"kolay çıktı\" turned out to be easy; arkasından to be ya da that bekle."
+      },
+      {
+       "id": "r2",
+       "title": "Aktarmak, kesmek, hastalanmak: hand down, pass on, cut off, come down with",
+       "body": "**hand down** (kuşaktan kuşağa aktarmak), **pass on** (bilgi, hastalık ya da eşya iletmek), **cut off** (kesmek, bağlantıyı koparmak; yalıtmak), **come down with** (hafif bir hastalığa yakalanmak). *The ring was handed down from my grandmother.* *Please pass on the message.* *The village was cut off by snow.* *I came down with a cold.* **hand down** çoğu zaman edilgen kullanılır: *was handed down*.",
+       "examples": [
+        "These stories were handed down from generation to generation. — Bu hikâyeler kuşaktan kuşağa aktarıldı.",
+        "The storm cut off electricity to thousands of homes. — Fırtına binlerce evin elektriğini kesti."
+       ],
+       "tip": "hand down = eli aşağı uzatıp küçüklere vermek: miras ve gelenek kuşaktan kuşağa, genelde edilgen."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Ortaya çıkmak: The film ---- to be much better than I expected.",
+       "options": [
+        "took up",
+        "gave up",
+        "turned out"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'turned out'. 'to be' ile kullanılan 'turn out' beklenmedik bir sonucun ortaya çıkışını anlatır. 'took up' başlamak demektir ve 'to be' ile bu anlamı vermez."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Bozulmak: Our car ---- on the way to the airport.",
+       "options": [
+        "set up",
+        "broke down",
+        "pointed out"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'broke down'. Arabanın yolda bozulması 'break down' ile anlatılır. 'set up' kurmak demektir ve bir nesne ister; cümlede nesne yoktur."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "We ordered too much food and ___ a lot of leftover pizza.",
+       "translation": "Çok fazla yemek sipariş ettik ve elimizde bir sürü artık pizza kaldı.",
+       "answer": "ended up with",
+       "choices": [
+        "ended up with",
+        "came up with",
+        "put up with"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Scientists are still trying to understand how such a sudden change in the climate could have ----.",
+       "options": [
+        "cut off",
+        "brought about",
+        "come about",
+        "run into"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'come about'. Boşluktan sonra nesne yok; 'come about' nesnesiz kullanılır ve meydana gelmek demektir. 'brought about' anlamca yakın olsa da nesne ister, burada nesne olmadığı için yanlıştır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Hastalanmak: I think I'm ---- a cold; my throat hurts.",
+       "options": [
+        "handing down",
+        "coming down with",
+        "taking over"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'coming down with'. Boğaz ağrısı hafif bir hastalığın başladığını gösterir; 'come down with' bir hastalığa yakalanmak demektir. 'handing down' kuşaktan kuşağa aktarmak anlamına gelir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Kesmek: The heavy snow ---- the village from the rest of the country.",
+       "options": [
+        "depended on",
+        "passed on",
+        "cut off"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'cut off'. Kar köyün bağlantısını koparmış; 'cut off X from Y' bir yeri diğerlerinden yalıtmak demektir. 'passed on' bir şeyi başkasına iletmek anlamındadır ve 'from' kalıbıyla bu anlamı vermez."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "This old watch was ___ to me by my grandfather.",
+       "translation": "Bu eski saat bana dedemden kaldı.",
+       "answer": "handed down",
+       "choices": [
+        "handed down",
+        "cut off",
+        "broken down"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "If you see Ayşe at the meeting, could you ---- this message to her?",
+       "options": [
+        "come down with",
+        "cut off",
+        "pass on",
+        "hand down"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'pass on'. Bir mesajı birine iletmek 'pass on a message' ile anlatılır. 'hand down' bilginin ya da eşyanın kuşaktan kuşağa aktarılmasıdır; bir toplantıda mesaj iletmek için kullanılmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The expedition was originally planned to last six weeks, but the team ---- severe storms near the summit and was forced to return to base camp much earlier than expected.",
+       "options": [
+        "took up",
+        "handed down",
+        "ran into",
+        "came about",
+        "looked into"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'ran into'. Ekip zirve yakınında fırtınalarla karşılaşmış ve geri dönmek zorunda kalmış; 'run into' bir zorlukla karşılaşmak demektir. 'came about' nesne almaz ve meydana gelmek anlamındadır."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Traditional weaving techniques in the region were ---- orally from mothers to daughters for centuries, so very few written descriptions of the methods have survived to the present day.",
+       "options": [
+        "turned down",
+        "cut off",
+        "phased out",
+        "backed up",
+        "handed down"
+       ],
+       "answer": 4,
+       "explanation": "Doğru cevap 'handed down'. 'from mothers to daughters' ve 'for centuries' kuşaktan kuşağa aktarımı gösterir; 'hand down' tam bu anlamdadır. 'turned down' reddetmek demektir ve 'from mothers to daughters' ile anlam kurmaz."
+      }
+     ]
+    },
+    {
+     "id": "ys2u3z6",
+     "type": "lesson",
+     "inserted": true,
+     "title": "Karışık sınav provası",
+     "description": "Yeni fiiller (call for, make up, turn down, show off) ve sık karıştırılan çiftler",
+     "rules": [
+      {
+       "id": "r1",
+       "title": "Gerektirmek, oluşturmak, reddetmek: call for, make up, turn down, show off",
+       "body": "**call for** (gerektirmek; talep etmek), **make up** (oluşturmak; bir bütünün parçası olmak), **turn down** (reddetmek; sesi kısmak), **show off** (gösteriş yapmak; övünerek sergilemek). *The situation calls for quick action.* *Women make up half of the staff.* *She turned down the job offer.* *He likes to show off his new car.* **make up** bir oranı anlatırken **account for** ile aynı anlamda kullanılabilir.",
+       "examples": [
+        "This problem calls for a completely new approach. — Bu sorun tamamen yeni bir yaklaşım gerektiriyor.",
+        "He turned down the invitation politely. — Daveti kibarca reddetti."
+       ],
+       "tip": "make up the staff = kadroyu oluşturmak; turn down the offer = teklifi geri çevirmek. \"Aşağı çevir\" → reddet."
+      },
+      {
+       "id": "r2",
+       "title": "Sık karıştırılan çiftler",
+       "body": "Sınavda şıklar çoğu zaman birbirine benzeyen fiillerden oluşur. **bring about** nesne alır (*The war brought about change.*), **come about** almaz (*How did it come about?*). **take on** yeni bir görev üstlenmek, **take over** kontrolü devralmaktır. **put off** ertelemek, **put up with** katlanmaktır. **result in** sonucu, **result from** sebebi gösterir. Önce boşluktan sonra nesne olup olmadığına, sonra sebep–sonuç yönüne bak.",
+       "examples": [
+        "The reforms brought about real change. — Reformlar gerçek bir değişiklik meydana getirdi.",
+        "Nobody knows how the mistake came about. — Hatanın nasıl meydana geldiğini kimse bilmiyor."
+       ],
+       "tip": "bring about nesne alır, come about almaz: arkada nesne yoksa come about; sebep→sonuç yönünü de kontrol et."
+      }
+     ],
+     "exercises": [
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Reddetmek: She ---- the job because the salary was too low.",
+       "options": [
+        "turned down",
+        "showed off",
+        "took on"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'turned down'. Maaşın düşük olması işi kabul etmeme sebebidir; 'turn down' reddetmek demektir. 'took on' işi üstlendi anlamına gelir ve 'because the salary was too low' ile çelişir."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Gösteriş yapmak: He always ---- his expensive watch at parties.",
+       "options": [
+        "shows off",
+        "cuts off",
+        "calls for"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'shows off'. Pahalı saatini partilerde göstermek gösteriş yapmaktır; 'show off' bu anlamdadır. 'calls for' gerektirmek demektir ve bir insanın saatiyle bu şekilde kullanılmaz."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r1",
+       "text": "Students from abroad ___ about a third of the university's population.",
+       "translation": "Yurt dışından gelen öğrenciler üniversite nüfusunun yaklaşık üçte birini oluşturuyor.",
+       "answer": "make up",
+       "choices": [
+        "make up",
+        "turn down",
+        "show off"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "The rapid spread of the disease ---- urgent cooperation between neighbouring countries.",
+       "options": [
+        "turns down",
+        "shows off",
+        "calls for",
+        "comes about"
+       ],
+       "answer": 2,
+       "explanation": "Doğru cevap 'calls for'. Hastalığın hızla yayılması acil iş birliğini gerektiriyor; 'call for' gerektirmek demektir. 'comes about' nesne almaz, bu yüzden 'urgent cooperation' nesnesiyle kullanılamaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Nesne yok: Nobody knows exactly how the accident ----.",
+       "options": [
+        "came about",
+        "took on",
+        "brought about"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'came about'. Boşluktan sonra nesne yok; nesnesiz kullanılan 'come about' meydana gelmek demektir. 'brought about' anlamca yakındır ama bir nesne ister."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Katlanmak: I won't ---- his rude comments any longer.",
+       "options": [
+        "put up with",
+        "put on",
+        "put off"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'put up with'. Kaba yorumlara artık tahammül etmemekten söz ediliyor; 'put up with' katlanmak demektir. 'put off' ertelemek anlamına gelir, yorumları ertelemek anlamsızdır."
+      },
+      {
+       "type": "fillBlank",
+       "rule": "r2",
+       "text": "The delay ___ a computer error at the airport.",
+       "translation": "Gecikme havalimanındaki bir bilgisayar hatasından kaynaklandı.",
+       "answer": "resulted from",
+       "choices": [
+        "resulted from",
+        "resulted in",
+        "brought about"
+       ]
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Because the main speaker was ill, the conference was ---- until the following month.",
+       "options": [
+        "put off",
+        "taken over",
+        "put up with",
+        "brought about"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'put off'. 'until the following month' bir ertelemeyi gösterir; edilgen 'was put off' ertelendi demektir. 'put up with' katlanmak anlamındadır ve 'until the following month' ile uyuşmaz."
+      },
+      {
+       "type": "choice",
+       "rule": "r1",
+       "question": "Rebuilding the city's ageing water network is a huge task that will ---- not only substantial public investment but also close cooperation between local and national authorities.",
+       "options": [
+        "catch up with",
+        "call for",
+        "come about",
+        "turn down",
+        "show off"
+       ],
+       "answer": 1,
+       "explanation": "Doğru cevap 'call for'. Böyle büyük bir iş ciddi yatırım ve iş birliği gerektirir; 'call for' gerektirmek demektir. 'turn down' reddetmek anlamına gelir; bir görev yatırımı reddetmez, gerektirir."
+      },
+      {
+       "type": "choice",
+       "rule": "r2",
+       "question": "Historians have long debated whether the collapse of the empire was ---- mainly by economic decline or by a series of military defeats along its eastern border.",
+       "options": [
+        "brought about",
+        "handed down",
+        "put off",
+        "taken on",
+        "come about"
+       ],
+       "answer": 0,
+       "explanation": "Doğru cevap 'brought about'. Cümle edilgendir ('was ---- by') ve çöküşe neyin yol açtığını sorar; 'bring about' nesne alan bir fiil olduğu için edilgen yapılabilir. 'come about' nesne almadığından edilgen kullanılamaz."
+      }
+     ]
+    },
+    {
      "id": "ys2u3l2",
      "type": "lesson",
      "title": "Neden, sonuç ve çözüm",

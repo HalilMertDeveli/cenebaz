@@ -184,3 +184,36 @@ class MistakeTotals {
 List<WordCard> mistakeWordCards(List<MistakeCardInfo> cards) => [
   for (final c in cards) (id: c.id, en: c.en, tr: c.tr, example: c.example, unit: c.kind),
 ];
+
+/// Id prefix of a rule card queued for review after a wrong answer to a
+/// question that practises it.
+const ruleCardPrefix = 'rk_';
+
+/// [MistakeCardInfo.kind] of a rule card (the tag on its front).
+const ruleCardKind = 'Kural';
+
+/// Review id of rule [ruleId] of lesson [nodeId] (one card per rule).
+String ruleCardId(String nodeId, String ruleId) => '$ruleCardPrefix$nodeId#$ruleId';
+
+bool isRuleCardId(String id) => id.startsWith(ruleCardPrefix);
+
+/// The review card of [rule] (lesson [nodeId]) after a wrong answer to
+/// question [key]: the title on the front; the explanation, the first
+/// example ([MistakeCardInfo.example], "English — Türkçe") and the
+/// "Aklında kalsın" tip ([MistakeCardInfo.why]) on the back.
+MistakeCardInfo ruleMistakeCard(
+  RuleCard rule, {
+  required String nodeId,
+  required String key,
+  required String day,
+}) => MistakeCardInfo(
+  id: ruleCardId(nodeId, rule.id),
+  en: rule.title,
+  // Never empty: a card without its back is dropped when read back.
+  tr: rule.body.trim().isNotEmpty ? rule.body : (rule.tip ?? rule.title),
+  why: rule.tip ?? '',
+  day: day,
+  example: rule.examples.firstOrNull,
+  kind: ruleCardKind,
+  source: key,
+);

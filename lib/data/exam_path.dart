@@ -45,10 +45,21 @@ List<ExamQuestion> mockQuestions(Section section, PathNode mock, {Exam? bank, Ra
   final r = random ?? Random();
   final size = mock.size > 0 ? mock.size : defaultMockSize;
   final units = mockUnits(section, mock);
+  // A lesson's easy rule-card steps (fewer options than the course's exam
+  // questions) are practice, not exam format. LGS asks 4 options, YDS 5.
+  var full = 0;
+  for (final u in units) {
+    for (final n in u.nodes) {
+      for (final item in lessonItems(n)) {
+        if (item.ex.type == ExerciseType.choice) full = max(full, item.ex.options.length);
+      }
+    }
+  }
   List<ExamQuestion> choices(Iterable<PathNode> nodes) => [
     for (final n in nodes)
       for (final item in lessonItems(n))
-        if (item.ex.type == ExerciseType.choice && item.ex.options.length >= 2) examQuestionOf(item),
+        if (item.ex.type == ExerciseType.choice && item.ex.options.length >= 2 && !_ruleStep(item.ex, full))
+          examQuestionOf(item),
   ]..shuffle(r);
   final picked = <ExamQuestion>[];
   void roundRobin(List<List<ExamQuestion>> pools) {
@@ -96,3 +107,6 @@ String? mockSummary(String nodeId, Map<String, int> best, Map<String, int> secon
   final time = s == null ? '' : ' · son süre ${s ~/ 60}:${(s % 60).toString().padLeft(2, '0')}';
   return 'En iyi sonuç %$b$time';
 }
+
+/// A lesson's rule-card step with fewer options than the exam's [full] count.
+bool _ruleStep(Exercise ex, int full) => ex.rule != null && ex.options.length < full;

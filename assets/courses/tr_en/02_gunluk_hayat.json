@@ -13,16 +13,38 @@
           "type": "lesson",
           "title": "Sabah",
           "description": "wake up, get up, have a shower",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have breakfast, have a shower",
+              "body": "Türkçede kahvaltı *yaparız*, duş *alırız*; İngilizce ikisinde de **have** der: **have breakfast, have a shower**. *Make breakfast* kahvaltıyı hazırlamak demektir.",
+              "examples": [
+                "I have breakfast at eight. — Sekizde kahvaltı yaparım.",
+                "I have a shower every day. — Her gün duş alırım."
+              ],
+              "tip": "Have, İngilizcenin İsviçre çakısı: kahvaltı, duş, öğle yemeği... hepsini o yapar."
+            },
+            {
+              "id": "r2",
+              "title": "wake up mı, get up mı?",
+              "body": "**wake up** gözünü açmak (*uyanmak*), **get up** yataktan kalkmaktır (*kalkmak*). Önce *wake up*, sonra *get up*.",
+              "examples": [
+                "I wake up at seven. — Yedide uyanırım.",
+                "I get up at seven in the morning. — Sabah yedide kalkarım."
+              ],
+              "tip": "Wake up = göz açılır, get up = ayak yere basar. Arada erteleme tuşu var!"
+            }
+          ],
           "exercises": [
-            {"type":"select","prompt":"uyanmak","answer":"wake up","choices":[{"text":"go to bed","emoji":"🛏️"},{"text":"cook","emoji":"🍳"},{"text":"wake up","emoji":"⏰"},{"text":"have lunch","emoji":"🍽️"}]},
-            {"type":"select","prompt":"duş almak","answer":"have a shower","choices":[{"text":"get dressed","emoji":"👕"},{"text":"brush teeth","emoji":"🪥"},{"text":"leave home","emoji":"🚪"},{"text":"have a shower","emoji":"🚿"}]},
-            {"type":"fillBlank","text":"I ___ up at seven.","translation":"Yedide uyanırım.","answer":"wake","choices":["eat","sleep","wake"]},
-            {"type":"fillBlank","text":"I ___ breakfast at eight.","translation":"Sekizde kahvaltı yaparım.","answer":"have","choices":["make","do","have"]},
-            {"type":"translate","text":"Her gün duş alırım.","lang":"tr","answers":["I have a shower every day","I take a shower every day"],"tokens":["day","get","I","have","every","shower","the","am","a"]},
+            {"type":"select","rule":"r2","prompt":"uyanmak","answer":"wake up","choices":[{"text":"go to bed","emoji":"🛏️"},{"text":"cook","emoji":"🍳"},{"text":"wake up","emoji":"⏰"},{"text":"have lunch","emoji":"🍽️"}]},
+            {"type":"select","rule":"r1","prompt":"duş almak","answer":"have a shower","choices":[{"text":"get dressed","emoji":"👕"},{"text":"brush teeth","emoji":"🪥"},{"text":"leave home","emoji":"🚪"},{"text":"have a shower","emoji":"🚿"}]},
+            {"type":"fillBlank","rule":"r2","text":"I ___ up at seven.","translation":"Yedide uyanırım.","answer":"wake","choices":["eat","sleep","wake"]},
+            {"type":"fillBlank","rule":"r1","text":"I ___ breakfast at eight.","translation":"Sekizde kahvaltı yaparım.","answer":"have","choices":["make","do","have"]},
+            {"type":"translate","rule":"r1","text":"Her gün duş alırım.","lang":"tr","answers":["I have a shower every day","I take a shower every day"],"tokens":["day","get","I","have","every","shower","the","am","a"]},
             {"type":"translate","text":"I get dressed and I leave home.","lang":"en","answers":["Giyinirim ve evden çıkarım","Giyiniyorum ve evden çıkıyorum","Giyinip evden çıkarım"],"tokens":["evden","Giyinirim","çıkarım","ev","ve","okula"]},
             {"type":"listen","text":"I brush my teeth after breakfast","answers":["I brush my teeth after breakfast"]},
             {"type":"match","pairs":[["uyanmak","wake up"],["kalkmak","get up"],["giyinmek","get dressed"],["dişleri fırçalamak","brush teeth"],["evden çıkmak","leave home"]]},
-            {"type":"translate","text":"Sabah yedide kalkarım.","lang":"tr","answers":["I get up at seven in the morning","I get up at 7 in the morning","I get up at seven"],"tokens":["the","at","get","up","on","am","I","seven","morning","in","the"]},
+            {"type":"translate","rule":"r2","text":"Sabah yedide kalkarım.","lang":"tr","answers":["I get up at seven in the morning","I get up at 7 in the morning","I get up at seven"],"tokens":["the","at","get","up","on","am","I","seven","morning","in","the"]},
             {"type":"speak","text":"I wake up early every day","translation":"Her gün erken uyanırım."}
           ]
         },
@@ -31,16 +53,28 @@
           "type": "lesson",
           "title": "Gün içinde",
           "description": "start, finish, arrive, have lunch",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "have lunch, arrive at",
+              "body": "Öğün yemek yine **have** ile: **have lunch**. Bir yere varmak **arrive at** + yer: **arrive at school**. İşe başlamak ve bitirmek **start / finish work**.",
+              "examples": [
+                "We have lunch at one o'clock. — Saat birde öğle yemeği yeriz.",
+                "I arrive at school at eight. — Okula sekizde varırım."
+              ],
+              "tip": "Arrive TO deme: arrive AT school. Varış noktası bir iğne ucu, yani at."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"varmak","answer":"arrive","choices":[{"text":"arrive","emoji":"📍"},{"text":"leave","emoji":"🚪"},{"text":"start","emoji":"▶️"},{"text":"finish","emoji":"🏁"}]},
-            {"type":"select","prompt":"öğle yemeği","answer":"lunch","choices":[{"text":"snack","emoji":"🍪"},{"text":"lunch","emoji":"🥪"},{"text":"dinner","emoji":"🍝"},{"text":"breakfast","emoji":"🥐"}]},
-            {"type":"fillBlank","text":"We ___ work at nine.","translation":"Dokuzda işe başlarız.","answer":"start","choices":["start","arrive","finish"]},
+            {"type":"select","rule":"r1","prompt":"öğle yemeği","answer":"lunch","choices":[{"text":"snack","emoji":"🍪"},{"text":"lunch","emoji":"🥪"},{"text":"dinner","emoji":"🍝"},{"text":"breakfast","emoji":"🥐"}]},
+            {"type":"fillBlank","rule":"r1","text":"We ___ work at nine.","translation":"Dokuzda işe başlarız.","answer":"start","choices":["start","arrive","finish"]},
             {"type":"fillBlank","text":"They ___ to school by bus.","translation":"Okula otobüsle giderler.","answer":"go","choices":["goes","are go","go"]},
-            {"type":"translate","text":"Okula sekizde varırım.","lang":"tr","answers":["I arrive at school at eight","I get to school at eight"],"tokens":["arrive","to","school","I","in","at","eight","at"]},
-            {"type":"translate","text":"We have lunch at one o'clock.","lang":"en","answers":["Saat birde öğle yemeği yeriz","Birde öğle yemeği yeriz","Saat birde öğle yemeği yiyoruz"],"tokens":["ikide","Saat","öğle","yeriz","yemeği","akşam","birde"]},
+            {"type":"translate","rule":"r1","text":"Okula sekizde varırım.","lang":"tr","answers":["I arrive at school at eight","I get to school at eight"],"tokens":["arrive","to","school","I","in","at","eight","at"]},
+            {"type":"translate","rule":"r1","text":"We have lunch at one o'clock.","lang":"en","answers":["Saat birde öğle yemeği yeriz","Birde öğle yemeği yeriz","Saat birde öğle yemeği yiyoruz"],"tokens":["ikide","Saat","öğle","yeriz","yemeği","akşam","birde"]},
             {"type":"listen","text":"You finish work at five","answers":["You finish work at five"]},
             {"type":"match","pairs":[["başlamak","start"],["bitirmek","finish"],["varmak","arrive"],["çalışmak","work"],["öğle yemeği","lunch"]]},
-            {"type":"translate","text":"Öğretmenler işi saat dörtte bitirir.","lang":"tr","answers":["Teachers finish work at four","The teachers finish work at four"],"tokens":["finishes","at","work","start","four","finish","Teachers"]},
+            {"type":"translate","rule":"r1","text":"Öğretmenler işi saat dörtte bitirir.","lang":"tr","answers":["Teachers finish work at four","The teachers finish work at four"],"tokens":["finishes","at","work","start","four","finish","Teachers"]},
             {"type":"speak","text":"We start school at eight","translation":"Okula sekizde başlarız."}
           ]
         },
@@ -72,12 +106,24 @@
           "type": "lesson",
           "title": "Akşam",
           "description": "come back, cook, relax, go to bed",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "come back home: home'dan önce to yok",
+              "body": "**home** ile **to** kullanılmaz: **go home, come back home**. *Akşam yemeği yapmak* **cook dinner**, bulaşık yıkamak **wash the dishes**tir.",
+              "examples": [
+                "We come back home at six. — Altıda eve döneriz.",
+                "I wash the dishes after dinner. — Akşam yemeğinden sonra bulaşıkları yıkarım."
+              ],
+              "tip": "Ev seni kapıda karşılar, to'ya gerek yok: go home, go TO home değil."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"akşam yemeği","answer":"dinner","choices":[{"text":"dinner","emoji":"🍝"},{"text":"lunch","emoji":"🥪"},{"text":"tea","emoji":"☕"},{"text":"breakfast","emoji":"🥐"}]},
             {"type":"select","prompt":"dinlenmek","answer":"relax","choices":[{"text":"wash","emoji":"🧽"},{"text":"cook","emoji":"🍳"},{"text":"relax","emoji":"🛋️"},{"text":"work","emoji":"💼"}]},
-            {"type":"fillBlank","text":"We come back ___ at six.","translation":"Altıda eve döneriz.","answer":"home","choices":["home","to home","at home"]},
-            {"type":"fillBlank","text":"I ___ the dishes after dinner.","translation":"Akşam yemeğinden sonra bulaşıkları yıkarım.","answer":"wash","choices":["watch","cook","wash"]},
-            {"type":"translate","text":"Akşam yemeğini birlikte yaparız.","lang":"tr","answers":["We cook dinner together","We make dinner together"],"tokens":["make","We","have","cook","together","dinner"]},
+            {"type":"fillBlank","rule":"r1","text":"We come back ___ at six.","translation":"Altıda eve döneriz.","answer":"home","choices":["home","to home","at home"]},
+            {"type":"fillBlank","rule":"r1","text":"I ___ the dishes after dinner.","translation":"Akşam yemeğinden sonra bulaşıkları yıkarım.","answer":"wash","choices":["watch","cook","wash"]},
+            {"type":"translate","rule":"r1","text":"Akşam yemeğini birlikte yaparız.","lang":"tr","answers":["We cook dinner together","We make dinner together"],"tokens":["make","We","have","cook","together","dinner"]},
             {"type":"translate","text":"I go to bed at eleven.","lang":"en","answers":["On birde yatarım","Saat on birde yatarım"],"tokens":["birde","yatarım","onda","On","uyanırım"]},
             {"type":"listen","text":"They watch TV in the evening","answers":["They watch TV in the evening"]},
             {"type":"translate","text":"Akşamları televizyon izlerim.","lang":"tr","answers":["I watch TV in the evening","I watch TV in the evenings","I watch television in the evenings"],"tokens":["look","on","in","TV","evening","the","am","watch","I"]},
@@ -90,12 +136,24 @@
           "type": "lesson",
           "title": "Erken mi, geç mi?",
           "description": "early, late, every day, at night",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "in the morning ama at night",
+              "body": "Günün bölümleri **in** alır: **in the morning, in the evening**. Tek istisna gece: **at night**. Her gün **every day**, başına edat gelmez.",
+              "examples": [
+                "We get up early in the morning. — Sabah erken kalkarız.",
+                "I go to bed late at night. — Gece geç yatarım."
+              ],
+              "tip": "Sabah, öğle, akşam IN; gece kapkaranlık bir nokta, AT night."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"erken","answer":"early","choices":[{"text":"late","emoji":"🌙"},{"text":"every day","emoji":"📅"},{"text":"early","emoji":"🌅"},{"text":"at night","emoji":"🌃"}]},
             {"type":"select","prompt":"geç","answer":"late","choices":[{"text":"early","emoji":"🌅"},{"text":"now","emoji":"⏱️"},{"text":"late","emoji":"🌙"},{"text":"today","emoji":"📆"}]},
-            {"type":"fillBlank","text":"I go to bed late ___ night.","translation":"Geceleri geç yatarım.","answer":"at","choices":["in","at","on"]},
-            {"type":"fillBlank","text":"We get up early ___ the morning.","translation":"Sabahları erken kalkarız.","answer":"in","choices":["at","in","on"]},
-            {"type":"translate","text":"Her gün İngilizce çalışırım.","lang":"tr","answers":["I study English every day","Every day I study English"],"tokens":["study","every","English","am","all","day","I"]},
+            {"type":"fillBlank","rule":"r1","text":"I go to bed late ___ night.","translation":"Geceleri geç yatarım.","answer":"at","choices":["in","at","on"]},
+            {"type":"fillBlank","rule":"r1","text":"We get up early ___ the morning.","translation":"Sabahları erken kalkarız.","answer":"in","choices":["at","in","on"]},
+            {"type":"translate","rule":"r1","text":"Her gün İngilizce çalışırım.","lang":"tr","answers":["I study English every day","Every day I study English"],"tokens":["study","every","English","am","all","day","I"]},
             {"type":"translate","text":"They work late every day.","lang":"en","answers":["Her gün geç saate kadar çalışırlar","Her gün geç çalışırlar"],"tokens":["çalışırlar","gün","sabah","geç","kadar","erken","Her","saate"]},
             {"type":"listen","text":"We have breakfast early on Sundays","answers":["We have breakfast early on Sundays"]},
             {"type":"match","pairs":[["erken","early"],["geç","late"],["her gün","every day"],["geceleri","at night"],["sabahları","in the morning"]]},
@@ -156,16 +214,28 @@
           "type": "lesson",
           "title": "-s takısı",
           "description": "works, lives, drinks",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "O çalışır: works",
+              "body": "Geniş zamanda **he, she, it** ile fiile **-s** eklenir: **She works, he lives**. *I, you, we, they* ile ek gelmez.",
+              "examples": [
+                "She works in a hospital. — Bir hastanede çalışır.",
+                "My father drinks tea every morning. — Babam her sabah çay içer."
+              ],
+              "tip": "He-she-it, s'yi kapar: üçüncü kişi fiile bir yılan (s) takar."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"hemşire","answer":"nurse","choices":[{"text":"bus driver","emoji":"🚌"},{"text":"farmer","emoji":"🧑‍🌾"},{"text":"nurse","emoji":"🩺"},{"text":"cook","emoji":"🧑‍🍳"}]},
             {"type":"select","prompt":"hastane","answer":"hospital","choices":[{"text":"restaurant","emoji":"🍽️"},{"text":"hospital","emoji":"🏥"},{"text":"office","emoji":"🏢"},{"text":"farm","emoji":"🚜"}]},
-            {"type":"fillBlank","text":"She ___ in a hospital.","translation":"O bir hastanede çalışır.","answer":"works","choices":["works","work","working"]},
-            {"type":"fillBlank","text":"My father ___ tea every morning.","translation":"Babam her sabah çay içer.","answer":"drinks","choices":["is drink","drink","drinks"]},
-            {"type":"translate","text":"Annem bir hastanede çalışır.","lang":"tr","answers":["My mother works in a hospital","My mother works at a hospital","My mom works in a hospital","My mum works in a hospital"],"tokens":["at","a","My","mother","works","is","hospital","in","work"]},
+            {"type":"fillBlank","rule":"r1","text":"She ___ in a hospital.","translation":"O bir hastanede çalışır.","answer":"works","choices":["works","work","working"]},
+            {"type":"fillBlank","rule":"r1","text":"My father ___ tea every morning.","translation":"Babam her sabah çay içer.","answer":"drinks","choices":["is drink","drink","drinks"]},
+            {"type":"translate","rule":"r1","text":"Annem bir hastanede çalışır.","lang":"tr","answers":["My mother works in a hospital","My mother works at a hospital","My mom works in a hospital","My mum works in a hospital"],"tokens":["at","a","My","mother","works","is","hospital","in","work"]},
             {"type":"translate","text":"He lives on a farm.","lang":"en","answers":["O bir çiftlikte yaşar","Bir çiftlikte yaşar","O bir çiftlikte yaşıyor"],"tokens":["hastanede","O","çiftlikte","bir","yaşar","şehirde"]},
             {"type":"listen","text":"Elif's mother works in a hospital","answers":["Elif's mother works in a hospital"]},
             {"type":"match","pairs":[["hemşire","nurse"],["çiftçi","farmer"],["aşçı","cook"],["otobüs şoförü","bus driver"],["polis memuru","police officer"]]},
-            {"type":"translate","text":"Kerem süt sever.","lang":"tr","answers":["Kerem likes milk","Kerem loves milk"],"tokens":["like","likes","milk","the","Kerem","is"]},
+            {"type":"translate","rule":"r1","text":"Kerem süt sever.","lang":"tr","answers":["Kerem likes milk","Kerem loves milk"],"tokens":["like","likes","milk","the","Kerem","is"]},
             {"type":"speak","text":"She works in an office","translation":"O bir ofiste çalışır."}
           ]
         },
@@ -174,13 +244,25 @@
           "type": "lesson",
           "title": "-es ve -ies",
           "description": "teaches, does, studies",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "teaches, does, studies",
+              "body": "*-s, -sh, -ch, -x, -o* ile biten fiiller **-es** alır: **teaches, fixes, does, goes**. Sessiz + *y* ile bitenlerde *y* düşer, **-ies** gelir: **study → studies**.",
+              "examples": [
+                "Ayla teaches English. — Ayla İngilizce öğretir.",
+                "Kerem does his homework after school. — Kerem okuldan sonra ödevini yapar."
+              ],
+              "tip": "Ç-Ş-S-X sesinden sonra s tek başına söylenmez, es olur: teach-es, fix-es."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"tamir etmek","answer":"fix","choices":[{"text":"study","emoji":"📖"},{"text":"carry","emoji":"📦"},{"text":"teach","emoji":"📚"},{"text":"fix","emoji":"🔧"}]},
-            {"type":"fillBlank","text":"Ayla ___ English at a school.","translation":"Ayla bir okulda İngilizce öğretir.","answer":"teaches","choices":["teach","teachs","teaches"]},
-            {"type":"fillBlank","text":"Kerem ___ his homework after school.","translation":"Kerem okuldan sonra ödevini yapar.","answer":"does","choices":["do","does","makes"]},
-            {"type":"fillBlank","text":"Deniz ___ maths every evening.","translation":"Deniz her akşam matematik çalışır.","answer":"studies","choices":["study","studies","studys"]},
-            {"type":"fillBlank","text":"The mechanic ___ cars.","translation":"Tamirci araba tamir eder.","answer":"fixes","choices":["fixes","fix","fixs"]},
-            {"type":"translate","text":"Babam otobüsle işe gider.","lang":"tr","answers":["My father goes to work by bus","My dad goes to work by bus"],"tokens":["the","with","goes","bus","by","My","work","to","go","father"]},
+            {"type":"fillBlank","rule":"r1","text":"Ayla ___ English at a school.","translation":"Ayla bir okulda İngilizce öğretir.","answer":"teaches","choices":["teach","teachs","teaches"]},
+            {"type":"fillBlank","rule":"r1","text":"Kerem ___ his homework after school.","translation":"Kerem okuldan sonra ödevini yapar.","answer":"does","choices":["do","does","makes"]},
+            {"type":"fillBlank","rule":"r1","text":"Deniz ___ maths every evening.","translation":"Deniz her akşam matematik çalışır.","answer":"studies","choices":["study","studies","studys"]},
+            {"type":"fillBlank","rule":"r1","text":"The mechanic ___ cars.","translation":"Tamirci araba tamir eder.","answer":"fixes","choices":["fixes","fix","fixs"]},
+            {"type":"translate","rule":"r1","text":"Babam otobüsle işe gider.","lang":"tr","answers":["My father goes to work by bus","My dad goes to work by bus"],"tokens":["the","with","goes","bus","by","My","work","to","go","father"]},
             {"type":"translate","text":"She has a big bag.","lang":"en","answers":["Onun büyük bir çantası var","Büyük bir çantası var"],"tokens":["bir","çantası","Onun","büyük","benim","var","küçük"]},
             {"type":"listen","text":"He watches TV after dinner","answers":["He watches TV after dinner"]},
             {"type":"match","pairs":[["öğretir","teaches"],["yıkar","washes"],["taşır","carries"],["ders çalışır","studies"],["gider","goes"]]},
@@ -215,14 +297,26 @@
           "type": "lesson",
           "title": "Meslekler",
           "description": "shop assistant, police officer, uniform",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Meslekler + -s fiili",
+              "body": "Bir mesleği tanımlarken geniş zaman ve **-s** kullanılır: **A cook makes food.** *Üniforma giymek* **wear a uniform**dur; *giymek* için *dress* değil **wear**.",
+              "examples": [
+                "A police officer helps people. — Polis insanlara yardım eder.",
+                "She wears a uniform. — Üniforma giyer."
+              ],
+              "tip": "Wear = üstünde taşımak: kıyafet, gözlük, üniforma. Dress ise genelde 'giyinmek'."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"satış görevlisi","answer":"shop assistant","choices":[{"text":"nurse","emoji":"🩺"},{"text":"police officer","emoji":"👮"},{"text":"shop assistant","emoji":"🛍️"},{"text":"farmer","emoji":"🧑‍🌾"}]},
             {"type":"select","prompt":"üniforma","answer":"uniform","choices":[{"text":"hat","emoji":"🧢"},{"text":"shoe","emoji":"👟"},{"text":"bag","emoji":"👜"},{"text":"uniform","emoji":"🦺"}]},
-            {"type":"fillBlank","text":"A cook ___ food in a restaurant.","translation":"Aşçı restoranda yemek yapar.","answer":"makes","choices":["does","makes","make"]},
-            {"type":"fillBlank","text":"My sister ___ in a shop.","translation":"Kız kardeşim bir dükkânda çalışır.","answer":"works","choices":["is work","work","works"]},
-            {"type":"fillBlank","text":"A police officer ___ people.","translation":"Polis memuru insanlara yardım eder.","answer":"helps","choices":["help","helping","helps"]},
-            {"type":"translate","text":"O bir üniforma giyer.","lang":"tr","answers":["She wears a uniform","He wears a uniform"],"tokens":["She","an","wear","a","wears","uniform"]},
-            {"type":"translate","text":"The shop assistant sells shoes.","lang":"en","answers":["Satış görevlisi ayakkabı satar","Satış görevlisi ayakkabı satıyor"],"tokens":["ayakkabı","alır","satar","görevlisi","Satış","çanta"]},
+            {"type":"fillBlank","rule":"r1","text":"A cook ___ food in a restaurant.","translation":"Aşçı restoranda yemek yapar.","answer":"makes","choices":["does","makes","make"]},
+            {"type":"fillBlank","rule":"r1","text":"My sister ___ in a shop.","translation":"Kız kardeşim bir dükkânda çalışır.","answer":"works","choices":["is work","work","works"]},
+            {"type":"fillBlank","rule":"r1","text":"A police officer ___ people.","translation":"Polis memuru insanlara yardım eder.","answer":"helps","choices":["help","helping","helps"]},
+            {"type":"translate","rule":"r1","text":"O bir üniforma giyer.","lang":"tr","answers":["She wears a uniform","He wears a uniform"],"tokens":["She","an","wear","a","wears","uniform"]},
+            {"type":"translate","rule":"r1","text":"The shop assistant sells shoes.","lang":"en","answers":["Satış görevlisi ayakkabı satar","Satış görevlisi ayakkabı satıyor"],"tokens":["ayakkabı","alır","satar","görevlisi","Satış","çanta"]},
             {"type":"listen","text":"The farmer gets up at five","answers":["The farmer gets up at five"]},
             {"type":"match","pairs":[["satmak","sell"],["yardım etmek","help"],["giymek","wear"],["insanlar","people"],["dükkân","shop"]]},
             {"type":"speak","text":"My uncle is a police officer","translation":"Amcam polis memuru."}
@@ -233,16 +327,28 @@
           "type": "lesson",
           "title": "Kim ne yapar?",
           "description": "opens, closes, catches, flies",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "opens, catches, flies",
+              "body": "Eşyalar ve yerler de **it** sayılır, fiil **-s** alır: **The bakery opens at seven.** *catch* gibi *-ch* ile bitenler **-es** alır: **catches**.",
+              "examples": [
+                "The bus stops near the school. — Otobüs okulun yakınında durur.",
+                "Sam catches the train. — Sam trene yetişir."
+              ],
+              "tip": "Fırın da 'o'dur: The bakery = it, fiil de -s alır. Dükkânlar da he-she-it kulübünde!"
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"taşımak","answer":"carry","choices":[{"text":"wash","emoji":"🧽"},{"text":"fly","emoji":"✈️"},{"text":"carry","emoji":"📦"},{"text":"catch","emoji":"⚾"}]},
-            {"type":"fillBlank","text":"The bakery ___ at seven.","translation":"Fırın yedide açılır.","answer":"opens","choices":["opens","open","opening"]},
-            {"type":"fillBlank","text":"The bus ___ near the school.","translation":"Otobüs okulun yakınında durur.","answer":"stops","choices":["stops","is stop","stop"]},
-            {"type":"fillBlank","text":"Sam ___ the train to school.","translation":"Sam okula gitmek için trene biner.","answer":"catches","choices":["catch","catches","catchs"]},
-            {"type":"translate","text":"Fırın akşam altıda kapanır.","lang":"tr","answers":["The bakery closes at six in the evening","The bakery closes at 6 in the evening"],"tokens":["The","closes","close","on","at","the","bakery","evening","six","in"]},
+            {"type":"fillBlank","rule":"r1","text":"The bakery ___ at seven.","translation":"Fırın yedide açılır.","answer":"opens","choices":["opens","open","opening"]},
+            {"type":"fillBlank","rule":"r1","text":"The bus ___ near the school.","translation":"Otobüs okulun yakınında durur.","answer":"stops","choices":["stops","is stop","stop"]},
+            {"type":"fillBlank","rule":"r1","text":"Sam ___ the train to school.","translation":"Sam okula gitmek için trene biner.","answer":"catches","choices":["catch","catches","catchs"]},
+            {"type":"translate","rule":"r1","text":"Fırın akşam altıda kapanır.","lang":"tr","answers":["The bakery closes at six in the evening","The bakery closes at 6 in the evening"],"tokens":["The","closes","close","on","at","the","bakery","evening","six","in"]},
             {"type":"translate","text":"My cat sleeps all day.","lang":"en","answers":["Kedim bütün gün uyur","Kedim bütün gün uyuyor","Kedim tüm gün uyur"],"tokens":["gece","köpeğim","gün","Kedim","bütün","uyur"]},
             {"type":"listen","text":"Mia carries her bag to school","answers":["Mia carries her bag to school"]},
             {"type":"match","pairs":[["açılır","opens"],["kapanır","closes"],["uçar","flies"],["yakalar","catches"],["durur","stops"]]},
-            {"type":"translate","text":"Kerem futbol oynar.","lang":"tr","answers":["Kerem plays football","Kerem plays soccer"],"tokens":["plays","play","football","Kerem","the","is"]},
+            {"type":"translate","rule":"r1","text":"Kerem futbol oynar.","lang":"tr","answers":["Kerem plays football","Kerem plays soccer"],"tokens":["plays","play","football","Kerem","the","is"]},
             {"type":"speak","text":"The shop closes at eight","translation":"Dükkân sekizde kapanır."}
           ]
         },
@@ -299,16 +405,28 @@
           "type": "lesson",
           "title": "Don't, doesn't",
           "description": "olumsuz cümleler",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "don't, doesn't",
+              "body": "Geniş zamanda olumsuz için **don't** (I, you, we, they) ya da **doesn't** (he, she, it) + fiil kullanılır. **doesn't** gelince fiildeki **-s** düşer: *She doesn't drink*, *drinks* değil.",
+              "examples": [
+                "I don't eat meat. — Et yemem.",
+                "Elif doesn't drink coffee. — Elif kahve içmez."
+              ],
+              "tip": "S'yi doesn't çaldı: she doesn't drinkS deme, s zaten does'ta."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"et","answer":"meat","choices":[{"text":"sugar","emoji":"🍬"},{"text":"meat","emoji":"🥩"},{"text":"fish","emoji":"🐟"},{"text":"milk","emoji":"🥛"}]},
             {"type":"select","prompt":"şeker","answer":"sugar","choices":[{"text":"milk","emoji":"🥛"},{"text":"salt","emoji":"🧂"},{"text":"rice","emoji":"🍚"},{"text":"sugar","emoji":"🍬"}]},
-            {"type":"fillBlank","text":"I ___ eat meat. I'm a vegetarian.","translation":"Et yemem. Vejetaryenim.","answer":"don't","choices":["doesn't","don't","not"]},
-            {"type":"fillBlank","text":"Elif ___ drink coffee.","translation":"Elif kahve içmez.","answer":"doesn't","choices":["doesn't","don't","isn't"]},
-            {"type":"translate","text":"Babam şekerli çay içmez.","lang":"tr","answers":["My father doesn't drink tea with sugar","My dad doesn't drink tea with sugar","My father does not drink tea with sugar","My dad does not drink tea with sugar"],"tokens":["don't","drink","sugar","doesn't","father","My","tea","with","isn't"]},
-            {"type":"translate","text":"We don't live in a big city.","lang":"en","answers":["Büyük bir şehirde yaşamıyoruz","Biz büyük bir şehirde yaşamıyoruz","Büyük bir şehirde yaşamayız"],"tokens":["Büyük","küçük","yaşamıyoruz","köyde","bir","şehirde"]},
+            {"type":"fillBlank","rule":"r1","text":"I ___ eat meat. I'm a vegetarian.","translation":"Et yemem. Vejetaryenim.","answer":"don't","choices":["doesn't","don't","not"]},
+            {"type":"fillBlank","rule":"r1","text":"Elif ___ drink coffee.","translation":"Elif kahve içmez.","answer":"doesn't","choices":["doesn't","don't","isn't"]},
+            {"type":"translate","rule":"r1","text":"Babam şekerli çay içmez.","lang":"tr","answers":["My father doesn't drink tea with sugar","My dad doesn't drink tea with sugar","My father does not drink tea with sugar","My dad does not drink tea with sugar"],"tokens":["don't","drink","sugar","doesn't","father","My","tea","with","isn't"]},
+            {"type":"translate","rule":"r1","text":"We don't live in a big city.","lang":"en","answers":["Büyük bir şehirde yaşamıyoruz","Biz büyük bir şehirde yaşamıyoruz","Büyük bir şehirde yaşamayız"],"tokens":["Büyük","küçük","yaşamıyoruz","köyde","bir","şehirde"]},
             {"type":"listen","text":"She doesn't like fish","answers":["She doesn't like fish","She does not like fish"]},
             {"type":"match","pairs":[["et","meat"],["balık","fish"],["şeker","sugar"],["süt","milk"],["vejetaryen","vegetarian"]]},
-            {"type":"translate","text":"Onlar süt istemiyor.","lang":"tr","answers":["They don't want milk","They do not want milk"],"tokens":["wants","want","don't","They","doesn't","milk"]},
+            {"type":"translate","rule":"r1","text":"Onlar süt istemiyor.","lang":"tr","answers":["They don't want milk","They do not want milk"],"tokens":["wants","want","don't","They","doesn't","milk"]},
             {"type":"speak","text":"I don't eat meat","translation":"Et yemem."}
           ]
         },
@@ -317,16 +435,28 @@
           "type": "lesson",
           "title": "Do you...? Does she...?",
           "description": "evet-hayır soruları",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Do you...? Does she...?",
+              "body": "Geniş zamanda soru için başa **Do** ya da **Does** (he, she, it) gelir: **Do you speak German?** Kısa cevap aynı yardımcıyla verilir: **Yes, he does.**",
+              "examples": [
+                "Does she live in a flat? — O bir dairede mi yaşıyor?",
+                "Do you drive? — Araba kullanır mısın?"
+              ],
+              "tip": "Türkçe 'mı'yı sona koyar, İngilizce Do'yu başa: kullanır MISIN = DO you drive?"
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"araba kullanmak","answer":"drive","choices":[{"text":"fly","emoji":"✈️"},{"text":"walk","emoji":"🚶"},{"text":"ride","emoji":"🚲"},{"text":"drive","emoji":"🚗"}]},
-            {"type":"fillBlank","text":"___ you speak German?","translation":"Almanca konuşur musun?","answer":"Do","choices":["Does","Are","Do"]},
-            {"type":"fillBlank","text":"___ she live in a flat?","translation":"O bir dairede mi yaşıyor?","answer":"Does","choices":["Does","Is","Do"]},
-            {"type":"fillBlank","text":"Does Sam play the guitar? Yes, he ___.","translation":"Sam gitar çalar mı? Evet, çalar.","answer":"does","choices":["does","plays","is"]},
-            {"type":"translate","text":"Araba kullanır mısın?","lang":"tr","answers":["Do you drive","Do you drive a car"],"tokens":["drive","Are","a","you","Do","car"]},
-            {"type":"translate","text":"Does your brother have a pet?","lang":"en","answers":["Kardeşinin evcil hayvanı var mı?","Erkek kardeşinin evcil hayvanı var mı?"],"tokens":["Kardeşinin","kedisi","evcil","hayvanı","var","senin","mı"]},
+            {"type":"fillBlank","rule":"r1","text":"___ you speak German?","translation":"Almanca konuşur musun?","answer":"Do","choices":["Does","Are","Do"]},
+            {"type":"fillBlank","rule":"r1","text":"___ she live in a flat?","translation":"O bir dairede mi yaşıyor?","answer":"Does","choices":["Does","Is","Do"]},
+            {"type":"fillBlank","rule":"r1","text":"Does Sam play the guitar? Yes, he ___.","translation":"Sam gitar çalar mı? Evet, çalar.","answer":"does","choices":["does","plays","is"]},
+            {"type":"translate","rule":"r1","text":"Araba kullanır mısın?","lang":"tr","answers":["Do you drive","Do you drive a car"],"tokens":["drive","Are","a","you","Do","car"]},
+            {"type":"translate","rule":"r1","text":"Does your brother have a pet?","lang":"en","answers":["Kardeşinin evcil hayvanı var mı?","Erkek kardeşinin evcil hayvanı var mı?"],"tokens":["Kardeşinin","kedisi","evcil","hayvanı","var","senin","mı"]},
             {"type":"listen","text":"Do you know my friend Deniz?","answers":["Do you know my friend Deniz?"]},
             {"type":"match","pairs":[["yaşamak","live"],["konuşmak","speak"],["bilmek","know"],["anlamak","understand"],["ihtiyacı olmak","need"]]},
-            {"type":"translate","text":"Elif İspanyolca anlıyor mu?","lang":"tr","answers":["Does Elif understand Spanish"],"tokens":["Elif","Does","is","Spanish","Do","understands","understand"]},
+            {"type":"translate","rule":"r1","text":"Elif İspanyolca anlıyor mu?","lang":"tr","answers":["Does Elif understand Spanish"],"tokens":["Elif","Does","is","Spanish","Do","understands","understand"]},
             {"type":"speak","text":"Do you live near here?","translation":"Buraya yakın mı oturuyorsun?"}
           ]
         },
@@ -358,13 +488,25 @@
           "type": "lesson",
           "title": "Wh- soruları",
           "description": "where, what, when + do/does",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Where do you live?",
+              "body": "Soru kelimesi en başa, ardından **do/does**, sonra özne ve yalın fiil gelir: **Where does your sister work?** *Ne iş yapıyor?* = **What does he do?**",
+              "examples": [
+                "Where do you live? — Nerede yaşıyorsun?",
+                "What does your father do? — Baban ne iş yapıyor?"
+              ],
+              "tip": "Sıra şarkısı: Soru-Do-Özne-Fiil. Where-does-she-work, dört adımda dans."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"uzak","answer":"far","choices":[{"text":"near","emoji":"📍"},{"text":"small","emoji":"🏠"},{"text":"far","emoji":"🗺️"},{"text":"big","emoji":"🏙️"}]},
-            {"type":"fillBlank","text":"Where ___ your sister work?","translation":"Kız kardeşin nerede çalışıyor?","answer":"does","choices":["is","do","does"]},
-            {"type":"fillBlank","text":"What time ___ you get up?","translation":"Kaçta kalkarsın?","answer":"do","choices":["do","does","are"]},
-            {"type":"fillBlank","text":"What ___ Kerem want for his birthday?","translation":"Kerem doğum günü için ne istiyor?","answer":"does","choices":["is","does","do"]},
-            {"type":"translate","text":"Nerede yaşıyorsun?","lang":"tr","answers":["Where do you live"],"tokens":["Where","does","live","do","lives","you","are"]},
-            {"type":"translate","text":"What does your father do?","lang":"en","answers":["Baban ne iş yapıyor?","Baban ne iş yapar?"],"tokens":["yapıyor","Baban","annen","iş","ne","nerede"]},
+            {"type":"fillBlank","rule":"r1","text":"Where ___ your sister work?","translation":"Kız kardeşin nerede çalışıyor?","answer":"does","choices":["is","do","does"]},
+            {"type":"fillBlank","rule":"r1","text":"What time ___ you get up?","translation":"Kaçta kalkarsın?","answer":"do","choices":["do","does","are"]},
+            {"type":"fillBlank","rule":"r1","text":"What ___ Kerem want for his birthday?","translation":"Kerem doğum günü için ne istiyor?","answer":"does","choices":["is","does","do"]},
+            {"type":"translate","rule":"r1","text":"Nerede yaşıyorsun?","lang":"tr","answers":["Where do you live"],"tokens":["Where","does","live","do","lives","you","are"]},
+            {"type":"translate","rule":"r1","text":"What does your father do?","lang":"en","answers":["Baban ne iş yapıyor?","Baban ne iş yapar?"],"tokens":["yapıyor","Baban","annen","iş","ne","nerede"]},
             {"type":"listen","text":"When do you finish school?","answers":["When do you finish school?"]},
             {"type":"match","pairs":[["nerede","where"],["ne zaman","when"],["ne","what"],["kim","who"],["saat kaçta","what time"]]},
             {"type":"translate","text":"Okul evine uzak mı?","lang":"tr","answers":["Is the school far from your house","Is the school far from your home"],"tokens":["does","near","the","to","house","school","far","from","Is","your"]},
@@ -376,14 +518,26 @@
           "type": "lesson",
           "title": "Kısa cevaplar",
           "description": "Yes, I do. No, she doesn’t.",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Kısa cevap: Yes, I do.",
+              "body": "*Do/Does* ile gelen soruya kısa cevapta fiil tekrarlanmaz, **do/does/don't/doesn't** kullanılır: **Yes, I do. No, she doesn't.** Sadece *Yes* demek kaba kaçabilir.",
+              "examples": [
+                "Do they live in a village? No, they don't. — Köyde mi yaşıyorlar? Hayır.",
+                "Does Mia speak French? Yes, she does. — Mia Fransızca konuşur mu? Evet."
+              ],
+              "tip": "Soru hangi anahtarla açıldıysa cevap aynı anahtarla kilitlenir: Do → I do."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"köy","answer":"village","choices":[{"text":"village","emoji":"🏡"},{"text":"farm","emoji":"🚜"},{"text":"flat","emoji":"🏢"},{"text":"city","emoji":"🏙️"}]},
             {"type":"select","prompt":"daire","answer":"flat","choices":[{"text":"street","emoji":"🛣️"},{"text":"garden","emoji":"🌳"},{"text":"flat","emoji":"🏢"},{"text":"village","emoji":"🏡"}]},
-            {"type":"fillBlank","text":"Do they live in a village? No, they ___.","translation":"Köyde mi yaşıyorlar? Hayır, yaşamıyorlar.","answer":"don't","choices":["aren't","doesn't","don't"]},
-            {"type":"fillBlank","text":"Does Mia speak French? Yes, she ___.","translation":"Mia Fransızca konuşur mu? Evet, konuşur.","answer":"does","choices":["is","does","speaks"]},
-            {"type":"fillBlank","text":"Do you need help? Yes, I ___. Thank you!","translation":"Yardıma ihtiyacın var mı? Evet, var. Teşekkürler!","answer":"do","choices":["do","am","need"]},
-            {"type":"translate","text":"Hayır, bilmiyorum.","lang":"tr","answers":["No, I don't know","No, I do not know"],"tokens":["am","not","No","I","doesn't","don't","know"]},
-            {"type":"translate","text":"Do you understand me? Yes, I do.","lang":"en","answers":["Beni anlıyor musun? Evet, anlıyorum"],"tokens":["anlıyorum","Beni","Evet","musun","hayır","anlıyor","seni"]},
+            {"type":"fillBlank","rule":"r1","text":"Do they live in a village? No, they ___.","translation":"Köyde mi yaşıyorlar? Hayır, yaşamıyorlar.","answer":"don't","choices":["aren't","doesn't","don't"]},
+            {"type":"fillBlank","rule":"r1","text":"Does Mia speak French? Yes, she ___.","translation":"Mia Fransızca konuşur mu? Evet, konuşur.","answer":"does","choices":["is","does","speaks"]},
+            {"type":"fillBlank","rule":"r1","text":"Do you need help? Yes, I ___. Thank you!","translation":"Yardıma ihtiyacın var mı? Evet, var. Teşekkürler!","answer":"do","choices":["do","am","need"]},
+            {"type":"translate","rule":"r1","text":"Hayır, bilmiyorum.","lang":"tr","answers":["No, I don't know","No, I do not know"],"tokens":["am","not","No","I","doesn't","don't","know"]},
+            {"type":"translate","rule":"r1","text":"Do you understand me? Yes, I do.","lang":"en","answers":["Beni anlıyor musun? Evet, anlıyorum"],"tokens":["anlıyorum","Beni","Evet","musun","hayır","anlıyor","seni"]},
             {"type":"listen","text":"Yes, she does. She speaks three languages","answers":["Yes, she does. She speaks three languages"]},
             {"type":"match","pairs":[["Almanca","German"],["İspanyolca","Spanish"],["Fransızca","French"],["dil","language"],["şehir","city"]]},
             {"type":"speak","text":"No, I don't. I live in the city","translation":"Hayır. Ben şehirde yaşıyorum."}
@@ -442,16 +596,28 @@
           "type": "lesson",
           "title": "Hobiler",
           "description": "swimming, reading, drawing",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "like + -ing: severim",
+              "body": "*Okumayı, yüzmeyi severim* derken **like / love** + fiil**-ing** kullanılır: **I like reading.** *Yüzmek* tek başına isim gibi de kullanılır: **swimming**.",
+              "examples": [
+                "I like swimming in the sea. — Denizde yüzmeyi severim.",
+                "Kerem loves playing football. — Kerem futbol oynamayı çok sever."
+              ],
+              "tip": "Türkçe -mayı/-meyi = İngilizce -ing: oku-mayı = read-ing."
+            }
+          ],
           "exercises": [
-            {"type":"select","prompt":"yüzmek","answer":"swimming","choices":[{"text":"cycling","emoji":"🚴"},{"text":"running","emoji":"🏃"},{"text":"swimming","emoji":"🏊"},{"text":"dancing","emoji":"💃"}]},
-            {"type":"select","prompt":"resim çizmek","answer":"drawing","choices":[{"text":"drawing","emoji":"✏️"},{"text":"reading","emoji":"📖"},{"text":"fishing","emoji":"🎣"},{"text":"singing","emoji":"🎤"}]},
-            {"type":"fillBlank","text":"I like ___ in the sea.","translation":"Denizde yüzmeyi severim.","answer":"swimming","choices":["swimming","swim","swims"]},
-            {"type":"fillBlank","text":"Kerem loves ___ football.","translation":"Kerem futbol oynamayı çok sever.","answer":"playing","choices":["plays","play","playing"]},
-            {"type":"translate","text":"Kitap okumayı severim.","lang":"tr","answers":["I like reading books","I like reading","I like to read books"],"tokens":["I","am","reading","like","read","books"]},
-            {"type":"translate","text":"My sister loves dancing.","lang":"en","answers":["Kız kardeşim dans etmeyi çok sever","Kız kardeşim dans etmeyi seviyor"],"tokens":["şarkı","sever","dans","kardeşim","çok","etmeyi","Kız","nefret"]},
+            {"type":"select","rule":"r1","prompt":"yüzmek","answer":"swimming","choices":[{"text":"cycling","emoji":"🚴"},{"text":"running","emoji":"🏃"},{"text":"swimming","emoji":"🏊"},{"text":"dancing","emoji":"💃"}]},
+            {"type":"select","rule":"r1","prompt":"resim çizmek","answer":"drawing","choices":[{"text":"drawing","emoji":"✏️"},{"text":"reading","emoji":"📖"},{"text":"fishing","emoji":"🎣"},{"text":"singing","emoji":"🎤"}]},
+            {"type":"fillBlank","rule":"r1","text":"I like ___ in the sea.","translation":"Denizde yüzmeyi severim.","answer":"swimming","choices":["swimming","swim","swims"]},
+            {"type":"fillBlank","rule":"r1","text":"Kerem loves ___ football.","translation":"Kerem futbol oynamayı çok sever.","answer":"playing","choices":["plays","play","playing"]},
+            {"type":"translate","rule":"r1","text":"Kitap okumayı severim.","lang":"tr","answers":["I like reading books","I like reading","I like to read books"],"tokens":["I","am","reading","like","read","books"]},
+            {"type":"translate","rule":"r1","text":"My sister loves dancing.","lang":"en","answers":["Kız kardeşim dans etmeyi çok sever","Kız kardeşim dans etmeyi seviyor"],"tokens":["şarkı","sever","dans","kardeşim","çok","etmeyi","Kız","nefret"]},
             {"type":"listen","text":"Deniz likes drawing animals","answers":["Deniz likes drawing animals"]},
             {"type":"match","pairs":[["yüzmek","swimming"],["koşmak","running"],["dans etmek","dancing"],["şarkı söylemek","singing"],["balık tutmak","fishing"]]},
-            {"type":"translate","text":"Boş zamanında ne yapmayı seversin?","lang":"tr","answers":["What do you like doing in your free time","What do you like to do in your free time"],"tokens":["doing","you","on","What","your","time","do","like","are","free","in"]},
+            {"type":"translate","rule":"r1","text":"Boş zamanında ne yapmayı seversin?","lang":"tr","answers":["What do you like doing in your free time","What do you like to do in your free time"],"tokens":["doing","you","on","What","your","time","do","like","are","free","in"]},
             {"type":"speak","text":"I love cycling in the park","translation":"Parkta bisiklet sürmeyi çok severim."}
           ]
         },
@@ -460,14 +626,26 @@
           "type": "lesson",
           "title": "Hate, enjoy, don't mind",
           "description": "sevmek ve sevmemek",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "enjoy, hate, don't mind + -ing",
+              "body": "**enjoy, hate, don't mind** fiillerinden sonra ikinci fiil hep **-ing** alır: **I enjoy taking photos.** **don't mind** *sorun etmem, rahatsız olmam* demektir.",
+              "examples": [
+                "I don't mind washing the dishes. — Bulaşık yıkamayı sorun etmem.",
+                "They hate camping. — Kamp yapmaktan nefret ederler."
+              ],
+              "tip": "Enjoy to swim deme: enjoy keyifli bir fiil, peşine hep -ing'li bir eğlence ister."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"nefret etmek","answer":"hate","choices":[{"text":"love","emoji":"😍"},{"text":"enjoy","emoji":"😊"},{"text":"hate","emoji":"😖"},{"text":"want","emoji":"🙋"}]},
             {"type":"select","prompt":"alışveriş","answer":"shopping","choices":[{"text":"running","emoji":"🏃"},{"text":"shopping","emoji":"🛍️"},{"text":"camping","emoji":"⛺"},{"text":"cooking","emoji":"🍳"}]},
-            {"type":"fillBlank","text":"I ___ getting up early. It's terrible!","translation":"Erken kalkmaktan nefret ederim. Berbat!","answer":"hate","choices":["love","hate","enjoy"]},
-            {"type":"fillBlank","text":"We enjoy ___ photos.","translation":"Fotoğraf çekmekten keyif alırız.","answer":"taking","choices":["taking","pulling","take"]},
-            {"type":"fillBlank","text":"I don't mind ___ the dishes.","translation":"Bulaşık yıkamak bana dert değil.","answer":"washing","choices":["washing","washes","wash"]},
-            {"type":"translate","text":"Kamp yapmaktan nefret ederler.","lang":"tr","answers":["They hate camping"],"tokens":["are","hate","camping","hates","They"]},
-            {"type":"translate","text":"Sam enjoys cooking for his friends.","lang":"en","answers":["Sam arkadaşları için yemek yapmaktan keyif alır","Sam arkadaşlarına yemek yapmayı sever"],"tokens":["alır","annesi","için","yemek","yapmaktan","arkadaşları","için","Sam","keyif"]},
+            {"type":"fillBlank","rule":"r1","text":"I ___ getting up early. It's terrible!","translation":"Erken kalkmaktan nefret ederim. Berbat!","answer":"hate","choices":["love","hate","enjoy"]},
+            {"type":"fillBlank","rule":"r1","text":"We enjoy ___ photos.","translation":"Fotoğraf çekmekten keyif alırız.","answer":"taking","choices":["taking","pulling","take"]},
+            {"type":"fillBlank","rule":"r1","text":"I don't mind ___ the dishes.","translation":"Bulaşık yıkamak bana dert değil.","answer":"washing","choices":["washing","washes","wash"]},
+            {"type":"translate","rule":"r1","text":"Kamp yapmaktan nefret ederler.","lang":"tr","answers":["They hate camping"],"tokens":["are","hate","camping","hates","They"]},
+            {"type":"translate","rule":"r1","text":"Sam enjoys cooking for his friends.","lang":"en","answers":["Sam arkadaşları için yemek yapmaktan keyif alır","Sam arkadaşlarına yemek yapmayı sever"],"tokens":["alır","annesi","için","yemek","yapmaktan","arkadaşları","için","Sam","keyif"]},
             {"type":"listen","text":"Mia doesn't like shopping","answers":["Mia doesn't like shopping","Mia does not like shopping"]},
             {"type":"match","pairs":[["nefret etmek","hate"],["keyif almak","enjoy"],["çok sevmek","love"],["dert etmemek","don't mind"],["fotoğraf çekmek","take photos"]]},
             {"type":"speak","text":"I don't mind cooking","translation":"Yemek yapmak bana dert değil."}
@@ -500,13 +678,25 @@
           "type": "lesson",
           "title": "Do you like...?",
           "description": "sevdiklerini sormak",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Do you like ...? Does he like ...?",
+              "body": "Sevdiklerini sorarken **Do/Does + özne + like + -ing**: **Does your brother like swimming?** *Ne yapmayı sever?* = **What does she like doing?**",
+              "examples": [
+                "Do you like dancing? — Dans etmeyi sever misin?",
+                "What does Elif like doing? — Elif ne yapmayı sever?"
+              ],
+              "tip": "Does geldi mi like'ın s'si düşer: Does he like, Does he likes değil."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"satranç","answer":"chess","choices":[{"text":"music","emoji":"🎵"},{"text":"football","emoji":"⚽"},{"text":"chess","emoji":"♟️"},{"text":"cards","emoji":"🃏"}]},
-            {"type":"fillBlank","text":"Do you like ___?","translation":"Dans etmeyi sever misin?","answer":"dancing","choices":["dances","dancing","dance"]},
-            {"type":"fillBlank","text":"___ your brother like swimming?","translation":"Erkek kardeşin yüzmeyi sever mi?","answer":"Does","choices":["Do","Does","Is"]},
-            {"type":"fillBlank","text":"What does Elif like ___?","translation":"Elif ne yapmayı sever?","answer":"doing","choices":["do","does","doing"]},
-            {"type":"translate","text":"Sam şarkı söylemeyi sever mi?","lang":"tr","answers":["Does Sam like singing","Does Sam like to sing"],"tokens":["like","Is","Sam","Does","singing","likes"]},
-            {"type":"translate","text":"Do they enjoy fishing?","lang":"en","answers":["Balık tutmaktan hoşlanırlar mı?","Balık tutmayı severler mi?"],"tokens":["değil","Balık","yüzmekten","mı","tutmaktan","hoşlanırlar"]},
+            {"type":"fillBlank","rule":"r1","text":"Do you like ___?","translation":"Dans etmeyi sever misin?","answer":"dancing","choices":["dances","dancing","dance"]},
+            {"type":"fillBlank","rule":"r1","text":"___ your brother like swimming?","translation":"Erkek kardeşin yüzmeyi sever mi?","answer":"Does","choices":["Do","Does","Is"]},
+            {"type":"fillBlank","rule":"r1","text":"What does Elif like ___?","translation":"Elif ne yapmayı sever?","answer":"doing","choices":["do","does","doing"]},
+            {"type":"translate","rule":"r1","text":"Sam şarkı söylemeyi sever mi?","lang":"tr","answers":["Does Sam like singing","Does Sam like to sing"],"tokens":["like","Is","Sam","Does","singing","likes"]},
+            {"type":"translate","rule":"r1","text":"Do they enjoy fishing?","lang":"en","answers":["Balık tutmaktan hoşlanırlar mı?","Balık tutmayı severler mi?"],"tokens":["değil","Balık","yüzmekten","mı","tutmaktan","hoşlanırlar"]},
             {"type":"listen","text":"Do you like playing board games?","answers":["Do you like playing board games?"]},
             {"type":"match","pairs":[["satranç","chess"],["kutu oyunu","board game"],["video oyunu","video game"],["boş zaman","free time"],["hobi","hobby"]]},
             {"type":"translate","text":"En sevdiğim hobi resim çizmek.","lang":"tr","answers":["My favourite hobby is drawing","My favorite hobby is drawing"],"tokens":["My","drawing","hobbies","is","draw","hobby","favourite"]},
@@ -518,13 +708,25 @@
           "type": "lesson",
           "title": "Gerçekten çok",
           "description": "really, a lot, very much",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "really, very much, a lot: yeri önemli",
+              "body": "**really** fiilden **önce** gelir: **I really like coffee.** **very much** ve **a lot** ise cümlenin **sonuna** gider: *I like coffee very much.* Olumsuzda **not ... very much** *pek değil* demektir.",
+              "examples": [
+                "We really like camping. — Kamp yapmayı gerçekten severiz.",
+                "I don't like shopping very much. — Alışverişi pek sevmem."
+              ],
+              "tip": "Really öne koşar, very much arkada kalır: I really like it / I like it very much."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"gerçekten","answer":"really","choices":[{"text":"again","emoji":"🔁"},{"text":"only","emoji":"☝️"},{"text":"maybe","emoji":"🤔"},{"text":"really","emoji":"💯"}]},
-            {"type":"translate","text":"Kahveyi çok severim.","lang":"tr","answers":["I like coffee very much","I really like coffee","I like coffee a lot","I love coffee"],"tokens":["very","very","coffee","much","I","like","am"]},
-            {"type":"fillBlank","text":"We ___ like camping. It's great!","translation":"Kamp yapmayı gerçekten severiz. Harika!","answer":"really","choices":["much","really","very"]},
-            {"type":"fillBlank","text":"Mia loves singing a ___.","translation":"Mia şarkı söylemeyi çok sever.","answer":"lot","choices":["many","much","lot"]},
-            {"type":"translate","text":"Deniz koşmayı gerçekten seviyor.","lang":"tr","answers":["Deniz really likes running","Deniz really loves running"],"tokens":["running","likes","run","really","like","Deniz"]},
-            {"type":"translate","text":"I don't like shopping very much.","lang":"en","answers":["Alışverişi pek sevmem","Alışveriş yapmayı pek sevmem"],"tokens":["çok","severim","Alışverişi","pek","sevmem"]},
+            {"type":"translate","rule":"r1","text":"Kahveyi çok severim.","lang":"tr","answers":["I like coffee very much","I really like coffee","I like coffee a lot","I love coffee"],"tokens":["very","very","coffee","much","I","like","am"]},
+            {"type":"fillBlank","rule":"r1","text":"We ___ like camping. It's great!","translation":"Kamp yapmayı gerçekten severiz. Harika!","answer":"really","choices":["much","really","very"]},
+            {"type":"fillBlank","rule":"r1","text":"Mia loves singing a ___.","translation":"Mia şarkı söylemeyi çok sever.","answer":"lot","choices":["many","much","lot"]},
+            {"type":"translate","rule":"r1","text":"Deniz koşmayı gerçekten seviyor.","lang":"tr","answers":["Deniz really likes running","Deniz really loves running"],"tokens":["running","likes","run","really","like","Deniz"]},
+            {"type":"translate","rule":"r1","text":"I don't like shopping very much.","lang":"en","answers":["Alışverişi pek sevmem","Alışveriş yapmayı pek sevmem"],"tokens":["çok","severim","Alışverişi","pek","sevmem"]},
             {"type":"listen","text":"Kerem really loves chess","answers":["Kerem really loves chess"]},
             {"type":"match","pairs":[["gerçekten","really"],["çok","a lot"],["belki","maybe"],["sadece","only"],["yine","again"]]},
             {"type":"fillBlank","text":"Elif ___ taking photos of cats.","translation":"Elif kedilerin fotoğrafını çekmeye bayılır.","answer":"loves","choices":["love","is love","loves"]},
@@ -584,12 +786,24 @@
           "type": "lesson",
           "title": "my, your, his, her",
           "description": "iyelik sıfatları",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "his mi, her mi?",
+              "body": "Sahiplik sıfatı **sahibin** cinsiyetine bakar, eşyaya değil: erkekse **his**, kadınsa **her**. Türkçede ikisi de *onun*dur.",
+              "examples": [
+                "This is Kerem. His bag is blue. — Bu Kerem. Onun çantası mavi.",
+                "Sam has a sister. Her name is Mia. — Sam'in bir kız kardeşi var. Adı Mia."
+              ],
+              "tip": "Sahibin aynasına bak: çantayı Kerem taşıyorsa his, Mia taşıyorsa her."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"anahtarlar","answer":"keys","choices":[{"text":"phone","emoji":"📱"},{"text":"keys","emoji":"🔑"},{"text":"wallet","emoji":"👛"},{"text":"glasses","emoji":"👓"}]},
             {"type":"select","prompt":"cüzdan","answer":"wallet","choices":[{"text":"umbrella","emoji":"☂️"},{"text":"watch","emoji":"⌚"},{"text":"wallet","emoji":"👛"},{"text":"bottle","emoji":"🧴"}]},
-            {"type":"fillBlank","text":"This is Kerem. ___ bag is blue.","translation":"Bu Kerem. Onun çantası mavi.","answer":"His","choices":["He","Her","His"]},
-            {"type":"fillBlank","text":"This is Mia. ___ jacket is red.","translation":"Bu Mia. Onun ceketi kırmızı.","answer":"Her","choices":["His","She","Her"]},
-            {"type":"translate","text":"Sam'in bir kız kardeşi var. Onun adı Mia.","lang":"tr","answers":["Sam has a sister. Her name is Mia"],"tokens":["name","His","sister","is","Mia","Her","Sam","a","has"]},
+            {"type":"fillBlank","rule":"r1","text":"This is Kerem. ___ bag is blue.","translation":"Bu Kerem. Onun çantası mavi.","answer":"His","choices":["He","Her","His"]},
+            {"type":"fillBlank","rule":"r1","text":"This is Mia. ___ jacket is red.","translation":"Bu Mia. Onun ceketi kırmızı.","answer":"Her","choices":["His","She","Her"]},
+            {"type":"translate","rule":"r1","text":"Sam'in bir kız kardeşi var. Onun adı Mia.","lang":"tr","answers":["Sam has a sister. Her name is Mia"],"tokens":["name","His","sister","is","Mia","Her","Sam","a","has"]},
             {"type":"translate","text":"Where are my keys?","lang":"en","answers":["Anahtarlarım nerede?","Benim anahtarlarım nerede?"],"tokens":["nerede","senin","cüzdanım","Anahtarlarım"]},
             {"type":"listen","text":"Your umbrella is in the car","answers":["Your umbrella is in the car"]},
             {"type":"match","pairs":[["benim","my"],["senin","your"],["onun (erkek)","his"],["onun (kadın)","her"],["bizim","our"]]},
@@ -602,16 +816,28 @@
           "type": "lesson",
           "title": "'s ile sahiplik",
           "description": "Elif's, my aunt's",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Elif'in = Elif's",
+              "body": "İsimle sahiplik için isme **'s** eklenir: **Elif's laptop**. Türkçedeki *-in* ekine benzer ama sıra aynı kalır: önce sahip, sonra eşya.",
+              "examples": [
+                "This is Elif's laptop. — Bu Elif'in dizüstü bilgisayarı.",
+                "My father's car is white. — Babamın arabası beyaz."
+              ],
+              "tip": "Kesme işareti iki dilde de var: Elif'in = Elif's. Sadece -in yerine s yaz."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"kuzen","answer":"cousin","choices":[{"text":"uncle","emoji":"👨"},{"text":"cousin","emoji":"🧑‍🤝‍🧑"},{"text":"aunt","emoji":"👩"},{"text":"neighbour","emoji":"🏘️"}]},
-            {"type":"fillBlank","text":"This is ___ laptop.","translation":"Bu Elif'in dizüstü bilgisayarı.","answer":"Elif's","choices":["Elifs","Elif's","Elif"]},
-            {"type":"fillBlank","text":"Mia is ___ sister.","translation":"Mia, Sam'in kız kardeşi.","answer":"Sam's","choices":["Sam's","Sam","of Sam"]},
-            {"type":"fillBlank","text":"My ___ house is near the sea.","translation":"Teyzemin evi denize yakın.","answer":"aunt's","choices":["aunt's","aunts","aunt"]},
-            {"type":"translate","text":"Babamın arabası beyaz.","lang":"tr","answers":["My father's car is white","My dad's car is white"],"tokens":["white","father","of","father's","is","car","My","fathers"]},
-            {"type":"translate","text":"Deniz's cat is very small.","lang":"en","answers":["Deniz'in kedisi çok küçük","Deniz'in kedisi çok ufak"],"tokens":["küçük","büyük","Deniz'in","kedisi","köpeği","çok"]},
+            {"type":"fillBlank","rule":"r1","text":"This is ___ laptop.","translation":"Bu Elif'in dizüstü bilgisayarı.","answer":"Elif's","choices":["Elifs","Elif's","Elif"]},
+            {"type":"fillBlank","rule":"r1","text":"Mia is ___ sister.","translation":"Mia, Sam'in kız kardeşi.","answer":"Sam's","choices":["Sam's","Sam","of Sam"]},
+            {"type":"fillBlank","rule":"r1","text":"My ___ house is near the sea.","translation":"Teyzemin evi denize yakın.","answer":"aunt's","choices":["aunt's","aunts","aunt"]},
+            {"type":"translate","rule":"r1","text":"Babamın arabası beyaz.","lang":"tr","answers":["My father's car is white","My dad's car is white"],"tokens":["white","father","of","father's","is","car","My","fathers"]},
+            {"type":"translate","rule":"r1","text":"Deniz's cat is very small.","lang":"en","answers":["Deniz'in kedisi çok küçük","Deniz'in kedisi çok ufak"],"tokens":["küçük","büyük","Deniz'in","kedisi","köpeği","çok"]},
             {"type":"listen","text":"Kerem's notebook is on the table","answers":["Kerem's notebook is on the table"]},
             {"type":"match","pairs":[["teyze","aunt"],["amca","uncle"],["kuzen","cousin"],["komşu","neighbour"],["dizüstü bilgisayar","laptop"]]},
-            {"type":"translate","text":"Bu, komşumun köpeği.","lang":"tr","answers":["This is my neighbour's dog","This is my neighbor's dog"],"tokens":["of","my","neighbour's","dog","neighbours","is","This"]},
+            {"type":"translate","rule":"r1","text":"Bu, komşumun köpeği.","lang":"tr","answers":["This is my neighbour's dog","This is my neighbor's dog"],"tokens":["of","my","neighbour's","dog","neighbours","is","This"]},
             {"type":"speak","text":"This is my cousin's laptop","translation":"Bu kuzenimin dizüstü bilgisayarı."}
           ]
         },
@@ -642,16 +868,28 @@
           "type": "lesson",
           "title": "Whose? mine, yours",
           "description": "kimin, benimki, seninki",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Whose? mine, yours",
+              "body": "*Kimin?* = **Whose**: **Whose umbrella is this?** İsimden sonra yalnız kullanırken **mine, yours, his, hers, ours** gelir: *It isn't mine.*",
+              "examples": [
+                "Whose ticket is this? — Bu bilet kimin?",
+                "This bag isn't mine. It's Elif's. — Bu çanta benim değil. Elif'in."
+              ],
+              "tip": "Mine'ın arkasına isim gelmez: mine bag deme. Benimki = mine, tek başına yeter."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"kulaklık","answer":"headphones","choices":[{"text":"charger","emoji":"🔌"},{"text":"glasses","emoji":"👓"},{"text":"keys","emoji":"🔑"},{"text":"headphones","emoji":"🎧"}]},
-            {"type":"fillBlank","text":"___ umbrella is this?","translation":"Bu kimin şemsiyesi?","answer":"Whose","choices":["Who's","Whose","Who"]},
-            {"type":"fillBlank","text":"This bag isn't ___. It's Elif's.","translation":"Bu çanta benim değil. Elif'in.","answer":"mine","choices":["mine","me","my"]},
-            {"type":"fillBlank","text":"Is this pen ___? No, it's his.","translation":"Bu kalem senin mi? Hayır, onun.","answer":"yours","choices":["your","yours","you"]},
-            {"type":"translate","text":"Bu bilet kimin?","lang":"tr","answers":["Whose ticket is this","Whose is this ticket"],"tokens":["is","Who's","who","ticket","this","Whose"]},
-            {"type":"translate","text":"These keys are ours.","lang":"en","answers":["Bu anahtarlar bizim","Bunlar bizim anahtarlarımız"],"tokens":["sizin","anahtarlar","Bu","onların","bizim"]},
+            {"type":"fillBlank","rule":"r1","text":"___ umbrella is this?","translation":"Bu kimin şemsiyesi?","answer":"Whose","choices":["Who's","Whose","Who"]},
+            {"type":"fillBlank","rule":"r1","text":"This bag isn't ___. It's Elif's.","translation":"Bu çanta benim değil. Elif'in.","answer":"mine","choices":["mine","me","my"]},
+            {"type":"fillBlank","rule":"r1","text":"Is this pen ___? No, it's his.","translation":"Bu kalem senin mi? Hayır, onun.","answer":"yours","choices":["your","yours","you"]},
+            {"type":"translate","rule":"r1","text":"Bu bilet kimin?","lang":"tr","answers":["Whose ticket is this","Whose is this ticket"],"tokens":["is","Who's","who","ticket","this","Whose"]},
+            {"type":"translate","rule":"r1","text":"These keys are ours.","lang":"en","answers":["Bu anahtarlar bizim","Bunlar bizim anahtarlarımız"],"tokens":["sizin","anahtarlar","Bu","onların","bizim"]},
             {"type":"listen","text":"Whose headphones are these?","answers":["Whose headphones are these?"]},
             {"type":"match","pairs":[["benimki","mine"],["seninki","yours"],["onunki (kadın)","hers"],["bizimki","ours"],["kimin","whose"]]},
-            {"type":"translate","text":"Şarj aleti onun, benim değil.","lang":"tr","answers":["The charger is his, not mine","The charger is hers, not mine"],"tokens":["mine","not","his","charger","is","my","The","he"]},
+            {"type":"translate","rule":"r1","text":"Şarj aleti onun, benim değil.","lang":"tr","answers":["The charger is his, not mine","The charger is hers, not mine"],"tokens":["mine","not","his","charger","is","my","The","he"]},
             {"type":"speak","text":"Is this yours?","translation":"Bu senin mi?"}
           ]
         },
@@ -660,16 +898,28 @@
           "type": "lesson",
           "title": "our, their, its",
           "description": "bizim, onların, onun (eşya/hayvan)",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "its: it's değil!",
+              "body": "Eşya ve hayvanlar için sahiplik **its** olur: **The dog is in its bed.** **it's** ise *it is*in kısaltmasıdır. **our** bizim, **their** onların demektir.",
+              "examples": [
+                "Our cat loves its box. — Kedimiz kutusunu çok sever.",
+                "Their house is big. — Onların evi büyük."
+              ],
+              "tip": "Kesme işareti 'is' yerine geçer: it's = it is. Sahiplikte kesme yok: its."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"şemsiye","answer":"umbrella","choices":[{"text":"bottle","emoji":"🧴"},{"text":"jacket","emoji":"🧥"},{"text":"umbrella","emoji":"☂️"},{"text":"ticket","emoji":"🎫"}]},
-            {"type":"fillBlank","text":"We love ___ new flat.","translation":"Yeni dairemizi çok seviyoruz.","answer":"our","choices":["we","ours","our"]},
-            {"type":"fillBlank","text":"The dog is in ___ bed.","translation":"Köpek kendi yatağında.","answer":"its","choices":["it","its","it's"]},
-            {"type":"fillBlank","text":"They are my cousins. ___ house is big.","translation":"Onlar benim kuzenlerim. Evleri büyük.","answer":"Their","choices":["They","There","Their"]},
-            {"type":"translate","text":"Onların çocukları okulda.","lang":"tr","answers":["Their children are at school","Their kids are at school"],"tokens":["They","children","there","school","are","Their","at","is"]},
-            {"type":"translate","text":"Our teacher's name is Ayla.","lang":"en","answers":["Öğretmenimizin adı Ayla","Bizim öğretmenimizin adı Ayla"],"tokens":["onların","adı","Ayla","bizim","Öğretmenimizin"]},
+            {"type":"fillBlank","rule":"r1","text":"We love ___ new flat.","translation":"Yeni dairemizi çok seviyoruz.","answer":"our","choices":["we","ours","our"]},
+            {"type":"fillBlank","rule":"r1","text":"The dog is in ___ bed.","translation":"Köpek kendi yatağında.","answer":"its","choices":["it","its","it's"]},
+            {"type":"fillBlank","rule":"r1","text":"They are my cousins. ___ house is big.","translation":"Onlar benim kuzenlerim. Evleri büyük.","answer":"Their","choices":["They","There","Their"]},
+            {"type":"translate","rule":"r1","text":"Onların çocukları okulda.","lang":"tr","answers":["Their children are at school","Their kids are at school"],"tokens":["They","children","there","school","are","Their","at","is"]},
+            {"type":"translate","rule":"r1","text":"Our teacher's name is Ayla.","lang":"en","answers":["Öğretmenimizin adı Ayla","Bizim öğretmenimizin adı Ayla"],"tokens":["onların","adı","Ayla","bizim","Öğretmenimizin"]},
             {"type":"listen","text":"Their bottle is in our car","answers":["Their bottle is in our car"]},
             {"type":"match","pairs":[["onların","their"],["bizim","our"],["onun (eşya)","its"],["çocuklar","children"],["şişe","bottle"]]},
-            {"type":"translate","text":"Kedimiz kutusunu çok sever.","lang":"tr","answers":["Our cat loves its box","Our cat really likes its box"],"tokens":["its","box","his","loves","Our","it's","cat"]},
+            {"type":"translate","rule":"r1","text":"Kedimiz kutusunu çok sever.","lang":"tr","answers":["Our cat loves its box","Our cat really likes its box"],"tokens":["its","box","his","loves","Our","it's","cat"]},
             {"type":"speak","text":"Their grandmother is very kind","translation":"Onların büyükannesi çok nazik."}
           ]
         },
@@ -726,16 +976,28 @@
           "type": "lesson",
           "title": "There is / There are",
           "description": "mahallede neler var",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "There is a bakery ...",
+              "body": "Bir yerde bir şeyin *var* olduğunu söylerken tekilde **There is**, çoğulda **There are**: *There are two banks in the square.* Kısaltması **There's**.",
+              "examples": [
+                "There is a bakery on my street. — Sokağımda bir fırın var.",
+                "There are three cafés near the bus stop. — Durağın yakınında üç kafe var."
+              ],
+              "tip": "Mahallem has a library da olur ama there is daha doğal: 'var' = there is."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"eczane","answer":"pharmacy","choices":[{"text":"bakery","emoji":"🥖"},{"text":"pharmacy","emoji":"💊"},{"text":"library","emoji":"📚"},{"text":"bank","emoji":"🏦"}]},
             {"type":"select","prompt":"fırın","answer":"bakery","choices":[{"text":"bakery","emoji":"🥖"},{"text":"pharmacy","emoji":"💊"},{"text":"gym","emoji":"🏋️"},{"text":"cinema","emoji":"🎬"}]},
-            {"type":"fillBlank","text":"There ___ a bakery on my street.","translation":"Sokağımda bir fırın var.","answer":"is","choices":["have","is","are"]},
-            {"type":"fillBlank","text":"___ two banks in the square.","translation":"Meydanda iki banka var.","answer":"There are","choices":["There is","There are","Have"]},
-            {"type":"translate","text":"Mahallemde bir kütüphane var.","lang":"tr","answers":["There is a library in my neighbourhood","There is a library in my neighborhood","My neighbourhood has a library","There's a library in my neighbourhood","There's a library in my neighborhood"],"tokens":["neighbourhood","a","is","have","has","library","There","my","in"]},
-            {"type":"translate","text":"There are three cafés near the bus stop.","lang":"en","answers":["Otobüs durağının yakınında üç kafe var","Otobüs durağına yakın üç kafe var"],"tokens":["durağının","var","iki","yakınında","uzak","kafe","üç","Otobüs"]},
+            {"type":"fillBlank","rule":"r1","text":"There ___ a bakery on my street.","translation":"Sokağımda bir fırın var.","answer":"is","choices":["have","is","are"]},
+            {"type":"fillBlank","rule":"r1","text":"___ two banks in the square.","translation":"Meydanda iki banka var.","answer":"There are","choices":["There is","There are","Have"]},
+            {"type":"translate","rule":"r1","text":"Mahallemde bir kütüphane var.","lang":"tr","answers":["There is a library in my neighbourhood","There is a library in my neighborhood","My neighbourhood has a library","There's a library in my neighbourhood","There's a library in my neighborhood"],"tokens":["neighbourhood","a","is","have","has","library","There","my","in"]},
+            {"type":"translate","rule":"r1","text":"There are three cafés near the bus stop.","lang":"en","answers":["Otobüs durağının yakınında üç kafe var","Otobüs durağına yakın üç kafe var"],"tokens":["durağının","var","iki","yakınında","uzak","kafe","üç","Otobüs"]},
             {"type":"listen","text":"There is a big park near my house","answers":["There is a big park near my house","There's a big park near my house"]},
             {"type":"match","pairs":[["eczane","pharmacy"],["fırın","bakery"],["kütüphane","library"],["sinema","cinema"],["spor salonu","gym"]]},
-            {"type":"translate","text":"Köprünün yakınında bir cami var.","lang":"tr","answers":["There is a mosque near the bridge","There is a mosque next to the bridge","There's a mosque near the bridge","There's a mosque next to the bridge"],"tokens":["near","a","are","There","bridge","the","is","mosque","on"]},
+            {"type":"translate","rule":"r1","text":"Köprünün yakınında bir cami var.","lang":"tr","answers":["There is a mosque near the bridge","There is a mosque next to the bridge","There's a mosque near the bridge","There's a mosque next to the bridge"],"tokens":["near","a","are","There","bridge","the","is","mosque","on"]},
             {"type":"speak","text":"There is a pharmacy on the corner","translation":"Köşede bir eczane var."}
           ]
         },
@@ -744,16 +1006,28 @@
           "type": "lesson",
           "title": "Is there...? Are there any...?",
           "description": "var mı, yok mu",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Is there? Are there any?",
+              "body": "*Var mı?* sorusunda **Is there a ...?** ya da çoğulda **Are there any ...?** kullanılır. Kısa cevap: **Yes, there is. / No, there isn't.**",
+              "examples": [
+                "Is there a bank near here? — Yakında banka var mı?",
+                "There aren't any trees on our street. — Sokağımızda hiç ağaç yok."
+              ],
+              "tip": "Any soru ve olumsuzun arkadaşıdır: Are there ANY? There aren't ANY."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"otobüs durağı","answer":"bus stop","choices":[{"text":"bus stop","emoji":"🚏"},{"text":"bridge","emoji":"🌉"},{"text":"post office","emoji":"📮"},{"text":"square","emoji":"⛲"}]},
-            {"type":"fillBlank","text":"___ there a post office near here?","translation":"Buraya yakın bir postane var mı?","answer":"Is","choices":["Does","Is","Are"]},
-            {"type":"fillBlank","text":"Are there ___ cinemas in your town?","translation":"Kasabanda hiç sinema var mı?","answer":"any","choices":["some","a","any"]},
-            {"type":"fillBlank","text":"Is there a supermarket here? No, there ___.","translation":"Burada süpermarket var mı? Hayır, yok.","answer":"isn't","choices":["aren't","doesn't","isn't"]},
-            {"type":"translate","text":"Burada banka var mı?","lang":"tr","answers":["Is there a bank here","Is there a bank near here"],"tokens":["Is","have","a","bank","here","there","Are"]},
-            {"type":"translate","text":"There aren't any trees on our street.","lang":"en","answers":["Sokağımızda hiç ağaç yok","Bizim sokakta hiç ağaç yok"],"tokens":["yok","sokağınızda","Sokağımızda","hiç","var","ağaç"]},
+            {"type":"fillBlank","rule":"r1","text":"___ there a post office near here?","translation":"Buraya yakın bir postane var mı?","answer":"Is","choices":["Does","Is","Are"]},
+            {"type":"fillBlank","rule":"r1","text":"Are there ___ cinemas in your town?","translation":"Kasabanda hiç sinema var mı?","answer":"any","choices":["some","a","any"]},
+            {"type":"fillBlank","rule":"r1","text":"Is there a supermarket here? No, there ___.","translation":"Burada süpermarket var mı? Hayır, yok.","answer":"isn't","choices":["aren't","doesn't","isn't"]},
+            {"type":"translate","rule":"r1","text":"Burada banka var mı?","lang":"tr","answers":["Is there a bank here","Is there a bank near here"],"tokens":["Is","have","a","bank","here","there","Are"]},
+            {"type":"translate","rule":"r1","text":"There aren't any trees on our street.","lang":"en","answers":["Sokağımızda hiç ağaç yok","Bizim sokakta hiç ağaç yok"],"tokens":["yok","sokağınızda","Sokağımızda","hiç","var","ağaç"]},
             {"type":"listen","text":"Are there any good cafés here?","answers":["Are there any good cafés here?"]},
             {"type":"match","pairs":[["postane","post office"],["otobüs durağı","bus stop"],["süpermarket","supermarket"],["banka","bank"],["ağaç","tree"]]},
-            {"type":"translate","text":"Parkta oyun alanı var mı?","lang":"tr","answers":["Is there a playground in the park","Are there any playgrounds in the park"],"tokens":["a","the","there","Are","playground","park","any","in","Is"]},
+            {"type":"translate","rule":"r1","text":"Parkta oyun alanı var mı?","lang":"tr","answers":["Is there a playground in the park","Are there any playgrounds in the park"],"tokens":["a","the","there","Are","playground","park","any","in","Is"]},
             {"type":"speak","text":"Is there a bus stop near here?","translation":"Buraya yakın bir otobüs durağı var mı?"}
           ]
         },
@@ -785,16 +1059,28 @@
           "type": "lesson",
           "title": "How many...?",
           "description": "kaç tane var",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "How many + çoğul isim",
+              "body": "*Kaç tane?* sorusu **How many + çoğul isim + are there ...?** şeklindedir: **How many shops are there?** *Kaç* Türkçede tekil ister, İngilizcede isim çoğul olur.",
+              "examples": [
+                "How many bridges are there in this city? — Bu şehirde kaç köprü var?",
+                "There are twenty students in my class. — Sınıfımda yirmi öğrenci var."
+              ],
+              "tip": "Kaç dükkân = How many shopS: many kalabalık sever, ismi çoğul yapar."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"meydan","answer":"square","choices":[{"text":"square","emoji":"⛲"},{"text":"corner","emoji":"📐"},{"text":"bridge","emoji":"🌉"},{"text":"street","emoji":"🛣️"}]},
-            {"type":"fillBlank","text":"How many ___ are there on your street?","translation":"Sokağında kaç dükkân var?","answer":"shops","choices":["shops","shop","shopes"]},
-            {"type":"fillBlank","text":"There are three ___ in the garden.","translation":"Bahçede üç ağaç var.","answer":"trees","choices":["the tree","tree","trees"]},
-            {"type":"fillBlank","text":"How many people ___ there in the gym?","translation":"Spor salonunda kaç kişi var?","answer":"are","choices":["have","are","is"]},
-            {"type":"translate","text":"Bu şehirde kaç köprü var?","lang":"tr","answers":["How many bridges are there in this city"],"tokens":["bridges","much","many","bridge","there","How","is","city","in","this","are"]},
+            {"type":"fillBlank","rule":"r1","text":"How many ___ are there on your street?","translation":"Sokağında kaç dükkân var?","answer":"shops","choices":["shops","shop","shopes"]},
+            {"type":"fillBlank","rule":"r1","text":"There are three ___ in the garden.","translation":"Bahçede üç ağaç var.","answer":"trees","choices":["the tree","tree","trees"]},
+            {"type":"fillBlank","rule":"r1","text":"How many people ___ there in the gym?","translation":"Spor salonunda kaç kişi var?","answer":"are","choices":["have","are","is"]},
+            {"type":"translate","rule":"r1","text":"Bu şehirde kaç köprü var?","lang":"tr","answers":["How many bridges are there in this city"],"tokens":["bridges","much","many","bridge","there","How","is","city","in","this","are"]},
             {"type":"translate","text":"There are two supermarkets and a market.","lang":"en","answers":["İki süpermarket ve bir pazar var"],"tokens":["bir","ve","pazar","süpermarket","fırın","var","üç","İki"]},
             {"type":"listen","text":"How many libraries are there in your town?","answers":["How many libraries are there in your town?"]},
             {"type":"match","pairs":[["kaç tane","how many"],["köprü","bridge"],["meydan","square"],["sokak","street"],["köşe","corner"]]},
-            {"type":"translate","text":"Sınıfımda yirmi öğrenci var.","lang":"tr","answers":["There are twenty students in my class","There are 20 students in my class","My class has twenty students"],"tokens":["student","are","my","class","has","twenty","students","is","There","in"]},
+            {"type":"translate","rule":"r1","text":"Sınıfımda yirmi öğrenci var.","lang":"tr","answers":["There are twenty students in my class","There are 20 students in my class","My class has twenty students"],"tokens":["student","are","my","class","has","twenty","students","is","There","in"]},
             {"type":"speak","text":"How many parks are there?","translation":"Kaç tane park var?"}
           ]
         },
@@ -803,16 +1089,28 @@
           "type": "lesson",
           "title": "Sessiz mi, kalabalık mı?",
           "description": "quiet, busy, some, any",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "busy: kalabalık",
+              "body": "Bir yer için **busy** *kalabalık, hareketli* demektir, sadece *meşgul* değil. **quiet** ise *sessiz, sakin*: *My neighbourhood is quiet.* Olumluda **some**, olumsuzda **any**.",
+              "examples": [
+                "The market is very busy on Saturdays. — Pazar cumartesileri çok kalabalık.",
+                "There aren't any cafés on my street. — Sokağımda hiç kafe yok."
+              ],
+              "tip": "Busy sadece insan değil, sokak da olur: busy street = arı kovanı gibi cadde."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"sessiz","answer":"quiet","choices":[{"text":"busy","emoji":"🚦"},{"text":"old","emoji":"🏚️"},{"text":"quiet","emoji":"🤫"},{"text":"new","emoji":"✨"}]},
-            {"type":"select","prompt":"kalabalık","answer":"busy","choices":[{"text":"small","emoji":"🐜"},{"text":"quiet","emoji":"🤫"},{"text":"clean","emoji":"🧼"},{"text":"busy","emoji":"🚦"}]},
-            {"type":"fillBlank","text":"There are ___ nice cafés in the square.","translation":"Meydanda birkaç güzel kafe var.","answer":"some","choices":["some","any","a"]},
+            {"type":"select","rule":"r1","prompt":"kalabalık","answer":"busy","choices":[{"text":"small","emoji":"🐜"},{"text":"quiet","emoji":"🤫"},{"text":"clean","emoji":"🧼"},{"text":"busy","emoji":"🚦"}]},
+            {"type":"fillBlank","rule":"r1","text":"There are ___ nice cafés in the square.","translation":"Meydanda birkaç güzel kafe var.","answer":"some","choices":["some","any","a"]},
             {"type":"fillBlank","text":"There ___ a lot of cars on the street.","translation":"Sokakta çok araba var.","answer":"are","choices":["are","is","have"]},
-            {"type":"translate","text":"Benim mahallem sessiz ve temiz.","lang":"tr","answers":["My neighbourhood is quiet and clean","My neighborhood is quiet and clean"],"tokens":["My","busy","and","quiet","neighbourhood","is","clean","are"]},
-            {"type":"translate","text":"The market is very busy on Saturdays.","lang":"en","answers":["Pazar yeri cumartesileri çok kalabalık","Pazar cumartesileri çok kalabalık"],"tokens":["sessiz","yeri","pazarları","Pazar","kalabalık","cumartesileri","çok"]},
+            {"type":"translate","rule":"r1","text":"Benim mahallem sessiz ve temiz.","lang":"tr","answers":["My neighbourhood is quiet and clean","My neighborhood is quiet and clean"],"tokens":["My","busy","and","quiet","neighbourhood","is","clean","are"]},
+            {"type":"translate","rule":"r1","text":"The market is very busy on Saturdays.","lang":"en","answers":["Pazar yeri cumartesileri çok kalabalık","Pazar cumartesileri çok kalabalık"],"tokens":["sessiz","yeri","pazarları","Pazar","kalabalık","cumartesileri","çok"]},
             {"type":"listen","text":"There are some old houses near the bridge","answers":["There are some old houses near the bridge"]},
             {"type":"match","pairs":[["sessiz","quiet"],["kalabalık","busy"],["temiz","clean"],["eski","old"],["mahalle","neighbourhood"]]},
-            {"type":"translate","text":"Sokağımda hiç kafe yok.","lang":"tr","answers":["There aren't any cafés on my street","There are no cafés on my street","There aren't any cafes on my street","There are not any cafés on my street","There are not any cafes on my street"],"tokens":["on","aren't","some","street","There","my","any","isn't","cafés"]},
+            {"type":"translate","rule":"r1","text":"Sokağımda hiç kafe yok.","lang":"tr","answers":["There aren't any cafés on my street","There are no cafés on my street","There aren't any cafes on my street","There are not any cafés on my street","There are not any cafes on my street"],"tokens":["on","aren't","some","street","There","my","any","isn't","cafés"]},
             {"type":"speak","text":"My street is busy but nice","translation":"Sokağım kalabalık ama güzel."}
           ]
         },
@@ -869,14 +1167,26 @@
           "type": "lesson",
           "title": "in, on, under",
           "description": "içinde, üstünde, altında",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "in, on, under",
+              "body": "**in** içinde (*buzdolabında*), **on** üstünde ve temas hâlinde (*masada*), **under** altında. Türkçede *-da* eki hem *içinde* hem *üstünde* olabilir, İngilizcede ayırmak gerekir.",
+              "examples": [
+                "The milk is in the fridge. — Süt buzdolabında.",
+                "The book is on the table. — Kitap masanın üstünde."
+              ],
+              "tip": "Masada = on (üstüne değiyor), dolapta = in (kapağın içinde). Türkçe -da ikisini de saklar."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"raf","answer":"shelf","choices":[{"text":"mirror","emoji":"🪞"},{"text":"drawer","emoji":"🗃️"},{"text":"shelf","emoji":"📚"},{"text":"lamp","emoji":"💡"}]},
             {"type":"select","prompt":"lavabo","answer":"sink","choices":[{"text":"sofa","emoji":"🛋️"},{"text":"desk","emoji":"🖥️"},{"text":"fridge","emoji":"🧊"},{"text":"sink","emoji":"🚰"}]},
-            {"type":"fillBlank","text":"The keys are ___ the table.","translation":"Anahtarlar masanın üstünde.","answer":"on","choices":["on","at","in"]},
-            {"type":"translate","text":"Kitap masanın üstünde.","lang":"tr","answers":["The book is on the table"],"tokens":["in","book","The","the","table","on","is","table's","top"]},
-            {"type":"fillBlank","text":"The milk is ___ the fridge.","translation":"Süt buzdolabının içinde.","answer":"in","choices":["in","under","on"]},
-            {"type":"fillBlank","text":"Your shoes are ___ the bed.","translation":"Ayakkabıların yatağın altında.","answer":"under","choices":["on","in","under"]},
-            {"type":"translate","text":"The lamp is on the desk.","lang":"en","answers":["Lamba masanın üstünde","Lamba çalışma masasının üstünde"],"tokens":["altında","yatak","Lamba","üstünde","masanın"]},
+            {"type":"fillBlank","rule":"r1","text":"The keys are ___ the table.","translation":"Anahtarlar masanın üstünde.","answer":"on","choices":["on","at","in"]},
+            {"type":"translate","rule":"r1","text":"Kitap masanın üstünde.","lang":"tr","answers":["The book is on the table"],"tokens":["in","book","The","the","table","on","is","table's","top"]},
+            {"type":"fillBlank","rule":"r1","text":"The milk is ___ the fridge.","translation":"Süt buzdolabının içinde.","answer":"in","choices":["in","under","on"]},
+            {"type":"fillBlank","rule":"r1","text":"Your shoes are ___ the bed.","translation":"Ayakkabıların yatağın altında.","answer":"under","choices":["on","in","under"]},
+            {"type":"translate","rule":"r1","text":"The lamp is on the desk.","lang":"en","answers":["Lamba masanın üstünde","Lamba çalışma masasının üstünde"],"tokens":["altında","yatak","Lamba","üstünde","masanın"]},
             {"type":"listen","text":"The box is under the sofa","answers":["The box is under the sofa"]},
             {"type":"match","pairs":[["içinde","in"],["üstünde","on"],["altında","under"],["raf","shelf"],["çekmece","drawer"]]},
             {"type":"speak","text":"My bag is on the chair","translation":"Çantam sandalyenin üstünde."}
@@ -887,14 +1197,26 @@
           "type": "lesson",
           "title": "next to, between, behind",
           "description": "yanında, arasında, arkasında",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "next to, between, behind",
+              "body": "**next to** yanında, **behind** arkasında, **between ... and ...** iki şeyin arasında demektir. **next to**daki **to**yu unutma.",
+              "examples": [
+                "The lamp is next to the sofa. — Lamba kanepenin yanında.",
+                "The plant is between the TV and the window. — Bitki televizyonla pencerenin arasında."
+              ],
+              "tip": "Between'de hep iki şey var: içindeki 'tw' iki (two) demek."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"ayna","answer":"mirror","choices":[{"text":"mirror","emoji":"🪞"},{"text":"lamp","emoji":"💡"},{"text":"sofa","emoji":"🛋️"},{"text":"plant","emoji":"🪴"}]},
             {"type":"select","prompt":"gardırop","answer":"wardrobe","choices":[{"text":"fridge","emoji":"🧊"},{"text":"cupboard","emoji":"🗄️"},{"text":"sink","emoji":"🚰"},{"text":"wardrobe","emoji":"👗"}]},
-            {"type":"fillBlank","text":"The lamp is ___ the sofa.","translation":"Lamba kanepenin yanında.","answer":"next to","choices":["next of","next","next to"]},
-            {"type":"fillBlank","text":"The plant is ___ the TV and the window.","translation":"Bitki televizyonla pencerenin arasında.","answer":"between","choices":["among","in","between"]},
-            {"type":"fillBlank","text":"The ball is ___ the door.","translation":"Top kapının arkasında.","answer":"behind","choices":["front","between","behind"]},
-            {"type":"translate","text":"Ayna dolabın arkasında.","lang":"tr","answers":["The mirror is behind the cupboard"],"tokens":["is","cupboard's","the","back","mirror","behind","The","of","cupboard"]},
-            {"type":"translate","text":"My desk is next to the window.","lang":"en","answers":["Masam pencerenin yanında","Çalışma masam pencerenin yanında"],"tokens":["pencerenin","Masam","yanında","kapının","arkasında"]},
+            {"type":"fillBlank","rule":"r1","text":"The lamp is ___ the sofa.","translation":"Lamba kanepenin yanında.","answer":"next to","choices":["next of","next","next to"]},
+            {"type":"fillBlank","rule":"r1","text":"The plant is ___ the TV and the window.","translation":"Bitki televizyonla pencerenin arasında.","answer":"between","choices":["among","in","between"]},
+            {"type":"fillBlank","rule":"r1","text":"The ball is ___ the door.","translation":"Top kapının arkasında.","answer":"behind","choices":["front","between","behind"]},
+            {"type":"translate","rule":"r1","text":"Ayna dolabın arkasında.","lang":"tr","answers":["The mirror is behind the cupboard"],"tokens":["is","cupboard's","the","back","mirror","behind","The","of","cupboard"]},
+            {"type":"translate","rule":"r1","text":"My desk is next to the window.","lang":"en","answers":["Masam pencerenin yanında","Çalışma masam pencerenin yanında"],"tokens":["pencerenin","Masam","yanında","kapının","arkasında"]},
             {"type":"listen","text":"The fridge is next to the sink","answers":["The fridge is next to the sink"]},
             {"type":"match","pairs":[["yanında","next to"],["arasında","between"],["arkasında","behind"],["ayna","mirror"],["lavabo","sink"]]},
             {"type":"speak","text":"The cat is behind the sofa","translation":"Kedi kanepenin arkasında."}
@@ -928,16 +1250,28 @@
           "type": "lesson",
           "title": "Önünde, karşısında",
           "description": "in front of, opposite, near",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "in front of, opposite",
+              "body": "**in front of** *önünde* demektir; **of**u unutma. **opposite** *karşısında*dır ve arkasına edat almaz: **opposite the bank**.",
+              "examples": [
+                "There is a tree in front of my house. — Evimin önünde bir ağaç var.",
+                "The bus stop is opposite the bank. — Durak bankanın karşısında."
+              ],
+              "tip": "In front OF: önünde üç kelime var. Opposite yalnız yürür, of'a ihtiyacı yok."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"karşısında","answer":"opposite","choices":[{"text":"under","emoji":"⬇️"},{"text":"behind","emoji":"⬅️"},{"text":"on","emoji":"⬆️"},{"text":"opposite","emoji":"↔️"}]},
-            {"type":"fillBlank","text":"The bus stop is ___ the bank.","translation":"Otobüs durağı bankanın karşısında.","answer":"opposite","choices":["opposite of","front","opposite"]},
-            {"type":"fillBlank","text":"There is a tree in front ___ my house.","translation":"Evimin önünde bir ağaç var.","answer":"of","choices":["to","of","at"]},
+            {"type":"fillBlank","rule":"r1","text":"The bus stop is ___ the bank.","translation":"Otobüs durağı bankanın karşısında.","answer":"opposite","choices":["opposite of","front","opposite"]},
+            {"type":"fillBlank","rule":"r1","text":"There is a tree in front ___ my house.","translation":"Evimin önünde bir ağaç var.","answer":"of","choices":["to","of","at"]},
             {"type":"fillBlank","text":"The pharmacy is ___ the bakery and the bank.","translation":"Eczane fırınla bankanın arasında.","answer":"between","choices":["next","between","behind of"]},
             {"type":"translate","text":"Okul parkın yanında.","lang":"tr","answers":["The school is next to the park","The school is near the park"],"tokens":["in","next","park","of","The","to","is","school","the"]},
-            {"type":"translate","text":"There is a café opposite the library.","lang":"en","answers":["Kütüphanenin karşısında bir kafe var"],"tokens":["önünde","karşısında","bir","var","Kütüphanenin","kafe","fırın"]},
+            {"type":"translate","rule":"r1","text":"There is a café opposite the library.","lang":"en","answers":["Kütüphanenin karşısında bir kafe var"],"tokens":["önünde","karşısında","bir","var","Kütüphanenin","kafe","fırın"]},
             {"type":"listen","text":"My car is in front of the post office","answers":["My car is in front of the post office"]},
             {"type":"match","pairs":[["önünde","in front of"],["karşısında","opposite"],["yakınında","near"],["duvar","wall"],["yer (zemin)","floor"]]},
-            {"type":"translate","text":"Masa duvarın önünde.","lang":"tr","answers":["The table is in front of the wall"],"tokens":["table","of","behind","The","is","front","the","in","front","wall"]},
+            {"type":"translate","rule":"r1","text":"Masa duvarın önünde.","lang":"tr","answers":["The table is in front of the wall"],"tokens":["table","of","behind","The","is","front","the","in","front","wall"]},
             {"type":"speak","text":"The bakery is opposite my house","translation":"Fırın evimin karşısında."}
           ]
         },
@@ -946,16 +1280,28 @@
           "type": "lesson",
           "title": "Where is...? Where are...?",
           "description": "nerede diye sormak",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Where is ...? Where are ...?",
+              "body": "Tek bir şey için **Where is ...?**, birden çok şey için **Where are ...?**: *Where are my socks?* Cevapta **It's / They're** + yer edatı kullanılır.",
+              "examples": [
+                "Where is the cat? It's on the carpet. — Kedi nerede? Halının üstünde.",
+                "Where are my socks? — Çoraplarım nerede?"
+              ],
+              "tip": "Çoraplar hep çifttir, hep kaybolur: Where ARE my socks?"
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"battaniye","answer":"blanket","choices":[{"text":"carpet","emoji":"🧶"},{"text":"blanket","emoji":"🧣"},{"text":"plant","emoji":"🪴"},{"text":"pillow","emoji":"🛏️"}]},
-            {"type":"fillBlank","text":"Where ___ my socks?","translation":"Çoraplarım nerede?","answer":"are","choices":["is","are","do"]},
-            {"type":"fillBlank","text":"Where ___ the blanket?","translation":"Battaniye nerede?","answer":"is","choices":["are","does","is"]},
-            {"type":"fillBlank","text":"The pillows are ___ the sofa.","translation":"Yastıklar kanepenin üstünde.","answer":"on","choices":["on","between","at"]},
-            {"type":"translate","text":"Kedi nerede? Halının üstünde.","lang":"tr","answers":["Where is the cat? It's on the carpet","Where is the cat? It is on the carpet","Where's the cat? It's on the carpet"],"tokens":["in","the","on","the","are","cat","carpet","It's","Where","is"]},
-            {"type":"translate","text":"Your phone is between the pillows.","lang":"en","answers":["Telefonun yastıkların arasında"],"tokens":["yatak","yastıkların","arasında","Telefonun","altında"]},
+            {"type":"fillBlank","rule":"r1","text":"Where ___ my socks?","translation":"Çoraplarım nerede?","answer":"are","choices":["is","are","do"]},
+            {"type":"fillBlank","rule":"r1","text":"Where ___ the blanket?","translation":"Battaniye nerede?","answer":"is","choices":["are","does","is"]},
+            {"type":"fillBlank","rule":"r1","text":"The pillows are ___ the sofa.","translation":"Yastıklar kanepenin üstünde.","answer":"on","choices":["on","between","at"]},
+            {"type":"translate","rule":"r1","text":"Kedi nerede? Halının üstünde.","lang":"tr","answers":["Where is the cat? It's on the carpet","Where is the cat? It is on the carpet","Where's the cat? It's on the carpet"],"tokens":["in","the","on","the","are","cat","carpet","It's","Where","is"]},
+            {"type":"translate","rule":"r1","text":"Your phone is between the pillows.","lang":"en","answers":["Telefonun yastıkların arasında"],"tokens":["yatak","yastıkların","arasında","Telefonun","altında"]},
             {"type":"listen","text":"Where are the plates? They're in the cupboard","answers":["Where are the plates? They're in the cupboard","Where are the plates? They are in the cupboard"]},
             {"type":"match","pairs":[["yastık","pillow"],["battaniye","blanket"],["halı","carpet"],["dolap","cupboard"],["buzdolabı","fridge"]]},
-            {"type":"translate","text":"Bitkiler pencerenin önünde.","lang":"tr","answers":["The plants are in front of the window"],"tokens":["plants","are","plant","is","window","front","the","in","The","of"]},
+            {"type":"translate","rule":"r1","text":"Bitkiler pencerenin önünde.","lang":"tr","answers":["The plants are in front of the window"],"tokens":["plants","are","plant","is","window","front","the","in","The","of"]},
             {"type":"speak","text":"Where are my keys?","translation":"Anahtarlarım nerede?"}
           ]
         },
@@ -1012,14 +1358,26 @@
           "type": "lesson",
           "title": "Sınıfta",
           "description": "sit down, stand up, open",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Emir: fiil başta",
+              "body": "Emir cümlesinde özne yoktur, fiil yalın hâliyle başa gelir: **Open your books. Sit down.** Sıfatla emir için **Be** kullanılır: **Be quiet!**",
+              "examples": [
+                "Open your books, please. — Kitaplarınızı açın, lütfen.",
+                "Be quiet, please! — Sessiz olun, lütfen!"
+              ],
+              "tip": "Sessiz OL = BE quiet: Türkçedeki 'ol' emri İngilizcede be olur. Be careful, be nice!"
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"oturmak","answer":"sit down","choices":[{"text":"listen","emoji":"👂"},{"text":"stand up","emoji":"🧍"},{"text":"open","emoji":"📖"},{"text":"sit down","emoji":"🪑"}]},
             {"type":"select","prompt":"ayağa kalkmak","answer":"stand up","choices":[{"text":"wait","emoji":"⏳"},{"text":"sit down","emoji":"🪑"},{"text":"stop","emoji":"🛑"},{"text":"stand up","emoji":"🧍"}]},
-            {"type":"fillBlank","text":"___ your books, please.","translation":"Kitaplarınızı açın, lütfen.","answer":"Open","choices":["Opens","Open","You open"]},
-            {"type":"translate","text":"Beni dinle!","lang":"tr","answers":["Listen to me"],"tokens":["me","to","at","Listen"]},
-            {"type":"fillBlank","text":"___ quiet, please!","translation":"Sessiz olun, lütfen!","answer":"Be","choices":["Do","Are","Be"]},
-            {"type":"translate","text":"Lütfen pencereyi kapat.","lang":"tr","answers":["Please close the window","Close the window, please"],"tokens":["open","Please","the","window","closes","close"]},
-            {"type":"translate","text":"Stand up and look at the board.","lang":"en","answers":["Ayağa kalk ve tahtaya bak","Ayağa kalkın ve tahtaya bakın"],"tokens":["Ayağa","otur","tahtaya","kalk","ve","bak","kapıya"]},
+            {"type":"fillBlank","rule":"r1","text":"___ your books, please.","translation":"Kitaplarınızı açın, lütfen.","answer":"Open","choices":["Opens","Open","You open"]},
+            {"type":"translate","rule":"r1","text":"Beni dinle!","lang":"tr","answers":["Listen to me"],"tokens":["me","to","at","Listen"]},
+            {"type":"fillBlank","rule":"r1","text":"___ quiet, please!","translation":"Sessiz olun, lütfen!","answer":"Be","choices":["Do","Are","Be"]},
+            {"type":"translate","rule":"r1","text":"Lütfen pencereyi kapat.","lang":"tr","answers":["Please close the window","Close the window, please"],"tokens":["open","Please","the","window","closes","close"]},
+            {"type":"translate","rule":"r1","text":"Stand up and look at the board.","lang":"en","answers":["Ayağa kalk ve tahtaya bak","Ayağa kalkın ve tahtaya bakın"],"tokens":["Ayağa","otur","tahtaya","kalk","ve","bak","kapıya"]},
             {"type":"listen","text":"Sit down and open your notebooks","answers":["Sit down and open your notebooks"]},
             {"type":"match","pairs":[["oturun","sit down"],["kalkın","stand up"],["dinleyin","listen"],["açın","open"],["kapatın","close"]]},
             {"type":"speak","text":"Please be quiet","translation":"Lütfen sessiz olun."}
@@ -1030,12 +1388,24 @@
           "type": "lesson",
           "title": "Yapma!",
           "description": "don't touch, be careful",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Don't touch! Don't be late!",
+              "body": "Olumsuz emir için fiilden önce **Don't**: **Don't touch the oven!** Sıfatla da aynı: **Don't be late.** Uyarı için **Be careful!**",
+              "examples": [
+                "Don't touch the oven! It's hot. — Fırına dokunma! Sıcak.",
+                "Don't be late, please. — Lütfen geç kalma."
+              ],
+              "tip": "Geç kalma = Don't BE late. Don't late deme; sıfatın önünde be şart."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"dokunmak","answer":"touch","choices":[{"text":"put","emoji":"📥"},{"text":"touch","emoji":"✋"},{"text":"wait","emoji":"⏳"},{"text":"take","emoji":"🤲"}]},
-            {"type":"fillBlank","text":"___ touch the oven! It's hot.","translation":"Fırına dokunma! Sıcak.","answer":"Don't","choices":["No","Don't","Not"]},
-            {"type":"fillBlank","text":"Don't ___ late, please.","translation":"Lütfen geç kalma.","answer":"be","choices":["are","be","is"]},
-            {"type":"fillBlank","text":"Be ___! The floor is wet.","translation":"Dikkatli ol! Yer ıslak.","answer":"careful","choices":["care","careful","carefully"]},
-            {"type":"translate","text":"Koşma! Yavaş yürü.","lang":"tr","answers":["Don't run! Walk slowly","Do not run! Walk slowly"],"tokens":["slow","run","Not","slowly","Don't","Walk"]},
+            {"type":"fillBlank","rule":"r1","text":"___ touch the oven! It's hot.","translation":"Fırına dokunma! Sıcak.","answer":"Don't","choices":["No","Don't","Not"]},
+            {"type":"fillBlank","rule":"r1","text":"Don't ___ late, please.","translation":"Lütfen geç kalma.","answer":"be","choices":["are","be","is"]},
+            {"type":"fillBlank","rule":"r1","text":"Be ___! The floor is wet.","translation":"Dikkatli ol! Yer ıslak.","answer":"careful","choices":["care","careful","carefully"]},
+            {"type":"translate","rule":"r1","text":"Koşma! Yavaş yürü.","lang":"tr","answers":["Don't run! Walk slowly","Do not run! Walk slowly"],"tokens":["slow","run","Not","slowly","Don't","Walk"]},
             {"type":"translate","text":"Hurry up! The bus is here.","lang":"en","answers":["Acele et! Otobüs burada","Acele et! Otobüs geldi"],"tokens":["tren","et","burada","Acele","bekle","Otobüs"]},
             {"type":"listen","text":"Don't open the door","answers":["Don't open the door","Do not open the door"]},
             {"type":"match","pairs":[["acele et","hurry up"],["bekle","wait"],["dikkatli ol","be careful"],["dokunma","don't touch"],["dur","stop"]]},
@@ -1071,14 +1441,26 @@
           "type": "lesson",
           "title": "Yol tarifi",
           "description": "turn left, go straight on, cross",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "go straight on, take the second right",
+              "body": "Düz gitmek **go straight on**, bir noktada dönmek **turn left at ...**dir. *İkinci sokaktan sağa* = **take the second street on the right**.",
+              "examples": [
+                "Turn left at the traffic lights. — Trafik ışıklarından sola dön.",
+                "Take the second street on the right. — Sağdan ikinci sokağa gir."
+              ],
+              "tip": "Sokak take edilir: take the second right. Taksi gibi sokağa da 'binersin'."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"sola dönmek","answer":"turn left","choices":[{"text":"turn left","emoji":"⬅️"},{"text":"go straight on","emoji":"⬆️"},{"text":"stop","emoji":"🛑"},{"text":"turn right","emoji":"➡️"}]},
             {"type":"select","prompt":"trafik ışıkları","answer":"traffic lights","choices":[{"text":"corner","emoji":"📐"},{"text":"traffic lights","emoji":"🚦"},{"text":"bus stop","emoji":"🚏"},{"text":"bridge","emoji":"🌉"}]},
-            {"type":"fillBlank","text":"Go straight ___ and turn right.","translation":"Düz git ve sağa dön.","answer":"on","choices":["on","in","to"]},
-            {"type":"fillBlank","text":"Turn left ___ the traffic lights.","translation":"Trafik ışıklarından sola dön.","answer":"at","choices":["at","from","in"]},
-            {"type":"fillBlank","text":"___ the street at the corner.","translation":"Köşeden karşıya geç.","answer":"Cross","choices":["Cross","Pass","Across"]},
-            {"type":"translate","text":"İkinci sokaktan sağa dön.","lang":"tr","answers":["Take the second street on the right","Turn right at the second street","Take the second right"],"tokens":["street","right","turn","second","on","Take","the","from","the"]},
-            {"type":"translate","text":"Go straight on. The bank is on your left.","lang":"en","answers":["Düz git. Banka solunda","Düz gidin. Banka solunuzda"],"tokens":["solunda","Banka","Düz","git","sağında","eczane"]},
+            {"type":"fillBlank","rule":"r1","text":"Go straight ___ and turn right.","translation":"Düz git ve sağa dön.","answer":"on","choices":["on","in","to"]},
+            {"type":"fillBlank","rule":"r1","text":"Turn left ___ the traffic lights.","translation":"Trafik ışıklarından sola dön.","answer":"at","choices":["at","from","in"]},
+            {"type":"fillBlank","rule":"r1","text":"___ the street at the corner.","translation":"Köşeden karşıya geç.","answer":"Cross","choices":["Cross","Pass","Across"]},
+            {"type":"translate","rule":"r1","text":"İkinci sokaktan sağa dön.","lang":"tr","answers":["Take the second street on the right","Turn right at the second street","Take the second right"],"tokens":["street","right","turn","second","on","Take","the","from","the"]},
+            {"type":"translate","rule":"r1","text":"Go straight on. The bank is on your left.","lang":"en","answers":["Düz git. Banka solunda","Düz gidin. Banka solunuzda"],"tokens":["solunda","Banka","Düz","git","sağında","eczane"]},
             {"type":"listen","text":"Turn right at the bakery","answers":["Turn right at the bakery"]},
             {"type":"match","pairs":[["sola dön","turn left"],["sağa dön","turn right"],["düz git","go straight on"],["karşıya geç","cross"],["trafik ışıkları","traffic lights"]]},
             {"type":"speak","text":"Turn left at the traffic lights","translation":"Trafik ışıklarından sola dön."}
@@ -1089,13 +1471,25 @@
           "type": "lesson",
           "title": "Let's...",
           "description": "öneri ve tarif fiilleri",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Let's go! Tarif fiilleri",
+              "body": "Öneri için **Let's + yalın fiil**: **Let's make a cake.** Yemek tarifinde emir kullanılır: **Cut the onions. Boil the water.**",
+              "examples": [
+                "Let's go to the cinema. — Hadi sinemaya gidelim.",
+                "Boil the water and add the rice. — Suyu kaynat ve pirinci ekle."
+              ],
+              "tip": "Let's'ten sonra to yok: Let's go, Let's to go değil. 'Hadi' lafı uzatmaz."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"doğramak","answer":"cut","choices":[{"text":"cut","emoji":"🔪"},{"text":"add","emoji":"➕"},{"text":"mix","emoji":"🥣"},{"text":"boil","emoji":"♨️"}]},
-            {"type":"fillBlank","text":"___ go to the park!","translation":"Hadi parka gidelim!","answer":"Let's","choices":["Let's","We","Let"]},
-            {"type":"fillBlank","text":"Let's ___ a cake.","translation":"Hadi kek yapalım.","answer":"make","choices":["do","making","make"]},
-            {"type":"fillBlank","text":"___ the onions and put them in the pan.","translation":"Soğanları doğra ve tavaya koy.","answer":"Cut","choices":["Cut","Cutting","Cuts"]},
-            {"type":"translate","text":"Hadi sinemaya gidelim.","lang":"tr","answers":["Let's go to the cinema"],"tokens":["go","to","the","Let's","we","goes","cinema"]},
-            {"type":"translate","text":"Boil the water and add the rice.","lang":"en","answers":["Suyu kaynat ve pirinci ekle","Suyu kaynatın ve pirinci ekleyin"],"tokens":["kaynat","kes","sütü","pirinci","ekle","ve","Suyu"]},
+            {"type":"fillBlank","rule":"r1","text":"___ go to the park!","translation":"Hadi parka gidelim!","answer":"Let's","choices":["Let's","We","Let"]},
+            {"type":"fillBlank","rule":"r1","text":"Let's ___ a cake.","translation":"Hadi kek yapalım.","answer":"make","choices":["do","making","make"]},
+            {"type":"fillBlank","rule":"r1","text":"___ the onions and put them in the pan.","translation":"Soğanları doğra ve tavaya koy.","answer":"Cut","choices":["Cut","Cutting","Cuts"]},
+            {"type":"translate","rule":"r1","text":"Hadi sinemaya gidelim.","lang":"tr","answers":["Let's go to the cinema"],"tokens":["go","to","the","Let's","we","goes","cinema"]},
+            {"type":"translate","rule":"r1","text":"Boil the water and add the rice.","lang":"en","answers":["Suyu kaynat ve pirinci ekle","Suyu kaynatın ve pirinci ekleyin"],"tokens":["kaynat","kes","sütü","pirinci","ekle","ve","Suyu"]},
             {"type":"listen","text":"Mix the eggs and the sugar","answers":["Mix the eggs and the sugar"]},
             {"type":"match","pairs":[["karıştır","mix"],["ekle","add"],["doğra","cut"],["kaynat","boil"],["koy","put"]]},
             {"type":"translate","text":"Yavaşça karıştır.","lang":"tr","answers":["Mix slowly","Stir slowly"],"tokens":["slowly","slow","Mix","Mixes"]},
@@ -1155,16 +1549,28 @@
           "type": "lesson",
           "title": "I can, I can't",
           "description": "yetenekler",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "can + yalın fiil",
+              "body": "**can** her kişide aynıdır ve arkasından **yalın fiil** gelir: **She can swim**, *cans* ya da *can swims* değil. Olumsuzu **can't** (*cannot*).",
+              "examples": [
+                "Kerem can play the piano. — Kerem piyano çalabilir.",
+                "I can't sing, but I can dance. — Şarkı söyleyemem ama dans edebilirim."
+              ],
+              "tip": "Can tembel bir fiil: ne s alır ne to ister. She can swim, nokta."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"bisiklete binmek","answer":"ride a bike","choices":[{"text":"drive a car","emoji":"🚗"},{"text":"climb a tree","emoji":"🌳"},{"text":"play the piano","emoji":"🎹"},{"text":"ride a bike","emoji":"🚲"}]},
-            {"type":"fillBlank","text":"I ___ swim. I love the sea!","translation":"Yüzebilirim. Denizi çok severim!","answer":"can","choices":["can't","can","am"]},
-            {"type":"fillBlank","text":"Kerem can ___ the piano.","translation":"Kerem piyano çalabilir.","answer":"play","choices":["plays","play","to play"]},
-            {"type":"fillBlank","text":"My grandma can't ___ a car.","translation":"Ninem araba kullanamaz.","answer":"drive","choices":["drive","driving","drives"]},
-            {"type":"translate","text":"Sam iyi yemek yapabilir.","lang":"tr","answers":["Sam can cook well","Sam can cook very well"],"tokens":["Sam","can","cook","good","cooks","well"]},
-            {"type":"translate","text":"I can't sing, but I can dance.","lang":"en","answers":["Şarkı söyleyemem ama dans edebilirim","Şarkı söyleyemiyorum ama dans edebiliyorum"],"tokens":["yüzebilirim","ama","dans","ve","söyleyemem","Şarkı","edebilirim"]},
+            {"type":"fillBlank","rule":"r1","text":"I ___ swim. I love the sea!","translation":"Yüzebilirim. Denizi çok severim!","answer":"can","choices":["can't","can","am"]},
+            {"type":"fillBlank","rule":"r1","text":"Kerem can ___ the piano.","translation":"Kerem piyano çalabilir.","answer":"play","choices":["plays","play","to play"]},
+            {"type":"fillBlank","rule":"r1","text":"My grandma can't ___ a car.","translation":"Ninem araba kullanamaz.","answer":"drive","choices":["drive","driving","drives"]},
+            {"type":"translate","rule":"r1","text":"Sam iyi yemek yapabilir.","lang":"tr","answers":["Sam can cook well","Sam can cook very well"],"tokens":["Sam","can","cook","good","cooks","well"]},
+            {"type":"translate","rule":"r1","text":"I can't sing, but I can dance.","lang":"en","answers":["Şarkı söyleyemem ama dans edebilirim","Şarkı söyleyemiyorum ama dans edebiliyorum"],"tokens":["yüzebilirim","ama","dans","ve","söyleyemem","Şarkı","edebilirim"]},
             {"type":"listen","text":"Mia can ride a bike","answers":["Mia can ride a bike"]},
             {"type":"match","pairs":[["yüzmek","swim"],["tırmanmak","climb"],["zıplamak","jump"],["şarkı söylemek","sing"],["piyano çalmak","play the piano"]]},
-            {"type":"translate","text":"Kedim ağaca tırmanabilir.","lang":"tr","answers":["My cat can climb a tree","My cat can climb trees"],"tokens":["climbs","a","My","can","climb","to","cat","tree"]},
+            {"type":"translate","rule":"r1","text":"Kedim ağaca tırmanabilir.","lang":"tr","answers":["My cat can climb a tree","My cat can climb trees"],"tokens":["climbs","a","My","can","climb","to","cat","tree"]},
             {"type":"speak","text":"I can swim very well","translation":"Çok iyi yüzebilirim."}
           ]
         },
@@ -1173,16 +1579,28 @@
           "type": "lesson",
           "title": "Can you...?",
           "description": "yetenek sormak ve rica",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Can you ...? Yes, I can.",
+              "body": "Soru için **Can** başa gelir: **Can you speak Spanish?** Kısa cevap: **Yes, I can. / No, I can't.** *Can you help me?* aynı zamanda kibar bir ricadır.",
+              "examples": [
+                "Can you fix my bike? — Bisikletimi tamir edebilir misin?",
+                "Can Mia type fast? Yes, she can. — Mia hızlı yazabilir mi? Evet."
+              ],
+              "tip": "Can kapıyı açar, can kapatır: Can you...? Yes, I can."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"tamir etmek","answer":"fix","choices":[{"text":"type","emoji":"⌨️"},{"text":"jump","emoji":"🤸"},{"text":"lift","emoji":"🏋️"},{"text":"fix","emoji":"🔧"}]},
-            {"type":"fillBlank","text":"___ you speak Spanish?","translation":"İspanyolca konuşabilir misin?","answer":"Can","choices":["Are","Do can","Can"]},
-            {"type":"fillBlank","text":"Can Mia type fast? Yes, she ___.","translation":"Mia hızlı yazabilir mi? Evet, yazabilir.","answer":"can","choices":["does","is","can"]},
-            {"type":"fillBlank","text":"Can you ___ me? This box is heavy.","translation":"Bana yardım edebilir misin? Bu kutu ağır.","answer":"help","choices":["help","help to","helping"]},
-            {"type":"translate","text":"Bisikletimi tamir edebilir misin?","lang":"tr","answers":["Can you fix my bike","Can you repair my bike"],"tokens":["Can","bike","Do","my","you","fix","fixing"]},
-            {"type":"translate","text":"Can your brother swim?","lang":"en","answers":["Erkek kardeşin yüzebilir mi?","Kardeşin yüzebilir mi?"],"tokens":["mi","yüzebilir","senin","Erkek","kardeşin","koşabilir"]},
+            {"type":"fillBlank","rule":"r1","text":"___ you speak Spanish?","translation":"İspanyolca konuşabilir misin?","answer":"Can","choices":["Are","Do can","Can"]},
+            {"type":"fillBlank","rule":"r1","text":"Can Mia type fast? Yes, she ___.","translation":"Mia hızlı yazabilir mi? Evet, yazabilir.","answer":"can","choices":["does","is","can"]},
+            {"type":"fillBlank","rule":"r1","text":"Can you ___ me? This box is heavy.","translation":"Bana yardım edebilir misin? Bu kutu ağır.","answer":"help","choices":["help","help to","helping"]},
+            {"type":"translate","rule":"r1","text":"Bisikletimi tamir edebilir misin?","lang":"tr","answers":["Can you fix my bike","Can you repair my bike"],"tokens":["Can","bike","Do","my","you","fix","fixing"]},
+            {"type":"translate","rule":"r1","text":"Can your brother swim?","lang":"en","answers":["Erkek kardeşin yüzebilir mi?","Kardeşin yüzebilir mi?"],"tokens":["mi","yüzebilir","senin","Erkek","kardeşin","koşabilir"]},
             {"type":"listen","text":"Can you climb that tree?","answers":["Can you climb that tree?"]},
             {"type":"match","pairs":[["tamir etmek","fix"],["klavyede yazmak","type"],["kaldırmak","lift"],["yardım etmek","help"],["kullanmak","use"]]},
-            {"type":"translate","text":"Hayır, yapamam.","lang":"tr","answers":["No, I can't","No, I cannot"],"tokens":["not","can't","don't","No","I"]},
+            {"type":"translate","rule":"r1","text":"Hayır, yapamam.","lang":"tr","answers":["No, I can't","No, I cannot"],"tokens":["not","can't","don't","No","I"]},
             {"type":"speak","text":"Can you help me, please?","translation":"Bana yardım edebilir misin, lütfen?"}
           ]
         },
@@ -1214,16 +1632,28 @@
           "type": "lesson",
           "title": "Can I...?",
           "description": "izin istemek",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "borrow: ödünç almak",
+              "body": "İzin isterken **Can I + fiil?**: **Can I use your phone?** **borrow** senin ödünç *almandır*; *ödünç vermek* **lend**dir. Olumlu cevap: **Yes, of course.**",
+              "examples": [
+                "Can I borrow your pen? — Kalemini ödünç alabilir miyim?",
+                "Sorry, you can't park here. — Üzgünüm, buraya park edemezsiniz."
+              ],
+              "tip": "Borrow kendine doğru çeker (alırsın), lend dışarı iter (verirsin)."
+            }
+          ],
           "exercises": [
-            {"type":"select","prompt":"ödünç almak","answer":"borrow","choices":[{"text":"borrow","emoji":"🤝"},{"text":"sell","emoji":"💰"},{"text":"buy","emoji":"🛒"},{"text":"give","emoji":"🎁"}]},
-            {"type":"fillBlank","text":"___ I borrow your pen?","translation":"Kalemini ödünç alabilir miyim?","answer":"Can","choices":["Can","Do","Am"]},
-            {"type":"fillBlank","text":"Can I ___ your phone, please?","translation":"Telefonunu kullanabilir miyim lütfen?","answer":"use","choices":["using","use","to use"]},
-            {"type":"fillBlank","text":"Can I open the window? Yes, of ___.","translation":"Pencereyi açabilir miyim? Evet, tabii ki.","answer":"course","choices":["course","yes","sure"]},
-            {"type":"translate","text":"Biraz su alabilir miyim, lütfen?","lang":"tr","answers":["Can I have some water, please","Can I get some water, please"],"tokens":["please","give","Can","have","some","I","water","take"]},
-            {"type":"translate","text":"Sorry, you can't park here.","lang":"en","answers":["Üzgünüm, buraya park edemezsiniz","Pardon, buraya park edemezsin","Üzgünüm, buraya park edemezsin"],"tokens":["Üzgünüm","edebilirsiniz","park","buraya","edemezsiniz","orada"]},
+            {"type":"select","rule":"r1","prompt":"ödünç almak","answer":"borrow","choices":[{"text":"borrow","emoji":"🤝"},{"text":"sell","emoji":"💰"},{"text":"buy","emoji":"🛒"},{"text":"give","emoji":"🎁"}]},
+            {"type":"fillBlank","rule":"r1","text":"___ I borrow your pen?","translation":"Kalemini ödünç alabilir miyim?","answer":"Can","choices":["Can","Do","Am"]},
+            {"type":"fillBlank","rule":"r1","text":"Can I ___ your phone, please?","translation":"Telefonunu kullanabilir miyim lütfen?","answer":"use","choices":["using","use","to use"]},
+            {"type":"fillBlank","rule":"r1","text":"Can I open the window? Yes, of ___.","translation":"Pencereyi açabilir miyim? Evet, tabii ki.","answer":"course","choices":["course","yes","sure"]},
+            {"type":"translate","rule":"r1","text":"Biraz su alabilir miyim, lütfen?","lang":"tr","answers":["Can I have some water, please","Can I get some water, please"],"tokens":["please","give","Can","have","some","I","water","take"]},
+            {"type":"translate","rule":"r1","text":"Sorry, you can't park here.","lang":"en","answers":["Üzgünüm, buraya park edemezsiniz","Pardon, buraya park edemezsin","Üzgünüm, buraya park edemezsin"],"tokens":["Üzgünüm","edebilirsiniz","park","buraya","edemezsiniz","orada"]},
             {"type":"listen","text":"Can I sit here?","answers":["Can I sit here?"]},
             {"type":"match","pairs":[["ödünç almak","borrow"],["kullanmak","use"],["tabii ki","of course"],["olur","sure"],["üzgünüm","sorry"]]},
-            {"type":"translate","text":"Bisikletini ödünç alabilir miyim?","lang":"tr","answers":["Can I borrow your bike"],"tokens":["borrow","bike","lend","I","you","Can","your"]},
+            {"type":"translate","rule":"r1","text":"Bisikletini ödünç alabilir miyim?","lang":"tr","answers":["Can I borrow your bike"],"tokens":["borrow","bike","lend","I","you","Can","your"]},
             {"type":"speak","text":"Can I use your charger?","translation":"Şarj aletini kullanabilir miyim?"}
           ]
         },
@@ -1232,13 +1662,25 @@
           "type": "lesson",
           "title": "Ne kadar iyi?",
           "description": "well, a little, at all",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "well, a little, not at all",
+              "body": "Bir şeyi ne kadar iyi yaptığını söylerken **well** kullanılır (*good* değil): **She speaks English very well.** Az ise **a little**, hiç değilse **not ... at all**.",
+              "examples": [
+                "Sam can speak Turkish a little. — Sam biraz Türkçe konuşabilir.",
+                "I can't cook at all. — Hiç yemek yapamam."
+              ],
+              "tip": "Good bir isim süsler (good cook), well bir fiil süsler (cooks well)."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"hızlı","answer":"fast","choices":[{"text":"fast","emoji":"⚡"},{"text":"high","emoji":"🪜"},{"text":"slow","emoji":"🐢"},{"text":"heavy","emoji":"🏋️"}]},
-            {"type":"fillBlank","text":"Elif can speak English very ___.","translation":"Elif çok iyi İngilizce konuşabilir.","answer":"well","choices":["well","much","good"]},
-            {"type":"fillBlank","text":"I can't cook at ___.","translation":"Hiç yemek yapamam.","answer":"all","choices":["never","nothing","all"]},
-            {"type":"fillBlank","text":"Sam can speak Turkish a ___.","translation":"Sam biraz Türkçe konuşabilir.","answer":"little","choices":["few","little","small"]},
+            {"type":"fillBlank","rule":"r1","text":"Elif can speak English very ___.","translation":"Elif çok iyi İngilizce konuşabilir.","answer":"well","choices":["well","much","good"]},
+            {"type":"fillBlank","rule":"r1","text":"I can't cook at ___.","translation":"Hiç yemek yapamam.","answer":"all","choices":["never","nothing","all"]},
+            {"type":"fillBlank","rule":"r1","text":"Sam can speak Turkish a ___.","translation":"Sam biraz Türkçe konuşabilir.","answer":"little","choices":["few","little","small"]},
             {"type":"translate","text":"Babam çok hızlı yazabilir.","lang":"tr","answers":["My father can type very fast","My dad can type very fast"],"tokens":["father","types","can","type","fast","My","quick","very"]},
-            {"type":"translate","text":"My grandma can't use a computer at all.","lang":"en","answers":["Ninem bilgisayarı hiç kullanamaz","Büyükannem bilgisayarı hiç kullanamaz"],"tokens":["hiç","iyi","kullanamaz","bilgisayarı","Ninem","telefonu"]},
+            {"type":"translate","rule":"r1","text":"My grandma can't use a computer at all.","lang":"en","answers":["Ninem bilgisayarı hiç kullanamaz","Büyükannem bilgisayarı hiç kullanamaz"],"tokens":["hiç","iyi","kullanamaz","bilgisayarı","Ninem","telefonu"]},
             {"type":"listen","text":"Kerem can play chess very well","answers":["Kerem can play chess very well"]},
             {"type":"match","pairs":[["iyi","well"],["hızlı","fast"],["biraz","a little"],["hiç","at all"],["ağır","heavy"]]},
             {"type":"translate","text":"Bu kutuyu kaldıramam. Çok ağır.","lang":"tr","answers":["I can't lift this box. It's very heavy","I can't lift this box. It is very heavy","I cannot lift this box. It's very heavy"],"tokens":["not","very","can't","I","lift","box","too","It's","heavy","this"]},
@@ -1298,14 +1740,26 @@
           "type": "lesson",
           "title": "Sayılabilen, sayılamayan",
           "description": "eggs, bread, water",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Sayılabilen mi, sayılamayan mı?",
+              "body": "**egg, tomato** sayılır: *two eggs, three tomatoes*. **bread, water, cheese** sayılamaz; **-s** almaz ve **some** ya da bir kapla kullanılır: *some bread, a glass of water*.",
+              "examples": [
+                "I need two eggs. — İki yumurtaya ihtiyacım var.",
+                "We need some bread. — Biraz ekmeğe ihtiyacımız var."
+              ],
+              "tip": "Ekmek dilimle sayılır, yumurta tek tek: two breads deme, some bread de."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"un","answer":"flour","choices":[{"text":"flour","emoji":"🌾"},{"text":"salt","emoji":"🧂"},{"text":"rice","emoji":"🍚"},{"text":"butter","emoji":"🧈"}]},
             {"type":"select","prompt":"bal","answer":"honey","choices":[{"text":"honey","emoji":"🍯"},{"text":"oil","emoji":"🛢️"},{"text":"juice","emoji":"🧃"},{"text":"cheese","emoji":"🧀"}]},
-            {"type":"fillBlank","text":"I need two ___.","translation":"İki yumurtaya ihtiyacım var.","answer":"eggs","choices":["egg","eggs","egges"]},
-            {"type":"fillBlank","text":"We need ___ bread.","translation":"Biraz ekmeğe ihtiyacımız var.","answer":"some","choices":["a","two","some"]},
-            {"type":"translate","text":"Bir bardak su, lütfen.","lang":"tr","answers":["A glass of water, please"],"tokens":["an","water","waters","please","glass","of","A"]},
-            {"type":"fillBlank","text":"There are three ___ in the bag.","translation":"Çantada üç domates var.","answer":"tomatoes","choices":["tomatoes","tomato","tomatos"]},
-            {"type":"translate","text":"I have some cheese and some olives.","lang":"en","answers":["Biraz peynirim ve birkaç zeytinim var","Biraz peynir ve zeytinim var"],"tokens":["ve","peynirim","ekmek","var","birkaç","zeytinim","bal","Biraz"]},
+            {"type":"fillBlank","rule":"r1","text":"I need two ___.","translation":"İki yumurtaya ihtiyacım var.","answer":"eggs","choices":["egg","eggs","egges"]},
+            {"type":"fillBlank","rule":"r1","text":"We need ___ bread.","translation":"Biraz ekmeğe ihtiyacımız var.","answer":"some","choices":["a","two","some"]},
+            {"type":"translate","rule":"r1","text":"Bir bardak su, lütfen.","lang":"tr","answers":["A glass of water, please"],"tokens":["an","water","waters","please","glass","of","A"]},
+            {"type":"fillBlank","rule":"r1","text":"There are three ___ in the bag.","translation":"Çantada üç domates var.","answer":"tomatoes","choices":["tomatoes","tomato","tomatos"]},
+            {"type":"translate","rule":"r1","text":"I have some cheese and some olives.","lang":"en","answers":["Biraz peynirim ve birkaç zeytinim var","Biraz peynir ve zeytinim var"],"tokens":["ve","peynirim","ekmek","var","birkaç","zeytinim","bal","Biraz"]},
             {"type":"listen","text":"We need some rice and two onions","answers":["We need some rice and two onions"]},
             {"type":"match","pairs":[["un","flour"],["tuz","salt"],["yağ","oil"],["tereyağı","butter"],["pirinç","rice"]]},
             {"type":"speak","text":"I want some bread and cheese","translation":"Biraz ekmek ve peynir istiyorum."}
@@ -1316,16 +1770,28 @@
           "type": "lesson",
           "title": "some ve any",
           "description": "biraz, hiç",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "some mi, any mi?",
+              "body": "Olumlu cümlede **some**, olumsuz ve soru cümlesinde **any** kullanılır: *There are some apples.* / *There isn't any sugar.* / *Is there any milk?* Rica ve tekliflerde soru olsa da **some** kalır.",
+              "examples": [
+                "Is there any milk in the fridge? — Buzdolabında hiç süt var mı?",
+                "We don't have any eggs. — Hiç yumurtamız yok."
+              ],
+              "tip": "Some 'evet' der, any 'hayır mı?' diye sorar."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"patates","answer":"potato","choices":[{"text":"tomato","emoji":"🍅"},{"text":"onion","emoji":"🧅"},{"text":"potato","emoji":"🥔"},{"text":"apple","emoji":"🍎"}]},
-            {"type":"fillBlank","text":"Is there ___ milk in the fridge?","translation":"Buzdolabında hiç süt var mı?","answer":"any","choices":["some","a","any"]},
-            {"type":"fillBlank","text":"There isn't ___ sugar.","translation":"Hiç şeker yok.","answer":"any","choices":["some","any","no"]},
-            {"type":"fillBlank","text":"There are ___ apples on the table.","translation":"Masada birkaç elma var.","answer":"some","choices":["a","some","any"]},
-            {"type":"translate","text":"Hiç yumurtamız yok.","lang":"tr","answers":["We don't have any eggs","We haven't got any eggs","We have no eggs","We do not have any eggs"],"tokens":["eggs","some","don't","have","any","We","egg"]},
-            {"type":"translate","text":"Are there any potatoes?","lang":"en","answers":["Hiç patates var mı?","Patates var mı?"],"tokens":["Hiç","patates","mı","var","soğan","yok"]},
+            {"type":"fillBlank","rule":"r1","text":"Is there ___ milk in the fridge?","translation":"Buzdolabında hiç süt var mı?","answer":"any","choices":["some","a","any"]},
+            {"type":"fillBlank","rule":"r1","text":"There isn't ___ sugar.","translation":"Hiç şeker yok.","answer":"any","choices":["some","any","no"]},
+            {"type":"fillBlank","rule":"r1","text":"There are ___ apples on the table.","translation":"Masada birkaç elma var.","answer":"some","choices":["a","some","any"]},
+            {"type":"translate","rule":"r1","text":"Hiç yumurtamız yok.","lang":"tr","answers":["We don't have any eggs","We haven't got any eggs","We have no eggs","We do not have any eggs"],"tokens":["eggs","some","don't","have","any","We","egg"]},
+            {"type":"translate","rule":"r1","text":"Are there any potatoes?","lang":"en","answers":["Hiç patates var mı?","Patates var mı?"],"tokens":["Hiç","patates","mı","var","soğan","yok"]},
             {"type":"listen","text":"There isn't any juice","answers":["There isn't any juice","There is not any juice"]},
             {"type":"match","pairs":[["patates","potato"],["soğan","onion"],["domates","tomato"],["elma","apple"],["yumurta","egg"]]},
-            {"type":"translate","text":"Biraz bal istiyorum.","lang":"tr","answers":["I want some honey","I'd like some honey"],"tokens":["some","I","want","honey","a","any"]},
+            {"type":"translate","rule":"r1","text":"Biraz bal istiyorum.","lang":"tr","answers":["I want some honey","I'd like some honey"],"tokens":["some","I","want","honey","a","any"]},
             {"type":"speak","text":"Is there any bread?","translation":"Hiç ekmek var mı?"}
           ]
         },
@@ -1357,14 +1823,26 @@
           "type": "lesson",
           "title": "Bir şişe, bir paket",
           "description": "a bottle of, a loaf of",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "a bottle of, a loaf of",
+              "body": "Sayılamayanları kaplarla sayarız: **a bottle of water, a loaf of bread, a piece of cake, a packet of rice**. Kap ile içerik arasına mutlaka **of** girer.",
+              "examples": [
+                "I want a bottle of water. — Bir şişe su istiyorum.",
+                "Two kilos of potatoes, please. — İki kilo patates, lütfen."
+              ],
+              "tip": "Of bir yapıştırıcı: bottle OF water, of'suz şişe ile su ayrı düşer."
+            }
+          ],
           "exercises": [
-            {"type":"select","prompt":"bir şişe","answer":"a bottle of","choices":[{"text":"a kilo of","emoji":"⚖️"},{"text":"a bottle of","emoji":"🍾"},{"text":"a loaf of","emoji":"🍞"},{"text":"a packet of","emoji":"📦"}]},
-            {"type":"select","prompt":"bir somun","answer":"a loaf of","choices":[{"text":"a bottle of","emoji":"🍾"},{"text":"a piece of","emoji":"🍰"},{"text":"a glass of","emoji":"🥛"},{"text":"a loaf of","emoji":"🍞"}]},
-            {"type":"fillBlank","text":"Can I have a ___ of cake, please?","translation":"Bir dilim kek alabilir miyim, lütfen?","answer":"piece","choices":["bottle","loaf","piece"]},
-            {"type":"fillBlank","text":"I want a bottle ___ water.","translation":"Bir şişe su istiyorum.","answer":"of","choices":["with","in","of"]},
-            {"type":"fillBlank","text":"Buy a ___ of rice, please.","translation":"Bir paket pirinç al, lütfen.","answer":"packet","choices":["packet","loaf","glass"]},
-            {"type":"translate","text":"İki kilo patates, lütfen.","lang":"tr","answers":["Two kilos of potatoes, please"],"tokens":["of","potatoes","please","kilo","potato","Two","kilos"]},
-            {"type":"translate","text":"I drink a glass of milk every night.","lang":"en","answers":["Her gece bir bardak süt içerim","Her akşam bir bardak süt içerim"],"tokens":["bardak","şişe","gece","içerim","su","bir","süt","Her"]},
+            {"type":"select","rule":"r1","prompt":"bir şişe","answer":"a bottle of","choices":[{"text":"a kilo of","emoji":"⚖️"},{"text":"a bottle of","emoji":"🍾"},{"text":"a loaf of","emoji":"🍞"},{"text":"a packet of","emoji":"📦"}]},
+            {"type":"select","rule":"r1","prompt":"bir somun","answer":"a loaf of","choices":[{"text":"a bottle of","emoji":"🍾"},{"text":"a piece of","emoji":"🍰"},{"text":"a glass of","emoji":"🥛"},{"text":"a loaf of","emoji":"🍞"}]},
+            {"type":"fillBlank","rule":"r1","text":"Can I have a ___ of cake, please?","translation":"Bir dilim kek alabilir miyim, lütfen?","answer":"piece","choices":["bottle","loaf","piece"]},
+            {"type":"fillBlank","rule":"r1","text":"I want a bottle ___ water.","translation":"Bir şişe su istiyorum.","answer":"of","choices":["with","in","of"]},
+            {"type":"fillBlank","rule":"r1","text":"Buy a ___ of rice, please.","translation":"Bir paket pirinç al, lütfen.","answer":"packet","choices":["packet","loaf","glass"]},
+            {"type":"translate","rule":"r1","text":"İki kilo patates, lütfen.","lang":"tr","answers":["Two kilos of potatoes, please"],"tokens":["of","potatoes","please","kilo","potato","Two","kilos"]},
+            {"type":"translate","rule":"r1","text":"I drink a glass of milk every night.","lang":"en","answers":["Her gece bir bardak süt içerim","Her akşam bir bardak süt içerim"],"tokens":["bardak","şişe","gece","içerim","su","bir","süt","Her"]},
             {"type":"listen","text":"A packet of rice and a bottle of oil","answers":["A packet of rice and a bottle of oil"]},
             {"type":"match","pairs":[["bir şişe","a bottle of"],["bir paket","a packet of"],["bir kilo","a kilo of"],["bir somun","a loaf of"],["bir dilim","a piece of"]]},
             {"type":"speak","text":"A loaf of bread, please","translation":"Bir somun ekmek, lütfen."}
@@ -1375,16 +1853,28 @@
           "type": "lesson",
           "title": "Alışveriş listesi",
           "description": "listeyi tamamlamak",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "We need some ... / We don't need any ...",
+              "body": "Alışveriş listesi yaparken **need** ile **some** (olumlu) ve **any** (olumsuz, soru) kullanılır: *We need some tomatoes. We don't need any salt.*",
+              "examples": [
+                "Is there any butter in the fridge? — Buzdolabında hiç tereyağı var mı?",
+                "Buy some rice and two onions. — Biraz pirinç ve iki soğan al."
+              ],
+              "tip": "Liste kuralı: lazım olana some, lazım olmayana any yaz."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"meyve suyu","answer":"juice","choices":[{"text":"tea","emoji":"☕"},{"text":"milk","emoji":"🥛"},{"text":"juice","emoji":"🧃"},{"text":"water","emoji":"💧"}]},
             {"type":"select","prompt":"zeytin","answer":"olive","choices":[{"text":"onion","emoji":"🧅"},{"text":"cheese","emoji":"🧀"},{"text":"olive","emoji":"🫒"},{"text":"egg","emoji":"🥚"}]},
-            {"type":"fillBlank","text":"We need some ___ for the salad.","translation":"Salata için birkaç domates lazım.","answer":"tomatoes","choices":["tomato","rice","tomatoes"]},
-            {"type":"fillBlank","text":"Is there ___ butter in the fridge?","translation":"Buzdolabında hiç tereyağı var mı?","answer":"any","choices":["any","a","many"]},
+            {"type":"fillBlank","rule":"r1","text":"We need some ___ for the salad.","translation":"Salata için birkaç domates lazım.","answer":"tomatoes","choices":["tomato","rice","tomatoes"]},
+            {"type":"fillBlank","rule":"r1","text":"Is there ___ butter in the fridge?","translation":"Buzdolabında hiç tereyağı var mı?","answer":"any","choices":["any","a","many"]},
             {"type":"translate","text":"Alışveriş listesinde ne var?","lang":"tr","answers":["What's on the shopping list","What is on the shopping list"],"tokens":["shop","shopping","list","on","in","the","What's"]},
-            {"type":"translate","text":"We don't need any salt.","lang":"en","answers":["Hiç tuza ihtiyacımız yok","Tuza ihtiyacımız yok"],"tokens":["var","Hiç","şeker","ihtiyacımız","tuza","yok"]},
+            {"type":"translate","rule":"r1","text":"We don't need any salt.","lang":"en","answers":["Hiç tuza ihtiyacımız yok","Tuza ihtiyacımız yok"],"tokens":["var","Hiç","şeker","ihtiyacımız","tuza","yok"]},
             {"type":"listen","text":"Don't forget the olive oil","answers":["Don't forget the olive oil","Do not forget the olive oil"]},
             {"type":"match","pairs":[["zeytin","olive"],["meyve suyu","juice"],["kâse","bowl"],["peynir","cheese"],["alışveriş listesi","shopping list"]]},
-            {"type":"translate","text":"Biraz pirinç ve iki soğan al.","lang":"tr","answers":["Buy some rice and two onions","Get some rice and two onions"],"tokens":["rice","Buy","and","two","onions","any","onion","some"]},
+            {"type":"translate","rule":"r1","text":"Biraz pirinç ve iki soğan al.","lang":"tr","answers":["Buy some rice and two onions","Get some rice and two onions"],"tokens":["rice","Buy","and","two","onions","any","onion","some"]},
             {"type":"speak","text":"We need some olive oil","translation":"Biraz zeytinyağı lazım."}
           ]
         },
@@ -1441,13 +1931,25 @@
           "type": "lesson",
           "title": "Saat kaç?",
           "description": "half past, quarter to",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "half past, quarter to",
+              "body": "Geçe için **past**, kala için **to**: *sekizi çeyrek geçiyor* = **quarter past eight**, *beşe yirmi var* = **twenty to five**. Tam saat **o'clock**.",
+              "examples": [
+                "It's half past seven. — Saat yedi buçuk.",
+                "It's quarter to nine. — Dokuza çeyrek var."
+              ],
+              "tip": "Past = geçti (geçmiş zaman gibi), to = saate doğru gidiyor (kala)."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"çeyrek","answer":"quarter","choices":[{"text":"quarter","emoji":"🕒"},{"text":"hour","emoji":"⌛"},{"text":"minute","emoji":"⏱️"},{"text":"half","emoji":"🕧"}]},
-            {"type":"fillBlank","text":"It's half ___ seven.","translation":"Saat yedi buçuk.","answer":"past","choices":["to","and","past"]},
-            {"type":"fillBlank","text":"It's quarter ___ nine.","translation":"Saat dokuza çeyrek var.","answer":"to","choices":["to","past","at"]},
-            {"type":"fillBlank","text":"It's ten ___.","translation":"Saat tam on.","answer":"o'clock","choices":["o'clock","hours","clock"]},
-            {"type":"translate","text":"Saat sekizi çeyrek geçiyor.","lang":"tr","answers":["It's quarter past eight","It's a quarter past eight","It is quarter past eight","It is a quarter past eight"],"tokens":["eight","half","past","quarter","It's","to"]},
-            {"type":"translate","text":"It's twenty to five.","lang":"en","answers":["Saat beşe yirmi var","Beşe yirmi var"],"tokens":["Saat","yirmi","geçiyor","var","beşe","dört"]},
+            {"type":"fillBlank","rule":"r1","text":"It's half ___ seven.","translation":"Saat yedi buçuk.","answer":"past","choices":["to","and","past"]},
+            {"type":"fillBlank","rule":"r1","text":"It's quarter ___ nine.","translation":"Saat dokuza çeyrek var.","answer":"to","choices":["to","past","at"]},
+            {"type":"fillBlank","rule":"r1","text":"It's ten ___.","translation":"Saat tam on.","answer":"o'clock","choices":["o'clock","hours","clock"]},
+            {"type":"translate","rule":"r1","text":"Saat sekizi çeyrek geçiyor.","lang":"tr","answers":["It's quarter past eight","It's a quarter past eight","It is quarter past eight","It is a quarter past eight"],"tokens":["eight","half","past","quarter","It's","to"]},
+            {"type":"translate","rule":"r1","text":"It's twenty to five.","lang":"en","answers":["Saat beşe yirmi var","Beşe yirmi var"],"tokens":["Saat","yirmi","geçiyor","var","beşe","dört"]},
             {"type":"listen","text":"It's half past three","answers":["It's half past three","It is half past three"]},
             {"type":"match","pairs":[["saat tam üç","three o'clock"],["üç buçuk","half past three"],["üçü çeyrek geçiyor","quarter past three"],["üçe çeyrek var","quarter to three"],["dakika","minute"]]},
             {"type":"translate","text":"Saat kaç?","lang":"tr","answers":["What time is it","What's the time","What is the time"],"tokens":["much","is","time","it","How","clock","What"]},
@@ -1459,14 +1961,26 @@
           "type": "lesson",
           "title": "at, on, in",
           "description": "saat, gün ve ay",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "at, on, in: zaman piramidi",
+              "body": "Saat için **at** (*at ten*), gün ve tarih için **on** (*on Sunday*), ay, yıl ve mevsim için **in** (*in July*). *Hafta sonu* İngiliz İngilizcesinde **at the weekend**.",
+              "examples": [
+                "My lesson is at ten o'clock. — Dersim saat onda.",
+                "We go on holiday in July. — Temmuzda tatile gideriz."
+              ],
+              "tip": "Küçükten büyüğe: AT saat, ON gün, IN ay. Piramit büyüdükçe in olur."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"randevu","answer":"appointment","choices":[{"text":"birthday","emoji":"🎂"},{"text":"appointment","emoji":"📋"},{"text":"weekend","emoji":"🏖️"},{"text":"calendar","emoji":"📅"}]},
-            {"type":"fillBlank","text":"My lesson is ___ ten o'clock.","translation":"Dersim saat onda.","answer":"at","choices":["on","at","in"]},
-            {"type":"fillBlank","text":"I don't work ___ Sunday.","translation":"Pazar günü çalışmam.","answer":"on","choices":["at","in","on"]},
-            {"type":"fillBlank","text":"We go on holiday ___ July.","translation":"Temmuzda tatile gideriz.","answer":"in","choices":["on","at","in"]},
-            {"type":"fillBlank","text":"Her birthday is ___ the weekend.","translation":"Onun doğum günü hafta sonunda.","answer":"at","choices":["at","in","to"]},
-            {"type":"translate","text":"Doktor randevum salı günü.","lang":"tr","answers":["My doctor's appointment is on Tuesday","My appointment with the doctor is on Tuesday"],"tokens":["Tuesday","My","in","on","doctor's","appointment","is","at"]},
-            {"type":"translate","text":"The shop opens at nine in the morning.","lang":"en","answers":["Dükkân sabah dokuzda açılır","Dükkân sabah saat dokuzda açılır"],"tokens":["akşam","dokuzda","açılır","sabah","Dükkân","kapanır"]},
+            {"type":"fillBlank","rule":"r1","text":"My lesson is ___ ten o'clock.","translation":"Dersim saat onda.","answer":"at","choices":["on","at","in"]},
+            {"type":"fillBlank","rule":"r1","text":"I don't work ___ Sunday.","translation":"Pazar günü çalışmam.","answer":"on","choices":["at","in","on"]},
+            {"type":"fillBlank","rule":"r1","text":"We go on holiday ___ July.","translation":"Temmuzda tatile gideriz.","answer":"in","choices":["on","at","in"]},
+            {"type":"fillBlank","rule":"r1","text":"Her birthday is ___ the weekend.","translation":"Onun doğum günü hafta sonunda.","answer":"at","choices":["at","in","to"]},
+            {"type":"translate","rule":"r1","text":"Doktor randevum salı günü.","lang":"tr","answers":["My doctor's appointment is on Tuesday","My appointment with the doctor is on Tuesday"],"tokens":["Tuesday","My","in","on","doctor's","appointment","is","at"]},
+            {"type":"translate","rule":"r1","text":"The shop opens at nine in the morning.","lang":"en","answers":["Dükkân sabah dokuzda açılır","Dükkân sabah saat dokuzda açılır"],"tokens":["akşam","dokuzda","açılır","sabah","Dükkân","kapanır"]},
             {"type":"listen","text":"I have an appointment on Friday","answers":["I have an appointment on Friday"]},
             {"type":"match","pairs":[["saatle","at"],["günle","on"],["ayla","in"],["hafta sonu","weekend"],["takvim","calendar"]]},
             {"type":"speak","text":"See you on Monday at five","translation":"Pazartesi saat beşte görüşürüz."}
@@ -1500,13 +2014,25 @@
           "type": "lesson",
           "title": "Aylar ve tarihler",
           "description": "January, the first of May",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "the first of May: tarihler",
+              "body": "Tarihlerde sıra sayısı kullanılır: **first, second, third, fifth, twelfth**. Söylerken **the fifth of June**, önüne gün gibi **on** gelir: *on the fifth of June*.",
+              "examples": [
+                "Today is the first of March. — Bugün bir mart.",
+                "My birthday is on the fifth of June. — Doğum günüm beş haziran."
+              ],
+              "tip": "Türkçe 'beş haziran' der, İngilizce 'haziranın beşincisi': the fifth OF June."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"ocak","answer":"January","choices":[{"text":"January","emoji":"❄️"},{"text":"October","emoji":"🍂"},{"text":"March","emoji":"🌱"},{"text":"June","emoji":"☀️"}]},
-            {"type":"select","prompt":"üçüncü","answer":"third","choices":[{"text":"fourth","emoji":"4️⃣"},{"text":"first","emoji":"🥇"},{"text":"third","emoji":"🥉"},{"text":"second","emoji":"🥈"}]},
-            {"type":"fillBlank","text":"Today is the ___ of March.","translation":"Bugün bir mart.","answer":"first","choices":["once","one","first"]},
-            {"type":"fillBlank","text":"My birthday is ___ the fifth of June.","translation":"Doğum günüm beş haziranda.","answer":"on","choices":["at","in","on"]},
-            {"type":"fillBlank","text":"December is the ___ month of the year.","translation":"Aralık yılın on ikinci ayı.","answer":"twelfth","choices":["twelfth","twelve","twelveth"]},
-            {"type":"translate","text":"Bugün ayın kaçı?","lang":"tr","answers":["What's the date today","What's today's date","What is the date today","What is today's date"],"tokens":["the","much","today","day","How","What's","date"]},
+            {"type":"select","rule":"r1","prompt":"üçüncü","answer":"third","choices":[{"text":"fourth","emoji":"4️⃣"},{"text":"first","emoji":"🥇"},{"text":"third","emoji":"🥉"},{"text":"second","emoji":"🥈"}]},
+            {"type":"fillBlank","rule":"r1","text":"Today is the ___ of March.","translation":"Bugün bir mart.","answer":"first","choices":["once","one","first"]},
+            {"type":"fillBlank","rule":"r1","text":"My birthday is ___ the fifth of June.","translation":"Doğum günüm beş haziranda.","answer":"on","choices":["at","in","on"]},
+            {"type":"fillBlank","rule":"r1","text":"December is the ___ month of the year.","translation":"Aralık yılın on ikinci ayı.","answer":"twelfth","choices":["twelfth","twelve","twelveth"]},
+            {"type":"translate","rule":"r1","text":"Bugün ayın kaçı?","lang":"tr","answers":["What's the date today","What's today's date","What is the date today","What is today's date"],"tokens":["the","much","today","day","How","What's","date"]},
             {"type":"translate","text":"We start school in September.","lang":"en","answers":["Okula eylülde başlarız","Eylülde okula başlarız"],"tokens":["eylülde","Okula","ekimde","başlarız","bitiririz"]},
             {"type":"listen","text":"My birthday is on the second of July","answers":["My birthday is on the second of July"]},
             {"type":"match","pairs":[["ocak","January"],["mart","March"],["temmuz","July"],["eylül","September"],["aralık","December"]]},
@@ -1518,16 +2044,28 @@
           "type": "lesson",
           "title": "Randevu ayarlamak",
           "description": "Are you free on…?",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "Are you free on ...?",
+              "body": "Randevu ayarlarken **Are you free on + gün?** diye sorulur, saat için **at** eklenir: *Let's meet at five.* *Uyar mı?* = **Is ... OK for you?**",
+              "examples": [
+                "Are you free on Thursday? — Perşembe boş musun?",
+                "Is Friday at three OK for you? — Cuma saat üç sana uyar mı?"
+              ],
+              "tip": "Gün masası ON, saat iğnesi AT: on Friday at three."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"yıl","answer":"year","choices":[{"text":"week","emoji":"📅"},{"text":"hour","emoji":"⌛"},{"text":"year","emoji":"🎆"},{"text":"month","emoji":"🗓️"}]},
-            {"type":"fillBlank","text":"Are you free ___ Thursday?","translation":"Perşembe boş musun?","answer":"on","choices":["in","on","at"]},
-            {"type":"fillBlank","text":"Let's meet ___ five o'clock.","translation":"Saat beşte buluşalım.","answer":"at","choices":["on","at","in"]},
+            {"type":"fillBlank","rule":"r1","text":"Are you free ___ Thursday?","translation":"Perşembe boş musun?","answer":"on","choices":["in","on","at"]},
+            {"type":"fillBlank","rule":"r1","text":"Let's meet ___ five o'clock.","translation":"Saat beşte buluşalım.","answer":"at","choices":["on","at","in"]},
             {"type":"fillBlank","text":"Sorry, I can't. I have a doctor's ___ at four.","translation":"Üzgünüm, olmaz. Saat dörtte doktor randevum var.","answer":"appointment","choices":["date","appointment","hour"]},
-            {"type":"translate","text":"Cuma saat üç sana uyar mı?","lang":"tr","answers":["Is Friday at three OK for you","Is three on Friday OK for you","Is Friday at three good for you"],"tokens":["Is","for","at","three","good","you","in","Friday","OK"]},
+            {"type":"translate","rule":"r1","text":"Cuma saat üç sana uyar mı?","lang":"tr","answers":["Is Friday at three OK for you","Is three on Friday OK for you","Is Friday at three good for you"],"tokens":["Is","for","at","three","good","you","in","Friday","OK"]},
             {"type":"translate","text":"See you next week!","lang":"en","answers":["Haftaya görüşürüz!","Gelecek hafta görüşürüz!"],"tokens":["Haftaya","yarın","görüşürüz","ay"]},
             {"type":"listen","text":"Is Saturday at ten OK?","answers":["Is Saturday at ten OK?"]},
             {"type":"match","pairs":[["hafta","week"],["ay (takvim)","month"],["yıl","year"],["saat (süre)","hour"],["doğum günü","birthday"]]},
-            {"type":"translate","text":"Toplantı yarın saat on birde.","lang":"tr","answers":["The meeting is tomorrow at eleven","The meeting is at eleven tomorrow"],"tokens":["in","The","meeting","on","at","eleven","is","tomorrow"]},
+            {"type":"translate","rule":"r1","text":"Toplantı yarın saat on birde.","lang":"tr","answers":["The meeting is tomorrow at eleven","The meeting is at eleven tomorrow"],"tokens":["in","The","meeting","on","at","eleven","is","tomorrow"]},
             {"type":"speak","text":"Let's meet on Saturday","translation":"Cumartesi buluşalım."}
           ]
         },
@@ -1584,14 +2122,26 @@
           "type": "lesson",
           "title": "a ve an",
           "description": "an island, a museum",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "an old castle, an engineer",
+              "body": "**a/an** ses kuralı sıfat için de geçerlidir: *castle*'dan önce **old** gelince **an old castle** olur. Meslek söylerken **a/an** şarttır: **My father is an engineer.**",
+              "examples": [
+                "There is an old castle on the hill. — Tepede eski bir kale var.",
+                "She has an umbrella and a map. — Bir şemsiyesi ve bir haritası var."
+              ],
+              "tip": "A/an hemen arkasındaki kelimeye bakar, isme değil: an OLD castle."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"ada","answer":"island","choices":[{"text":"river","emoji":"🏞️"},{"text":"mountain","emoji":"⛰️"},{"text":"beach","emoji":"🏖️"},{"text":"island","emoji":"🏝️"}]},
             {"type":"select","prompt":"müze","answer":"museum","choices":[{"text":"boat","emoji":"⛵"},{"text":"hotel","emoji":"🏨"},{"text":"castle","emoji":"🏰"},{"text":"museum","emoji":"🏛️"}]},
-            {"type":"fillBlank","text":"There is ___ old castle on the hill.","translation":"Tepede eski bir kale var.","answer":"an","choices":["the","an","a"]},
-            {"type":"fillBlank","text":"My father is ___ engineer.","translation":"Babam bir mühendis.","answer":"an","choices":["one","an","a"]},
-            {"type":"fillBlank","text":"She has ___ umbrella and a map.","translation":"Onun bir şemsiyesi ve bir haritası var.","answer":"an","choices":["a","one","an"]},
-            {"type":"translate","text":"Tatilde bir otelde kalırız.","lang":"tr","answers":["We stay in a hotel on holiday","We stay at a hotel on holiday"],"tokens":["holiday","stay","on","one","in","hotel","an","a","We"]},
-            {"type":"translate","text":"There is a boat on the river.","lang":"en","answers":["Nehirde bir tekne var","Nehrin üstünde bir tekne var"],"tokens":["tekne","denizde","Nehirde","var","ada","bir"]},
+            {"type":"fillBlank","rule":"r1","text":"There is ___ old castle on the hill.","translation":"Tepede eski bir kale var.","answer":"an","choices":["the","an","a"]},
+            {"type":"fillBlank","rule":"r1","text":"My father is ___ engineer.","translation":"Babam bir mühendis.","answer":"an","choices":["one","an","a"]},
+            {"type":"fillBlank","rule":"r1","text":"She has ___ umbrella and a map.","translation":"Onun bir şemsiyesi ve bir haritası var.","answer":"an","choices":["a","one","an"]},
+            {"type":"translate","rule":"r1","text":"Tatilde bir otelde kalırız.","lang":"tr","answers":["We stay in a hotel on holiday","We stay at a hotel on holiday"],"tokens":["holiday","stay","on","one","in","hotel","an","a","We"]},
+            {"type":"translate","rule":"r1","text":"There is a boat on the river.","lang":"en","answers":["Nehirde bir tekne var","Nehrin üstünde bir tekne var"],"tokens":["tekne","denizde","Nehirde","var","ada","bir"]},
             {"type":"listen","text":"The museum opens in an hour","answers":["The museum opens in an hour"]},
             {"type":"match","pairs":[["ada","island"],["dağ","mountain"],["nehir","river"],["tekne","boat"],["kale","castle"]]},
             {"type":"speak","text":"It's an old museum","translation":"Eski bir müze."}
@@ -1602,16 +2152,28 @@
           "type": "lesson",
           "title": "the",
           "description": "the sun, the map",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "the: bilinen ve tek olan",
+              "body": "Daha önce söylenmiş ya da dünyada tek olan şeyler **the** alır: **the sun, the moon, the sky**. İlk kez söylerken **a**, ikinci kez **the**: *I have a map. The map is old.*",
+              "examples": [
+                "The sun is very hot today. — Bugün güneş çok sıcak.",
+                "The guide gives us a map. The map is free. — Rehber bize bir harita verir. Harita ücretsiz."
+              ],
+              "tip": "İlk tanışmada a, ikinci görüşmede the: artık tanıdık biri."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"güneş","answer":"sun","choices":[{"text":"sea","emoji":"🌊"},{"text":"moon","emoji":"🌙"},{"text":"sky","emoji":"🌌"},{"text":"sun","emoji":"☀️"}]},
-            {"type":"fillBlank","text":"___ sun is very hot today.","translation":"Bugün güneş çok sıcak.","answer":"The","choices":["An","The","A"]},
-            {"type":"fillBlank","text":"I have a map. ___ map is very old.","translation":"Bir haritam var. Harita çok eski.","answer":"The","choices":["The","One","A"]},
-            {"type":"fillBlank","text":"Look at ___ moon! It's beautiful.","translation":"Aya bak! Çok güzel.","answer":"the","choices":["an","a","the"]},
-            {"type":"translate","text":"Gökyüzü bugün çok mavi.","lang":"tr","answers":["The sky is very blue today","Today the sky is very blue"],"tokens":["very","The","A","sky","blue","is","today"]},
-            {"type":"translate","text":"The hotel is near the beach.","lang":"en","answers":["Otel plaja yakın","Otel sahile yakın"],"tokens":["plaja","Otel","yakın","uzak","müze"]},
+            {"type":"fillBlank","rule":"r1","text":"___ sun is very hot today.","translation":"Bugün güneş çok sıcak.","answer":"The","choices":["An","The","A"]},
+            {"type":"fillBlank","rule":"r1","text":"I have a map. ___ map is very old.","translation":"Bir haritam var. Harita çok eski.","answer":"The","choices":["The","One","A"]},
+            {"type":"fillBlank","rule":"r1","text":"Look at ___ moon! It's beautiful.","translation":"Aya bak! Çok güzel.","answer":"the","choices":["an","a","the"]},
+            {"type":"translate","rule":"r1","text":"Gökyüzü bugün çok mavi.","lang":"tr","answers":["The sky is very blue today","Today the sky is very blue"],"tokens":["very","The","A","sky","blue","is","today"]},
+            {"type":"translate","rule":"r1","text":"The hotel is near the beach.","lang":"en","answers":["Otel plaja yakın","Otel sahile yakın"],"tokens":["plaja","Otel","yakın","uzak","müze"]},
             {"type":"listen","text":"The sea is warm in August","answers":["The sea is warm in August"]},
             {"type":"match","pairs":[["güneş","sun"],["ay (gökte)","moon"],["gökyüzü","sky"],["deniz","sea"],["plaj","beach"]]},
-            {"type":"translate","text":"Rehber bize bir harita verir. Harita ücretsiz.","lang":"tr","answers":["The guide gives us a map. The map is free"],"tokens":["a","gives","guide","A","an","us","free","is","The","map","The","map"]},
+            {"type":"translate","rule":"r1","text":"Rehber bize bir harita verir. Harita ücretsiz.","lang":"tr","answers":["The guide gives us a map. The map is free"],"tokens":["a","gives","guide","A","an","us","free","is","The","map","The","map"]},
             {"type":"speak","text":"The view is amazing","translation":"Manzara harika."}
           ]
         },
@@ -1642,16 +2204,28 @@
           "type": "lesson",
           "title": "Artikel var mı, yok mu?",
           "description": "I love cats, play the guitar",
+          "rules": [
+            {
+              "id": "r1",
+              "title": "I love cats: genel konuşurken the yok",
+              "body": "Bir şeyi genel olarak anlatırken çoğul isim **the** almaz: **I love cats.** Ama müzik aletleri **the** alır: **play the guitar**. **go to school** ve **watch TV**'de artikel yoktur.",
+              "examples": [
+                "Deniz plays the guitar. — Deniz gitar çalar.",
+                "Kerem goes to school at eight. — Kerem sekizde okula gider."
+              ],
+              "tip": "Top oyunu the'siz (play football), müzik aleti the'li (play the guitar)."
+            }
+          ],
           "exercises": [
             {"type":"select","prompt":"rehber","answer":"guide","choices":[{"text":"tourist","emoji":"📸"},{"text":"waiter","emoji":"🍽️"},{"text":"guide","emoji":"🧑‍💼"},{"text":"driver","emoji":"🚌"}]},
-            {"type":"translate","text":"Kedileri çok severim.","lang":"tr","answers":["I love cats","I really like cats","I like cats very much"],"tokens":["love","cats","I","the","cat","a"]},
-            {"type":"fillBlank","text":"Deniz plays ___ guitar very well.","translation":"Deniz çok iyi gitar çalar.","answer":"the","choices":["a","the","an"]},
-            {"type":"fillBlank","text":"Kerem goes to ___ at eight.","translation":"Kerem sekizde okula gider.","answer":"school","choices":["school","the school","a school"]},
-            {"type":"fillBlank","text":"Let's go to ___ cinema tonight.","translation":"Bu akşam sinemaya gidelim.","answer":"the","choices":["the","some","an"]},
+            {"type":"translate","rule":"r1","text":"Kedileri çok severim.","lang":"tr","answers":["I love cats","I really like cats","I like cats very much"],"tokens":["love","cats","I","the","cat","a"]},
+            {"type":"fillBlank","rule":"r1","text":"Deniz plays ___ guitar very well.","translation":"Deniz çok iyi gitar çalar.","answer":"the","choices":["a","the","an"]},
+            {"type":"fillBlank","rule":"r1","text":"Kerem goes to ___ at eight.","translation":"Kerem sekizde okula gider.","answer":"school","choices":["school","the school","a school"]},
+            {"type":"fillBlank","rule":"r1","text":"Let's go to ___ cinema tonight.","translation":"Bu akşam sinemaya gidelim.","answer":"the","choices":["the","some","an"]},
             {"type":"translate","text":"Tourists love the museums in İstanbul.","lang":"en","answers":["Turistler İstanbul'daki müzeleri çok sever","Turistler İstanbul'daki müzelere bayılır"],"tokens":["Turistler","müzeleri","çok","otelleri","sever","İstanbul'daki"]},
             {"type":"listen","text":"My brother plays the piano","answers":["My brother plays the piano"]},
             {"type":"match","pairs":[["rehber","guide"],["turist","tourist"],["harita","map"],["kartpostal","postcard"],["hediyelik eşya","souvenir"]]},
-            {"type":"translate","text":"Akşam yemeğinden sonra televizyon izleriz.","lang":"tr","answers":["We watch TV after dinner","We watch television after dinner"],"tokens":["the","watch","TV","after","We","a","dinner"]},
+            {"type":"translate","rule":"r1","text":"Akşam yemeğinden sonra televizyon izleriz.","lang":"tr","answers":["We watch TV after dinner","We watch television after dinner"],"tokens":["the","watch","TV","after","We","a","dinner"]},
             {"type":"speak","text":"I go to school by bus","translation":"Okula otobüsle giderim."}
           ]
         },
