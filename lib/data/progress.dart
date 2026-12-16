@@ -967,6 +967,18 @@ class ProgressNotifier extends Notifier<Progress> {
     _save(state.copyWith(mistakeCards: list));
   }
 
+  /// Queues the rule card of a wrong answer for spaced review: it comes
+  /// back tomorrow (box 1) and, remembered, three days later (box 2), then
+  /// as any review card. Missed again, it starts over from tomorrow (or
+  /// stays due sooner if it already was).
+  void queueRuleReview(MistakeCardInfo card) {
+    addMistakeCard(card);
+    final tomorrow = dayKey(_now().add(Duration(days: reviewIntervals[1])));
+    final old = state.wordDue[card.id];
+    final due = old != null && old.compareTo(tomorrow) < 0 ? old : tomorrow;
+    _save(state.copyWith(wordBox: {...state.wordBox, card.id: 1}, wordDue: {...state.wordDue, card.id: due}));
+  }
+
   /// The AI analysis of a mistake card's error (Premium).
   void setMistakeCardWhy(String id, String why) {
     final old = state.mistakeCard(id);

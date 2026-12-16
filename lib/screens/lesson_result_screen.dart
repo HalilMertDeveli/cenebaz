@@ -7,6 +7,7 @@ import '../data/practice.dart';
 import '../data/progress.dart';
 import '../data/stoic.dart';
 import '../data/test_retry.dart';
+import '../models/course.dart';
 import '../nav/flow.dart';
 import '../theme.dart';
 import '../data/wallet.dart' show GoldReason;
@@ -14,6 +15,7 @@ import '../services/billing/premium.dart' show premiumProvider;
 import '../services/billing/premium_perks.dart' show paywallPacerProvider;
 import '../services/growth/analytics.dart' show PaywallPlacement;
 import '../ui/premium_offer.dart';
+import '../ui/rule_card.dart';
 import '../ui/gold_coin.dart';
 import '../ui/my_avatar.dart';
 import '../ui/mascot.dart';
@@ -38,6 +40,19 @@ List<EndStep> celebrationSteps(LessonReward reward) => [
 /// Whether [reward] moved the daily goal or a daily quest.
 bool hasQuestStep(LessonReward reward) => reward.questProgress.any((q) => q.moved);
 
+/// Rule cards in the lesson-end recap ("Bu derste öğrendiklerin").
+const recapRuleCount = 3;
+
+/// Up to [recapRuleCount] rule cards of [lesson] for the recap: the ones
+/// whose questions were missed ([missed] ids) first, then in lesson order.
+List<RuleCard> recapRules(PathNode? lesson, Set<String> missed) {
+  final rules = lesson?.rules ?? const <RuleCard>[];
+  return [
+    ...rules.where((r) => missed.contains(r.id)),
+    ...rules.where((r) => !missed.contains(r.id)),
+  ].take(recapRuleCount).toList();
+}
+
 /// First screen of the chain: the XP counter, accuracy and time.
 class LessonResultScreen extends StatefulWidget {
   const LessonResultScreen({
@@ -53,9 +68,22 @@ class LessonResultScreen extends StatefulWidget {
     this.showQuests = true,
     this.quote,
     this.stoicStats,
+    this.rules = const [],
+    this.missedRules = const {},
+    this.ruleColor,
   });
 
   final LessonReward reward;
+
+  /// "Bu derste öğrendiklerin": the lesson's rule cards (see [recapRules]);
+  /// tapping one opens it. No section when empty.
+  final List<RuleCard> rules;
+
+  /// Ids of [rules] missed in this lesson, marked "Tekrara eklendi".
+  final Set<String> missedRules;
+
+  /// Accent of the rule sheet (the unit colour).
+  final Color? ruleColor;
 
   /// Stoic saying under the results (Profil > Stoacı sözler); none when null.
   final StoicQuote? quote;
@@ -223,6 +251,23 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
                 const SizedBox(height: 6),
                 // Where this lesson is saved: phone only, account, or waiting.
                 const SyncStatusLine(center: true),
+                if (widget.rules.isNotEmpty) ...[
+                  const SizedBox(height: 14),
+                  Flexible(
+                    flex: 3,
+                    child: PopIn(
+                      delay: next(),
+                      from: 0.9,
+                      child: SingleChildScrollView(
+                        child: _RuleRecap(
+                          rules: widget.rules,
+                          missed: widget.missedRules,
+                          onTap: (r) => showRuleSheet(context, r, color: widget.ruleColor),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
                 if (widget.quote case final quote?) ...[
                   const SizedBox(height: 16),
                   Flexible(
@@ -253,6 +298,81 @@ class _LessonResultScreenState extends State<LessonResultScreen> {
             ),
           ),
         ),
+      ),
+    );
+  }
+}
+
+/// "Bu derste öğrendiklerin": the lesson's rule cards, each with its title
+/// and "Aklında kalsın" tip; a tap opens the full card.
+class _RuleRecap extends StatelessWidget {
+  const _RuleRecap({required this.rules, required this.missed, required this.onTap});
+
+  final List<RuleCard> rules;
+  final Set<String> missed;
+  final void Function(RuleCard rule) onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final p = context.palette;
+    return Container(
+      key: const Key('rule-recap'),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: p.card,
+        borderRadius: BorderRadius.circular(Radii.md),
+        border: Border.all(color: p.line),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(
+            'BU DERSTE ÖĞRENDİKLERİN',
+            style: TextStyle(color: p.muted, fontWeight: FontWeight.w900, fontSize: 12, letterSpacing: 1.1),
+          ),
+          for (final r in rules) ...[
+            const SizedBox(height: 8),
+            Material(
+              color: Colors.transparent,
+              child: InkWell(
+                key: Key('recap-rule-${r.id}'),
+                borderRadius: BorderRadius.circular(12),
+                onTap: () => onTap(r),
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 4, horizontal: 2),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      Row(
+                        children: [
+                          Icon(Icons.auto_stories_rounded, size: 18, color: p.primary),
+                          const SizedBox(width: 8),
+                          Expanded(
+                            child: Text(
+                              r.title,
+                              style: TextStyle(color: p.ink, fontWeight: FontWeight.w800),
+                            ),
+                          ),
+                          if (missed.contains(r.id))
+                            Text(
+                              'Tekrara eklendi',
+                              key: Key('recap-missed-${r.id}'),
+                              style: TextStyle(color: p.muted, fontSize: 12, fontWeight: FontWeight.w700),
+                            ),
+                          Icon(Icons.chevron_right_rounded, color: p.muted),
+                        ],
+                      ),
+                      if (r.tip case final tip?) ...[
+                        const SizedBox(height: 6),
+                        RuleTipLine(tip: tip, compact: true),
+                      ],
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ],
+        ],
       ),
     );
   }
