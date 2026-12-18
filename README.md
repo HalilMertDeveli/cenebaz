@@ -9,10 +9,10 @@ Türkler için, Türkçe düşünerek İngilizce.
 **Can yok · ceza yok · reklam yok.** Her yanlışın arkasındaki Türkçe alışkanlığı gösteren, A1'den C1'e kadar giden
 bir öğrenme yolu. Sıfırdan başlayan biri için YDS/YÖKDİL'e 52 haftalık bir program ve LGS hazırlığı da içinde.
 
-[![CI](https://github.com/HalilMertDeveli/lingora/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/lingora/actions/workflows/ci.yml)
-[![Functions](https://github.com/HalilMertDeveli/lingora/actions/workflows/functions.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/lingora/actions/workflows/functions.yml)
-[![Sign-in E2E](https://github.com/HalilMertDeveli/lingora/actions/workflows/auth-e2e.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/lingora/actions/workflows/auth-e2e.yml)
-[![Release APK](https://github.com/HalilMertDeveli/lingora/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/lingora/actions/workflows/release.yml)
+[![CI](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/ci.yml)
+[![Functions](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/functions.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/functions.yml)
+[![Sign-in E2E](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/auth-e2e.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/auth-e2e.yml)
+[![Release APK](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/HalilMertDeveli/cenebaz/actions/workflows/release.yml)
 
 <img src="docs/onizleme/01_genel_yol.jpg" width="190" alt="Öğrenme yolu">
 <img src="docs/onizleme/04_seyahat.jpg" width="190" alt="Seyahat ünitesi">
